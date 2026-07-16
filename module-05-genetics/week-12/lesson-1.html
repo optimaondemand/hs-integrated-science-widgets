@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 12 · Lesson 1 — Mutations and Epigenetics | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+
+  /* ── Preview banner ── */
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  /* ── Site header ── */
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  /* ── Meta bar ── */
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+
+  /* ── Lesson hero ── */
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+
+  /* ── Page body ── */
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  /* ── Cards ── */
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+
+  /* ── Callouts ── */
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 8px; }
+  .callout-contemporary { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-contemporary .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  /* ── SVG visual card ── */
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+
+  /* ── Interactive widgets ── */
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+
+  /* reflect widget */
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+
+  /* select/check widget */
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+
+  /* reset button */
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+
+  /* ── Long view ── */
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  /* ── Site footer ── */
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<!-- Site header -->
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<!-- Meta bar -->
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 12 · Lesson 1</div>
+  <div><span class="label">Topic:</span> Mutations and Epigenetics</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<!-- Lesson hero -->
+<div class="lesson-hero">
+  <div class="week-tag">Week 12 · Lesson 1</div>
+  <h1>When the Sequence Changes — and When It Doesn't</h1>
+  <p class="subtitle">Mutations are permanent changes in the DNA sequence. Epigenetic marks are something stranger: heritable changes in gene expression that leave the sequence intact. Together, they reveal that what the genome <em>is</em> and what the genome <em>does</em> are two different questions.</p>
+</div>
+
+<!-- Page body -->
+<div class="page-body">
+
+  <!-- Opening card -->
+  <div class="card">
+    <h2>The Boundary Between Variation and Damage</h2>
+    <p>Every organism alive is the product of mutation. The diversity of life — every new enzyme, every adapted wing, every protein your immune system uses to recognize a pathogen it has never seen — ultimately traces back to a mutation somewhere in some ancestor's genome. Without mutation, there is no evolution, no variation, no adaptation. Mutation is the source of all heritable novelty.</p>
+    <p>And yet mutations also cause cancer, genetic disease, and developmental failure. The same mechanism that generates beneficial variation produces devastating dysfunction. This is not a paradox to be resolved; it is a fact to be understood. The biology of mutations is the biology of the narrow boundary between variation and damage — and where that boundary falls depends on where in the genome the change lands, what it does to protein function, and what the cell's repair machinery does about it before the change becomes permanent.</p>
+  </div>
+
+  <!-- SVG diagram: mutation types -->
+  <div class="visual-card">
+    <div class="visual-title">Point Mutations and Their Functional Effects</div>
+    <svg viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <!-- Background -->
+      <rect width="780" height="320" fill="#F7F9FC" rx="8"/>
+
+      <!-- Column headers -->
+      <rect x="10" y="10" width="175" height="36" rx="5" fill="#0E1C42"/>
+      <text x="97" y="33" text-anchor="middle" fill="#55C8E8" font-size="12" font-weight="700">TYPE</text>
+
+      <rect x="195" y="10" width="175" height="36" rx="5" fill="#0E1C42"/>
+      <text x="282" y="33" text-anchor="middle" fill="#55C8E8" font-size="12" font-weight="700">WHAT CHANGES</text>
+
+      <rect x="380" y="10" width="175" height="36" rx="5" fill="#0E1C42"/>
+      <text x="467" y="33" text-anchor="middle" fill="#55C8E8" font-size="12" font-weight="700">EFFECT ON PROTEIN</text>
+
+      <rect x="565" y="10" width="205" height="36" rx="5" fill="#0E1C42"/>
+      <text x="667" y="33" text-anchor="middle" fill="#55C8E8" font-size="12" font-weight="700">EXAMPLE</text>
+
+      <!-- Row 1: Silent -->
+      <rect x="10" y="56" width="175" height="60" rx="4" fill="#E8F6FB"/>
+      <text x="97" y="81" text-anchor="middle" fill="#1565A0" font-size="13" font-weight="700">Silent</text>
+      <text x="97" y="97" text-anchor="middle" fill="#1565A0" font-size="11">(synonymous)</text>
+
+      <rect x="195" y="56" width="175" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="282" y="82" text-anchor="middle" fill="#1A202C" font-size="12">Base changes,</text>
+      <text x="282" y="98" text-anchor="middle" fill="#1A202C" font-size="12">codon stays same AA</text>
+
+      <rect x="380" y="56" width="175" height="60" rx="4" fill="#E8F7EE"/>
+      <text x="467" y="87" text-anchor="middle" fill="#1B6B3A" font-size="12">No change in</text>
+      <text x="467" y="103" text-anchor="middle" fill="#1B6B3A" font-size="12">amino acid sequence</text>
+
+      <rect x="565" y="56" width="205" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="667" y="82" text-anchor="middle" fill="#1A202C" font-size="12">UCU → UCC</text>
+      <text x="667" y="98" text-anchor="middle" fill="#1A202C" font-size="12">(both = Serine)</text>
+
+      <!-- Row 2: Missense -->
+      <rect x="10" y="126" width="175" height="60" rx="4" fill="#FDF3E3"/>
+      <text x="97" y="161" text-anchor="middle" fill="#7D4E0F" font-size="13" font-weight="700">Missense</text>
+
+      <rect x="195" y="126" width="175" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="282" y="152" text-anchor="middle" fill="#1A202C" font-size="12">Base changes,</text>
+      <text x="282" y="168" text-anchor="middle" fill="#1A202C" font-size="12">different amino acid</text>
+
+      <rect x="380" y="126" width="175" height="60" rx="4" fill="#FDF3E3"/>
+      <text x="467" y="149" text-anchor="middle" fill="#7D4E0F" font-size="12">May alter or destroy</text>
+      <text x="467" y="165" text-anchor="middle" fill="#7D4E0F" font-size="12">protein function</text>
+
+      <rect x="565" y="126" width="205" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="667" y="149" text-anchor="middle" fill="#1A202C" font-size="12">GAG→GTG (Glu→Val)</text>
+      <text x="667" y="165" text-anchor="middle" fill="#C0392B" font-size="11" font-weight="700">→ Sickle cell disease</text>
+
+      <!-- Row 3: Nonsense -->
+      <rect x="10" y="196" width="175" height="60" rx="4" fill="#FDECEA"/>
+      <text x="97" y="231" text-anchor="middle" fill="#7B241C" font-size="13" font-weight="700">Nonsense</text>
+
+      <rect x="195" y="196" width="175" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="282" y="222" text-anchor="middle" fill="#1A202C" font-size="12">Base changes,</text>
+      <text x="282" y="238" text-anchor="middle" fill="#1A202C" font-size="12">creates stop codon</text>
+
+      <rect x="380" y="196" width="175" height="60" rx="4" fill="#FDECEA"/>
+      <text x="467" y="219" text-anchor="middle" fill="#7B241C" font-size="12">Truncated protein,</text>
+      <text x="467" y="235" text-anchor="middle" fill="#7B241C" font-size="12">usually nonfunctional</text>
+
+      <rect x="565" y="196" width="205" height="60" rx="4" fill="#F7F9FC"/>
+      <text x="667" y="222" text-anchor="middle" fill="#1A202C" font-size="12">CAG→UAG (stops</text>
+      <text x="667" y="238" text-anchor="middle" fill="#1A202C" font-size="12">translation early)</text>
+
+      <!-- Row 4: Frameshift -->
+      <rect x="10" y="266" width="175" height="44" rx="4" fill="#FDECEA"/>
+      <text x="97" y="293" text-anchor="middle" fill="#7B241C" font-size="13" font-weight="700">Frameshift</text>
+
+      <rect x="195" y="266" width="175" height="44" rx="4" fill="#F7F9FC"/>
+      <text x="282" y="293" text-anchor="middle" fill="#1A202C" font-size="12">Insertion/deletion shifts</text>
+
+      <rect x="380" y="266" width="175" height="44" rx="4" fill="#FDECEA"/>
+      <text x="467" y="293" text-anchor="middle" fill="#7B241C" font-size="12">All downstream AAs altered</text>
+
+      <rect x="565" y="266" width="205" height="44" rx="4" fill="#F7F9FC"/>
+      <text x="667" y="287" text-anchor="middle" fill="#1A202C" font-size="12">+1 nt → entire downstream</text>
+      <text x="667" y="303" text-anchor="middle" fill="#1A202C" font-size="12">sequence garbled</text>
+    </svg>
+  </div>
+
+  <!-- Mutations card -->
+  <div class="card">
+    <h2>Point Mutations: Silent, Missense, Nonsense</h2>
+    <p>A point mutation is a change in a single nucleotide pair. Its consequences depend entirely on where it falls and what it does to the protein the gene encodes. Three functional categories:</p>
+    <ul>
+      <li><strong>Silent mutations</strong> change a codon but not the amino acid — degeneracy in the genetic code means many third-position changes are invisible to the protein. They are not always without effect (they can alter splicing or mRNA stability), but they usually have none.</li>
+      <li><strong>Missense mutations</strong> swap one amino acid for another. Sickle cell disease is caused by a single missense mutation: GAG (glutamic acid) → GTG (valine) in the beta-globin gene. One nucleotide. One amino acid substitution. The valine is slightly hydrophobic where glutamic acid was hydrophilic, and under low-oxygen conditions the hemoglobin polymerizes into rigid fibers, distorting the red blood cell into the sickle shape that obstructs capillaries and triggers a cascade of complications.</li>
+      <li><strong>Nonsense mutations</strong> convert an amino acid codon into a stop codon, terminating translation prematurely and producing a truncated protein that is almost always nonfunctional. Nonsense mutations are generally more devastating than missense mutations because they eliminate everything C-terminal to the mutation site.</li>
+    </ul>
+
+    <h3>Frameshift Mutations</h3>
+    <p>The ribosome reads mRNA in consecutive, non-overlapping three-nucleotide codons, starting from the AUG start codon. If a number of nucleotides that is not a multiple of three is inserted or deleted, the reading frame shifts. Every codon downstream is now wrong — the ribosome reads a completely different set of amino acids until it hits a new (usually premature) stop codon. Frameshifts typically destroy protein function completely. Huntington's disease provides an instructive contrast: the causative mutation is an <em>in-frame</em> trinucleotide (CAG) repeat expansion that adds extra glutamines to the huntingtin protein — preserving the frame but causing the protein to aggregate. Even in-frame insertions can be devastating.</p>
+
+    <h3>What Causes Mutations</h3>
+    <p>Spontaneous mutations arise from errors in DNA metabolism: misincorporation during replication that escapes proofreading, spontaneous depurination, or cytosine deamination. About 60–100 new mutations per generation arise spontaneously in the human germline. Induced mutations are caused by external mutagens — chemical agents (base analogs, alkylating agents, intercalators) or radiation (UV radiation causing thymine dimers; ionizing radiation causing double-strand breaks and large-scale chromosomal damage).</p>
+  </div>
+
+  <!-- Contemporary callout: Epigenetics -->
+  <div class="callout-contemporary callout">
+    <div class="callout-label">Contemporary Research: Epigenetics — Environment Writes on the Genome</div>
+    <p>Not all heritable changes in gene expression involve changes in the DNA sequence. <strong>Epigenetics</strong> is the study of heritable changes that modify gene activity without altering the nucleotide sequence — changes in what the genome <em>does</em> rather than what it <em>is</em>.</p>
+    <p>Two major mechanisms: <strong>DNA methylation</strong> — the addition of methyl groups to cytosine residues (typically at CpG dinucleotides) — silences genes by compacting chromatin and blocking transcription. Methylation patterns are copied during DNA replication and can persist through cell divisions, and in some cases across generations. <strong>Histone modification</strong> — acetylation, methylation, phosphorylation of the histone tails extending from the nucleosome — regulates chromatin accessibility. Histone acetylation loosens chromatin and activates transcription; histone methylation can activate or repress depending on which residue is modified.</p>
+    <p>These marks respond to environment: diet, toxin exposure, stress, and social experience can all shift epigenetic profiles. Identical twins — who begin with the same DNA sequence — diverge in their epigenetic marks over a lifetime, and their gene expression profiles increasingly differ as a result. This is one of the clearest demonstrations that sequence alone does not determine what genes do. Epigenetic research is now a major force in understanding development, aging, and cancer: many cancers involve widespread epigenetic dysregulation even before DNA sequences change.</p>
+  </div>
+
+  <!-- SVG diagram: epigenetics -->
+  <div class="visual-card">
+    <div class="visual-title">Epigenetic Mechanisms: DNA Methylation and Histone Modification</div>
+    <svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="260" fill="#F7F9FC" rx="8"/>
+
+      <!-- Left: DNA methylation -->
+      <text x="190" y="30" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">DNA Methylation</text>
+
+      <!-- DNA strand -->
+      <rect x="40" y="50" width="300" height="24" rx="4" fill="#C8DFFF"/>
+      <text x="50" y="67" fill="#0E1C42" font-size="11">5' — C — G — C — G — C — G — C — G — 3'</text>
+
+      <!-- Methyl groups -->
+      <circle cx="95" cy="50" r="12" fill="#C7922C" opacity="0.85"/>
+      <text x="95" y="54" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">CH₃</text>
+      <circle cx="175" cy="50" r="12" fill="#C7922C" opacity="0.85"/>
+      <text x="175" y="54" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">CH₃</text>
+      <circle cx="255" cy="50" r="12" fill="#C7922C" opacity="0.85"/>
+      <text x="255" y="54" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">CH₃</text>
+
+      <text x="190" y="100" text-anchor="middle" fill="#7D4E0F" font-size="12">Methyl groups on cytosines (CpG)</text>
+      <text x="190" y="118" text-anchor="middle" fill="#7D4E0F" font-size="12">→ compact chromatin → gene silenced</text>
+
+      <!-- Arrow down -->
+      <text x="190" y="148" text-anchor="middle" fill="#0E1C42" font-size="28">↓</text>
+
+      <rect x="60" y="158" width="260" height="36" rx="6" fill="#FDECEA"/>
+      <text x="190" y="176" text-anchor="middle" fill="#7B241C" font-size="12" font-weight="700">Gene OFF</text>
+      <text x="190" y="192" text-anchor="middle" fill="#7B241C" font-size="11">(chromatin inaccessible)</text>
+
+      <!-- Right: Histone modification -->
+      <text x="570" y="30" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">Histone Modification</text>
+
+      <!-- Nucleosome -->
+      <ellipse cx="570" cy="110" rx="70" ry="50" fill="#55C8E8" opacity="0.3" stroke="#55C8E8" stroke-width="2"/>
+      <text x="570" y="115" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">Histone</text>
+      <text x="570" y="130" text-anchor="middle" fill="#0E1C42" font-size="10">octamer</text>
+
+      <!-- Tails -->
+      <line x1="500" y1="90" x2="450" y2="60" stroke="#0E1C42" stroke-width="2"/>
+      <circle cx="440" cy="55" r="14" fill="#2A9D5C"/>
+      <text x="440" y="59" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">Ac</text>
+
+      <line x1="640" y1="90" x2="690" y2="60" stroke="#0E1C42" stroke-width="2"/>
+      <circle cx="700" cy="55" r="14" fill="#C7922C"/>
+      <text x="700" y="59" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">Me</text>
+
+      <text x="440" y="85" text-anchor="middle" fill="#1B6B3A" font-size="10">Acetyl</text>
+      <text x="700" y="85" text-anchor="middle" fill="#7D4E0F" font-size="10">Methyl</text>
+
+      <text x="440" y="100" text-anchor="middle" fill="#1B6B3A" font-size="10">→ open</text>
+      <text x="700" y="100" text-anchor="middle" fill="#7D4E0F" font-size="10">→ varies</text>
+
+      <rect x="450" y="175" width="240" height="50" rx="6" fill="#E8F7EE"/>
+      <text x="570" y="197" text-anchor="middle" fill="#1B6B3A" font-size="12" font-weight="700">Histone code</text>
+      <text x="570" y="213" text-anchor="middle" fill="#1B6B3A" font-size="11">regulates chromatin access</text>
+      <text x="570" y="228" text-anchor="middle" fill="#1B6B3A" font-size="11">without changing DNA sequence</text>
+
+      <!-- Divider -->
+      <line x1="385" y1="20" x2="385" y2="240" stroke="#E2E6EF" stroke-width="2" stroke-dasharray="6,4"/>
+    </svg>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — What We Inherit and What We Pass On</div>
+    <p>Mutations happen. Most are repaired; a few persist. The epigenome adds another layer: the environment we live in writes marks on the genome that influence how our cells behave — and some of those marks are passed to our children. This is not simply a biological fact; it is a moral one.</p>
+    <p>If stress, pollution, diet, and social environment can alter the epigenetic state of cells — including germ cells — then the conditions we create for ourselves and others have biological consequences that extend beyond the individual. Responsibility, in this context, is not just about choices that affect us directly. It is about the cascade of effects those choices can have on people who have no say in the matter. A student who understands epigenetics understands that the boundaries of individual responsibility are wider than they might appear.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A missense mutation changes one nucleotide in the beta-globin gene, swapping glutamic acid for valine. This single change causes sickle cell disease. Which of the following best explains why such a small change has such large consequences?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Because any change to a protein's sequence automatically makes it nonfunctional — proteins are so precise that any substitution destroys them.</button>
+      <button data-idx="1">Because the substitution changes the chemical character of one amino acid at a critical position — the hydrophobic valine causes hemoglobin to aggregate under low-oxygen conditions, which alters the shape of the entire red blood cell.</button>
+      <button data-idx="2">Because mutations in blood-related genes are always more serious than mutations in other genes, since blood is essential for life.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. Many substitutions have no detectable effect — especially conservative ones that swap similar amino acids. The position and chemical character of the substitution are what matter. Some amino acids can be replaced without disrupting protein function; others cannot.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. The glutamic acid at position 6 of beta-globin is hydrophilic, which keeps hemoglobin molecules soluble and separate. Valine is hydrophobic, causing molecules to stick together when oxygen is low and forming the rigid polymers that distort the cell. The consequence flows directly from the chemical difference between those two amino acids at that specific position — not from the mutation itself being inherently catastrophic.</div>
+    <div class="reflect-response" id="reflect1-r2">This overgeneralizes. Mutations in blood-related genes are not inherently more serious. The severity depends on the gene's function, the nature of the mutation, and where in the protein it falls — not on which tissue the gene is expressed in. Mutations in structural proteins, enzymes, or tumor suppressors can be equally or more consequential.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="false">
+            <td>A frameshift mutation that inserts exactly three nucleotides will always destroy protein function because it adds a new codon.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>Epigenetic marks can be influenced by environmental factors and in some cases inherited across cell generations without changing the DNA sequence.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Nonsense mutations are always less damaging than missense mutations because they stop translation early, preventing the cell from wasting energy on a defective protein.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Mutation Lab</div>
+    <p>In this session's virtual lab, you will mutate a model beta-globin sequence — introducing a silent mutation, a missense mutation (the sickle cell substitution), and a frameshift — and observe the downstream effect on the amino acid sequence in each case. You'll then examine an epigenetically silenced gene: compare the chromatin state (methylated vs. unmethylated) and observe the difference in transcription. Come prepared to explain why the same DNA can produce different outcomes depending on its epigenetic context.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>What the Genome Is, and What the Genome Does</h2>
+    <p>For most of the twentieth century, the genome was understood as a blueprint — a fixed sequence that determined the organism. The discovery of epigenetics complicates this picture in a productive way. The sequence is real and it matters: mutations in critical positions cause real disease. But the sequence is not the whole story. The same sequence, in different epigenetic states, does different things. The same cell lineage, exposed to different environments, ends up expressing different genes.</p>
+    <p>This means the genome is less like a blueprint and more like a score of music: the notes are fixed, but the performance depends on who plays it, in what room, in what key. Two cells with identical DNA can behave differently because their epigenetic histories differ. Identical twins diverge biologically over a lifetime not because their DNA changes but because their epigenomes do.</p>
+    <p>For the student who will live through the age of genomic medicine, this distinction matters. Knowing your DNA sequence will tell you something about your disease risk — but not everything. The environment you inhabit, the choices you make, and the conditions you inherit will also write their mark on the genome you pass on. That is what responsibility looks like at the molecular level.</p>
+  </div>
+
+</div><!-- end page-body -->
+
+<!-- Site footer -->
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 12 &middot; Lesson 1</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  // Reflect widget
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+
+  // Check widget
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+
+  // Reset
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

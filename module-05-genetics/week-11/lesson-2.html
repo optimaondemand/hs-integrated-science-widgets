@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 11 Lesson 2 — DNA Replication | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.05em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+        .site-header-logo { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header-logo img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header-text { flex: 1; }
+        .site-header-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header-tagline { font-size: 12px; color: #55C8E8; }
+        .site-header-course { font-size: 36px; color: #fff; margin-top: 6px; }
+        .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+        .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-cell:last-child { border-right: none; }
+        .meta-cell strong { font-weight: 700; }
+        .meta-cell .label { color: #6B7A99; }
+        .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3A6B 100%); padding: 48px 40px 40px; border-bottom: 4px solid #55C8E8; }
+        .lesson-hero-eyebrow { font-size: 12px; color: #55C8E8; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+        .lesson-hero-title { font-size: 38px; color: #fff; line-height: 1.15; margin-bottom: 14px; font-weight: 700; }
+        .lesson-hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.6; max-width: 680px; }
+        .content-wrap { max-width: 860px; margin: 0 auto; padding: 40px 24px 60px; }
+        .section-title { font-size: 22px; color: #0E1C42; font-weight: 700; margin: 36px 0 14px; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; }
+        p { font-size: 15px; line-height: 1.8; margin-bottom: 16px; color: #1A202C; }
+        .history-callout { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .history-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 10px; }
+        .history-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .history-callout p:last-child { margin-bottom: 0; }
+        .virtue-callout { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .virtue-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #92580A; margin-bottom: 10px; }
+        .virtue-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .virtue-callout p:last-child { margin-bottom: 0; }
+        .vr-callout { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .vr-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 10px; }
+        .vr-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .vr-callout p:last-child { margin-bottom: 0; }
+        .visual-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .visual-card-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+        .widget-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .widget-title { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 6px; }
+        .widget-prompt { font-size: 14px; color: #4A5568; line-height: 1.65; margin-bottom: 16px; }
+        .ow-reflect .option-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s, background 0.15s; }
+        .ow-reflect .option-btn:hover { border-color: #55C8E8; background: #EBF8FD; }
+        .ow-reflect .option-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #1A202C; margin-top: 4px; }
+        .ow-reflect .response-box.visible { display: block; }
+        .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; }
+        .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select .check-btn { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; margin-right: 6px; transition: all 0.15s; }
+        .ow-select .check-btn:hover { border-color: #55C8E8; }
+        .ow-select .check-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1B6B3A; font-weight: 700; }
+        .ow-select .check-btn.incorrect { background: #FEE8E8; border-color: #C53030; color: #9B2C2C; }
+        .ow-select .row-feedback { font-size: 13px; color: #6B7A99; margin-top: 4px; }
+        .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; margin-top: 14px; }
+        .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+        .long-view { background: #0E1C42; color: #fff; border-radius: 12px; padding: 32px 36px; margin: 40px 0 0; }
+        .long-view-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 10px; }
+        .long-view-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: rgba(255,255,255,0.82); line-height: 1.8; margin-bottom: 12px; }
+        .long-view p:last-child { margin-bottom: 0; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; margin-top: 60px; }
+        .site-footer-main { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer-sub { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+        .site-footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+        .teal { color: #55C8E8; }
+    </style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 11 &middot; Lesson 2 &middot; Module 5: Genetics and Heredity</div>
+
+<header class="site-header">
+    <div class="site-header-logo">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div class="site-header-text">
+        <div class="site-header-name">Optima Academy Online</div>
+        <div class="site-header-tagline">An Education Experience Company</div>
+        <div class="site-header-course">INTEGRATED SCIENCE</div>
+    </div>
+</header>
+
+<div class="meta-bar">
+    <div class="meta-cell"><strong>Q1 &middot; Module 5</strong> <span class="label">/ Genetics and Heredity</span></div>
+    <div class="meta-cell"><strong>Week 11 &middot; Lesson 2</strong></div>
+    <div class="meta-cell"><span class="label">Topic:</span> <strong>DNA Replication: Copying the Genome</strong></div>
+    <div class="meta-cell"><span class="label">Virtue:</span> <strong>Responsibility</strong></div>
+</div>
+
+<div class="lesson-hero">
+    <div class="lesson-hero-eyebrow">Module 5 &mdash; Genetics and Heredity</div>
+    <div class="lesson-hero-title">The Most Accurate Copying Machine on Earth</div>
+    <div class="lesson-hero-subtitle">Every time a cell divides, it must copy 6.4 billion base pairs with fewer than one mistake per billion. Understanding how it does this reveals something important about the relationship between structure, mechanism, and responsibility.</div>
+</div>
+
+<div class="content-wrap">
+
+    <div class="section-title">The Proof Was Elegant</div>
+
+    <p>When Watson and Crick published the double helix in 1953, they noted in a single famously understated sentence that the structure "immediately suggests a possible copying mechanism." But suggesting a mechanism is not proving one. Three different mechanisms were theoretically possible: semiconservative (each daughter has one old strand and one new), conservative (one daughter gets both old strands, the other gets two new ones), or dispersive (old and new DNA mixed randomly throughout both daughters). For five years, no one could test the prediction directly.</p>
+
+    <div class="history-callout">
+        <div class="callout-label">The Most Beautiful Experiment in Biology</div>
+        <p>In 1958, Matthew Meselson and Franklin Stahl resolved the question with an experiment so elegant that it has been called "the most beautiful experiment in biology." They grew bacteria in "heavy" nitrogen (¹⁵N, which is slightly denser than normal ¹⁴N) so that every nucleotide in their DNA was labeled. Then they switched the bacteria to normal ¹⁴N medium and allowed them to divide — once, then twice. After each division, they centrifuged the DNA in a cesium chloride density gradient, which separates DNA molecules by their density. The result was unambiguous: after one division, all DNA was intermediate density (one heavy strand + one light strand). After two divisions, half the DNA was intermediate, half was light. Only semiconservative replication could produce this pattern. The double helix's predicted copying mechanism had been directly confirmed.</p>
+        <p>What made the experiment beautiful was not just its result but its design: a question stated precisely enough to be answered definitively, with an experimental setup that excluded the alternatives. Meselson and Stahl did not find support for semiconservative replication — they proved the other two options were impossible. That is a different and stronger achievement.</p>
+    </div>
+
+    <div class="section-title">The Machinery of Replication</div>
+
+    <p>DNA replication is not a passive process. It requires an ensemble of enzymes working in a coordinated sequence at the replication fork — the point where the double helix is being unwound and copied. Each enzyme has a specific job, and if any one of them fails, replication stalls or produces errors.</p>
+
+    <p><strong>Helicase</strong> leads the process: it binds at the origin of replication and uses ATP to break the hydrogen bonds between base pairs, separating the two strands and creating the replication fork. Helicase moves along the DNA at roughly 1,000 base pairs per second in bacteria. As it unwinds the helix ahead of it, it creates tension — positive supercoiling — in the unreplicated DNA. <strong>Topoisomerase</strong> relieves this tension by cutting and rejoining the DNA ahead of the fork. Without topoisomerase, the buildup of tension would eventually arrest replication entirely. (This is why some antibiotics — such as fluoroquinolones — work by poisoning bacterial topoisomerase: they jam the enzyme in the middle of its cutting step, leaving broken DNA in the bacterial cell.)</p>
+
+    <p><strong>Single-strand binding proteins (SSBPs)</strong> coat the separated strands to keep them apart and prevent them from re-annealing or forming hairpin loops. Think of them as the hands that hold the template open so the copying machinery can read it.</p>
+
+    <div class="visual-card">
+        <div class="visual-card-title">Visual: The Replication Fork — Leading and Lagging Strands</div>
+        <svg viewBox="0 0 780 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:780px;display:block;margin:0 auto;">
+            <rect width="780" height="360" fill="#F7F9FC" rx="8"/>
+
+            <!-- Unreplicated dsDNA (right side) -->
+            <line x1="560" y1="100" x2="740" y2="100" stroke="#0E1C42" stroke-width="6" stroke-linecap="round"/>
+            <line x1="560" y1="130" x2="740" y2="130" stroke="#55C8E8" stroke-width="6" stroke-linecap="round"/>
+            <!-- rungs in unreplicated region -->
+            <line x1="590" y1="100" x2="590" y2="130" stroke="#6B7A99" stroke-width="2"/>
+            <line x1="620" y1="100" x2="620" y2="130" stroke="#6B7A99" stroke-width="2"/>
+            <line x1="650" y1="100" x2="650" y2="130" stroke="#6B7A99" stroke-width="2"/>
+            <line x1="680" y1="100" x2="680" y2="130" stroke="#6B7A99" stroke-width="2"/>
+            <line x1="710" y1="100" x2="710" y2="130" stroke="#6B7A99" stroke-width="2"/>
+            <text x="740" y="96" font-size="11" fill="#0E1C42" font-weight="700" text-anchor="end">5'→3' template (top)</text>
+            <text x="740" y="148" font-size="11" fill="#55C8E8" font-weight="700" text-anchor="end">3'→5' template (bottom)</text>
+
+            <!-- HELICASE bubble -->
+            <ellipse cx="555" cy="115" rx="28" ry="28" fill="#C7922C" opacity="0.9"/>
+            <text x="555" y="111" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">HELI-</text>
+            <text x="555" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">CASE</text>
+
+            <!-- Fork opening -->
+            <!-- Top strand going up-left -->
+            <path d="M 527 115 Q 480 80, 80 60" stroke="#0E1C42" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <!-- Bottom strand going down-left -->
+            <path d="M 527 115 Q 480 155, 80 280" stroke="#55C8E8" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+            <!-- LEADING STRAND (top arm) — continuous synthesis 5'→3' left -->
+            <path d="M 500 70 Q 440 58, 100 60" stroke="#2A9D5C" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0"/>
+            <text x="290" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#2A9D5C">LEADING STRAND</text>
+            <text x="290" y="58" text-anchor="middle" font-size="11" fill="#2A9D5C">Continuous synthesis →</text>
+
+            <!-- Arrow showing direction of leading strand synthesis (toward fork = rightward) -->
+            <polygon points="498,63 514,69 498,75" fill="#2A9D5C"/>
+
+            <!-- LAGGING STRAND (bottom arm) — Okazaki fragments -->
+            <!-- Fragment 1 (closest to fork) -->
+            <path d="M 470 200 Q 420 215, 360 215" stroke="#C7922C" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <polygon points="362,209 346,215 362,221" fill="#C7922C"/>
+            <!-- Fragment 2 -->
+            <path d="M 330 232 Q 280 245, 220 245" stroke="#C7922C" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <polygon points="222,239 206,245 222,251" fill="#C7922C"/>
+            <!-- Fragment 3 -->
+            <path d="M 185 260 Q 145 268, 100 270" stroke="#C7922C" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <polygon points="102,264 86,270 102,276" fill="#C7922C"/>
+
+            <!-- Gap labels between fragments -->
+            <text x="345" y="226" font-size="10" fill="#6B7A99" text-anchor="middle">gap</text>
+            <text x="200" y="255" font-size="10" fill="#6B7A99" text-anchor="middle">gap</text>
+
+            <!-- Labels -->
+            <text x="290" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#C7922C">LAGGING STRAND</text>
+            <text x="290" y="310" text-anchor="middle" font-size="11" fill="#C7922C">Okazaki fragments ←</text>
+            <text x="290" y="325" text-anchor="middle" font-size="10" fill="#6B7A99">(each synthesized 5'→3', but away from fork)</text>
+
+            <!-- DNA Polymerase icons on lagging strand -->
+            <ellipse cx="420" cy="208" rx="22" ry="14" fill="#0E1C42" opacity="0.85"/>
+            <text x="420" y="212" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">DNA Pol</text>
+
+            <!-- Ligase icon -->
+            <ellipse cx="300" cy="238" rx="22" ry="14" fill="#55C8E8" opacity="0.9"/>
+            <text x="300" y="242" text-anchor="middle" font-size="8" font-weight="700" fill="#0E1C42">Ligase</text>
+
+            <!-- Primer on fragment 1 (short red segment) -->
+            <path d="M 500 155 Q 490 170, 475 180" stroke="#E53E3E" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <text x="520" y="160" font-size="10" fill="#E53E3E" font-weight="700">RNA primer</text>
+
+            <!-- SSBP dots on separated strands -->
+            <circle cx="200" cy="82" r="5" fill="#6B7A99" opacity="0.6"/>
+            <circle cx="240" cy="78" r="5" fill="#6B7A99" opacity="0.6"/>
+            <circle cx="280" cy="74" r="5" fill="#6B7A99" opacity="0.6"/>
+            <circle cx="170" cy="235" r="5" fill="#6B7A99" opacity="0.6"/>
+            <circle cx="135" cy="248" r="5" fill="#6B7A99" opacity="0.6"/>
+            <text x="170" y="300" font-size="10" fill="#6B7A99" text-anchor="middle">SSBPs stabilize</text>
+            <text x="170" y="313" font-size="10" fill="#6B7A99" text-anchor="middle">template strands</text>
+
+            <!-- 5' end labels on completed strands -->
+            <text x="72" y="54" font-size="11" fill="#2A9D5C" font-weight="700">3' (new)</text>
+            <text x="62" y="280" font-size="11" fill="#C7922C" font-weight="700">3' (new)</text>
+        </svg>
+    </div>
+
+    <div class="section-title">The Direction Problem and Its Solution</div>
+
+    <p>DNA polymerase can only synthesize DNA in the 5'→3' direction — it can only add nucleotides to the 3' end of a growing strand. This is not an arbitrary limitation; it is a consequence of the chemistry of phosphodiester bond formation. The energy for each addition comes from the nucleotide triphosphate being added, which releases two phosphate groups (pyrophosphate) as the new nucleotide is incorporated. The reaction is energetically favorable only in one direction.</p>
+
+    <p>This creates a problem at the replication fork. As helicase unwinds the parental double helix, it exposes two template strands running in opposite directions. One — the template running 3'→5' in the direction of fork movement — can be read continuously, producing the leading strand in a smooth 5'→3' synthesis toward the fork. The other — the template running 5'→3' in the direction of fork movement — can only be read by synthesizing <em>away</em> from the fork, in short segments.</p>
+
+    <p>These short segments are called <strong>Okazaki fragments</strong>. Each one begins with a short RNA primer (laid down by primase), is extended by DNA polymerase for 100–200 nucleotides (in eukaryotes), and ends when the next primer is reached. After synthesis, the RNA primers are removed, the gaps are filled with DNA, and DNA ligase seals the remaining nicks. The result: a continuous lagging strand, assembled in pieces from the inside out.</p>
+
+    <div class="section-title">Proofreading: How Errors Are Caught</div>
+
+    <p>Base pairing alone produces roughly one error per 100,000 nucleotides added — the wrong base occasionally fits the active site well enough to be incorporated. For a genome of 6.4 billion base pairs, that would mean roughly 64,000 errors per replication cycle — far too many to sustain heredity. DNA polymerase has therefore evolved a built-in proofreading mechanism.</p>
+
+    <p>As DNA polymerase adds each new nucleotide, it checks whether the base pair formed is geometrically correct. A mismatch produces a slight distortion in the double helix that is detected by the polymerase's active site. When a mismatch is detected, the enzyme reverses its direction, uses its 3'→5' exonuclease activity to remove the misincorporated nucleotide, and tries again. This proofreading reduces the error rate by approximately 100-fold. Additional post-replication mismatch repair systems reduce it further, to approximately 1 error per 10⁹ nucleotides — an accuracy that makes the genome stable across thousands of cell generations.</p>
+
+    <div class="virtue-callout">
+        <div class="callout-label">Virtue: Responsibility — The Cost of Errors</div>
+        <p>The cell's proofreading machinery exists because errors matter. An uncorrected mistake in a single base pair propagates to every descendant cell. Over many generations, accumulated mutations in genes that control cell division can cause cancer. The cell has therefore invested enormous resources — multiple layers of error detection and correction — in reducing the rate at which mistakes persist. The proofreading is not optional; it is the price of preserving the genome's integrity across time.</p>
+        <p>The analogy to responsible action is not forced. Responsibility, in human terms, also requires a willingness to catch one's own errors — to stop, reverse, and correct rather than simply continuing. The polymerase that lacks exonuclease activity makes more mistakes and propagates them. The person who cannot examine their own errors and revise does the same. Proofreading is not a sign of weakness or inefficiency; it is what makes reliable transmission possible at all.</p>
+    </div>
+
+    <div class="widget-card ow-reflect" id="reflect2">
+        <div class="widget-title">Reflect: Why the Lagging Strand Must Be Synthesized in Fragments</div>
+        <div class="widget-prompt">DNA polymerase can only synthesize DNA in the 5'→3' direction. Given that the two strands of the double helix are antiparallel, what does this constraint mean for the strand being synthesized in the direction away from the fork?</div>
+        <button class="option-btn" data-idx="0">Both strands can be synthesized continuously — one in each direction — because DNA polymerase can switch directions depending on which strand it is copying.</button>
+        <button class="option-btn" data-idx="1">The strand whose template runs 5'→3' toward the fork cannot be synthesized continuously toward the fork. DNA polymerase must synthesize it in short fragments moving away from the fork, each requiring a new primer — because the enzyme can only move in one direction regardless of which template it reads.</button>
+        <button class="option-btn" data-idx="2">The lagging strand is synthesized in fragments because DNA polymerase runs out of nucleotides and must restart periodically.</button>
+        <div class="response-box" data-idx="0">DNA polymerase cannot switch directions — the 5'→3' constraint is absolute. The two strands of the parental helix are antiparallel, so when the fork moves in one direction, one template reads conveniently 3'→5' (allowing continuous synthesis toward the fork) and the other reads 5'→3' in that same direction (requiring synthesis away from the fork in fragments).</div>
+        <div class="response-box" data-idx="1">Exactly right. The 5'→3' constraint forces a different strategy for each template strand. The leading strand template (running 3'→5' toward the fork) allows continuous synthesis. The lagging strand template (running 5'→3' toward the fork) forces synthesis in the opposite direction — away from the fork, in Okazaki fragments. Each fragment needs its own RNA primer, extension by DNA polymerase, primer removal, gap-filling, and ligation. The same enzyme, the same constraint, two completely different outcomes on the two strands.</div>
+        <div class="response-box" data-idx="2">DNA polymerase does not run out of nucleotides in this context — there is a continuous supply of dNTPs (deoxynucleoside triphosphates) in the nucleus. The fragmented synthesis of the lagging strand is not a limitation of supply; it is a consequence of the directional constraint on polymerase activity combined with the antiparallel geometry of the template.</div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div class="widget-card">
+        <div class="widget-title">Check Your Understanding</div>
+        <div class="widget-prompt">For each statement, select whether it is true or false.</div>
+        <div class="ow-select" id="check2">
+            <table>
+                <thead><tr><th>Statement</th><th>True</th><th>False</th><th></th></tr></thead>
+                <tbody>
+                    <tr data-row="0" data-correct="true">
+                        <td>The Meselson–Stahl experiment demonstrated that DNA replication is semiconservative: each daughter molecule contains one parental strand and one newly synthesized strand.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="1" data-correct="false">
+                        <td>DNA polymerase can begin synthesizing a new strand without a primer because it only needs a free 3'-OH group on the template strand to start.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="2" data-correct="true">
+                        <td>DNA polymerase's proofreading function uses a 3'→5' exonuclease activity to remove a misincorporated nucleotide and try again with the correct one.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button class="widget-reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="vr-callout">
+        <div class="callout-label">ENGAGE VR — Assemble the Replication Fork</div>
+        <p>In ENGAGE VR this week, you will build a replication fork from molecular components. Place helicase at the origin, run the two template strands through the fork, and assign DNA polymerase to each strand. Synthesize the leading strand continuously; then synthesize three Okazaki fragments on the lagging strand, placing an RNA primer at the start of each. Use DNA ligase to seal the gaps between fragments. Your VR snapshot should show: (1) the replication fork with helicase labeled at the apex; (2) the leading strand with an arrow showing continuous synthesis toward the fork; and (3) at least two Okazaki fragments on the lagging strand with their primers labeled.</p>
+    </div>
+
+    <div class="long-view">
+        <div class="long-view-label">Long View</div>
+        <div class="long-view-title">The Price of Getting It Right</div>
+        <p>The accuracy of DNA replication is not free. The proofreading exonuclease, the mismatch repair enzymes, the DNA ligase sealing every nick — each represents metabolic investment. A cell that skipped proofreading would replicate faster and use less energy in the short term. In the long term, its descendants would accumulate errors rapidly, lose genomic integrity, and eventually fail. The price of precision is paid in every cell cycle, by every organism, because the alternative — imprecise copying — destroys the information that makes life possible.</p>
+        <p>This is the deepest sense in which replication is a model of responsibility: it is the responsible use of inherited information. Every organism alive today is the product of an unbroken chain of faithful copying stretching back roughly 3.8 billion years. Every link in that chain held. Not perfectly — mutations do occur, and evolution requires them — but reliably enough that the information was preserved across geological time. The machinery of replication is what made that chain possible. The cell's investment in accuracy is, in the most literal sense, what you are.</p>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer-main"><span class="teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div class="site-footer-sub">Module 5 &mdash; Genetics and Heredity &mdash; Week 11 Lesson 2</div>
+    <div class="site-footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+    const btn = e.target.closest('.ow-reflect .option-btn');
+    if (btn) {
+        const widget = btn.closest('.ow-reflect');
+        widget.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        btn.classList.add('selected');
+        const idx = btn.dataset.idx;
+        const resp = widget.querySelector(`.response-box[data-idx="${idx}"]`);
+        if (resp) resp.classList.add('visible');
+        return;
+    }
+    const checkBtn = e.target.closest('.ow-select .check-btn');
+    if (checkBtn) {
+        const row = checkBtn.closest('tr');
+        if (row.dataset.answered) return;
+        const correct = row.dataset.correct;
+        const val = checkBtn.dataset.val;
+        const isCorrect = val === correct;
+        checkBtn.classList.add(isCorrect ? 'correct' : 'incorrect');
+        const otherVal = val === 'true' ? 'false' : 'true';
+        const otherBtn = row.querySelector(`.check-btn[data-val="${otherVal}"]`);
+        if (!isCorrect && otherBtn) otherBtn.classList.add('correct');
+        const feedback = row.querySelector('.row-feedback');
+        if (feedback) feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect';
+        row.dataset.answered = 'true';
+        return;
+    }
+    const resetBtn = e.target.closest('.widget-reset');
+    if (resetBtn) {
+        const card = resetBtn.closest('.widget-card');
+        if (!card) return;
+        card.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        card.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        card.querySelectorAll('.check-btn').forEach(b => b.classList.remove('correct','incorrect'));
+        card.querySelectorAll('.row-feedback').forEach(f => f.textContent = '');
+        card.querySelectorAll('tr[data-answered]').forEach(r => delete r.dataset.answered);
+    }
+});
+</script>
+
+</body>
+</html>

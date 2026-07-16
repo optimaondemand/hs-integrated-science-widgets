@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 8 Lesson 3 — Active Transport | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .pump-cycle { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+        .pump-step { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.2); border-radius: 6px; padding: 12px 10px; text-align: center; }
+        .pump-step .step-num { font-size: 11px; color: #55C8E8; font-weight: 700; margin-bottom: 6px; }
+        .pump-step .step-desc { font-size: 12px; color: rgba(255,255,255,0.78); line-height: 1.5; }
+        .pump-note { font-size: 12px; color: rgba(255,255,255,0.5); text-align: center; margin-top: 8px; font-style: italic; }
+        .bulk-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 16px; }
+        .bulk-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.2); border-radius: 6px; padding: 12px 14px; }
+        .bulk-card .bname { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+        .bulk-card .bdesc { font-size: 12px; color: rgba(255,255,255,0.72); line-height: 1.5; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-history p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-history p:last-child { margin-bottom: 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 8, Lesson 3</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 8 · Lesson 3</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Active Transport, Endocytosis &amp; Exocytosis</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>Active Transport: Moving Against the Gradient — and Bulk Transport by Vesicle</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">The Na⁺/K⁺ Pump Cycle</div>
+        <div class="visual-card">
+            <h2>Na⁺/K⁺-ATPase — One ATP, Three Na⁺ Out, Two K⁺ In</h2>
+            <div class="pump-cycle">
+                <div class="pump-step">
+                    <div class="step-num">Step 1</div>
+                    <div class="step-desc">Pump binds 3 Na⁺ from cytoplasm. High-affinity Na⁺ binding sites open to cell interior.</div>
+                </div>
+                <div class="pump-step">
+                    <div class="step-num">Step 2</div>
+                    <div class="step-desc">ATP hydrolysis phosphorylates the pump. Conformational change exposes Na⁺ to extracellular space. Na⁺ affinity drops → 3 Na⁺ released outside.</div>
+                </div>
+                <div class="pump-step">
+                    <div class="step-num">Step 3</div>
+                    <div class="step-desc">2 extracellular K⁺ bind to newly exposed high-affinity K⁺ sites. Phosphate group released.</div>
+                </div>
+                <div class="pump-step">
+                    <div class="step-num">Step 4</div>
+                    <div class="step-desc">Pump returns to original conformation. K⁺ affinity drops → 2 K⁺ released into cytoplasm. Cycle repeats.</div>
+                </div>
+            </div>
+            <div class="pump-note">Net result per cycle: 3 Na⁺ out, 2 K⁺ in, 1 ATP consumed. Creates a net negative charge inside the cell (electrogenic).</div>
+            <div style="margin-top:18px;">
+                <div style="font-size:13px;color:#55C8E8;font-weight:700;margin-bottom:10px;">Bulk Transport (Vesicle-Mediated)</div>
+                <div class="bulk-row">
+                    <div class="bulk-card">
+                        <div class="bname">Phagocytosis</div>
+                        <div class="bdesc">Large particle (bacteria, debris) engulfed; membrane extends around it. Phagosome fuses with lysosome.</div>
+                    </div>
+                    <div class="bulk-card">
+                        <div class="bname">Receptor-Mediated Endocytosis</div>
+                        <div class="bdesc">Specific ligand binds receptor; coated pit pinches off as coated vesicle. Highly selective uptake.</div>
+                    </div>
+                    <div class="bulk-card">
+                        <div class="bname">Exocytosis</div>
+                        <div class="bdesc">Internal vesicle fuses with plasma membrane, releasing contents outside. Secretion, neurotransmitter release, membrane renewal.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">The Cost of Going Uphill</h3>
+        <p class="prose">
+            Active transport is expensive. The Na⁺/K⁺ pump alone consumes 25–40% of a resting cell's total ATP output. In neurons, which must restore ion gradients after each action potential, the figure can reach 70%. Why is this expenditure justified? Because the Na⁺ and K⁺ gradients the pump maintains are not merely conditions the cell happens to have — they are the power supply for a remarkable range of downstream processes.
+        </p>
+        <p class="prose">
+            The Na⁺ gradient (high outside, low inside) is the energy source for intestinal glucose absorption via Na⁺-glucose cotransport, for cardiac Na⁺/Ca²⁺ exchange that controls calcium levels after each heartbeat, and for the electrical resting membrane potential that every animal neuron and muscle cell depends on. The K⁺ gradient (high inside, low outside) is the primary determinant of the resting membrane potential, which in neurons is approximately −70 mV. Both gradients together drive the action potential: Na⁺ rushes in during depolarization, K⁺ flows out during repolarization, and the Na⁺/K⁺ pump restores both gradients between firings.
+        </p>
+
+        <!-- HISTORY CALLOUT -->
+        <div class="callout-history">
+            <div class="callout-label">History of Science — Jens Skou and the Accidental Discovery of the Na⁺/K⁺ Pump</div>
+            <p>In 1957, a Danish physician-scientist named Jens Skou was studying the mechanism of local anesthetics — why certain compounds temporarily block nerve conduction. In the course of this work, he was examining enzymes in crab nerve membranes and noticed that one enzyme had unusual properties: it required both Na⁺ and K⁺ to be maximally active, and it was the only ATPase he could find in nerve membranes that had this dual-ion requirement. He proposed that this enzyme was responsible for the ion transport that maintained the nerve's resting potential — what we now call the Na⁺/K⁺-ATPase pump.</p>
+            <p>Skou's proposal was not immediately embraced. At the time, the concept of a specific membrane pump that used ATP to move ions against their concentration gradients was novel, and the evidence linking his enzyme to nerve function was indirect. Over the following decades, biochemical and physiological studies from many laboratories converged on the same conclusion: Skou had found the right enzyme and correctly identified its role. He received the Nobel Prize in Chemistry in 1997 — forty years after his original discovery — sharing it with Paul Boyer and John Walker, who had determined the mechanism of ATP synthase. The long gap between discovery and recognition reflects both how long it takes for a novel mechanistic claim to be fully validated and how quickly the field had moved on to building on Skou's foundation.</p>
+        </div>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">The Na⁺/K⁺ pump uses 25–70% of a cell's ATP to maintain ion gradients. A student argues this is "wasteful" — why spend so much energy just keeping ions in the wrong places? How would you respond?</div>
+            <div class="ow-reflect" data-widget="reflect-8-3">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. The student is right — evolution should have found a more efficient solution by now.</button>
+                    <button class="opt-btn" data-idx="1">B. The ion gradients are not "wrong" placements — they are stored potential energy that the cell uses to power secondary active transport, electrical signaling, and cell volume regulation. The ATP cost is an investment in a versatile energy currency.</button>
+                    <button class="opt-btn" data-idx="2">C. The cell has no choice — ion gradients form spontaneously, and the pump must keep fighting against them.</button>
+                </div>
+                <div class="response-box" data-for="0">This reasoning underestimates the functional value of what the pump maintains. Evolution optimizes for fitness, not energy efficiency in the abstract — if spending 40% of ATP on the pump produces nervous systems, muscle contraction, intestinal absorption, and cardiac rhythm, that is a spectacularly successful energy investment. The fact that this pattern has been conserved across all animals for hundreds of millions of years suggests it is not inefficient by the only criterion that matters evolutionarily: survival and reproduction.</div>
+                <div class="response-box" data-for="1">This is the correct framing. The ion gradients are not a thermodynamic mistake that needs to be maintained at great cost — they are a deliberate energy storage and distribution system. The Na⁺ gradient powers cotransporters that absorb nutrients. The K⁺ gradient determines the resting membrane potential that makes nerve and muscle cells excitable. The total energy investment in running the pump is returned many times over in the functional capacities it enables. Calling it wasteful is like calling a charged battery wasteful because it stores energy that could have been dissipated as heat.</div>
+                <div class="response-box" data-for="2">This is backwards. Ion gradients do not form spontaneously in the configuration the cell uses — Na⁺ naturally tends to flow inward and K⁺ naturally tends to flow outward (down their respective concentration gradients). The pump fights against these tendencies. What the cell is doing is not fighting a natural tendency; it is creating and maintaining an unnatural state (from a thermodynamic standpoint) that stores potential energy for useful work. This is what distinguishes life from equilibrium.</div>
+                <button class="widget-reset" data-target="reflect-8-3">Reset</button>
+            </div>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row.</p>
+            <table class="ow-select" data-widget="select-8-3">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>The Na⁺/K⁺ pump exports 3 Na⁺ and imports 2 K⁺ per ATP hydrolyzed. What is the electrical consequence of this asymmetric ion exchange?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">The inside of the cell becomes more positive with each pump cycle</button>
+                                <button class="ans-btn" data-val="B">The inside of the cell becomes slightly more negative with each pump cycle (electrogenic effect)</button>
+                                <button class="ans-btn" data-val="C">There is no electrical effect because the charges cancel</button>
+                            </div>
+                            <div class="feedback">3 positive charges (Na⁺) leave for every 2 positive charges (K⁺) that enter. Net result: one net positive charge leaves the cell per cycle. This makes the cell interior slightly more negative — the pump is electrogenic (B). The charges do not cancel (C) — 3 out versus 2 in is asymmetric, not balanced. The inside becomes more negative, not more positive (A).</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Intestinal cells use the Na⁺ gradient to co-transport glucose into the cell, even when glucose is already more concentrated inside. This is an example of:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Simple diffusion</button>
+                                <button class="ans-btn" data-val="B">Primary active transport</button>
+                                <button class="ans-btn" data-val="C">Secondary active transport (cotransport)</button>
+                            </div>
+                            <div class="feedback">Simple diffusion (A) cannot move glucose against its gradient. Primary active transport (B) uses ATP directly to power the pump — the Na⁺/K⁺ pump is the primary active transporter here. The glucose-Na⁺ cotransporter uses the Na⁺ gradient (established by primary active transport) to move glucose uphill — this is secondary active transport (C), specifically symport/cotransport.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Receptor-mediated endocytosis differs from phagocytosis in that:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Receptor-mediated endocytosis is highly selective, targeting specific molecules via surface receptors</button>
+                                <button class="ans-btn" data-val="B">Receptor-mediated endocytosis requires more ATP than phagocytosis</button>
+                                <button class="ans-btn" data-val="C">Phagocytosis produces a vesicle; receptor-mediated endocytosis does not</button>
+                            </div>
+                            <div class="feedback">Both processes produce vesicles (C is false). There is no simple ATP comparison that distinguishes them as described (B). The key difference is selectivity (A): phagocytosis engulfs large particles non-specifically (or via general recognition of foreign material), while receptor-mediated endocytosis uses specific membrane receptors that bind particular ligands, clustering them at coated pits for targeted, highly efficient uptake.</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: The Na⁺/K⁺ Pump and Endocytosis at Molecular Scale</strong></p>
+            <p>In this session you will observe active transport and bulk transport mechanisms in 3D at molecular scale.</p>
+            <ul>
+                <li>Watch the Na⁺/K⁺ pump through one complete cycle: observe the protein binding Na⁺ on the cytoplasmic face, the ATP hydrolysis and conformational change, Na⁺ release outside, K⁺ binding, and K⁺ release inside. Count how many cycles occur per second.</li>
+                <li>Observe secondary active transport: watch Na⁺ flowing inward through a cotransporter pulling glucose against its gradient simultaneously. Identify which molecule is moving "downhill" and which is moving "uphill."</li>
+                <li>Watch receptor-mediated endocytosis: observe LDL particles binding to LDL receptors, the receptors clustering in a coated pit, and the pit pinching off as a coated vesicle. Follow the vesicle as it moves toward a lysosome.</li>
+                <li>Observe exocytosis: watch a neurotransmitter-containing vesicle fuse with the plasma membrane and release its contents into the synaptic cleft.</li>
+            </ul>
+            <p>After the session: In two sentences, explain the energy source for each of the four processes you observed. Which ultimately traces back to ATP, and which to a gradient?</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>Life Is the Refusal of Equilibrium</h3>
+            <p>
+                The Na⁺/K⁺ pump runs continuously from the moment a cell is born until the moment it dies. It never reaches equilibrium with its environment, and that is the point. A cell at equilibrium with its ion environment would have no resting membrane potential, no capacity for signaling, no basis for secondary active transport, and no way to regulate its volume. In thermodynamic terms, it would be dead — because death, at the cellular level, is the achievement of thermodynamic equilibrium.
+            </p>
+            <p>
+                Life is the ongoing, energy-requiring maintenance of conditions that differ from equilibrium. This is not a flaw in living systems — it is their defining characteristic. The second law of thermodynamics says that in an isolated system, disorder increases toward equilibrium. Living cells are not isolated: they are open systems that continuously import energy (food, light) and export entropy (heat, waste) in order to maintain their organized, non-equilibrium state. The moment energy import stops — the moment the Na⁺/K⁺ pump stops running — the gradients dissipate, the electrical potential collapses, and the cell moves toward equilibrium. That process is what we call dying.
+            </p>
+            <p>
+                The virtue of <strong>self-government</strong> is nowhere more vividly illustrated than in active transport. A self-governing system does not passively accept the conditions its environment imposes — it actively maintains its own internal state against external pressure, at metabolic cost, for as long as it can. The Na⁺/K⁺ pump is the cell's most literal act of self-governance: the continuous, ATP-powered assertion of the cell's own chemistry against the thermodynamic pull toward disorder.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

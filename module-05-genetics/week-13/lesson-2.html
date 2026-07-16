@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 13 · Lesson 2 — Meiosis II and Comparison with Mitosis | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+  /* comparison table */
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 16px 0; }
+  .compare-table th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; }
+  .compare-table th:first-child { background: #1A3068; }
+  .compare-table td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; line-height: 1.6; }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table td:first-child { font-weight: 700; color: #0E1C42; background: #F7F9FC; }
+  .compare-table .mitosis-col { background: #E8F6FB; }
+  .compare-table .meiosis-col { background: #E8F7EE; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 13 · Lesson 2</div>
+  <div><span class="label">Topic:</span> Meiosis II and Comparison with Mitosis</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 13 · Lesson 2</div>
+  <h1>Meiosis II: Completing the Journey to Haploid Gametes</h1>
+  <p class="subtitle">Meiosis I halved the chromosome number by separating homologs. Meiosis II finishes the job: it separates sister chromatids to produce four haploid cells, each genetically unique. A careful comparison with mitosis reveals what makes meiosis fundamentally different — and why those differences matter for heredity.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Where We Left Off</h2>
+    <p>At the end of Meiosis I, there are two haploid cells — each containing 23 chromosomes. But each chromosome still consists of two sister chromatids joined at the centromere. The centromeric cohesin was protected through Meiosis I by the protein shugoshin. The task of Meiosis II is to cleave that remaining cohesin and distribute one chromatid from each chromosome to each daughter cell.</p>
+    <p>Critically, there is <strong>no DNA replication</strong> between Meiosis I and Meiosis II. The brief pause, called interkinesis, is not an S phase — the cell simply transitions directly into the second round of division without copying its chromosomes. This is what keeps the chromosome number halved: if the cell replicated its DNA again before Meiosis II, the chromosome number would not actually be reduced.</p>
+  </div>
+
+  <!-- SVG: Meiosis II stages -->
+  <div class="visual-card">
+    <div class="visual-title">Meiosis II — Separating Sister Chromatids to Produce Four Haploid Cells</div>
+    <svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="280" fill="#F7F9FC" rx="8"/>
+
+      <!-- Two input cells from Meiosis I -->
+      <text x="55" y="18" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">After Meiosis I</text>
+      <text x="55" y="30" text-anchor="middle" fill="#6B7A99" font-size="10">(2 haploid cells)</text>
+
+      <ellipse cx="55" cy="80" rx="40" ry="34" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <line x1="43" y1="74" x2="53" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="53" y1="74" x2="43" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="55" y="100" text-anchor="middle" fill="#1B6B3A" font-size="10">n = 23</text>
+
+      <ellipse cx="55" cy="180" rx="40" ry="34" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <line x1="57" y1="174" x2="67" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="67" y1="174" x2="57" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="55" y="200" text-anchor="middle" fill="#1B6B3A" font-size="10">n = 23</text>
+
+      <!-- Arrows to Prophase II -->
+      <text x="108" y="84" fill="#6B7A99" font-size="18">→</text>
+      <text x="108" y="184" fill="#6B7A99" font-size="18">→</text>
+
+      <!-- Prophase II (top) -->
+      <ellipse cx="180" cy="80" rx="40" ry="34" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <text x="180" y="52" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">PROPHASE II</text>
+      <line x1="168" y1="74" x2="178" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="178" y1="74" x2="168" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="180" cy="50" r="4" fill="#2A9D5C"/>
+      <circle cx="180" cy="110" r="4" fill="#2A9D5C"/>
+
+      <!-- Prophase II (bottom) -->
+      <ellipse cx="180" cy="180" rx="40" ry="34" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <line x1="182" y1="174" x2="192" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="192" y1="174" x2="182" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="180" cy="150" r="4" fill="#2A9D5C"/>
+      <circle cx="180" cy="210" r="4" fill="#2A9D5C"/>
+
+      <text x="180" y="230" text-anchor="middle" fill="#1565A0" font-size="9">Condense; spindle</text>
+      <text x="180" y="241" text-anchor="middle" fill="#1565A0" font-size="9">assembles; no synapsis</text>
+
+      <!-- Arrows -->
+      <text x="233" y="84" fill="#6B7A99" font-size="18">→</text>
+      <text x="233" y="184" fill="#6B7A99" font-size="18">→</text>
+
+      <!-- Metaphase II (top) -->
+      <ellipse cx="307" cy="80" rx="40" ry="34" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <text x="307" y="52" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">METAPHASE II</text>
+      <line x1="295" y1="76" x2="305" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="305" y1="76" x2="295" y2="87" stroke="#C7922C" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="279" y1="80" x2="335" y2="80" stroke="#C0392B" stroke-width="1" stroke-dasharray="3,2"/>
+      <circle cx="307" cy="50" r="4" fill="#2A9D5C"/>
+      <circle cx="307" cy="110" r="4" fill="#2A9D5C"/>
+
+      <ellipse cx="307" cy="180" rx="40" ry="34" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <line x1="309" y1="174" x2="319" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="319" y1="174" x2="309" y2="187" stroke="#0E1C42" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="279" y1="180" x2="335" y2="180" stroke="#C0392B" stroke-width="1" stroke-dasharray="3,2"/>
+      <circle cx="307" cy="150" r="4" fill="#2A9D5C"/>
+      <circle cx="307" cy="210" r="4" fill="#2A9D5C"/>
+
+      <text x="307" y="230" text-anchor="middle" fill="#1565A0" font-size="9">Chromosomes at plate;</text>
+      <text x="307" y="241" text-anchor="middle" fill="#1565A0" font-size="9">SAC active</text>
+
+      <!-- Arrows -->
+      <text x="360" y="84" fill="#6B7A99" font-size="18">→</text>
+      <text x="360" y="184" fill="#6B7A99" font-size="18">→</text>
+
+      <!-- Anaphase II (top) -->
+      <ellipse cx="435" cy="80" rx="40" ry="40" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <text x="435" y="47" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">ANAPHASE II</text>
+      <circle cx="427" cy="64" r="4" fill="#C7922C"/>
+      <circle cx="443" cy="96" r="4" fill="#C7922C"/>
+
+      <ellipse cx="435" cy="180" rx="40" ry="40" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <circle cx="427" cy="165" r="4" fill="#0E1C42"/>
+      <circle cx="443" cy="196" r="4" fill="#0E1C42"/>
+
+      <text x="435" y="234" text-anchor="middle" fill="#1B6B3A" font-size="9">Centromeric cohesin</text>
+      <text x="435" y="245" text-anchor="middle" fill="#1B6B3A" font-size="9">cleaved; chromatids</text>
+      <text x="435" y="256" text-anchor="middle" fill="#1B6B3A" font-size="9">to opposite poles</text>
+
+      <!-- Arrows -->
+      <text x="487" y="84" fill="#6B7A99" font-size="18">→</text>
+      <text x="487" y="184" fill="#6B7A99" font-size="18">→</text>
+
+      <!-- Four haploid cells -->
+      <text x="600" y="14" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">4 Haploid Gametes</text>
+
+      <ellipse cx="555" cy="55" rx="30" ry="26" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <circle cx="550" cy="52" r="4" fill="#C7922C"/>
+      <text x="555" y="70" text-anchor="middle" fill="#1B6B3A" font-size="9">n = 23</text>
+
+      <ellipse cx="645" cy="55" rx="30" ry="26" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <circle cx="648" cy="52" r="4" fill="#C7922C"/>
+      <text x="645" y="70" text-anchor="middle" fill="#1B6B3A" font-size="9">n = 23</text>
+
+      <ellipse cx="555" cy="155" rx="30" ry="26" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <circle cx="550" cy="152" r="4" fill="#0E1C42"/>
+      <text x="555" y="170" text-anchor="middle" fill="#1B6B3A" font-size="9">n = 23</text>
+
+      <ellipse cx="645" cy="155" rx="30" ry="26" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <circle cx="648" cy="152" r="4" fill="#0E1C42"/>
+      <text x="645" y="170" text-anchor="middle" fill="#1B6B3A" font-size="9">n = 23</text>
+
+      <text x="600" y="200" text-anchor="middle" fill="#1B6B3A" font-size="10">Each cell genetically unique</text>
+      <text x="600" y="213" text-anchor="middle" fill="#1B6B3A" font-size="10">23 single chromosomes</text>
+    </svg>
+  </div>
+
+  <!-- Meiosis II card -->
+  <div class="card">
+    <h2>The Stages of Meiosis II</h2>
+    <p>Meiosis II proceeds through the same stage names as mitosis — prophase, metaphase, anaphase, telophase, cytokinesis — but in haploid cells and without any preceding DNA replication.</p>
+    <ul>
+      <li><strong>Prophase II:</strong> Chromosomes condense again in each of the two haploid cells. A new spindle assembles. The nuclear envelope breaks down. There is no synapsis — homologous chromosomes are no longer paired, and each cell has only one of each chromosome.</li>
+      <li><strong>Metaphase II:</strong> The 23 chromosomes (each as two sister chromatids) align at the metaphase plate. Each chromosome is bioriented — kinetochores attached to microtubules from opposite poles — exactly as in mitosis. The spindle assembly checkpoint monitors attachment fidelity.</li>
+      <li><strong>Anaphase II:</strong> Shugoshin is inactivated, and separase cleaves the centromeric cohesin that has been protected since Meiosis I. Sister chromatids separate and move to opposite poles. Each pole now receives one chromatid — a single chromosome — from each of the 23 chromosomes.</li>
+      <li><strong>Telophase II and Cytokinesis:</strong> Nuclear envelopes reform, chromosomes decondense, and cytokinesis divides each cell. The final result across both cells is <strong>four haploid cells</strong> (n = 23), each carrying a single copy of each chromosome and genetically distinct from every other.</li>
+    </ul>
+
+    <h3>Asymmetry in Female Meiosis</h3>
+    <p>In males, all four products of meiosis mature into functional sperm cells. In females, meiosis is asymmetric: at each cytokinesis, one daughter cell receives most of the cytoplasm (becoming the secondary oocyte, and ultimately the mature egg), while the other receives very little and becomes a <strong>polar body</strong>. Polar bodies are eventually discarded. This asymmetry ensures the egg is large enough — with sufficient maternal organelles, ribosomes, mRNAs, and nutrients — to support the early embryo through its first cell divisions before the zygotic genome activates.</p>
+  </div>
+
+  <!-- Comparison table card -->
+  <div class="card">
+    <h2>Mitosis vs. Meiosis: A Systematic Comparison</h2>
+    <p>Understanding the differences between mitosis and meiosis is one of the most important conceptual tasks in this unit. The table below organizes the key distinctions.</p>
+    <div style="overflow-x: auto;">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th class="mitosis-col">Mitosis</th>
+          <th class="meiosis-col">Meiosis (complete)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Input cell ploidy</td>
+          <td class="mitosis-col">Diploid (2n)</td>
+          <td class="meiosis-col">Diploid (2n)</td>
+        </tr>
+        <tr>
+          <td>Number of divisions</td>
+          <td class="mitosis-col">1</td>
+          <td class="meiosis-col">2 (Meiosis I + Meiosis II)</td>
+        </tr>
+        <tr>
+          <td>DNA replication before division</td>
+          <td class="mitosis-col">Yes — S phase before each division</td>
+          <td class="meiosis-col">Once (before Meiosis I only); none before Meiosis II</td>
+        </tr>
+        <tr>
+          <td>Synapsis and crossing over</td>
+          <td class="mitosis-col">Never</td>
+          <td class="meiosis-col">Prophase I only</td>
+        </tr>
+        <tr>
+          <td>What separates at anaphase</td>
+          <td class="mitosis-col">Sister chromatids</td>
+          <td class="meiosis-col">Homologs (Anaphase I); sister chromatids (Anaphase II)</td>
+        </tr>
+        <tr>
+          <td>Daughter cell ploidy</td>
+          <td class="mitosis-col">Diploid (2n) — same as parent</td>
+          <td class="meiosis-col">Haploid (n) — half the parent</td>
+        </tr>
+        <tr>
+          <td>Number of daughter cells</td>
+          <td class="mitosis-col">2</td>
+          <td class="meiosis-col">4 (1 egg + 3 polar bodies in females; 4 sperm in males)</td>
+        </tr>
+        <tr>
+          <td>Genetic identity of products</td>
+          <td class="mitosis-col">Identical to parent and each other (barring new mutations)</td>
+          <td class="meiosis-col">Genetically unique — none identical to parent or each other</td>
+        </tr>
+        <tr>
+          <td>Purpose</td>
+          <td class="mitosis-col">Growth, repair, asexual reproduction</td>
+          <td class="meiosis-col">Production of genetically diverse gametes for sexual reproduction</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — Finishing What You Started</div>
+    <p>Meiosis I cannot stand alone. It halves the chromosome number but leaves every chromosome as two joined sister chromatids — a configuration that would be fatal if the cell stopped there and tried to function as a gamete. Meiosis II exists precisely to complete the job that Meiosis I began. The cell is responsible not merely for starting the process but for seeing it through to the point where the product is actually ready for its purpose.</p>
+    <p>This is a model worth applying more broadly. Beginning a task is not the same as completing it. The responsibility we take on when we start something — a project, a commitment, a relationship, a role — includes the obligation to see it through to the point where it actually fulfills its purpose, not simply to the point where we personally feel done. Meiosis II is the cell's refusal to declare victory prematurely.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A student claims: "Meiosis II is basically just mitosis happening in a haploid cell." Is this a useful simplification or a misleading one? Which answer best evaluates the claim?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">It is completely accurate — Meiosis II and mitosis are identical processes; the only difference is the chromosome number of the starting cell.</button>
+      <button data-idx="1">It is a useful simplification with important limits: the mechanics are similar (spindle, kinetochore attachment, cohesin cleavage, sister chromatid separation), but the products of Meiosis II are genetically unique because of crossing over in Meiosis I — something mitosis never produces. The chromosomes entering Meiosis II are recombinant; the chromosomes entering mitosis are not.</button>
+      <button data-idx="2">It is entirely misleading — Meiosis II involves synapsis and crossing over just like Meiosis I, so it cannot be compared to mitosis at all.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. The mechanics are similar enough that the comparison is useful — but saying they are identical misses the most important difference: the chromosomes entering Meiosis II carry the genetic consequences of Meiosis I. Recombination already happened. The products of Meiosis II are therefore genetically unique even if the separation mechanism looks like mitosis.</div>
+    <div class="reflect-response" id="reflect1-r1">Well reasoned. The simplification is pedagogically useful — it helps you remember that Meiosis II separates sister chromatids using the same spindle mechanism as mitosis. But the products are not equivalent to mitotic products, because the chromosomes entering Meiosis II have already been reshuffled by crossing over. Mitosis produces identical daughters; Meiosis II produces genetically unique haploid cells that carry the full diversity generated in Meiosis I.</div>
+    <div class="reflect-response" id="reflect1-r2">This is the opposite error. Synapsis and crossing over occur only in Meiosis I, specifically in prophase I. Meiosis II has no synapsis. Saying Meiosis II involves crossing over is incorrect — that is exactly what makes the comparison to mitosis apt at the mechanical level.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="false">
+            <td>DNA replication occurs between Meiosis I and Meiosis II (during interkinesis) so that each haploid cell has a full set of chromosomes to divide in Meiosis II.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>Polar bodies are produced during female meiosis to ensure that the egg receives most of the cytoplasm, organelles, and maternal stores needed to support early embryonic development.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Mitosis and meiosis both produce daughter cells genetically identical to the parent, differing only in chromosome number.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Completing Meiosis II</div>
+    <p>In this VR session you will pick up where last lesson's Meiosis I ended: you are inside one of the two haploid cells, watching Meiosis II proceed. Observe the spindle assembling in prophase II without synapsis, watch the chromosomes align at metaphase II, and trigger anaphase II by completing kinetochore attachment — feeling shugoshin release and centromeric cohesin cleave. You'll also visit an oocyte and observe the asymmetric cytokinesis that produces the egg and polar body. Come prepared to identify which meiotic event — Meiosis I or II — is responsible for reducing chromosome number, and which is responsible for separating sister chromatids.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>One Process, Two Divisions, One Purpose</h2>
+    <p>Meiosis is a single biological program in two acts. Meiosis I is dramatic — synapsis, crossing over, independent assortment, the separation of homologs. Meiosis II is quieter — it simply finishes what Meiosis I set in motion by separating the sister chromatids. Together, they transform one diploid cell into four haploid gametes, each one a unique combination of its parents' alleles, ready to fuse with another gamete and start the next generation.</p>
+    <p>This two-division structure connects directly to everything coming in Module 6 (evolution). The variation produced by meiosis — crossing over, independent assortment, random fertilization — is the raw material on which natural selection acts. Without meiosis, sexual reproduction would not generate the variety of offspring that allows populations to adapt to changing environments. The machinery you have studied in the past two lessons is the machinery of evolutionary potential.</p>
+    <p>And it connects backwards to everything studied in this module. The chromosomes that segregate in meiosis carry the DNA studied in Week 11 and the genes mutated in Week 12. The cell cycle checkpoints studied in Week 12 apply in meiosis too — the spindle assembly checkpoint operates in both Meiosis I and II, ensuring that no gamete receives the wrong chromosome number. The threads of Module 5 converge here: DNA replication, mutation, cell division, and the production of genetic diversity are all part of one continuous story.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 13 &middot; Lesson 2</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

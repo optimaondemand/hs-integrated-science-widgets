@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 8 Lesson 1 — Cell Membrane Structure | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .membrane-diagram { position: relative; width: 100%; margin-bottom: 16px; }
+        .membrane-layer { display: flex; align-items: center; justify-content: center; padding: 10px 0; border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+        .mem-outside { background: rgba(85,200,232,0.15); color: #55C8E8; }
+        .mem-heads-outer { background: rgba(199,146,44,0.25); color: #C7922C; }
+        .mem-tails { background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.55); font-style: italic; font-size: 11px; }
+        .mem-heads-inner { background: rgba(199,146,44,0.25); color: #C7922C; }
+        .mem-inside { background: rgba(85,200,232,0.15); color: #55C8E8; }
+        .mem-label { font-size: 11px; color: rgba(255,255,255,0.55); text-align: center; margin-top: 8px; }
+        .protein-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+        .protein-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.2); border-radius: 6px; padding: 12px 14px; }
+        .protein-card .pname { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+        .protein-card .pfunc { font-size: 12px; color: rgba(255,255,255,0.72); line-height: 1.5; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-history p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-history p:last-child { margin-bottom: 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 8, Lesson 1</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 8 · Lesson 1</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Cell Membrane Structure: The Fluid Mosaic Model</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>The Fluid Mosaic Model: A Membrane That Moves, Selects, and Regulates</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">The Phospholipid Bilayer and Its Proteins</div>
+        <div class="visual-card">
+            <h2>Fluid Mosaic Model — Cross Section</h2>
+            <div class="membrane-diagram">
+                <div class="membrane-layer mem-outside">Extracellular fluid (aqueous)</div>
+                <div class="membrane-layer mem-heads-outer" style="margin-top:4px;">● ● ● ● Hydrophilic phospholipid heads (outer leaflet) ● ● ● ●</div>
+                <div class="membrane-layer mem-tails" style="height:36px;">↕ Hydrophobic fatty acid tails — no water contact ↕</div>
+                <div class="membrane-layer mem-heads-inner" style="margin-bottom:4px;">● ● ● ● Hydrophilic phospholipid heads (inner leaflet) ● ● ● ●</div>
+                <div class="membrane-layer mem-inside">Cytoplasm (aqueous)</div>
+                <div class="mem-label">Thickness ≈ 7–10 nm &nbsp;|&nbsp; Phospholipids move laterally at ~2 µm/s &nbsp;|&nbsp; Proteins embedded throughout</div>
+            </div>
+            <div class="protein-grid">
+                <div class="protein-card">
+                    <div class="pname">Integral (transmembrane) proteins</div>
+                    <div class="pfunc">Span both leaflets; include channel proteins, carrier proteins, pumps. Create pathways for polar/charged molecules.</div>
+                </div>
+                <div class="protein-card">
+                    <div class="pname">Peripheral proteins</div>
+                    <div class="pfunc">Attached to inner or outer surface only. Serve structural and signaling roles; anchor cytoskeleton.</div>
+                </div>
+                <div class="protein-card">
+                    <div class="pname">Glycoproteins / glycolipids</div>
+                    <div class="pfunc">Carbohydrate chains on outer surface. Function as cell-identity markers and receptor sites.</div>
+                </div>
+                <div class="protein-card">
+                    <div class="pname">Cholesterol</div>
+                    <div class="pfunc">Intercalated between phospholipids. Buffers fluidity — prevents both excessive rigidity and excessive fluidity.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">Why "Fluid" and Why "Mosaic"</h3>
+        <p class="prose">
+            The two words in the model's name each describe a distinct property. <strong>Fluid</strong> refers to the lateral mobility of both lipids and proteins in the membrane. At body temperature, the phospholipid bilayer behaves like a two-dimensional liquid: individual molecules rotate, flex their tails, and drift laterally. A protein that begins at one end of a cell can migrate to the opposite end in minutes. This fluidity is not a flaw — it is essential. Membrane proteins must be able to cluster, associate with partners, and relocate in response to cellular signals. Clathrin-coated pits form, receptors cluster, and immune synapses assemble precisely because the membrane is fluid.
+        </p>
+        <p class="prose">
+            <strong>Mosaic</strong> refers to the non-uniform distribution of proteins across the membrane surface. Rather than a uniform protein coat, the membrane presents a patchy landscape: some areas are densely populated with specific proteins (lipid rafts enriched in receptors), while others are relatively protein-sparse. Different membrane regions serve different functions, and the protein composition of the membrane changes dynamically as the cell responds to its environment.
+        </p>
+
+        <h3 class="section-head">The Self-Assembly of the Bilayer</h3>
+        <p class="prose">
+            One of the most remarkable features of the phospholipid bilayer is that it assembles itself. No enzyme builds it; no scaffold guides it. The amphipathic nature of phospholipids — hydrophilic heads, hydrophobic tails — means that in an aqueous environment, the thermodynamically favored configuration is the bilayer: heads face water, tails hide from it. The same principle drives the formation of detergent micelles when you wash dishes. Life, in this case, exploited a basic physical-chemical property and used it to define the boundary of the cell.
+        </p>
+        <p class="prose">
+            This spontaneous self-assembly also means that membrane damage can be repaired. If the membrane is punctured by a small hole, the thermodynamic pressure to seal it is substantial: exposed hydrophobic tails are energetically unfavorable. Small membrane breaches often reseal spontaneously. Larger breaches require active membrane fusion events, which cells carry out using specialized proteins. The membrane governs its own integrity — it does not require external instruction to maintain itself.
+        </p>
+
+        <!-- HISTORY CALLOUT -->
+        <div class="callout-history">
+            <div class="callout-label">History of Science — From the Sandwich to the Mosaic: Fifty Years of Membrane Models</div>
+            <p>Before Singer and Nicolson's 1972 fluid mosaic model, the dominant view of the cell membrane was the <strong>Davson-Danielli sandwich model</strong>, proposed in 1935. Hugh Davson and James Danielli suggested that the membrane was a lipid bilayer coated on both surfaces by a uniform layer of protein — like two slices of bread (protein) with a lipid filling. It was a reasonable hypothesis given the evidence available: they knew the membrane contained both lipids and proteins, and a protein coat seemed a logical way to explain the membrane's mechanical properties.</p>
+            <p>By the 1960s, electron microscopy had revealed that membranes appeared as two dark lines with a light interior — consistent with a bilayer but not obviously with a uniform protein coat. Freeze-fracture electron microscopy, developed in the late 1960s, was decisive: it allowed researchers to split the membrane along its hydrophobic interior and examine the two resulting surfaces. What they found were particles — proteins — distributed unevenly across the surface, protruding into and through the membrane. There was no uniform protein layer. Singer and Nicolson synthesized this evidence into the fluid mosaic model, which correctly placed proteins as embedded components of the lipid bilayer rather than coatings on its surface.</p>
+            <p>The Davson-Danielli model was not wrong because its authors were careless — it was wrong because the experimental tools to test it adequately had not yet been invented. The history of the cell membrane is partly a history of instrument development: each new imaging and biochemical tool revealed a layer of structural detail that the previous generation could not access. The lesson is not that Davson and Danielli failed, but that scientific models are constrained by the evidence available at the time — and that better tools produce better models.</p>
+        </div>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">The Davson-Danielli sandwich model was accepted for about 35 years before being replaced by the fluid mosaic model. A student argues this shows science is unreliable — it was wrong for 35 years. How would you respond?</div>
+            <div class="ow-reflect" data-widget="reflect-8-1">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. The student is right — 35 years is a long time to be wrong, and it undermines confidence in current scientific models.</button>
+                    <button class="opt-btn" data-idx="1">B. The sandwich model was the best available explanation given the tools and evidence of its time. Its replacement demonstrates how science works: as better tools become available, models are revised toward greater accuracy.</button>
+                    <button class="opt-btn" data-idx="2">C. Science is never wrong — the sandwich model was just incomplete, not incorrect.</button>
+                </div>
+                <div class="response-box" data-for="0">This misreads the episode. The Davson-Danielli model was not arbitrary or carelessly adopted — it was a reasonable inference from the available evidence. Its replacement by the fluid mosaic model is precisely what we should want from science: a process that revises models when better evidence arrives. The 35-year timeline reflects how long it took to develop the imaging tools (freeze-fracture EM) needed to test the model, not a failure of scientific reasoning.</div>
+                <div class="response-box" data-for="1">This is the most accurate interpretation. The Davson-Danielli model was a rational inference from the data available in 1935. It made specific, testable structural predictions. When freeze-fracture electron microscopy made it possible to test those predictions directly in the 1960s, the model failed the test — and was replaced. This is the self-correcting mechanism of science working exactly as it should. The student's argument would require that science maintain certainty before the tools to achieve it exist — an impossible standard.</div>
+                <div class="response-box" data-for="2">This is too gentle. The sandwich model made specific structural claims — that protein coated both surfaces uniformly — that turned out to be false. It was incorrect in its structural predictions, not merely incomplete. Science is capable of being wrong, and acknowledging that honestly is more important than defending the reputation of past models. The fact that it was wrong, recognized, and replaced is the strength of science, not a weakness.</div>
+                <button class="widget-reset" data-target="reflect-8-1">Reset</button>
+            </div>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row.</p>
+            <table class="ow-select" data-widget="select-8-1">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>Why do phospholipids spontaneously form a bilayer in water?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Because enzymes assemble them in the correct orientation</button>
+                                <button class="ans-btn" data-val="B">Because the amphipathic structure drives hydrophobic tails to avoid water, making the bilayer thermodynamically stable</button>
+                                <button class="ans-btn" data-val="C">Because the cell membrane is made of a rigid protein scaffold that holds lipids in place</button>
+                            </div>
+                            <div class="feedback">No enzymes are needed for bilayer formation (A) — self-assembly is spontaneous. The membrane is fluid, not a rigid scaffold (C). The correct answer (B) is thermodynamic: the hydrophobic tails are energetically penalized by contact with water, so the bilayer configuration — tails hidden inside, heads facing water — minimizes that penalty without any energy input.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Which type of membrane protein spans the entire bilayer and can form a channel?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Peripheral protein</button>
+                                <button class="ans-btn" data-val="B">Glycolipid</button>
+                                <button class="ans-btn" data-val="C">Integral (transmembrane) protein</button>
+                            </div>
+                            <div class="feedback">Peripheral proteins (A) are attached to the membrane surface only — they cannot form transmembrane channels. Glycolipids (B) are lipids with carbohydrate chains; they are not proteins and do not form channels. Integral (transmembrane) proteins (C) span the full bilayer and include all channel proteins, carrier proteins, and pumps.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Cholesterol increases membrane fluidity at low temperatures and decreases it at high temperatures. This makes cholesterol function as a:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Fluidity buffer</button>
+                                <button class="ans-btn" data-val="B">Transport channel</button>
+                                <button class="ans-btn" data-val="C">Cell identity marker</button>
+                            </div>
+                            <div class="feedback">Cholesterol does not transport molecules (B) or serve as an identity marker (C) — those are functions of channel proteins and glycoproteins, respectively. At high temperature, cholesterol restricts fatty acid tail movement, reducing fluidity. At low temperature, it prevents tight packing, preventing rigidity. This bidirectional buffering makes cholesterol a fluidity stabilizer (A).</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: Inside the Cell Membrane</strong></p>
+            <p>In this session you will shrink to nanometer scale and immerse yourself in the fluid mosaic membrane. You will be able to observe phospholipid molecules moving laterally, proteins embedded at various depths, and the aqueous environments on either side of the bilayer.</p>
+            <ul>
+                <li>Identify the two leaflets of the bilayer and observe which ends of the phospholipids face which environment.</li>
+                <li>Locate and label: one channel protein, one receptor protein with an attached glycoprotein carbohydrate chain, and one cholesterol molecule.</li>
+                <li>Watch a phospholipid molecule move laterally across the field of view. Estimate how many phospholipid diameters it travels in 10 seconds. How does this compare to the size of a cell?</li>
+                <li>Observe the freeze-fracture splitting of the membrane: watch the hydrophobic interior split apart and note the protein particles embedded in each half. Connect this to the Singer/Nicolson evidence discussed in the lesson.</li>
+            </ul>
+            <p>After the session: In one sentence, explain why a membrane that was rigid rather than fluid would impair the cell's ability to respond to signals.</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>The Boundary That Governs</h3>
+            <p>
+                The cell membrane is only 7–10 nanometers thick — roughly 1/10,000th the width of a human hair. Yet it is responsible for every exchange the cell has with its environment. Every nutrient that enters, every waste product that exits, every signal the cell receives from neighboring cells or hormones in the blood — all of it passes through, is blocked by, or is detected at this vanishingly thin lipid sheet.
+            </p>
+            <p>
+                The virtue of <strong>self-government</strong> is nowhere more literal in biology than at the cell membrane. Self-government does not mean isolation — a cell that seals itself completely from its environment dies immediately. It means regulated engagement: the capacity to determine, from internal criteria, what enters, what exits, and when. The membrane does this through the specificity of its channel proteins (which will pass only particular ions), its carrier proteins (which bind only particular substrates), its receptor proteins (which respond to particular signals), and its glycoprotein identity markers (which distinguish self from non-self). None of these decisions is made by anything outside the cell — they arise from the molecular architecture of the membrane itself.
+            </p>
+            <p>
+                The Davson-Danielli episode adds something important: the membrane's molecular architecture was itself not immediately accessible to observation. It took fifty years and several new imaging technologies to see how the membrane is actually built. The willingness of the scientific community to revise the sandwich model — despite its long history and widespread acceptance — when freeze-fracture microscopy showed the proteins were not where the model predicted, is an example of the intellectual self-governance that the module's virtue thread has been tracing all along. The cell governs itself through its membrane; the scientific community governs itself through its commitment to evidence.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

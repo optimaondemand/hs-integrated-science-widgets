@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrated Science — Lesson 5.2: Carbohydrates</title>
+  <style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+
+    /* Page-specific styles */
+    .body-content { padding: 24px 34px; }
+    .lesson-title-strip { background: #0E1C42; color: #ffffff; padding: 18px 22px; border-radius: 8px; margin-bottom: 22px; }
+    .lesson-title-strip h1 { margin: 0 0 4px 0; font-size: 26px; color: #ffffff; line-height: 1.25; }
+    .lesson-title-strip .subtitle { font-size: 13px; color: #55C8E8; letter-spacing: 0.5px; margin: 0; }
+    .focus-box { background: #F0F7FD; border-left: 5px solid #2196D0; border-radius: 6px; padding: 16px 20px; margin-bottom: 22px; }
+    .focus-box .kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+    .focus-box p { margin: 0; font-size: 16px; color: #0E1C42; line-height: 1.6; font-style: italic; }
+    .objectives-box { background: #ffffff; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 22px; margin-bottom: 22px; }
+    .objectives-box h3 { margin: 0 0 12px 0; font-size: 13px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; }
+    .objectives-box ol { margin: 0; padding-left: 20px; }
+    .objectives-box li { font-size: 15px; color: #0E1C42; line-height: 1.6; margin-bottom: 8px; }
+    .what-you-need { background: #FDF8F0; border: 1px solid #E8D8B8; border-radius: 8px; padding: 16px 20px; margin-bottom: 22px; }
+    .what-you-need h3 { margin: 0 0 10px 0; font-size: 13px; color: #7A5420; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; }
+    .what-you-need ul { margin: 0; padding-left: 20px; }
+    .what-you-need li { font-size: 15px; color: #3A2A10; line-height: 1.6; margin-bottom: 4px; }
+    .part-header { background: #0E1C42; color: #ffffff; padding: 10px 18px; border-radius: 6px; margin: 28px 0 16px 0; display: flex; align-items: center; gap: 10px; }
+    .part-header .part-label { font-size: 11px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; }
+    .part-header .part-title { font-size: 18px; color: #ffffff; font-weight: 600; }
+    .content-section { margin-bottom: 20px; }
+    .content-section h4 { font-size: 16px; color: #0E1C42; font-weight: 700; margin: 0 0 8px 0; border-bottom: 2px solid #E8ECF5; padding-bottom: 6px; }
+    .content-section p { font-size: 15px; color: #2a3550; line-height: 1.7; margin: 0 0 12px 0; }
+    .content-section ul { margin: 0 0 12px 0; padding-left: 22px; }
+    .content-section li { font-size: 15px; color: #2a3550; line-height: 1.7; margin-bottom: 6px; }
+    .key-concept-visual { background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin: 24px 0; }
+    .key-concept-visual .vc-headline { font-size: 13px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .key-concept-visual .vc-title { font-size: 22px; color: #ffffff; font-weight: 700; margin-bottom: 6px; text-align: center; line-height: 1.3; }
+    .key-concept-visual .vc-subtitle { font-size: 13px; color: rgba(255,255,255,0.55); text-align: center; margin-bottom: 22px; letter-spacing: 0.3px; }
+    .vc-columns { display: flex; gap: 16px; }
+    .vc-col { flex: 1; border-radius: 8px; padding: 18px; }
+    .vc-col.starch { background: rgba(85, 200, 232, 0.12); border: 1px solid rgba(85, 200, 232, 0.3); }
+    .vc-col.cellulose { background: rgba(199, 146, 44, 0.12); border: 1px solid rgba(199, 146, 44, 0.3); }
+    .vc-col h5 { margin: 0 0 12px 0; font-size: 16px; font-weight: 700; }
+    .vc-col.starch h5 { color: #55C8E8; }
+    .vc-col.cellulose h5 { color: #C7922C; }
+    .vc-col ul { margin: 0; padding-left: 18px; }
+    .vc-col li { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.65; margin-bottom: 6px; }
+    .vc-col li strong { color: #ffffff; }
+    .history-callout { background: linear-gradient(135deg, #E8F0FB 0%, #F2F6FD 100%); border: 1px solid #C0CEEA; border-left: 5px solid #2761C3; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+    .history-callout .hc-kicker { font-size: 11px; color: #2761C3; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .history-callout h4 { font-size: 16px; color: #0E1C42; font-weight: 700; margin: 0 0 10px 0; }
+    .history-callout p { font-size: 14.5px; color: #2a3550; line-height: 1.7; margin: 0; }
+    .cross-discipline { background: linear-gradient(135deg, #EDF7F4 0%, #F4FBF8 100%); border: 1px solid #B8DDD4; border-left: 5px solid #2A9D6F; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+    .cross-discipline .cd-kicker { font-size: 11px; color: #1B7A5A; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .cross-discipline h4 { font-size: 16px; color: #0E1C42; font-weight: 700; margin: 0 0 10px 0; }
+    .cross-discipline p { font-size: 14.5px; color: #1a3328; line-height: 1.7; margin: 0; }
+    .notebook-activity { background: #FEFAF3; border: 1px solid #E8D8B0; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+    .notebook-activity .na-kicker { font-size: 11px; color: #7A5420; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .notebook-activity h4 { font-size: 16px; color: #0E1C42; font-weight: 700; margin: 0 0 10px 0; }
+    .notebook-activity p { font-size: 14.5px; color: #3A2A10; line-height: 1.7; margin: 0; }
+    .vr-session { background: linear-gradient(135deg, #EDF7F0 0%, #F4FBF6 100%); border: 1px solid #B8DDC0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+    .vr-session .vr-kicker { font-size: 11px; color: #1B7A3A; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .vr-session h4 { font-size: 16px; color: #0E1C42; font-weight: 700; margin: 0 0 10px 0; }
+    .vr-session p { font-size: 14.5px; color: #1a3322; line-height: 1.7; margin: 0 0 10px 0; }
+    .vr-session ul { margin: 0; padding-left: 20px; }
+    .vr-session li { font-size: 14px; color: #1a3322; line-height: 1.65; margin-bottom: 5px; }
+    .next-up { background: #F0F7FD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px 20px; margin: 22px 0; }
+    .next-up .nu-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .next-up p { font-size: 15px; color: #0E1C42; line-height: 1.6; margin: 0; }
+    .next-up strong { color: #2196D0; }
+    .long-view { background: #0E1C42; border-radius: 8px; padding: 22px 26px; margin: 22px 0; }
+    .long-view .lv-kicker { font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+    .long-view h4 { font-size: 16px; color: #ffffff; font-weight: 700; margin: 0 0 10px 0; }
+    .long-view p { font-size: 14.5px; color: rgba(255,255,255,0.82); line-height: 1.7; margin: 0; }
+    @media (max-width: 680px) {
+      .body-content { padding: 16px 18px; }
+      .vc-columns { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="preview-banner"><strong>Local preview only.</strong> Delete before deploying.</div>
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA BAR -->
+  <div style="background: #F4F6FA; border-bottom: 1px solid #D0D9E8; padding: 9px 34px; font-size: 12px; color: #5A6A8A; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center;">
+    <span>Q1 &middot; Module 3</span>
+    <span style="color: #C5CEDF;">|</span>
+    <span>Lesson 5.2</span>
+    <span style="color: #C5CEDF;">|</span>
+    <span>Topic: <strong style="color: #0E1C42;">Carbohydrates</strong></span>
+    <span style="color: #C5CEDF;">|</span>
+    <span>Module Theme: <strong style="color: #0E1C42;">Macromolecules</strong></span>
+    <span style="color: #C5CEDF;">|</span>
+    <span>Virtue: <strong style="color: #C7922C;">Honesty</strong></span>
+  </div>
+
+  <!-- BODY CONTENT -->
+  <div class="body-content">
+
+    <!-- 1. TITLE STRIP -->
+    <div class="lesson-title-strip">
+      <h1>Lesson 5.2 — Carbohydrates: Sugars, Starches, and Structural Supports</h1>
+      <p class="subtitle">MODULE 3: MACROMOLECULES &nbsp;&middot;&nbsp; WEEK 5 &nbsp;&middot;&nbsp; LESSON 2</p>
+    </div>
+
+    <!-- 2. TODAY'S FOCUS -->
+    <div class="focus-box">
+      <div class="kicker">Today's Focus</div>
+      <p>Starch and cellulose are both made entirely of glucose. One feeds you; the other you cannot digest. How can identical monomers produce such different materials?</p>
+    </div>
+
+    <!-- 3. OBJECTIVES -->
+    <div class="objectives-box">
+      <h3>Learning Objectives</h3>
+      <ol>
+        <li>I will be able to distinguish between monosaccharides, disaccharides, and polysaccharides and give one biological example of each.</li>
+        <li>I will be able to explain the role of carbohydrates in energy storage and structural support.</li>
+        <li>I will be able to explain why starch and cellulose differ in digestibility despite being made of the same monomer.</li>
+      </ol>
+    </div>
+
+    <!-- 4. WHAT YOU NEED -->
+    <div class="what-you-need">
+      <h3>What You Need</h3>
+      <ul>
+        <li>Science notebook and pencil</li>
+        <li>Colored pencils (optional, for diagrams)</li>
+        <li>Access to VR headset for the VR session at the end of the lesson</li>
+      </ul>
+    </div>
+
+    <!-- PART 1 -->
+    <div class="part-header">
+      <div>
+        <div class="part-label">Part 1 of 3</div>
+        <div class="part-title">Monosaccharides and Disaccharides</div>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <h4>Glucose: The Primary Cellular Fuel</h4>
+      <p>Carbohydrates are organic molecules built from carbon, hydrogen, and oxygen, most often in a 1:2:1 ratio — which is why you will sometimes see them written as C<sub>n</sub>(H<sub>2</sub>O)<sub>n</sub>. The simplest carbohydrates are <strong>monosaccharides</strong> — single sugar units that cannot be broken down further by hydrolysis.</p>
+      <p>The most important monosaccharide in biology is <strong>glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>)</strong>. In solution, glucose forms a six-membered ring structure. Every cell in your body runs on glucose — it is the molecule broken apart during cellular respiration to release ATP. Two other common monosaccharides are:</p>
+      <ul>
+        <li><strong>Fructose</strong> — the fruit sugar. Same molecular formula as glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>), different ring arrangement.</li>
+        <li><strong>Galactose</strong> — found in dairy products. Again the same formula, different spatial arrangement.</li>
+      </ul>
+      <p>These three are <em>isomers</em>: identical molecular formulas, different structures, very different biological behaviors. This is a recurring theme in biochemistry — small structural differences produce large functional differences.</p>
+    </div>
+
+    <div class="content-section">
+      <h4>Disaccharides: Two Monomers Joined</h4>
+      <p>When two monosaccharides join, a water molecule is released in a process called <strong>dehydration synthesis</strong> (also called a condensation reaction). The resulting molecule is a <strong>disaccharide</strong>. Three common disaccharides:</p>
+      <ul>
+        <li><strong>Sucrose</strong> (glucose + fructose) — table sugar; produced by plants for long-distance transport in phloem.</li>
+        <li><strong>Lactose</strong> (glucose + galactose) — the sugar in milk; requires the enzyme lactase to digest.</li>
+        <li><strong>Maltose</strong> (glucose + glucose) — malt sugar; produced when starch is broken down during digestion or germination.</li>
+      </ul>
+      <p>To break disaccharides back into monomers, cells use <strong>hydrolysis</strong> — the reverse reaction, adding water across the bond.</p>
+    </div>
+
+    <!-- REFLECTIVE WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">REFLECT &nbsp;&bull;&nbsp; OW-REFLECT</div>
+      <div class="widget-question">Glucose is the main fuel your cells burn for energy. Cellulose — the material in plant cell walls — is also made entirely of glucose. Why can't your cells just burn cellulose for energy?</div>
+      <div class="widget-options">
+        <button data-response="Close — but the problem is more specific than that. The monomer is the same, but the bond angle between glucose units differs. In starch the bond is an alpha (&alpha;) linkage, which curves the chain into a digestible coil. In cellulose the bond is a beta (&beta;) linkage, which produces a straight, rigid fiber. Your digestive enzymes are shaped only to break the &alpha; bond — they are physically unable to fit the &beta; bond. No enzyme, no breakdown, no energy.">They are the same molecule so they should taste the same</button>
+        <button data-response="Close — but the problem is more specific than that. The monomer is the same, but the bond angle between glucose units differs. In starch the bond is an alpha (&alpha;) linkage, which curves the chain into a digestible coil. In cellulose the bond is a beta (&beta;) linkage, which produces a straight, rigid fiber. Your digestive enzymes are shaped only to break the &alpha; bond — they are physically unable to fit the &beta; bond. No enzyme, no breakdown, no energy.">Cellulose has a different chemical formula than glucose</button>
+        <button data-response="Exactly right. Cellulose and starch are both polymers of glucose, but the bond linking those glucose units differs: &alpha; (alpha) linkages in starch, &beta; (beta) linkages in cellulose. Your digestive enzymes — amylases and related proteins — are shaped to break &alpha; bonds only. The &beta; bond in cellulose will not fit. That one bond angle difference is the complete answer. Chemistry is precise: the enzyme either fits the substrate or it does not.">Humans lack the enzyme needed to break the specific bond in cellulose</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- PART 2 -->
+    <div class="part-header">
+      <div>
+        <div class="part-label">Part 2 of 3</div>
+        <div class="part-title">Polysaccharides — Energy Storage</div>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <h4>Starch: Plant Energy Storage</h4>
+      <p>When plants produce more glucose than they need immediately, they link glucose monomers into long chains using <strong>alpha (&alpha;) glycosidic bonds</strong>. The result is <strong>starch</strong>. The &alpha; bond angles cause the chains to coil and branch, forming compact granules in seeds, roots, and tubers.</p>
+      <p>When you eat a potato or a piece of bread, salivary amylase begins breaking those &alpha; bonds almost immediately. Your pancreas continues the process, releasing more amylase into your small intestine. The resulting glucose is absorbed into your bloodstream. Starch is the primary dietary carbohydrate for most of the world for precisely this reason: it is dense, stable, storable, and fully digestible.</p>
+    </div>
+
+    <div class="content-section">
+      <h4>Glycogen: Animal Energy Storage</h4>
+      <p><strong>Glycogen</strong> is the animal equivalent of starch. It too uses &alpha; glycosidic bonds, but it is even more branched than starch. This extra branching matters: more branch ends mean more places where enzymes can attack the molecule simultaneously, so glycogen can be broken down extremely rapidly when your muscles or brain need glucose fast.</p>
+      <ul>
+        <li>Stored primarily in the <strong>liver</strong> (regulates blood glucose levels) and <strong>skeletal muscle</strong> (local fuel reserve for contraction).</li>
+        <li>Liver glycogen is depleted within about 12 hours of fasting; muscle glycogen is used preferentially during exercise.</li>
+        <li>The total glycogen store in the average adult human is roughly 400–500 grams — enough for about a day of basal metabolism.</li>
+      </ul>
+    </div>
+
+    <!-- KEY CONCEPT VISUAL -->
+    <div class="key-concept-visual">
+      <div class="vc-headline">Key Concept Visual</div>
+      <div class="vc-title">STARCH vs. CELLULOSE</div>
+      <div class="vc-subtitle">SAME MONOMER. DIFFERENT BOND. COMPLETELY DIFFERENT FUNCTION.</div>
+      <div class="vc-columns">
+        <div class="vc-col starch">
+          <h5>STARCH</h5>
+          <ul>
+            <li><strong>Bond type:</strong> Alpha (&alpha;) glycosidic linkage</li>
+            <li><strong>Chain shape:</strong> Coiled and branched — compact storage form</li>
+            <li><strong>Primary role:</strong> Energy storage (plants); energy source (animals)</li>
+            <li><strong>Digestibility:</strong> Fully digestible — amylase breaks &alpha; bonds</li>
+            <li><strong>Examples:</strong> Potato starch, corn starch, rice, bread</li>
+          </ul>
+        </div>
+        <div class="vc-col cellulose">
+          <h5>CELLULOSE</h5>
+          <ul>
+            <li><strong>Bond type:</strong> Beta (&beta;) glycosidic linkage</li>
+            <li><strong>Chain shape:</strong> Straight chains that hydrogen-bond to neighboring chains — rigid fibers</li>
+            <li><strong>Primary role:</strong> Structural support (plant cell walls)</li>
+            <li><strong>Digestibility:</strong> Indigestible to humans — no cellulase enzyme</li>
+            <li><strong>Examples:</strong> Cotton, wood pulp, vegetable fiber, paper</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PART 3 -->
+    <div class="part-header">
+      <div>
+        <div class="part-label">Part 3 of 3</div>
+        <div class="part-title">Cellulose, Structural Polysaccharides, and Why Fiber Matters</div>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <h4>How Cellulose Gets Its Strength</h4>
+      <p>The <strong>beta (&beta;) glycosidic bond</strong> in cellulose forces each successive glucose to flip 180° relative to the previous one. The result is a flat, straight chain rather than a coil. Thousands of these straight chains line up side by side and form extensive <strong>hydrogen bonds</strong> with each other, producing a structure that is remarkably resistant to mechanical force and chemical breakdown.</p>
+      <p>This is why plant cell walls can support a two-hundred-foot redwood tree. The individual hydrogen bonds are weak; the collective effect of billions of them acting in parallel is extremely strong. Cellulose fibers are stronger by weight than steel in tension.</p>
+    </div>
+
+    <div class="content-section">
+      <h4>Humans and Cellulose: Fiber Without Fuel</h4>
+      <p>Humans do not produce <strong>cellulase</strong> — the enzyme that breaks &beta; glycosidic bonds. We cannot extract energy from cellulose. Yet dietary fiber (mostly cellulose and related polysaccharides) is essential to health:</p>
+      <ul>
+        <li><strong>Gut motility:</strong> Insoluble fiber adds bulk to the intestinal contents, stimulating peristalsis and reducing transit time. This lowers colon cancer risk.</li>
+        <li><strong>Gut microbiome:</strong> Certain intestinal bacteria <em>do</em> produce cellulase. They ferment fiber, producing short-chain fatty acids that feed the colon lining and regulate inflammation.</li>
+        <li><strong>Blood sugar regulation:</strong> Soluble fiber slows glucose absorption, blunting post-meal blood sugar spikes.</li>
+      </ul>
+      <p>So even though you cannot digest cellulose for energy, it shapes the environment in which your digestion happens.</p>
+    </div>
+
+    <div class="content-section">
+      <h4>Chitin: Another Structural Polysaccharide</h4>
+      <p><strong>Chitin</strong> is a modified polysaccharide — glucose units with an amino group attached. It uses &beta; linkages like cellulose and forms similarly rigid, strong fibers. Chitin is the primary structural material in:</p>
+      <ul>
+        <li>Arthropod exoskeletons (insects, crustaceans, spiders)</li>
+        <li>Fungal cell walls</li>
+      </ul>
+      <p>It is the second most abundant biopolymer on Earth after cellulose. The design principle is the same: &beta; linkages, straight chains, hydrogen bonding, structural rigidity.</p>
+    </div>
+
+    <!-- HISTORY OF SCIENCE CALLOUT -->
+    <div class="history-callout">
+      <div class="hc-kicker">History of Science</div>
+      <h4>Emil Fischer and the Shape of Molecules</h4>
+      <p>In the 1880s and 1890s, German chemist <strong>Emil Fischer</strong> systematically determined the structures of sugars — a monumental achievement at a time when chemists could not see molecules directly and had to infer structure from reaction patterns. Fischer identified the spatial arrangements that distinguished glucose from fructose from galactose, laying the foundation for structural biochemistry. He received the Nobel Prize in Chemistry in 1902.</p>
+      <p style="margin-top: 10px;">What makes Fischer's work directly relevant here: while puzzling over why certain enzymes would act on one sugar but not an identical-seeming one, Fischer proposed his famous <strong>"lock and key" model</strong> of enzyme specificity. The enzyme (lock) has a specific shape; only the right substrate (key) fits. This insight came directly from carbohydrate chemistry — from recognizing that glucose and galactose, though nearly identical, occupied different spatial arrangements that interacted differently with biological molecules.</p>
+      <p style="margin-top: 10px;">The same reasoning that explains why cellulose is indigestible — the &beta; bond produces a shape that does not fit the amylase active site — is the direct intellectual descendant of Fischer's model. Every time you say "the enzyme doesn't fit the substrate," you are using an idea that originated in sugar chemistry.</p>
+    </div>
+
+    <!-- EVALUATIVE WIDGET -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">CHECK YOUR UNDERSTANDING &nbsp;&bull;&nbsp; OW-SELECT</div>
+      <div class="widget-question">Select the best answer for each question.</div>
+
+      <div class="widget-row"
+           data-correct="b"
+           data-fb="Correct. Glycogen is the animal energy-storage polysaccharide, stored primarily in the liver and skeletal muscle. It uses alpha glycosidic bonds and is highly branched for rapid glucose release."
+           data-hint="Not quite. Starch is used by plants for energy storage. Cellulose is for structural support. Chitin is the structural polymer in arthropod exoskeletons and fungal cell walls.">
+        <div class="widget-row-prompt">Which polysaccharide is the primary energy storage molecule in animals?</div>
+        <div class="widget-options">
+          <button data-choice="a">Starch</button>
+          <button data-choice="b">Glycogen</button>
+          <button data-choice="c">Cellulose</button>
+          <button data-choice="d">Chitin</button>
+        </div>
+      </div>
+
+      <div class="widget-row"
+           data-correct="c"
+           data-fb="Correct. Cellulose uses beta (&beta;) glycosidic bonds between glucose monomers. These bonds produce straight chains that humans cannot digest because we lack cellulase, the enzyme needed to break &beta; bonds."
+           data-hint="Not quite. Alpha linkages are found in starch and glycogen — those are digestible. Peptide bonds link amino acids in proteins, not sugars. Hydrogen bonds are between chains in cellulose, not within the chain itself.">
+        <div class="widget-row-prompt">What type of bond makes cellulose indigestible to humans?</div>
+        <div class="widget-options">
+          <button data-choice="a">Alpha (&alpha;) glycosidic bond</button>
+          <button data-choice="b">Peptide bond</button>
+          <button data-choice="c">Beta (&beta;) glycosidic bond</button>
+          <button data-choice="d">Hydrogen bond</button>
+        </div>
+      </div>
+
+      <div class="widget-row"
+           data-correct="a"
+           data-fb="Correct. Glucose (C&#8326;H&#8321;&#8322;O&#8326;) is both a monosaccharide and the molecule all cells preferentially oxidize during cellular respiration. It is the universal cellular fuel."
+           data-hint="Not quite. Sucrose and lactose are disaccharides — two monomers joined. Starch is a polysaccharide — thousands of glucose units. The single-monomer cellular fuel is glucose.">
+        <div class="widget-row-prompt">Which molecule is both a monosaccharide and the primary fuel for cellular respiration?</div>
+        <div class="widget-options">
+          <button data-choice="a">Glucose</button>
+          <button data-choice="b">Sucrose</button>
+          <button data-choice="c">Starch</button>
+          <button data-choice="d">Lactose</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE CALLOUT -->
+    <div class="cross-discipline">
+      <div class="cd-kicker">Cross-Discipline Connection &nbsp;&bull;&nbsp; Ecology (Module 7)</div>
+      <h4>Cellulose and the Flow of Energy Through Ecosystems</h4>
+      <p>The fact that most animals cannot digest cellulose has profound consequences for how energy moves through terrestrial ecosystems. The bulk of plant biomass — stems, leaves, wood — is largely cellulose and lignin. An animal eating a leaf can extract the starch, sugars, and proteins but must pass the cellulose through unused.</p>
+      <p style="margin-top: 10px;">This means a huge fraction of the chemical energy fixed by photosynthesis is locked away from most consumers. The organisms that <em>can</em> access it — certain bacteria, fungi, and the specialized microbes in termite and ruminant guts — occupy a critical ecological role. They are the decomposers and digesters that break the bottleneck. When you study energy pyramids and trophic efficiency in Module 7, the low efficiency of energy transfer between levels (roughly 10%) is partly explained by how much plant biomass is structurally indigestible to most animals. Carbohydrate chemistry shapes ecosystem-level energy flow.</p>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div class="notebook-activity">
+      <div class="na-kicker">Notebook Activity</div>
+      <h4>Draw and Explain: Carbohydrate Structures</h4>
+      <p>In your science notebook, complete the following:</p>
+      <p style="margin-top: 10px;"><strong>Draw and label:</strong></p>
+      <p style="margin-top: 6px;">
+        (1) A monosaccharide — draw the six-membered ring of glucose and label the carbon and oxygen atoms.<br />
+        (2) A disaccharide — show two glucose molecules joined, with an arrow indicating where the water molecule was removed during dehydration synthesis.<br />
+        (3) A polysaccharide chain — show at least five connected glucose units and indicate the direction of chain growth.
+      </p>
+      <p style="margin-top: 10px;"><strong>Then write 2–3 sentences</strong> explaining why starch is digestible but cellulose is not. Your explanation must use the terms <em>alpha linkage</em> and <em>beta linkage</em> correctly. Do not just say "different bonds" — explain what the difference in bond angle does to the shape of the molecule and why that shape difference matters to your digestive enzymes.</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div class="vr-session">
+      <div class="vr-kicker">VR Session &nbsp;&bull;&nbsp; Immersive Learning</div>
+      <h4>Explore Carbohydrate Structures in 3D</h4>
+      <p>Put on your VR headset and enter the molecular visualization environment for Module 3, Lesson 5.2. You will explore carbohydrate structures at molecular scale and directly compare the shapes produced by different bond types.</p>
+      <p><strong>During this session you should:</strong></p>
+      <ul>
+        <li>Compare the three-dimensional shapes of a glucose monomer, a sucrose disaccharide, and a starch polysaccharide chain side by side.</li>
+        <li>Rotate the starch coil and the cellulose fiber to see how the &alpha; and &beta; bond angles produce such different molecular shapes from the same monomer.</li>
+        <li>Identify one specific functional difference between the starch model and the cellulose model that you can connect to the digestibility difference explained in this lesson.</li>
+        <li>Observe the hydrogen bonding between cellulose chains that gives the fiber its strength.</li>
+      </ul>
+      <p><strong>Expected outcome:</strong> You should be able to explain in your own words, using what you saw in the VR environment, why starch and cellulose look and behave so differently despite being built from the same glucose monomer.</p>
+    </div>
+
+    <!-- WHAT YOU'LL DO NEXT -->
+    <div class="next-up">
+      <div class="nu-kicker">What You'll Do Next</div>
+      <p>Complete <strong>Assignment 5.2</strong> in your course portal. The assignment will ask you to apply the concepts from this lesson — monosaccharide structure, disaccharide formation, and the functional consequences of &alpha; vs. &beta; linkages — to new biological contexts. Pay particular attention to questions about glycogen and cellulose, which are the two polysaccharides most commonly tested for understanding of function vs. structure.</p>
+    </div>
+
+    <!-- THE LONG VIEW -->
+    <div class="long-view">
+      <div class="lv-kicker">The Long View &nbsp;&bull;&nbsp; Virtue: Honesty</div>
+      <h4>Chemistry Tells the Truth</h4>
+      <p>The difference between starch and cellulose is one bond angle. That is all. Alpha linkage: digestible, coiled, an energy source. Beta linkage: indigestible, straight, a structural material. The glucose monomers are the same. The atoms are the same. One geometric difference at the point of connection changes everything about what the molecule can do.</p>
+      <p style="margin-top: 10px;">Chemistry does not adjust its answer based on what we want. The molecule does not become digestible because we are hungry, or become rigid because we need a cell wall. The structural truth of the molecule is what it is, and its function follows directly from that truth. This is what honesty looks like at the molecular level: the structure determines the behavior, and no amount of wishful interpretation changes that relationship.</p>
+      <p style="margin-top: 10px;">When you think clearly and honestly about evidence — when you follow the structure to its conclusion rather than the conclusion you prefer — you are doing the same thing a chemist does when they read a molecular structure and predict its behavior. Honesty is not just a personal virtue. It is the operating principle of the natural world.</p>
+    </div>
+
+  </div><!-- end body-content -->
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.innerHTML = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

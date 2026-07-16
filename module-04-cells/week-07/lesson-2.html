@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 7 Lesson 2 — Prokaryotes, Eukaryotes &amp; Endosymbiosis | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .compare-table { width: 100%; border-collapse: collapse; }
+        .compare-table th { background: rgba(255,255,255,0.12); color: #55C8E8; padding: 10px 14px; font-size: 13px; text-align: left; font-weight: 700; letter-spacing: 0.05em; }
+        .compare-table td { padding: 10px 14px; font-size: 13px; color: rgba(255,255,255,0.88); border-bottom: 1px solid rgba(255,255,255,0.08); line-height: 1.5; vertical-align: top; }
+        .compare-table tr:last-child td { border-bottom: none; }
+        .compare-table td:first-child { color: #fff; font-weight: 600; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-history p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-history p:last-child { margin-bottom: 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .callout-contemporary { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-contemporary .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-contemporary p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-contemporary p:last-child { margin-bottom: 0; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 7, Lesson 2</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 7 · Lesson 2</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Prokaryotes, Eukaryotes &amp; Endosymbiosis</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>Two Designs for Life — and the Bacterial Origins of Our Own Cells</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">Prokaryote vs. Eukaryote: Structural Comparison</div>
+        <div class="visual-card">
+            <h2>Two Fundamental Cell Designs</h2>
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Prokaryote</th>
+                        <th>Eukaryote</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nucleus</td>
+                        <td>Absent — DNA in nucleoid region, no membrane</td>
+                        <td>Present — DNA enclosed in double membrane</td>
+                    </tr>
+                    <tr>
+                        <td>DNA organization</td>
+                        <td>Single circular chromosome + plasmids</td>
+                        <td>Multiple linear chromosomes; histones</td>
+                    </tr>
+                    <tr>
+                        <td>Membrane-bound organelles</td>
+                        <td>None</td>
+                        <td>Many (ER, Golgi, mitochondria, etc.)</td>
+                    </tr>
+                    <tr>
+                        <td>Cell size</td>
+                        <td>1–10 µm (typical)</td>
+                        <td>10–100 µm (typical)</td>
+                    </tr>
+                    <tr>
+                        <td>Ribosomes</td>
+                        <td>70S (smaller subunits)</td>
+                        <td>80S in cytoplasm; 70S in mitochondria/chloroplasts</td>
+                    </tr>
+                    <tr>
+                        <td>Cell wall</td>
+                        <td>Peptidoglycan (bacteria) or varied (archaea)</td>
+                        <td>Cellulose (plants); absent in animals</td>
+                    </tr>
+                    <tr>
+                        <td>Examples</td>
+                        <td>Bacteria, archaea</td>
+                        <td>Protists, fungi, plants, animals</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">The Most Important Division in Biology</h3>
+        <p class="prose">
+            If you had to divide all life on Earth into two groups, the most informative division would not be "plants and animals" or "large and small." It would be prokaryotes and eukaryotes. The presence or absence of a membrane-bound nucleus is the most fundamental structural difference among living cells, and it corresponds to an enormous difference in biological complexity: every multicellular organism that has ever existed — every animal, every plant, every fungus — is made of eukaryotic cells.
+        </p>
+        <p class="prose">
+            Prokaryotes are not primitive or simple in the sense of being less sophisticated. They are extraordinarily successful: bacteria have been on Earth for approximately 3.5 billion years, they outnumber every other life form by many orders of magnitude, and their metabolic diversity vastly exceeds that of eukaryotes. What prokaryotes lack is compartmentalization — the subdivision of the cell interior into membrane-bound organelles, each specialized for a particular function. That compartmentalization is the defining structural innovation of the eukaryotic cell, and it made multicellular complexity possible.
+        </p>
+
+        <h3 class="section-head">Endosymbiosis: The Partnership That Changed Everything</h3>
+        <p class="prose">
+            The most extraordinary fact about eukaryotic cells is where their most important organelles came from. The mitochondria in your cells — the organelles that produce nearly all of your ATP — were originally free-living bacteria. The chloroplasts in plant cells — the organelles that convert sunlight into sugar — were originally free-living photosynthetic bacteria. Approximately 1.5 to 2 billion years ago, a large host cell engulfed a bacterium and, instead of digesting it, formed a stable partnership with it. Over billions of years of co-evolution, the bacterium lost its independence and became an integral part of the host cell.
+        </p>
+        <p class="prose">
+            This is the <strong>endosymbiotic theory</strong>, and the evidence for it is now overwhelming. Mitochondria have their own DNA — circular, like bacterial DNA. They have their own ribosomes — smaller, like bacterial ribosomes, not the larger ribosomes of the eukaryotic cytoplasm. They reproduce by binary fission, not by the mitosis of the host cell. They are bounded by two membranes — the inner one the original bacterial membrane, the outer one derived from the host cell's engulfment membrane. The mitochondrial ancestor has been identified by molecular phylogenetics: it was an alpha-proteobacterium. The chloroplast ancestor was a cyanobacterium — the same group of bacteria that first produced oxygen as a photosynthetic byproduct, transforming Earth's atmosphere approximately 2.4 billion years ago.
+        </p>
+
+        <!-- HISTORY CALLOUT -->
+        <div class="callout-history">
+            <div class="callout-label">History of Science — Lynn Margulis and the Theory Nobody Wanted</div>
+            <p>In 1966, Lynn Margulis was a young scientist at Boston University. She had been developing, for several years, a detailed account of the bacterial origin of eukaryotic organelles — what she called the Serial Endosymbiosis Theory. She submitted her paper to fifteen scientific journals. All fifteen rejected it. The reasons given were varied, but the underlying resistance was clear: the scientific community considered the idea too radical, and the evidence she had assembled — from cell structure, from biochemistry, from microscopy — was unfamiliar in its framing and not yet corroborated by the molecular data that would eventually be decisive.</p>
+            <p>Her paper was finally accepted and published in 1967 in the <em>Journal of Theoretical Biology</em>. Over the following two decades, molecular phylogenetics — the comparison of DNA sequences across species — confirmed her predictions precisely: mitochondria group with alpha-proteobacteria in the tree of life; chloroplasts group with cyanobacteria. The evidence was not ambiguous. By the 1980s and 1990s, the endosymbiotic theory had become the accepted account of the origin of eukaryotic organelles.</p>
+            <p>Margulis's persistence in the face of institutional rejection is one of the clearest examples in modern science of what it costs to be right before the evidence base catches up with the idea. She continued to develop and defend the theory for thirty years. She was elected to the National Academy of Sciences in 1983, received the National Medal of Science in 1999, and is now considered one of the most important evolutionary biologists of the twentieth century. The story connects directly to the module's virtue: self-government, in the intellectual sense, means following the evidence under conditions where external authority argues against it.</p>
+        </div>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">Lynn Margulis's endosymbiotic theory was rejected by fifteen journals before being accepted. The evidence she cited was real, but the scientific community was not yet ready to receive it. What does this episode reveal about the relationship between evidence and acceptance in science?</div>
+            <div class="ow-reflect" data-widget="reflect-2">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. It shows that science is fundamentally subjective — what gets accepted depends on who has power, not on what the evidence shows.</button>
+                    <button class="opt-btn" data-idx="1">B. It shows that the acceptance of evidence depends partly on whether a community has the conceptual framework to recognize it as relevant. Evidence must be translated into the language of an existing paradigm before it can be received.</button>
+                    <button class="opt-btn" data-idx="2">C. It shows that the peer-review system is broken and should not be trusted.</button>
+                </div>
+                <div class="response-box" data-for="0">This view overstates the case. Margulis's theory was eventually accepted — not because power shifted, but because molecular evidence confirmed her predictions. If science were purely subjective, there would be no mechanism for a rejected hypothesis to come back and win. The Margulis episode is not evidence that evidence doesn't matter; it's evidence that evidence takes time to accumulate and contextualize.</div>
+                <div class="response-box" data-for="1">This is the most accurate reading. The philosopher of science Thomas Kuhn described how scientific communities develop paradigms — shared frameworks for interpreting evidence. Evidence that doesn't fit the current paradigm is often not rejected because it is wrong, but because the community lacks the conceptual infrastructure to evaluate it. Margulis's evidence was real; the problem was that cell biology in 1966 had no tradition of thinking about organelles as descended from bacteria. When molecular phylogenetics provided that framework, the evidence became recognizable as decisive.</div>
+                <div class="response-box" data-for="2">This is an overreaction to one case. Peer review is imperfect — it has blind spots, it can be slow, and it sometimes resists correct heterodox ideas. But it also filters out enormous quantities of incorrect or poorly supported work that would otherwise pollute the scientific literature. The right response to Margulis's experience is not to discard peer review but to understand its limitations and to recognize that individual rejection is not the same as permanent refutation.</div>
+                <button class="widget-reset" data-target="reflect-2">Reset</button>
+            </div>
+        </div>
+
+        <!-- CONTEMPORARY CONNECTION -->
+        <div class="callout-contemporary">
+            <div class="callout-label">Contemporary Connection — Organoids: Growing Organs in the Lab</div>
+            <p>One of the most exciting developments in contemporary cell biology is the development of <strong>organoids</strong> — miniature, three-dimensional tissue structures grown from stem cells in the laboratory that self-organize into structures resembling organs. Researchers have grown organoids that recapitulate the structure and function of the brain, liver, kidney, intestine, and lung, among others.</p>
+            <p>Organoids are not just anatomical curiosities. They are changing how diseases are studied and how drugs are tested. A patient's own cells can be used to grow an organoid of their tumor, allowing researchers to test which drugs kill the tumor cells before prescribing them to the patient. Brain organoids are being used to study neurodevelopmental conditions such as microcephaly — a condition where the brain fails to develop normally — and to model how viruses like Zika affect developing brain tissue.</p>
+            <p>The connection to prokaryote/eukaryote biology is direct: organoids are only possible because eukaryotic cells have the capacity for complex differentiation and self-organization — properties that arise from the compartmentalized, regulated genome of the eukaryotic cell. Prokaryotes cannot form organoids, because they lack the genetic and structural complexity required. The endosymbiotic acquisition of mitochondria, which dramatically expanded the energy available to eukaryotic cells, was likely a prerequisite for the kind of cellular complexity that makes organoid self-organization possible.</p>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row. Feedback will appear after you choose.</p>
+            <table class="ow-select" data-widget="select-2">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>Which feature is present in eukaryotic cells but absent in prokaryotic cells?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Ribosomes</button>
+                                <button class="ans-btn" data-val="B">Membrane-bound nucleus</button>
+                                <button class="ans-btn" data-val="C">Cell wall</button>
+                            </div>
+                            <div class="feedback">Both prokaryotes and eukaryotes have ribosomes (A) and many have cell walls (C). The defining feature of eukaryotes is the membrane-bound nucleus — a double-membrane compartment enclosing the DNA.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Which of the following is the strongest evidence that mitochondria descended from free-living bacteria?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Mitochondria have their own circular DNA and 70S ribosomes</button>
+                                <button class="ans-btn" data-val="B">Mitochondria are found in all eukaryotic cells</button>
+                                <button class="ans-btn" data-val="C">Mitochondria are bounded by a double membrane</button>
+                            </div>
+                            <div class="feedback">The presence in all eukaryotes (B) doesn't distinguish ancestry from common function. The double membrane (C) is consistent with endosymbiosis but not uniquely diagnostic. The circular DNA and 70S ribosomes (A) are the most specific evidence: these are bacterial features, not eukaryotic cytoplasmic features, and they match the predicted ancestral group.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Lynn Margulis's endosymbiotic theory was rejected by fifteen journals before being accepted. What ultimately led to its acceptance?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">She revised the theory to make it less radical</button>
+                                <button class="ans-btn" data-val="B">Scientific authorities changed their minds after reconsidering her arguments</button>
+                                <button class="ans-btn" data-val="C">Molecular phylogenetics confirmed that mitochondria group with alpha-proteobacteria in the tree of life</button>
+                            </div>
+                            <div class="feedback">Margulis did not revise the theory (A) — she defended it. The shift came from molecular data (C): DNA sequence comparisons provided an independent confirmation of her prediction that was impossible to dismiss. The acceptance was driven by new evidence from a new technology, not by a change in attitude (B).</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: Compare Prokaryote and Eukaryote 3D Models Side by Side</strong></p>
+            <p>In this session you will stand inside 3D models of a prokaryotic bacterial cell and a eukaryotic animal cell, examining both at molecular scale.</p>
+            <ul>
+                <li>Identify and label four structural differences between the two cell types.</li>
+                <li>Locate the nucleoid region in the prokaryote and the nucleus in the eukaryote — note the membrane difference.</li>
+                <li>Inside the eukaryotic cell, locate a mitochondrion. Examine its double membrane and the circular DNA visible inside it. Note: this DNA is not in the nucleus. How does this connect to endosymbiotic theory?</li>
+                <li>Compare ribosome distribution in each cell — note that both have ribosomes, but only the eukaryote has ribosomes attached to the ER.</li>
+            </ul>
+            <p>After the session: Write one sentence explaining why the mitochondrion's double membrane is considered evidence for endosymbiosis rather than a structural accident.</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>The Self-Governing Cell and the Self-Governing Scientist</h3>
+            <p>
+                The virtue of self-government runs through this lesson on two levels. The first is biological: the eukaryotic cell is a self-regulating system, and endosymbiosis is the story of how it acquired some of its most essential regulatory capacity. The mitochondria that produce your ATP, the chloroplasts that convert the sun's energy into chemical bonds — these were once independent organisms, each with their own regulatory systems. When they became part of a larger cell, they did not simply surrender their function; they integrated it. The larger organism became capable of regulation its predecessors could not perform.
+            </p>
+            <p>
+                The second level is intellectual. Lynn Margulis pursued the endosymbiotic theory for thirty years against institutional resistance. She was not a rebel for its own sake — she had evidence, and she followed it. What made her self-governing was not that she ignored criticism but that she evaluated criticism on its merits. Criticism that was backed by evidence caused her to refine and strengthen her arguments. Criticism that was backed only by authority — "this is not how we think about cells" — did not. The self-governing scientist is not the one who accepts everything or rejects everything, but the one who has internalized the criterion that actually matters: does the evidence support the claim?
+            </p>
+            <p>
+                The political theorist would recognize both levels as instances of the same principle. A community, like a cell, governs itself well when it has the right internal regulatory structures — structures that are responsive to information, capable of differentiation, and organized around shared function rather than the dominance of any one part. A community, like a scientist, governs itself well when it evaluates claims on their merits rather than on the authority of who makes them. Both the cell and the scientist offer models of self-governance worth studying.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

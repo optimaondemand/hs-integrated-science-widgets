@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Integrated Science &mdash; Lesson 4.1: The Periodic Table</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+        .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+        .preview-banner strong { color: #0e1c42; }
+        .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+        .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+        .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+        .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+        .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+        .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+        .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+        .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+        .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+        .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+        .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+        .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+        .widget-feedback.show { display: block; }
+        .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+        .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+        .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+        .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+        .widget-reset:hover { background: #FDF3E3; }
+    </style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+<!-- HEADER -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+        </div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div style="background: #0E1C42; border-bottom: 3px solid #C7922C; display: flex; flex-wrap: wrap; gap: 0;">
+    <div style="flex: 1; min-width: 160px; padding: 10px 20px; border-right: 1px solid rgba(255,255,255,0.12);">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 3px;">Quarter &amp; Module</div>
+        <div style="font-size: 14px; color: #ffffff; font-weight: 600;">Q1 &middot; Module 2</div>
+    </div>
+    <div style="flex: 1; min-width: 160px; padding: 10px 20px; border-right: 1px solid rgba(255,255,255,0.12);">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 3px;">Lesson</div>
+        <div style="font-size: 14px; color: #ffffff; font-weight: 600;">Lesson 4.1</div>
+    </div>
+    <div style="flex: 1; min-width: 160px; padding: 10px 20px; border-right: 1px solid rgba(255,255,255,0.12);">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 3px;">Topic</div>
+        <div style="font-size: 14px; color: #ffffff; font-weight: 600;">The Periodic Table</div>
+    </div>
+    <div style="flex: 1; min-width: 160px; padding: 10px 20px;">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 3px;">Module Theme</div>
+        <div style="font-size: 14px; color: #ffffff; font-weight: 600;">Atomic Theory</div>
+    </div>
+</div>
+
+<!-- BODY -->
+<div style="padding: 24px 34px; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #ffffff;">
+
+    <!-- Title strip -->
+    <div style="background: linear-gradient(90deg, #0E1C42 0%, #1a3060 100%); border-left: 6px solid #C7922C; border-radius: 6px; padding: 16px 22px; margin-bottom: 24px;">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px;">Module 2 &middot; Week 4 &middot; Lesson 1 &middot; Virtue: Perseverance</div>
+        <div style="font-size: 26px; color: #ffffff; font-weight: 700; line-height: 1.25;">Lesson 4.1 &mdash; The Periodic Table: Order in the Elements</div>
+    </div>
+
+    <!-- TODAY'S FOCUS -->
+    <div style="background: #F4F9FC; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px 22px; margin-bottom: 28px;">
+        <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">Today's Focus</div>
+        <div style="font-size: 19px; color: #0E1C42; line-height: 1.55; font-style: italic;">"Why are elements arranged the way they are &mdash; and why does the arrangement predict so much?"</div>
+    </div>
+
+    <!-- LEARNING OBJECTIVES -->
+    <div style="margin-bottom: 32px;">
+        <div style="font-size: 11px; color: #8A5E1A; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 14px; font-weight: 700;">Learning Objectives</div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: #C7922C; color: #ffffff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">1</div>
+                <div style="font-size: 17px; color: #1a2340; line-height: 1.65;">I will be able to describe how the periodic table organizes elements by atomic number, period, and group.</div>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: #C7922C; color: #ffffff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">2</div>
+                <div style="font-size: 17px; color: #1a2340; line-height: 1.65;">I will be able to identify metals, nonmetals, and metalloids and describe their general properties.</div>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 14px;">
+                <div style="width: 32px; height: 32px; border-radius: 50%; background: #C7922C; color: #ffffff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">3</div>
+                <div style="font-size: 17px; color: #1a2340; line-height: 1.65;">I will be able to explain periodic trends in atomic radius, electronegativity, and ionization energy using nuclear charge arguments.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHAT YOU NEED -->
+    <div style="background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 14px 20px; margin-bottom: 32px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center;">
+        <div style="font-size: 11px; color: #555f7a; letter-spacing: 0.5px; text-transform: uppercase; font-weight: 700; flex-basis: 100%;">What You Need</div>
+        <div style="font-size: 15px; color: #1a2340;">&#128214; Reading 4.1</div>
+        <div style="font-size: 15px; color: #1a2340;">&#128221; Notebook</div>
+        <div style="font-size: 15px; color: #1a2340;">&#128065; ENGAGE VR</div>
+    </div>
+
+    <!-- DIVIDER: PART 1 -->
+    <div style="background: #0E1C42; border-radius: 6px; padding: 10px 18px; margin-bottom: 20px;">
+        <div style="font-size: 13px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 2px;">Part 1</div>
+        <div style="font-size: 20px; color: #ffffff; font-weight: 700;">Table Structure: Periods, Groups, and Element Families</div>
+    </div>
+
+    <div style="font-size: 17px; color: #1a2340; line-height: 1.65; max-width: 820px; margin-bottom: 20px;">
+        <p style="margin-top: 0;">The periodic table organizes all known elements by increasing <strong>atomic number</strong> — the number of protons in the nucleus. But the arrangement is far more than a numbered list: the table's rows and columns reveal deep patterns in electron structure and chemical behavior.</p>
+
+        <p><strong>Periods</strong> are the horizontal rows. Each period represents one additional electron shell. Elements in the same period have the same number of electron shells — hydrogen and helium (Period 1) have one shell; sodium and chlorine (Period 3) have three shells. As you move left to right across a period, protons are added one at a time, and electrons fill the same outermost shell.</p>
+
+        <p><strong>Groups</strong> (also called families) are the vertical columns. Elements in the same group have the same number of <strong>valence electrons</strong> — electrons in the outermost shell. Because chemical behavior is governed almost entirely by valence electrons, elements in the same group behave similarly. That is the table's great insight: <em>column = chemistry</em>.</p>
+
+        <p>Key groups to know:</p>
+        <ul style="margin: 10px 0 18px 0; padding-left: 22px;">
+            <li style="margin-bottom: 8px;"><strong>Group 1 — Alkali Metals</strong> (Li, Na, K…): one valence electron, highly reactive, react violently with water.</li>
+            <li style="margin-bottom: 8px;"><strong>Group 17 — Halogens</strong> (F, Cl, Br…): seven valence electrons, one short of a full shell — extremely reactive nonmetals.</li>
+            <li style="margin-bottom: 8px;"><strong>Group 18 — Noble Gases</strong> (He, Ne, Ar…): full outer shell, chemically inert under normal conditions.</li>
+        </ul>
+
+        <p>The table also divides into three broad classes: <strong>metals</strong> (left and center — about 80% of elements, shiny, conduct heat and electricity, tend to lose electrons), <strong>nonmetals</strong> (upper right — poor conductors, tend to gain electrons), and <strong>metalloids</strong> (a staircase-shaped border between them — silicon, germanium, arsenic — with intermediate properties used in semiconductors).</p>
+    </div>
+
+    <!-- REFLECTIVE WIDGET -->
+    <div class="optima-widget ow-reflect" style="max-width: 820px;">
+        <div class="widget-kicker">REFLECT &middot; PART 1</div>
+        <div class="widget-question">If you knew an element was in Group 1 (alkali metals), what would you predict about how reactive it is compared to a Group 18 (noble gas) element?</div>
+        <div class="widget-options">
+            <button data-response="Exactly right. Group 1 elements have one valence electron they are highly motivated to lose — that makes them extremely reactive. Group 18 elements have a completely full outer shell, so they have almost no tendency to gain or lose electrons. Group position is the single best quick predictor of reactivity.">Group 1 elements are far more reactive — one valence electron is easy to lose, while Group 18 elements have full shells and barely react at all.</button>
+            <button data-response="Think again about what a full outer shell means energetically. Noble gases are the least reactive elements on the table — not the most. Consider what having 8 valence electrons (a full shell) does to reactivity.">Group 18 elements are more reactive because they have more electrons to work with.</button>
+            <button data-response="Close, but there is a clear difference. A single valence electron in Group 1 is very weakly held by the nucleus and very easily lost in a chemical reaction — that is high reactivity. A full outer shell in Group 18 is very stable and very hard to disrupt — that is very low reactivity.">They are about equally reactive — both are at the edges of the table.</button>
+        </div>
+        <div class="widget-feedback"></div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- HISTORY OF SCIENCE CALLOUT -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 20px 24px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 10px; font-weight: 700;">History of Science &mdash; Mendeleev's Prediction Engine</div>
+        <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Dmitri Mendeleev, 1869</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65;">
+            <p style="margin-top: 0;">In 1869, Russian chemist Dmitri Mendeleev arranged the 63 known elements in order of increasing atomic mass and noticed repeating patterns of chemical behavior. He organized them into a table — and where the pattern suggested a gap, he did not fill it with a known element. He left it empty and predicted what the missing element would look like: its approximate atomic mass, density, melting point, and the compounds it would form.</p>
+            <p>Within 15 years, three of those "missing" elements were discovered — gallium (1875), scandium (1879), and germanium (1886) — and their measured properties matched Mendeleev's predictions with remarkable accuracy.</p>
+            <p style="margin-bottom: 0;">Mendeleev's table was not a catalog of what existed. It was a <strong>prediction engine</strong> — a model powerful enough to reveal what had not yet been found. That is what a good scientific model does: it tells you not just what is, but what must be.</p>
+        </div>
+    </div>
+
+    <!-- PERIODIC TABLE REGIONS VISUAL -->
+    <div style="background: #0E1C42; border-radius: 8px; padding: 22px 26px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #55C8E8; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 16px; font-weight: 700;">Periodic Table Regions</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+            <div style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.06); border: 1px solid rgba(85,200,232,0.3); border-top: 3px solid #C7922C; border-radius: 6px; padding: 16px 18px;">
+                <div style="font-size: 15px; color: #C7922C; font-weight: 700; margin-bottom: 8px;">Metals &mdash; Left &amp; Center</div>
+                <div style="font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.6;">~80% of all elements. Shiny solids (except mercury). Conduct heat and electricity. Tend to <em>lose</em> electrons in reactions. Highly reactive on the far left; less reactive toward the center.</div>
+            </div>
+            <div style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.06); border: 1px solid rgba(85,200,232,0.3); border-top: 3px solid #55C8E8; border-radius: 6px; padding: 16px 18px;">
+                <div style="font-size: 15px; color: #55C8E8; font-weight: 700; margin-bottom: 8px;">Metalloids &mdash; The Staircase</div>
+                <div style="font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.6;">B, Si, Ge, As, Sb, Te. Intermediate electrical conductivity. Silicon and germanium are <em>semiconductors</em> — the foundation of all computer chips and solar cells.</div>
+            </div>
+            <div style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.06); border: 1px solid rgba(85,200,232,0.3); border-top: 3px solid #2196D0; border-radius: 6px; padding: 16px 18px;">
+                <div style="font-size: 15px; color: #2196D0; font-weight: 700; margin-bottom: 8px;">Nonmetals &mdash; Upper Right</div>
+                <div style="font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.6;">Poor conductors of heat and electricity. Tend to <em>gain</em> electrons in reactions. Include all life's key elements (C, N, O, H, P, S) and the highly reactive halogens (Group 17).</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DIVIDER: PART 2 -->
+    <div style="background: #0E1C42; border-radius: 6px; padding: 10px 18px; margin: 32px 0 20px 0;">
+        <div style="font-size: 13px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 2px;">Part 2</div>
+        <div style="font-size: 20px; color: #ffffff; font-weight: 700;">Periodic Trends: What Changes Across and Down the Table</div>
+    </div>
+
+    <div style="font-size: 17px; color: #1a2340; line-height: 1.65; max-width: 820px; margin-bottom: 20px;">
+        <p style="margin-top: 0;">The periodic table does not just sort elements — it maps how their properties change in predictable ways. These patterns are called <strong>periodic trends</strong>, and they are explained almost entirely by one factor: how many protons are in the nucleus pulling on how many electrons across how many shells.</p>
+
+        <p><strong>Atomic radius</strong> — the size of an atom:</p>
+        <ul style="margin: 6px 0 16px 0; padding-left: 22px;">
+            <li style="margin-bottom: 6px;"><em>Across a period (left to right):</em> atomic radius <strong>decreases</strong>. More protons are added to the nucleus but electrons are being added to the same shell. The increased nuclear charge pulls all electrons closer, shrinking the atom.</li>
+            <li style="margin-bottom: 6px;"><em>Down a group (top to bottom):</em> atomic radius <strong>increases</strong>. Each new period adds a new electron shell farther from the nucleus, making the atom larger.</li>
+        </ul>
+
+        <p><strong>Electronegativity</strong> — the pull an atom exerts on shared electrons in a bond:</p>
+        <ul style="margin: 6px 0 16px 0; padding-left: 22px;">
+            <li style="margin-bottom: 6px;"><em>Across a period:</em> electronegativity <strong>increases</strong>. More protons mean a stronger nuclear pull on bonding electrons.</li>
+            <li style="margin-bottom: 6px;"><em>Down a group:</em> electronegativity <strong>decreases</strong>. More electron shells mean bonding electrons are farther from the nucleus and less tightly held.</li>
+            <li style="margin-bottom: 6px;">Fluorine (top right) is the most electronegative element on the table. Francium (bottom left) is among the least.</li>
+        </ul>
+
+        <p><strong>Ionization energy</strong> — the energy required to remove one electron from an atom:</p>
+        <ul style="margin: 6px 0 16px 0; padding-left: 22px;">
+            <li style="margin-bottom: 6px;"><em>Across a period:</em> ionization energy <strong>increases</strong>. Electrons are held more tightly as nuclear charge grows.</li>
+            <li style="margin-bottom: 6px;"><em>Down a group:</em> ionization energy <strong>decreases</strong>. Valence electrons in lower periods are farther from the nucleus and easier to remove.</li>
+        </ul>
+
+        <p>These three trends are not independent facts to memorize. They all follow from the same logic: more protons pull electrons closer and hold them tighter; more shells push electrons out and weaken that grip.</p>
+    </div>
+
+    <!-- EVALUATIVE WIDGET (ow-select) -->
+    <div class="optima-widget ow-select" style="max-width: 820px;">
+        <div class="widget-kicker">CHECK YOUR UNDERSTANDING &middot; PERIODIC TRENDS</div>
+        <div class="widget-question">Answer each question about how properties change across and down the periodic table.</div>
+
+        <div class="widget-row" data-correct="B" data-fb="Correct. Moving left to right across Period 3, each element gains one more proton. The stronger nuclear charge pulls the electron cloud inward, so atomic radius shrinks from Na to Cl." data-hint="Think about what happens to the number of protons as you move left to right across a period. More protons pulling on electrons in the same shell — does the atom get bigger or smaller?">
+            <div class="widget-row-prompt">Moving left to right across Period 3 (Na → Mg → Al → Si → P → S → Cl), what happens to atomic radius?</div>
+            <div class="widget-options">
+                <button data-choice="A">It increases — more electrons make the atom bigger.</button>
+                <button data-choice="B">It decreases — more protons pull electrons closer.</button>
+                <button data-choice="C">It stays the same — all Period 3 elements have the same number of shells.</button>
+            </div>
+        </div>
+
+        <div class="widget-row" data-correct="A" data-fb="Correct. Fluorine is in the top-right corner of the table — very high nuclear charge, very small atom, very tight grip on bonding electrons. Cesium is in the bottom-left — low nuclear charge, many shielding shells, very weak grip. Fluorine is the most electronegative element." data-hint="Electronegativity increases as you move right across a period AND as you move up a group. Which corner of the table does that put the highest electronegativity?">
+            <div class="widget-row-prompt">Which element has higher electronegativity — fluorine (Period 2, Group 17) or cesium (Period 6, Group 1)?</div>
+            <div class="widget-options">
+                <button data-choice="A">Fluorine — upper right = high electronegativity.</button>
+                <button data-choice="B">Cesium — it is larger, so it has more electrons to share.</button>
+                <button data-choice="C">They are about equal — electronegativity does not change much.</button>
+            </div>
+        </div>
+
+        <div class="widget-row" data-correct="C" data-fb="Correct. Going down Group 1 from Li to Cs, each element adds another electron shell. The valence electron is farther from the nucleus and more shielded by inner electrons, so it requires less energy to remove — ionization energy decreases." data-hint="Ionization energy measures how hard it is to remove an outer electron. What happens to the outer electron's distance from the nucleus as you go down a group?">
+            <div class="widget-row-prompt">As you move down Group 1 (Li → Na → K → Rb → Cs), what happens to ionization energy?</div>
+            <div class="widget-options">
+                <button data-choice="A">It increases — larger atoms need more energy to remove electrons.</button>
+                <button data-choice="B">It stays the same — Group 1 always has one valence electron.</button>
+                <button data-choice="C">It decreases — more shells means the outer electron is farther away and easier to remove.</button>
+            </div>
+        </div>
+
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE CALLOUT -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 20px 24px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 10px; font-weight: 700;">Cross-Discipline Connection</div>
+        <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">The Periodic Table Is a Map of Everything</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65;">
+            <p style="margin-top: 0;"><strong>Looking forward — Module 3 (Macromolecules &amp; Biology):</strong> The high electronegativity of oxygen (3.5) and nitrogen (3.0) — both in the upper right of the table — is exactly why water is a polar molecule and why hydrogen bonds form between biological molecules. Every property of water you read about in Reading 4 traces back to a number on the periodic table. The table predicts biology.</p>
+            <p style="margin-bottom: 0;"><strong>Looking back — Module 10 (The Universe):</strong> The periodic table is also a map of stellar history. Every element heavier than hydrogen was forged inside stars through nuclear fusion or in supernovae. The table is an inventory of what stars have built across 13.8 billion years of cosmic time — a record of nucleosynthesis written in atomic number.</p>
+        </div>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div style="background: linear-gradient(135deg, #FDF8F0 0%, #FEF6E8 100%); border: 1px solid #E8D5A3; border-left: 5px solid #C7922C; border-radius: 8px; padding: 20px 24px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #8A5E1A; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; font-weight: 700;">Notebook Activity</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.65;">
+            <p style="margin-top: 0;">In your notebook, create a table with five columns: <strong>Element name</strong>, <strong>Period</strong>, <strong>Group</strong>, <strong>Classification</strong> (metal/nonmetal/metalloid), <strong>Predicted reactivity</strong>.</p>
+            <p>Locate the following five elements on the periodic table and fill in every column:</p>
+            <ul style="margin: 6px 0 14px 0; padding-left: 22px;">
+                <li style="margin-bottom: 5px;">Sodium (Na)</li>
+                <li style="margin-bottom: 5px;">Chlorine (Cl)</li>
+                <li style="margin-bottom: 5px;">Silicon (Si)</li>
+                <li style="margin-bottom: 5px;">Neon (Ne)</li>
+                <li style="margin-bottom: 5px;">Iron (Fe)</li>
+            </ul>
+            <p style="margin-bottom: 0;">Then write a one- to two-sentence response: <em>What trend do you notice in electronegativity as you move across Period 2 from lithium (Li) to fluorine (F)? How does the nuclear charge argument explain that trend?</em></p>
+        </div>
+    </div>
+
+    <!-- VR SESSION -->
+    <div style="background: linear-gradient(135deg, #E8F7EE 0%, #F2FAF5 100%); border: 1px solid #B8DFC6; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 20px 24px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #1A6B3D; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; font-weight: 700;">VR Session &mdash; ENGAGE</div>
+        <div style="font-size: 19px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Navigate the 3D Periodic Table</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65;">
+            <p style="margin-top: 0;">In this VR session you will explore the periodic table as a three-dimensional landscape where atomic radius, electronegativity, and ionization energy are represented as spatial gradients — valleys and peaks you can walk through and examine from any angle.</p>
+            <p><strong>What to look for:</strong> As you travel across Period 2, observe how the "height" of the electronegativity surface changes. Notice the steep drop in atomic radius moving left to right. Explore how ionization energy peaks at the noble gases.</p>
+            <p style="margin-bottom: 0;"><strong>Be ready to:</strong> (1) Identify and name the trend in one property across Period 2. (2) Explain that trend using the nuclear charge argument — why does adding one more proton to the nucleus change the property in that direction?</p>
+        </div>
+    </div>
+
+    <!-- WHAT YOU'LL DO NEXT -->
+    <div style="background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 14px 22px; margin: 28px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #555f7a; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">What You'll Do Next</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.55;">Complete <strong>Assignment 4.1</strong> — you will apply periodic trends to predict and compare element properties and explain your reasoning using nuclear charge arguments.</div>
+    </div>
+
+    <!-- THE LONG VIEW -->
+    <div style="background: linear-gradient(90deg, #0E1C42 0%, #1a3060 100%); border-radius: 8px; padding: 22px 26px; margin: 32px 0; max-width: 820px;">
+        <div style="font-size: 11px; color: #C7922C; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 10px; font-weight: 700;">The Long View &mdash; Perseverance</div>
+        <div style="font-size: 17px; color: #ffffff; line-height: 1.65;">
+            Mendeleev published his periodic table in 1869. Element 114 — flerovium — was first synthesized in a laboratory in Dubna, Russia in 1999: 130 years later, by a team working for months to produce a handful of atoms that existed for less than a second. Element 118 (oganesson) was confirmed in 2002. Scientists are currently attempting to synthesize elements 119 and 120 — the first of a new period that no human has ever seen. The periodic table is not a finished document. It is a framework that grows with every decade of patient, persistent work. The table you are studying today is still being written.
+        </div>
+    </div>
+
+</div><!-- end body -->
+
+<!-- FOOTER -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 2 &mdash; Atomic Theory</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

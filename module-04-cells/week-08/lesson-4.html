@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 8 Lesson 4 — Tonicity | Integrated Science</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-tagline { font-size: 12px; color: #55c8e8; }
+  .course-title { font-size: 36px; color: #fff; margin-bottom: 6px; }
+
+  .meta-bar { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+  .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { color: #6B7A99; }
+  .meta-bold { font-weight: 700; }
+
+  .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  .lesson-hero { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; }
+  .lesson-hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 8px; }
+  .lesson-hero-title { font-size: 28px; font-weight: 700; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+  .lesson-hero-sub { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+  .card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+  .card-title { font-size: 19px; font-weight: 700; color: #0E1C42; margin-bottom: 14px; }
+  .card-body { font-size: 15px; color: #1A202C; line-height: 1.75; }
+  .card-body p { margin-bottom: 12px; }
+  .card-body p:last-child { margin-bottom: 0; }
+
+  /* History callout */
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-history-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2196D0; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-history-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-history-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+
+  /* VR callout */
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-vr-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-vr-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-vr-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+
+  /* Visual card */
+  .visual-card { background: #EEF1F8; border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+  .visual-card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #0E1C42; text-transform: uppercase; margin-bottom: 16px; }
+
+  /* Tonicity three-panel grid */
+  .tonicity-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 16px; }
+  .ton-panel { background: #fff; border-radius: 8px; padding: 16px 14px; border-top: 4px solid #ccc; }
+  .ton-panel.isotonic { border-top-color: #2A9D5C; }
+  .ton-panel.hypotonic { border-top-color: #2196D0; }
+  .ton-panel.hypertonic { border-top-color: #C7922C; }
+  .ton-panel-title { font-size: 13px; font-weight: 700; color: #0E1C42; margin-bottom: 10px; letter-spacing: 0.02em; }
+  .ton-cell-diagram { width: 100%; height: 90px; margin-bottom: 10px; }
+  .ton-detail { font-size: 12px; color: #4A5568; line-height: 1.55; }
+  .ton-detail strong { color: #0E1C42; }
+
+  /* Organism contrast row */
+  .org-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+  .org-card { background: #fff; border-radius: 8px; padding: 14px 16px; }
+  .org-card-title { font-size: 12px; font-weight: 700; color: #0E1C42; margin-bottom: 6px; letter-spacing: 0.04em; }
+  .org-card-body { font-size: 12px; color: #4A5568; line-height: 1.55; }
+
+  /* Reflect widget */
+  .reflect-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .reflect-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #C7922C; text-transform: uppercase; margin-bottom: 10px; }
+  .reflect-prompt { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 18px; line-height: 1.4; }
+  .opt-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 13px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+  .reflect-response { display: none; margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 16px 20px; font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .reflect-response.visible { display: block; }
+  .widget-reset { margin-top: 12px; background: none; border: none; color: #6B7A99; font-size: 13px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+
+  /* Check understanding */
+  .check-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .check-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #55C8E8; text-transform: uppercase; margin-bottom: 16px; }
+  .check-row { border-bottom: 1px solid #E2E6EF; padding-bottom: 14px; margin-bottom: 14px; }
+  .check-row:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+  .check-q { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .ans-btn { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 6px; padding: 7px 14px; font-size: 13px; color: #1A202C; cursor: pointer; margin-right: 8px; margin-bottom: 6px; font-family: inherit; transition: background 0.12s; }
+  .ans-btn:hover { background: #E8F6FB; }
+  .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A5C35; font-weight: 700; }
+  .ans-btn.incorrect { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+  .check-feedback { display: none; font-size: 13px; color: #2A9D5C; margin-top: 6px; font-weight: 600; }
+  .check-feedback.wrong { color: #DC2626; }
+  .check-feedback.show { display: block; }
+
+  /* Long view */
+  .long-view { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 22px; }
+  .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 10px; }
+  .lv-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; }
+  .lv-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; }
+  .lv-body p { margin-bottom: 12px; }
+  .lv-body p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .footer-line1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+  .footer-teal { color: #55c8e8; }
+  .footer-line2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+  .footer-copy { font-size: 12px; color: rgba(255,255,255,0.4); }
+
+  @media (max-width: 600px) {
+    .tonicity-grid { grid-template-columns: 1fr; }
+    .org-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">PREVIEW — Optima Academy Online &middot; Integrated Science &middot; Week 8 Lesson 4</div>
+
+<div class="site-header">
+  <div class="site-header-inner">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="site-name">Optima Academy Online</div>
+      <div class="site-tagline">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<div class="meta-bar">
+  <div class="meta-cell"><span class="meta-bold">Q1 &middot; Module 4</span> <span class="meta-label">/ Cells</span></div>
+  <div class="meta-cell"><span class="meta-bold">Week 8 &middot; Lesson 4</span></div>
+  <div class="meta-cell"><span class="meta-label">Topic:</span> <span class="meta-bold">Tonicity: Hypotonic, Hypertonic, and Isotonic Solutions</span></div>
+  <div class="meta-cell"><span class="meta-label">Virtue:</span> <span class="meta-bold">Self-government</span></div>
+</div>
+
+<div class="main">
+
+  <!-- Hero -->
+  <div class="lesson-hero">
+    <div class="lesson-hero-label">Lesson 4 &nbsp;&middot;&nbsp; Module 4 Capstone</div>
+    <div class="lesson-hero-title">Tonicity: The Osmotic Negotiation Between Cell and World</div>
+    <div class="lesson-hero-sub">A cell placed in the wrong solution faces a crisis — water floods in or drains out until the membrane fails or the chemistry collapses. Every living cell navigates this threat continuously, using the membrane, aquaporins, and active transport pumps to hold itself in a narrow osmotic range. This lesson is the capstone of Module 4: four weeks of membrane structure, passive transport, active transport, and tonicity converge here into a single picture of the self-governing cell.</div>
+  </div>
+
+  <!-- History callout -->
+  <div class="callout-history">
+    <div class="callout-history-label">Science History</div>
+    <div class="callout-history-title">William Harvey and the Problem of the Heartbeat — Then Claude Bernard and the Milieu Int&eacute;rieur</div>
+    <div class="callout-history-body">
+      <p style="margin-bottom:10px;">In 1628, William Harvey published <em>De Motu Cordis</em>, demonstrating that blood circulates — rather than being continuously produced and consumed, as Galen had taught for 1,400 years. Harvey's proof was mechanical and quantitative: the heart pumps far more blood per hour than the body could possibly manufacture, therefore the blood must return and recirculate. It was one of the first times a physiological question was answered by arithmetic.</p>
+      <p style="margin-bottom:10px;">Two centuries later, the French physiologist Claude Bernard (1813–1878) extended that logic from circulation to chemistry. He observed that warm-blooded animals maintain a remarkably stable internal environment — temperature, glucose concentration, blood pH — even when the external world fluctuates. He called this stable interior the <em>milieu int&eacute;rieur</em> ("internal environment") and argued that the constancy of the internal environment is the condition of life, not a mere side effect of it. An organism, Bernard wrote, is free precisely because it maintains its interior independent of the exterior.</p>
+      <p>Walter Cannon later named this process <strong>homeostasis</strong>. But the cellular version — maintaining osmotic balance across a lipid bilayer, in a fluid that is always slightly off-equilibrium — is the most ancient and most local expression of Bernard's principle. Every cell is its own <em>milieu int&eacute;rieur</em>. Tonicity is where we see how the cell holds the line.</p>
+    </div>
+  </div>
+
+  <!-- Visual card: three-panel tonicity -->
+  <div class="visual-card">
+    <div class="visual-card-label">Visual — Three Tonicity Conditions</div>
+
+    <div class="tonicity-grid">
+
+      <!-- Isotonic -->
+      <div class="ton-panel isotonic">
+        <div class="ton-panel-title" style="color:#2A9D5C;">ISOTONIC</div>
+        <svg class="ton-cell-diagram" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background (solution) -->
+          <rect width="120" height="90" fill="#E8F7EE" rx="6"/>
+          <!-- Solute dots outside -->
+          <circle cx="18" cy="18" r="4" fill="#2A9D5C" opacity="0.5"/>
+          <circle cx="100" cy="22" r="4" fill="#2A9D5C" opacity="0.5"/>
+          <circle cx="14" cy="70" r="4" fill="#2A9D5C" opacity="0.5"/>
+          <circle cx="104" cy="68" r="4" fill="#2A9D5C" opacity="0.5"/>
+          <circle cx="60" cy="12" r="4" fill="#2A9D5C" opacity="0.5"/>
+          <!-- Cell -->
+          <ellipse cx="60" cy="48" rx="30" ry="28" fill="#B7E4C7" stroke="#2A9D5C" stroke-width="2.5"/>
+          <!-- Solute dots inside (same density) -->
+          <circle cx="52" cy="42" r="3.5" fill="#2A9D5C" opacity="0.6"/>
+          <circle cx="68" cy="54" r="3.5" fill="#2A9D5C" opacity="0.6"/>
+          <circle cx="58" cy="58" r="3.5" fill="#2A9D5C" opacity="0.6"/>
+          <!-- Water arrows — balanced in and out -->
+          <line x1="32" y1="48" x2="44" y2="48" stroke="#1a6b3f" stroke-width="1.5" marker-end="url(#arrowG)"/>
+          <line x1="76" y1="48" x2="88" y2="48" stroke="#1a6b3f" stroke-width="1.5" marker-end="url(#arrowG)"/>
+          <defs>
+            <marker id="arrowG" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6 Z" fill="#1a6b3f"/>
+            </marker>
+          </defs>
+        </svg>
+        <div class="ton-detail">
+          <strong>Net water movement:</strong> None — equal in both directions.<br/>
+          <strong>Animal cell:</strong> Normal volume and shape.<br/>
+          <strong>Plant cell:</strong> Slightly flaccid (low turgor), but intact.<br/>
+          <strong>Example:</strong> 0.9% NaCl (normal saline), 5% dextrose IV fluid.
+        </div>
+      </div>
+
+      <!-- Hypotonic -->
+      <div class="ton-panel hypotonic">
+        <div class="ton-panel-title" style="color:#2196D0;">HYPOTONIC</div>
+        <svg class="ton-cell-diagram" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="90" fill="#E8F6FB" rx="6"/>
+          <!-- Sparse solute outside -->
+          <circle cx="16" cy="16" r="4" fill="#2196D0" opacity="0.4"/>
+          <circle cx="103" cy="20" r="4" fill="#2196D0" opacity="0.4"/>
+          <circle cx="60" cy="10" r="4" fill="#2196D0" opacity="0.4"/>
+          <!-- Swollen cell -->
+          <ellipse cx="60" cy="50" rx="38" ry="34" fill="#BFDBFE" stroke="#2196D0" stroke-width="2.5"/>
+          <!-- More solute inside -->
+          <circle cx="50" cy="44" r="3.5" fill="#2196D0" opacity="0.65"/>
+          <circle cx="68" cy="56" r="3.5" fill="#2196D0" opacity="0.65"/>
+          <circle cx="56" cy="60" r="3.5" fill="#2196D0" opacity="0.65"/>
+          <circle cx="66" cy="42" r="3.5" fill="#2196D0" opacity="0.65"/>
+          <!-- Water arrows — inward dominant -->
+          <line x1="22" y1="50" x2="36" y2="50" stroke="#1565a0" stroke-width="2" marker-end="url(#arrowB)"/>
+          <line x1="22" y1="44" x2="36" y2="44" stroke="#1565a0" stroke-width="2" marker-end="url(#arrowB)"/>
+          <defs>
+            <marker id="arrowB" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6 Z" fill="#1565a0"/>
+            </marker>
+          </defs>
+        </svg>
+        <div class="ton-detail">
+          <strong>Net water movement:</strong> Into the cell (down water's gradient).<br/>
+          <strong>Animal cell:</strong> Swells → may lyse (membrane ruptures).<br/>
+          <strong>Plant cell:</strong> Swells → turgor pressure increases; rigid cell wall prevents lysis.<br/>
+          <strong>Example:</strong> Pure water, very dilute salt solution.
+        </div>
+      </div>
+
+      <!-- Hypertonic -->
+      <div class="ton-panel hypertonic">
+        <div class="ton-panel-title" style="color:#C7922C;">HYPERTONIC</div>
+        <svg class="ton-cell-diagram" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="90" fill="#FDF3E3" rx="6"/>
+          <!-- Dense solute outside -->
+          <circle cx="16" cy="16" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="100" cy="20" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="14" cy="68" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="105" cy="66" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="60" cy="10" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="25" cy="42" r="4" fill="#C7922C" opacity="0.55"/>
+          <circle cx="94" cy="44" r="4" fill="#C7922C" opacity="0.55"/>
+          <!-- Shrunken cell -->
+          <ellipse cx="60" cy="50" rx="20" ry="18" fill="#FDDCB0" stroke="#C7922C" stroke-width="2.5"/>
+          <!-- Fewer solute inside -->
+          <circle cx="56" cy="46" r="3" fill="#C7922C" opacity="0.55"/>
+          <circle cx="64" cy="55" r="3" fill="#C7922C" opacity="0.55"/>
+          <!-- Water arrows — outward dominant -->
+          <line x1="84" y1="48" x2="98" y2="48" stroke="#7a4d0a" stroke-width="2" marker-end="url(#arrowO)"/>
+          <line x1="84" y1="54" x2="98" y2="54" stroke="#7a4d0a" stroke-width="2" marker-end="url(#arrowO)"/>
+          <defs>
+            <marker id="arrowO" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6 Z" fill="#7a4d0a"/>
+            </marker>
+          </defs>
+        </svg>
+        <div class="ton-detail">
+          <strong>Net water movement:</strong> Out of the cell.<br/>
+          <strong>Animal cell:</strong> Crenates (shrinks and shrivels).<br/>
+          <strong>Plant cell:</strong> Plasmolysis — plasma membrane pulls away from the cell wall; plant wilts.<br/>
+          <strong>Example:</strong> Seawater, concentrated salt or sugar solution.
+        </div>
+      </div>
+
+    </div><!-- end tonicity-grid -->
+
+    <!-- Organism contrast row -->
+    <div class="org-row">
+      <div class="org-card">
+        <div class="org-card-title" style="color:#2196D0;">&#x1F41F; FRESHWATER FISH — hypotonic environment</div>
+        <div class="org-card-body">Water floods in; solutes leak out. Copes by producing large volumes of very dilute urine and actively absorbing ions through gills.</div>
+      </div>
+      <div class="org-card">
+        <div class="org-card-title" style="color:#C7922C;">&#x1F420; MARINE FISH — hypertonic environment</div>
+        <div class="org-card-body">Water drains out; solutes accumulate. Copes by drinking seawater constantly and producing small volumes of concentrated urine, excreting excess salt.</div>
+      </div>
+    </div>
+
+  </div><!-- end visual-card -->
+
+  <!-- Reflect widget -->
+  <div class="reflect-card ow-reflect">
+    <div class="reflect-label">Reflect</div>
+    <div class="reflect-prompt">A doctor needs to administer IV fluids to a patient with swelling in the brain (cerebral edema — the brain is taking on excess water). Which type of IV solution should the doctor choose, and why?</div>
+    <button class="opt-btn" data-idx="0">Hypotonic — lower solute concentration will draw water out of the swollen brain cells and reduce swelling.</button>
+    <button class="opt-btn" data-idx="1">Isotonic — matching the body's normal solute concentration will stop further swelling without causing additional change.</button>
+    <button class="opt-btn" data-idx="2">Hypertonic — higher solute concentration outside the cell will pull water out of the brain cells by osmosis, reducing swelling.</button>
+
+    <div class="reflect-response" data-for="0">
+      <strong>Reconsider.</strong> If the IV fluid has a <em>lower</em> solute concentration than the blood, water moves into cells — including the already-swollen brain cells. A hypotonic solution would worsen cerebral edema, not reduce it. The osmotic gradient needs to pull water <em>out</em> of the cells, not push more in.
+    </div>
+    <div class="reflect-response" data-for="1">
+      <strong>Partially correct — but incomplete.</strong> An isotonic solution will not cause additional water to enter cells, which is better than hypotonic. But if the goal is to actively reduce existing swelling, isotonic is not aggressive enough: it establishes equilibrium, not withdrawal. In genuine cerebral edema, clinicians often use hypertonic saline specifically to draw water out of brain tissue.
+    </div>
+    <div class="reflect-response" data-for="2">
+      <strong>Correct reasoning.</strong> A hypertonic IV solution creates an osmotic gradient that pulls water from the intracellular space (where there is too much) into the bloodstream (which is now more concentrated than the cells). This is exactly why hypertonic saline (e.g., 3% NaCl) is used in managing cerebral edema — it exploits the physics of osmosis to redistribute water and reduce intracranial pressure. The danger is overshooting: if cells lose too much water, they shrink and malfunction. Clinical use requires careful monitoring.
+    </div>
+    <button class="widget-reset" style="display:none;">Reset</button>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="check-card ow-select">
+    <div class="check-label">Check Understanding</div>
+
+    <div class="check-row">
+      <div class="check-q">1. A plant cell is placed in a hypertonic solution. What happens to the plasma membrane relative to the cell wall?</div>
+      <button class="ans-btn" data-correct="false">It presses tightly against the cell wall, increasing turgor pressure.</button>
+      <button class="ans-btn" data-correct="true">It pulls away from the cell wall as water leaves the cell (plasmolysis).</button>
+      <button class="ans-btn" data-correct="false">It ruptures, because the cell wall cannot prevent lysis.</button>
+      <div class="check-feedback">Correct — plasmolysis is the withdrawal of the plasma membrane from the cell wall in a hypertonic environment, causing the plant to wilt.</div>
+      <div class="check-feedback wrong">Not quite — pressing against the cell wall (turgor pressure) happens in a <em>hypotonic</em> environment, when water enters. In hypertonic conditions, water leaves and the membrane pulls away.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">2. ADH (antidiuretic hormone) is released when blood solute concentration rises. What is the direct cellular mechanism that reduces urine output?</div>
+      <button class="ans-btn" data-correct="false">ADH signals kidney cells to produce more ATP, fueling active transport of water into the blood.</button>
+      <button class="ans-btn" data-correct="true">ADH triggers insertion of aquaporin channels into kidney tubule membranes, increasing water reabsorption by osmosis.</button>
+      <button class="ans-btn" data-correct="false">ADH opens sodium channels in the kidney, raising the sodium gradient and pulling water out of the tubule by cotransport.</button>
+      <div class="check-feedback">Correct — ADH works by controlling the density of aquaporin channels in kidney tubule membranes. More aquaporins = more water crosses by osmosis from the tubule into the blood = more concentrated urine.</div>
+      <div class="check-feedback wrong">Not quite — water moves by osmosis (passive), not active transport. And ADH acts specifically on aquaporin insertion, not on sodium channels directly.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">3. Red blood cells placed in pure water will lyse. Which term describes this outcome, and why does it happen in animal cells but not plant cells in the same solution?</div>
+      <button class="ans-btn" data-correct="false">Plasmolysis — the plasma membrane buckles inward as osmotic pressure builds up against the interior.</button>
+      <button class="ans-btn" data-correct="false">Crenation — the cell shrivels because pure water is hypertonic to blood.</button>
+      <button class="ans-btn" data-correct="true">Lysis — animal cells lack a rigid cell wall, so no structural limit prevents the membrane from rupturing when excess water enters in a hypotonic environment.</button>
+      <div class="check-feedback">Correct — lysis is membrane rupture caused by uncontrolled water influx. Plant cells do not lyse in pure water because the cell wall creates a rigid boundary that resists expansion and converts osmotic pressure into turgor pressure.</div>
+      <div class="check-feedback wrong">Not quite — plasmolysis is the opposite event (water leaving, plant cell wall separation), and crenation is animal-cell shrinkage in hypertonic conditions. Pure water is hypotonic to blood, not hypertonic, so water enters rather than leaving.</div>
+    </div>
+
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr">
+    <div class="callout-vr-label">VR Experience &nbsp;&middot;&nbsp; ENGAGE VR</div>
+    <div class="callout-vr-title">Observe Cell Volume Changes Across Tonicity Conditions</div>
+    <div class="callout-vr-body">
+      <p style="margin-bottom:10px;">In this immersive environment, you will observe the same cell type placed in three different solutions — isotonic, hypotonic, and hypertonic — and watch how water movement affects cell volume and membrane shape in real time at near-molecular scale.</p>
+      <p style="margin-bottom:10px;"><strong>Focus questions as you explore:</strong></p>
+      <ul style="padding-left:20px; font-size:14px; line-height:1.7; color:#1A202C;">
+        <li>In the hypotonic chamber, track individual water molecules crossing the membrane through aquaporin channels. Which direction are the majority moving? What happens to the membrane as volume increases?</li>
+        <li>Switch to the hypertonic chamber. What change do you observe in the density of solute particles on each side as water moves?</li>
+        <li>Compare the plant cell and animal cell in the same hypotonic solution. What structural feature allows one to survive what kills the other?</li>
+        <li>In the osmoregulation simulation, watch the kidney tubule as ADH signal arrives. What changes in the membrane, and how does this affect the rate of water movement into the blood vessel alongside?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">Long View &nbsp;&middot;&nbsp; Module 4 Closing Argument</div>
+    <div class="lv-title">The Cell as a Self-Governing System: A Four-Week Synthesis</div>
+    <div class="lv-body">
+      <p>Four weeks ago, Module 4 opened with a cell membrane — a two-layer sheet of phospholipids so thin that 10,000 of them stacked together would equal the width of a human hair. That membrane, we saw, is not a wall. It is a fluid mosaic: proteins drifting laterally in a bilayer that allows the right molecules through and blocks the wrong ones, maintaining the inside of the cell as something chemically distinct from the outside world.</p>
+      <p>Week by week, the picture became more active. Passive transport showed us that some molecules cross the membrane for free, carried by diffusion down their concentration gradients, through channels shaped precisely for them. Osmosis — the passive movement of water — turned out to require its own channels: aquaporins, protein pores distributed and regulated by the cell to control exactly how permeable its membrane is to water at any given moment. The cell does not merely allow these things to happen; it governs them.</p>
+      <p>Active transport showed us the full cost of that governance. The Na⁺/K⁺-ATPase burns somewhere between 25 and 70 percent of a cell's ATP budget — continuously, in every cell of your body, right now — to maintain the ionic gradients that make nerve impulses possible, that drive secondary active transport, that regulate cell volume. The calcium pump, the proton pump, the receptor-mediated uptake of LDL: all represent the cell reaching out and spending energy to control what enters and leaves. The cell is not passive. It is perpetually at work.</p>
+      <p>Tonicity is the capstone because it makes visible what the rest of Module 4 was building toward. A cell placed in the wrong solution faces an osmotic crisis — and it cannot negotiate with physics. But the body that contains the cell <em>can</em>: through the kidney's loop of Henle, ADH signaling, aquaporin insertion, and the exquisite regulation of urine concentration, the organism maintains a milieu int&eacute;rieur — an internal environment stable enough for chemistry to work. Bernard was right: the constancy of the internal environment is the condition of life, not a decoration of it.</p>
+      <p>The virtue of Module 4 is self-government, and its cellular expression has been visible in every lesson. A cell that cannot govern its own membrane, maintain its own gradients, and hold its own water balance cannot survive. It is not governed from outside; it governs from within, at the cost of continuous metabolic effort. The physicist Erwin Schr&ouml;dinger, writing in 1944, said that life is what avoids the decay into equilibrium. A cell at osmotic equilibrium is a dead cell. The living cell, by contrast, is a sustained argument against equilibrium — an ongoing, expensive, metabolically funded act of self-determination.</p>
+      <p>That is what Module 4 has been about. When you move into Module 5, you will watch cells cooperate — forming tissues, organs, systems — and the question of self-government will scale up. How does a community of cells govern itself? How does an organism? The cellular logic you built here will be the foundation for everything that follows.</p>
+    </div>
+  </div>
+
+</div><!-- end main -->
+
+<div class="site-footer">
+  <div class="footer-line1"><span class="footer-teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="footer-line2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+  // Reflect widget
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.getAttribute('data-idx');
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = widget.querySelector('.reflect-response[data-for="' + idx + '"]');
+    if (resp) resp.classList.add('visible');
+    const reset = widget.querySelector('.widget-reset');
+    if (reset) reset.style.display = 'inline';
+  }
+
+  // Reset
+  if (e.target.matches('.widget-reset')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    e.target.style.display = 'none';
+  }
+
+  // Check understanding
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.closest('.check-row');
+    if (row.querySelector('.ans-btn.correct') || row.querySelector('.ans-btn.incorrect')) return;
+    const isCorrect = e.target.getAttribute('data-correct') === 'true';
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const feedbacks = row.querySelectorAll('.check-feedback');
+    if (isCorrect) {
+      feedbacks[0].classList.add('show');
+    } else {
+      feedbacks[1].classList.add('show');
+    }
+  }
+});
+</script>
+
+</body>
+</html>

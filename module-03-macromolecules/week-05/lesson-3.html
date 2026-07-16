@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 5.3: Lipids</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">
+  <strong>Optima Academy Online</strong> &nbsp;|&nbsp; Integrated Science &nbsp;|&nbsp; Module 3: Macromolecules &nbsp;|&nbsp; Week 5, Lesson 3 &nbsp;|&nbsp; Student Lesson Page
+</div>
+
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA STRIP -->
+  <div style="background: #F0F4FA; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center;">
+    <span style="font-size: 12px; color: #1B6A94; font-weight: 600; letter-spacing: 0.5px;">Q1 &middot; MODULE 3</span>
+    <span style="font-size: 12px; color: #555;">|</span>
+    <span style="font-size: 12px; color: #0E1C42; font-weight: 600;">Lesson 5.3</span>
+    <span style="font-size: 12px; color: #555;">|</span>
+    <span style="font-size: 12px; color: #0E1C42;">Topic: <strong>Lipids</strong></span>
+    <span style="font-size: 12px; color: #555;">|</span>
+    <span style="font-size: 12px; color: #0E1C42;">Module Theme: <em>Macromolecules</em></span>
+    <span style="font-size: 12px; color: #555;">|</span>
+    <span style="font-size: 12px; color: #C7922C; font-weight: 600;">Virtue: Honesty</span>
+  </div>
+
+  <!-- BODY -->
+  <div style="padding: 24px 34px;">
+
+    <!-- 1. TITLE STRIP -->
+    <div style="border-left: 6px solid #55C8E8; padding: 14px 20px; margin-bottom: 22px; background: #F7FAFD;">
+      <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; margin-bottom: 4px; font-weight: 600; text-transform: uppercase;">Lesson 5.3</div>
+      <h1 style="margin: 0; font-size: 26px; color: #0E1C42; line-height: 1.25;">Lipids: Fats, Membranes, and What Structure Reveals</h1>
+    </div>
+
+    <!-- 2. TODAY'S FOCUS -->
+    <div style="background: #F0F4FA; border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; border-left: 4px solid #2196D0;">
+      <div style="font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 6px; text-transform: uppercase;">Today's Focus</div>
+      <p style="margin: 0; font-size: 16px; color: #1a2340; line-height: 1.65;">Lipids are not polymers — they don't have a repeating monomer unit. So what makes them a biological macromolecule class, and why does their shape matter so much?</p>
+    </div>
+
+    <!-- 3. OBJECTIVES -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; border-bottom: 2px solid #55C8E8; padding-bottom: 6px; display: inline-block;">Learning Objectives</div>
+      <ol style="margin: 10px 0 0 0; padding-left: 22px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li style="margin-bottom: 8px;">I will be able to describe the structure of triglycerides and explain the difference between saturated and unsaturated fats.</li>
+        <li style="margin-bottom: 8px;">I will be able to explain how the amphipathic structure of phospholipids makes them uniquely suited to form cell membranes.</li>
+        <li>I will be able to describe steroids and explain cholesterol's role in cell membrane fluidity.</li>
+      </ol>
+    </div>
+
+    <!-- 4. WHAT YOU NEED -->
+    <div style="background: #F7FAFD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px 20px; margin-bottom: 28px;">
+      <div style="font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px;">What You Need</div>
+      <ul style="margin: 0; padding-left: 20px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li>Your science notebook and pen or pencil</li>
+        <li>Access to this lesson page</li>
+        <li>VR headset (for the optional VR session at the end)</li>
+      </ul>
+    </div>
+
+    <!-- 5. PART 1 — TRIGLYCERIDES -->
+    <div style="margin-bottom: 30px;">
+      <div style="background: #0E1C42; color: #55C8E8; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 8px 16px; border-radius: 6px 6px 0 0; display: inline-block;">Part 1 — Triglycerides</div>
+      <div style="border: 1px solid #C5DCE5; border-top: none; border-radius: 0 8px 8px 8px; padding: 20px 22px;">
+
+        <h2 style="margin: 0 0 12px 0; font-size: 20px; color: #0E1C42;">Structure and Types of Fats</h2>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">A triglyceride is built from a <strong>glycerol backbone</strong> connected to <strong>three fatty acid chains</strong>. Each fatty acid attaches to the glycerol via an <strong>ester bond</strong>, formed through dehydration synthesis — the same process used to build carbohydrate polymers. Energy is stored in those long carbon chains, which is why fats yield more than twice as much energy per gram as carbohydrates.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">The key variable is what happens along the carbon chain:</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px;">
+          <div style="background: #F7FAFD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px;">
+            <div style="font-size: 13px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.4px;">Saturated Fats</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; color: #1a2340; line-height: 1.75;">
+              <li>No C=C double bonds in the chain</li>
+              <li>Chains are straight — pack tightly together</li>
+              <li>Solid at room temperature</li>
+              <li>Examples: butter, lard, coconut oil</li>
+            </ul>
+          </div>
+          <div style="background: #F7FAFD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px;">
+            <div style="font-size: 13px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.4px;">Unsaturated Fats</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; color: #1a2340; line-height: 1.75;">
+              <li>One or more C=C double bonds</li>
+              <li>Double bonds create kinks in the chain</li>
+              <li>Chains can't pack tightly → liquid at room temp</li>
+              <li>Examples: olive oil, vegetable oils, fish oil</li>
+            </ul>
+          </div>
+        </div>
+
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 18px 0;"><strong>Monounsaturated fats</strong> have one C=C double bond; <strong>polyunsaturated fats</strong> have two or more. The more double bonds, the more pronounced the kinking — and the lower the melting point of the fat.</p>
+
+        <!-- Visual: Saturated vs. Unsaturated -->
+        <div style="background: #0E1C42; border-radius: 10px; padding: 22px 24px;">
+          <div style="font-size: 12px; color: #55C8E8; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; text-align: center;">Saturated vs. Unsaturated Fatty Acids</div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <!-- Saturated chain diagram -->
+            <div style="text-align: center;">
+              <div style="font-size: 12px; color: #aac8e0; margin-bottom: 10px; letter-spacing: 0.4px;">SATURATED — Straight Chain</div>
+              <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 220px;">
+                <!-- Straight zigzag chain -->
+                <polyline points="20,60 40,40 60,60 80,40 100,60 120,40 140,60 160,40 180,60" fill="none" stroke="#55C8E8" stroke-width="2.5" stroke-linejoin="round"/>
+                <!-- Carbon labels -->
+                <circle cx="20" cy="60" r="5" fill="#2196D0"/><text x="20" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="40" cy="40" r="5" fill="#2196D0"/><text x="40" y="44" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="60" cy="60" r="5" fill="#2196D0"/><text x="60" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="80" cy="40" r="5" fill="#2196D0"/><text x="80" y="44" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="100" cy="60" r="5" fill="#2196D0"/><text x="100" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="120" cy="40" r="5" fill="#2196D0"/><text x="120" y="44" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="140" cy="60" r="5" fill="#2196D0"/><text x="140" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="160" cy="40" r="5" fill="#2196D0"/><text x="160" y="44" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="180" cy="60" r="5" fill="#2196D0"/><text x="180" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <!-- COOH end label -->
+                <text x="10" y="80" font-size="9" fill="#aac8e0">COOH</text>
+                <text x="165" y="80" font-size="9" fill="#aac8e0">CH₃</text>
+                <!-- Arrow showing packing -->
+                <text x="100" y="105" text-anchor="middle" font-size="9" fill="#55C8E8">Packs tightly → solid</text>
+              </svg>
+            </div>
+            <!-- Unsaturated chain diagram -->
+            <div style="text-align: center;">
+              <div style="font-size: 12px; color: #aac8e0; margin-bottom: 10px; letter-spacing: 0.4px;">UNSATURATED — Kinked Chain</div>
+              <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 220px;">
+                <!-- Kinked chain with a bend at the double bond -->
+                <polyline points="20,60 40,42 60,60 80,42 95,55" fill="none" stroke="#55C8E8" stroke-width="2.5" stroke-linejoin="round"/>
+                <!-- Double bond region - sharp kink -->
+                <polyline points="95,55 108,75 125,58 145,76 165,56 180,70" fill="none" stroke="#55C8E8" stroke-width="2.5" stroke-linejoin="round"/>
+                <!-- Double bond highlight -->
+                <line x1="95" y1="55" x2="108" y2="75" stroke="#F0C040" stroke-width="4" opacity="0.7"/>
+                <text x="98" y="72" font-size="8" fill="#F0C040" font-weight="bold">=</text>
+                <!-- Carbon dots -->
+                <circle cx="20" cy="60" r="5" fill="#2196D0"/><text x="20" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="40" cy="42" r="5" fill="#2196D0"/><text x="40" y="46" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="60" cy="60" r="5" fill="#2196D0"/><text x="60" y="64" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="80" cy="42" r="5" fill="#2196D0"/><text x="80" y="46" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="95" cy="55" r="5" fill="#C0392B"/><text x="95" y="59" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="108" cy="75" r="5" fill="#C0392B"/><text x="108" y="79" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="125" cy="58" r="5" fill="#2196D0"/><text x="125" y="62" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="145" cy="76" r="5" fill="#2196D0"/><text x="145" y="80" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="165" cy="56" r="5" fill="#2196D0"/><text x="165" y="60" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <circle cx="180" cy="70" r="5" fill="#2196D0"/><text x="180" y="74" text-anchor="middle" font-size="7" fill="#fff">C</text>
+                <!-- Labels -->
+                <text x="8" y="78" font-size="9" fill="#aac8e0">COOH</text>
+                <text x="165" y="90" font-size="9" fill="#aac8e0">CH₃</text>
+                <text x="100" y="105" text-anchor="middle" font-size="9" fill="#55C8E8">Kink → liquid at room temp</text>
+                <!-- double bond label -->
+                <text x="82" y="100" font-size="8" fill="#F0C040">C=C double bond</text>
+              </svg>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 10px; font-size: 11px; color: rgba(255,255,255,0.5);">Red nodes mark the double-bond carbons; yellow highlight indicates the C=C kink.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 6. CONTEMPORARY RESEARCH CALLOUT — TRANS FATS -->
+    <div style="background: #FDF3E3; border: 1px solid #E8C97A; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin-bottom: 30px;">
+      <div style="font-size: 11px; color: #8B5E1A; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px;">Contemporary Research — Trans Fats and Molecular Honesty</div>
+      <h3 style="margin: 0 0 10px 0; font-size: 17px; color: #0E1C42;">The FDA Trans Fat Ban (2015–2018)</h3>
+      <p style="font-size: 15px; color: #3a2a0f; line-height: 1.72; margin: 0 0 12px 0;">Trans fats are created through <strong>partial hydrogenation</strong> of unsaturated fats. The process adds hydrogen atoms across some — but not all — double bonds. This straightens out the kink that a natural cis double bond would create, giving trans fats a structure that resembles saturated fats. Food manufacturers embraced them in the mid-20th century because they extended shelf life and gave processed foods a desirable texture.</p>
+      <p style="font-size: 15px; color: #3a2a0f; line-height: 1.72; margin: 0 0 12px 0;">The problem was what the altered geometry did inside the body. Research accumulating through the 1990s and 2000s — much of it from epidemiological studies and controlled dietary trials — showed that trans fats <strong>raise LDL ("bad") cholesterol and lower HDL ("good") cholesterol</strong> more aggressively than saturated fats do. The cardiovascular risk was not hypothetical; it showed up consistently in the data.</p>
+      <p style="font-size: 15px; color: #3a2a0f; line-height: 1.72; margin: 0 0 12px 0;">In 2015, the FDA determined that partially hydrogenated oils were no longer "generally recognized as safe." Full compliance was required by 2018. The rule effectively removed industrially produced trans fats from the U.S. food supply.</p>
+      <p style="font-size: 15px; color: #3a2a0f; line-height: 1.72; margin: 0;">This is where structural chemistry intersects with the virtue of <strong>honesty</strong>. The molecular geometry of trans fats does not lie — it behaves exactly as its structure predicts, regardless of what the food industry claimed about it. The evidence accumulated over decades. Policy eventually followed the evidence. That is how scientific honesty is supposed to function in a society: facts about molecular structure are not negotiable, and they have consequences that extend far beyond the laboratory.</p>
+    </div>
+
+    <!-- 7. PART 2 — PHOSPHOLIPIDS -->
+    <div style="margin-bottom: 30px;">
+      <div style="background: #0E1C42; color: #55C8E8; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 8px 16px; border-radius: 6px 6px 0 0; display: inline-block;">Part 2 — Phospholipids</div>
+      <div style="border: 1px solid #C5DCE5; border-top: none; border-radius: 0 8px 8px 8px; padding: 20px 22px;">
+
+        <h2 style="margin: 0 0 12px 0; font-size: 20px; color: #0E1C42;">The Amphipathic Molecule That Builds Membranes</h2>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">A phospholipid is similar to a triglyceride in its backbone — it starts with a <strong>glycerol</strong> molecule. But instead of three fatty acid chains, it has <strong>two fatty acid tails</strong> and one <strong>phosphate head group</strong>. That single substitution changes everything.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px;">
+          <div style="background: #F7FAFD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px;">
+            <div style="font-size: 13px; font-weight: 700; color: #1B6A94; margin-bottom: 8px;">The Hydrophilic Head</div>
+            <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">The phosphate group is charged and polar — it is <strong>attracted to water</strong> (hydrophilic). It interacts readily with the aqueous environments inside and outside of cells.</p>
+          </div>
+          <div style="background: #F7FAFD; border: 1px solid #C5DCE5; border-radius: 8px; padding: 16px;">
+            <div style="font-size: 13px; font-weight: 700; color: #1B6A94; margin-bottom: 8px;">The Hydrophobic Tails</div>
+            <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">The two fatty acid chains are nonpolar — they are <strong>repelled by water</strong> (hydrophobic). They do not interact with water; they are pushed away from it.</p>
+          </div>
+        </div>
+
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">A molecule that has both hydrophilic and hydrophobic regions is called <strong>amphipathic</strong>. When phospholipids are placed in water, they spontaneously arrange into a <strong>bilayer</strong>: two sheets of phospholipids with hydrophilic heads facing the water on both sides and hydrophobic tails tucked safely inward. This is not a decision the cell makes — it is a thermodynamic consequence of polarity. Water molecules are polar, and they interact more favorably with each other and with the hydrophilic heads than they do with the nonpolar tails. The tails are simply excluded.</p>
+
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 18px 0;">This connects back to what you studied in <strong>Module 2, Lesson 4.4</strong>: polarity, electronegativity, and the behavior of water. The same principles that explain why oil and water don't mix explain why a phospholipid bilayer forms — and why it forms a stable, self-sealing boundary.</p>
+
+        <!-- Visual: Phospholipid Bilayer -->
+        <div style="background: #0E1C42; border-radius: 10px; padding: 22px 24px;">
+          <div style="font-size: 12px; color: #55C8E8; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; text-align: center;">The Phospholipid Bilayer — Cross-Section</div>
+          <svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width: 100%; display: block;">
+            <!-- Water top label band -->
+            <rect x="0" y="0" width="700" height="50" fill="#1a3a5c" rx="6" ry="6"/>
+            <text x="350" y="30" text-anchor="middle" font-size="14" fill="#55C8E8" font-weight="bold">WATER (extracellular)</text>
+            <!-- Hydrophilic heads top row -->
+            <text x="30" y="75" font-size="10" fill="#aac8e0">Hydrophilic heads (polar, face water)</text>
+            <!-- Top row heads -->
+            <g id="top-heads">
+              <!-- Render a row of circles representing heads -->
+              <circle cx="80" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="140" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="200" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="260" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="320" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="380" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="440" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="500" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="560" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+              <circle cx="620" cy="80" r="14" fill="#55C8E8" opacity="0.9"/>
+            </g>
+            <!-- Top tails pointing down -->
+            <g stroke="#E8D090" stroke-width="2.5" stroke-linecap="round">
+              <line x1="74" y1="94" x2="68" y2="135"/><line x1="86" y1="94" x2="92" y2="135"/>
+              <line x1="134" y1="94" x2="128" y2="135"/><line x1="146" y1="94" x2="152" y2="135"/>
+              <line x1="194" y1="94" x2="188" y2="135"/><line x1="206" y1="94" x2="212" y2="135"/>
+              <line x1="254" y1="94" x2="248" y2="135"/><line x1="266" y1="94" x2="272" y2="135"/>
+              <line x1="314" y1="94" x2="308" y2="135"/><line x1="326" y1="94" x2="332" y2="135"/>
+              <line x1="374" y1="94" x2="368" y2="135"/><line x1="386" y1="94" x2="392" y2="135"/>
+              <line x1="434" y1="94" x2="428" y2="135"/><line x1="446" y1="94" x2="452" y2="135"/>
+              <line x1="494" y1="94" x2="488" y2="135"/><line x1="506" y1="94" x2="512" y2="135"/>
+              <line x1="554" y1="94" x2="548" y2="135"/><line x1="566" y1="94" x2="572" y2="135"/>
+              <line x1="614" y1="94" x2="608" y2="135"/><line x1="626" y1="94" x2="632" y2="135"/>
+            </g>
+            <!-- Hydrophobic core label -->
+            <text x="350" y="155" text-anchor="middle" font-size="11" fill="#E8D090" font-style="italic">← Hydrophobic core (nonpolar tails, face inward) →</text>
+            <!-- Bottom tails pointing up -->
+            <g stroke="#E8D090" stroke-width="2.5" stroke-linecap="round">
+              <line x1="68" y1="165" x2="74" y2="200"/><line x1="92" y1="165" x2="86" y2="200"/>
+              <line x1="128" y1="165" x2="134" y2="200"/><line x1="152" y1="165" x2="146" y2="200"/>
+              <line x1="188" y1="165" x2="194" y2="200"/><line x1="212" y1="165" x2="206" y2="200"/>
+              <line x1="248" y1="165" x2="254" y2="200"/><line x1="272" y1="165" x2="266" y2="200"/>
+              <line x1="308" y1="165" x2="314" y2="200"/><line x1="332" y1="165" x2="326" y2="200"/>
+              <line x1="368" y1="165" x2="374" y2="200"/><line x1="392" y1="165" x2="386" y2="200"/>
+              <line x1="428" y1="165" x2="434" y2="200"/><line x1="452" y1="165" x2="446" y2="200"/>
+              <line x1="488" y1="165" x2="494" y2="200"/><line x1="512" y1="165" x2="506" y2="200"/>
+              <line x1="548" y1="165" x2="554" y2="200"/><line x1="572" y1="165" x2="566" y2="200"/>
+              <line x1="608" y1="165" x2="614" y2="200"/><line x1="632" y1="165" x2="626" y2="200"/>
+            </g>
+            <!-- Bottom heads row -->
+            <circle cx="80" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="140" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="200" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="260" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="320" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="380" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="440" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="500" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="560" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <circle cx="620" cy="215" r="14" fill="#55C8E8" opacity="0.9"/>
+            <!-- Water bottom label band -->
+            <rect x="0" y="234" width="700" height="46" fill="#1a3a5c" rx="6" ry="6"/>
+            <text x="350" y="263" text-anchor="middle" font-size="14" fill="#55C8E8" font-weight="bold">WATER (intracellular / cytoplasm)</text>
+            <!-- Legend -->
+            <circle cx="30" cy="142" r="7" fill="#55C8E8"/>
+            <text x="42" y="147" font-size="10" fill="#aac8e0">= Hydrophilic head (phosphate group)</text>
+            <line x1="26" y1="155" x2="34" y2="165" stroke="#E8D090" stroke-width="2.5"/>
+            <text x="42" y="163" font-size="10" fill="#aac8e0">= Hydrophobic tail (fatty acids)</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 8. PART 3 — STEROIDS + EVALUATIVE WIDGET -->
+    <div style="margin-bottom: 30px;">
+      <div style="background: #0E1C42; color: #55C8E8; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 8px 16px; border-radius: 6px 6px 0 0; display: inline-block;">Part 3 — Steroids</div>
+      <div style="border: 1px solid #C5DCE5; border-top: none; border-radius: 0 8px 8px 8px; padding: 20px 22px;">
+
+        <h2 style="margin: 0 0 12px 0; font-size: 20px; color: #0E1C42;">Four Rings, Countless Functions</h2>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Steroids look nothing like fatty acid chains. They are built around a <strong>four-ring carbon skeleton</strong> — three six-carbon rings and one five-carbon ring fused together. Different functional groups attached to this rigid scaffold produce dramatically different steroid molecules.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;"><strong>Cholesterol</strong> is the steroid your body makes in the largest quantities and the one most relevant to this lesson. It is embedded in cell membranes and serves as a <strong>fluidity buffer</strong>:</p>
+
+        <ul style="font-size: 15px; color: #1a2340; line-height: 1.8; padding-left: 20px; margin: 0 0 14px 0;">
+          <li>In cold temperatures, cholesterol molecules prevent the phospholipid tails from packing too tightly, keeping the membrane from becoming rigid and brittle.</li>
+          <li>In warm temperatures, cholesterol stabilizes the membrane and prevents it from becoming too fluid and leaky.</li>
+        </ul>
+
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Cholesterol is also the precursor for a wide range of other molecules: steroid hormones such as <strong>testosterone, estrogen, and cortisol</strong>, as well as <strong>vitamin D</strong>. It is not inherently harmful — it is essential for life. The problems associated with cholesterol arise from specific contexts (excess LDL in the bloodstream, diet, genetics) rather than from cholesterol itself being toxic.</p>
+
+        <!-- Evaluative Widget -->
+        <div class="optima-widget ow-select">
+          <div class="widget-kicker">CHECK YOUR UNDERSTANDING — LIPID STRUCTURE AND FUNCTION</div>
+          <div class="widget-question">Select the best answer for each question below.</div>
+
+          <!-- Q1 -->
+          <div class="widget-row"
+               data-correct="A"
+               data-fb="Correct. The phosphate head is polar and attracted to water (hydrophilic). The fatty acid tails are nonpolar and repelled by water (hydrophobic). When placed in water, the tails are thermodynamically excluded from the aqueous environment and cluster inward, while heads face outward. The bilayer forms spontaneously — no energy input required."
+               data-hint="Not quite. Think about what happens to a polar head group when surrounded by polar water molecules — and what happens to nonpolar tails in the same environment.">
+            <div class="widget-row-prompt">Why do phospholipids spontaneously form a bilayer when placed in water?</div>
+            <div class="widget-options">
+              <button data-choice="A">A — The hydrophilic heads are attracted to water; the hydrophobic tails are excluded from it. Tails cluster inward and heads face outward as a thermodynamic consequence of polarity.</button>
+              <button data-choice="B">B — Phospholipids are positively charged, causing them to repel each other and align in parallel sheets.</button>
+              <button data-choice="C">C — Enzymes in the cell membrane direct the phospholipids to arrange themselves into two layers.</button>
+              <button data-choice="D">D — The glycerol backbone is hydrophobic, so it faces the water while the fatty acid tails face outward.</button>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="widget-row"
+               data-correct="C"
+               data-fb="Correct. A saturated fat has no C=C double bonds — every carbon is 'saturated' with hydrogen atoms. The straight chains pack tightly together, raising the melting point and making the fat solid at room temperature."
+               data-hint="Look carefully at the word 'saturated.' Think about what the carbon chains are saturated with, and what that means for the shape of the chain.">
+            <div class="widget-row-prompt">What makes a fatty acid chain saturated?</div>
+            <div class="widget-options">
+              <button data-choice="A">A — It contains multiple C=C double bonds that create kinks throughout the chain.</button>
+              <button data-choice="B">B — It has a phosphate group attached to the glycerol backbone.</button>
+              <button data-choice="C">C — It has no C=C double bonds — every carbon is bonded to the maximum number of hydrogen atoms. The chain is straight and packs tightly.</button>
+              <button data-choice="D">D — It is derived from animal sources rather than plant sources.</button>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="widget-row"
+               data-correct="B"
+               data-fb="Correct. Cholesterol acts as a fluidity buffer embedded in the phospholipid bilayer. In cold, it prevents the tails from packing too rigidly. In heat, it prevents the membrane from becoming too loose and fluid. It also serves as the precursor molecule for steroid hormones and vitamin D."
+               data-hint="Think about what cholesterol does at different temperatures — and consider that its role is about keeping the membrane working across a range of conditions, not just one extreme.">
+            <div class="widget-row-prompt">What is cholesterol's primary role in the cell membrane?</div>
+            <div class="widget-options">
+              <button data-choice="A">A — It provides the energy source for membrane transport by storing chemical energy in its four-ring structure.</button>
+              <button data-choice="B">B — It acts as a fluidity buffer — preventing the membrane from becoming too rigid in cold temperatures or too fluid in warm temperatures.</button>
+              <button data-choice="C">C — It forms the hydrophilic head group of each phospholipid, allowing the bilayer to interact with water.</button>
+              <button data-choice="D">D — It blocks the membrane entirely, preventing all molecules from crossing.</button>
+            </div>
+          </div>
+
+          <button class="widget-reset">Reset Answers</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 9. CROSS-DISCIPLINE CALLOUT -->
+    <div style="background: #F0F4FA; border: 1px solid #C5DCE5; border-left: 5px solid #0E1C42; border-radius: 8px; padding: 18px 22px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px;">Cross-Discipline Connection</div>
+      <h3 style="margin: 0 0 10px 0; font-size: 17px; color: #0E1C42;">Where This Goes — and Where It Came From</h3>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;"><strong>Looking forward to Module 4 (Cells):</strong> The cell membrane you will study there is a phospholipid bilayer with embedded proteins. Every concept in membrane transport — passive diffusion, facilitated diffusion, osmosis, active transport — depends on the amphipathic structure you have just learned. Understanding bilayer formation now means that Module 4 will build on a solid foundation rather than introduce a new mystery.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;"><strong>Looking back to Module 2:</strong> The polarity that drives bilayer formation is the same polarity introduced when you studied electronegativity and the behavior of water. The reason water is a polar solvent, the reason oil and water don't mix, and the reason a phospholipid bilayer self-assembles — all of these trace back to electronegativity and the unequal sharing of electrons. Structure, at every scale, determines function.</p>
+    </div>
+
+    <!-- 10. VIRTUE THREAD (woven into narrative) -->
+    <div style="background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 6px; padding: 16px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #8B5E1A; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px;">Virtue of the Week — Honesty</div>
+      <p style="font-size: 15px; color: #3a2a0f; line-height: 1.72; margin: 0;">The FDA trans fat ban is a case study in what happens when <em>molecular honesty</em> — what the structure actually does in the body — meets industrial convenience. Trans fats were profitable. They extended shelf life. They were cheaper than alternatives. But the molecular geometry did not accommodate those commercial interests: trans fats behaved in the body exactly as their structure predicted, raising cardiovascular risk regardless of how they were marketed. The evidence accumulated over decades of research. Policy eventually followed the evidence. That is how scientific honesty is supposed to work in a society: facts about structure are not negotiable, and they eventually demand a response — even when powerful interests prefer otherwise.</p>
+    </div>
+
+    <!-- 11. NOTEBOOK ACTIVITY -->
+    <div style="background: #F7FAFD; border: 2px solid #0E1C42; border-radius: 8px; padding: 20px 22px; margin-bottom: 28px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+        <div style="background: #0E1C42; color: #55C8E8; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; padding: 5px 12px; border-radius: 4px; white-space: nowrap;">Notebook Activity</div>
+        <div style="font-size: 15px; color: #0E1C42; font-weight: 600;">Lesson 5.3 — Phospholipid Structure and Bilayer Formation</div>
+      </div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;"><strong>Task:</strong> In your science notebook, complete the following:</p>
+      <ol style="font-size: 15px; color: #1a2340; line-height: 1.8; padding-left: 22px; margin: 0;">
+        <li style="margin-bottom: 8px;">Draw a phospholipid molecule and label each of the following parts: <em>glycerol backbone, two fatty acid tails, phosphate head group, hydrophilic region, hydrophobic region</em>.</li>
+        <li>In 2–3 sentences, explain in your own words why phospholipids form a bilayer in water rather than simply dissolving. Your explanation should reference polarity.</li>
+      </ol>
+    </div>
+
+    <!-- 12. VR SESSION -->
+    <div style="background: #EAF6ED; border: 1px solid #A8D8B0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1A6B3D; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px;">VR Session — Lesson 5.3</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 17px; color: #0E1C42;">Observe Phospholipid Bilayer Self-Assembly</h3>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;"><strong>What you will do:</strong> Drop amphipathic phospholipid molecules into a water environment and observe how they spontaneously orient themselves into a bilayer structure — with no instruction, no energy input, and no guidance from the cell.</p>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+        <div style="background: #ffffff; border: 1px solid #A8D8B0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; font-weight: 700; color: #1A6B3D; margin-bottom: 6px; text-transform: uppercase;">What to Watch For</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.75;">
+            <li>How the molecules orient as they enter the water</li>
+            <li>The spontaneous formation of the bilayer</li>
+            <li>How quickly self-assembly occurs</li>
+          </ul>
+        </div>
+        <div style="background: #ffffff; border: 1px solid #A8D8B0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; font-weight: 700; color: #1A6B3D; margin-bottom: 6px; text-transform: uppercase;">What to Label</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.75;">
+            <li>Hydrophilic heads (outer surfaces)</li>
+            <li>Hydrophobic tails (inner core)</li>
+            <li>The aqueous environments on each side</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 13. WHAT YOU'LL DO NEXT -->
+    <div style="background: #0E1C42; border-radius: 8px; padding: 18px 22px; margin-bottom: 28px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
+      <div>
+        <div style="font-size: 11px; color: #55C8E8; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px;">Next Up</div>
+        <div style="font-size: 18px; color: #ffffff; font-weight: 600;">Assignment 5.3</div>
+        <div style="font-size: 14px; color: rgba(255,255,255,0.7); margin-top: 4px;">Apply what you have learned about lipid structure and function in this week's assignment. Focus on your ability to connect molecular structure to biological behavior.</div>
+      </div>
+      <div style="background: #55C8E8; color: #0E1C42; font-size: 13px; font-weight: 700; padding: 10px 20px; border-radius: 6px; white-space: nowrap; letter-spacing: 0.4px; text-transform: uppercase;">Assignment 5.3 →</div>
+    </div>
+
+    <!-- 14. THE LONG VIEW -->
+    <div style="border-top: 2px solid #E8EDF5; padding-top: 22px; margin-bottom: 10px;">
+      <div style="font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px;">The Long View</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.72; margin: 0 0 12px 0;">You have now studied three of the four major biological macromolecule classes. In each case, the same principle has held: <strong>structure determines function</strong>. The straight chains of saturated fats pack tightly and store energy. The kinks of unsaturated fats remain fluid. The amphipathic geometry of phospholipids builds the membrane boundary that makes cells possible. The rigid four-ring skeleton of steroids allows them to regulate fluidity and serve as hormonal signals.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.72; margin: 0 0 12px 0;">The trans fat story is a reminder that this principle is not merely academic. Molecular geometry has consequences in the real world — in cardiovascular disease, in food policy, in how a society decides what it considers safe. When the structure of a molecule behaves differently from how it is represented, that gap between reality and representation eventually becomes visible. Science, at its best, closes that gap honestly.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.72; margin: 0;">The fourth macromolecule class — nucleic acids (DNA and RNA) — is coming. And when you get there, structure-determines-function will be the lens through which everything makes sense.</p>
+    </div>
+
+  </div>
+  <!-- END BODY CONTENT -->
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div>
+<!-- END CANVAS FRAME -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

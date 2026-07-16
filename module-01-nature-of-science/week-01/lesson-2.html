@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<!-- Lesson 1.2 — Designing Scientific Investigations -->
+<!-- Module 1: Nature of Science | Week 1 | Standards: SC.912.N.1.3, SC.912.N.1.5, SC.912.N.1.6 -->
+<!-- Virtue: Wonder | GitHub-deployed interactive lesson — NOT a Canvas RCE paste -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integrated Science &mdash; Lesson 1.2: Designing Scientific Investigations</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- HEADER -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+        </div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 12px; color: #666;">Nature of Science</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Lesson 1.2</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Designing Scientific Investigations</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Nature of Science</div>
+    </div>
+</div>
+
+<!-- BODY -->
+<div style="padding: 24px 34px;">
+
+    <!-- Title strip -->
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Lesson 1.2</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Designing Scientific Investigations</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+    </div>
+
+    <!-- Today's Focus -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">How do you test what you think you know?</div>
+        <div style="font-size: 18px; color: #1a2340; line-height: 1.65;">A scientific question is only as good as the investigation designed to answer it. In this lesson, you will learn how scientists structure experiments to get reliable answers: how they identify variables, why they need control groups, and why replication is non-negotiable. These are the building blocks of every investigation in this course and beyond.</div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> identify the independent variable, dependent variable, and controlled variables in a described experiment.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain the purpose of a control group and what goes wrong in an experiment that lacks one.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain why replication is essential to drawing reliable conclusions from scientific data.</div>
+        </div>
+    </div>
+
+    <!-- Materials -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Science notebook or journal and a pen</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Reading 2 completed (Asking Questions and Designing Experiments)</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">ENGAGE VR headset or desktop client (for the VR session)</div>
+        </div>
+    </div>
+
+    <!-- PART 1: A Famous Experiment -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 1 &middot; AN EXPERIMENT THAT CHANGED EVERYTHING</div>
+
+        <!-- Reflective check-in -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">&#9889; PREDICTION &mdash; Think about it before reading on.</div>
+            <div class="widget-question">In the 1600s, most educated people believed maggots spontaneously appeared on rotting meat: they thought life generated from non-living matter on its own. If you had to design an experiment to test this belief, what would you do first?</div>
+            <div class="widget-options">
+                <button data-response="That's the right instinct. Changing just one thing at a time is the heart of a controlled experiment. Redi did exactly this, and it was the key to his result.">Change only one thing at a time</button>
+                <button data-response="Good thinking. Without a comparison, you have no way to know whether your result was caused by the variable you changed or by something else entirely. A control group provides that comparison.">Make sure I have something to compare my result to</button>
+                <button data-response="Also essential. A result you saw once could have many explanations. When multiple trials give the same result, you gain confidence that it wasn't an accident.">Run the experiment more than once</button>
+                <button data-response="That's a practical starting point. Knowing what others have already tried helps you design a better test and avoid rediscovering something that's already known.">Find out what others have tried</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- History callout: Redi -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128161; HISTORY OF SCIENCE &mdash; REDI'S JARS (1668)</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Francesco Redi was an Italian physician who wanted to test the popular belief that maggots appeared spontaneously on rotting meat. His approach was simple but revolutionary: he set up several jars of meat, left some open to the air and covered others with fine gauze that allowed air in but kept flies out. Maggots appeared in the open jars but not in the covered ones. Redi concluded that the maggots came from flies that had landed and laid eggs, not from the meat itself. What made his experiment powerful was not the conclusion but the structure: he changed exactly one thing (access by flies), held everything else constant, and compared the results. This is one of the earliest recorded controlled experiments in biology, and its logic is still the logic every experiment in this course uses.</div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 10px 0 0 0;">Redi did not prove spontaneous generation false for all time. He proved it false for one specific claim under carefully controlled conditions. Future experiments by Pasteur two centuries later extended the argument further. This is how science works: each experiment closes one door; others open new ones. Progress is cumulative, not instantaneous.</p>
+    </div>
+
+    <!-- PART 2: Variables and Control Groups -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 2 &middot; THE STRUCTURE OF A CONTROLLED EXPERIMENT</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">Variables: What Changes, What Is Measured, What Is Held Constant</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">The most fundamental structure of an experiment is the relationship between what the scientist changes and what the scientist measures. The factor the scientist deliberately changes is the <em>independent variable</em>. The factor the scientist measures in response is the <em>dependent variable</em>. Every other factor that could affect the result must be held constant: these are the <em>controlled variables</em>.</p>
+
+        <!-- Inline diagram: Three variable types -->
+        <div style="border: 2px solid #0E1C42; border-radius: 10px; overflow: hidden; margin: 16px 0;">
+            <div style="background: #0E1C42; padding: 10px 18px;">
+                <div style="font-size: 13px; color: #55C8E8; letter-spacing: 0.5px;">THE THREE VARIABLE TYPES</div>
+            </div>
+            <div style="display: flex; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 180px; padding: 16px 18px; border-right: 1px solid #D0D9E8;">
+                    <div style="font-size: 14px; color: #C7922C; font-weight: bold; margin-bottom: 6px;">Independent Variable</div>
+                    <div style="font-size: 14px; color: #1a2340; line-height: 1.55; margin-bottom: 8px;">The factor the scientist deliberately changes</div>
+                    <div style="font-size: 13px; color: #666; font-style: italic;">In Redi's experiment: whether the jar was open or covered</div>
+                </div>
+                <div style="flex: 1; min-width: 180px; padding: 16px 18px; border-right: 1px solid #D0D9E8;">
+                    <div style="font-size: 14px; color: #2196D0; font-weight: bold; margin-bottom: 6px;">Dependent Variable</div>
+                    <div style="font-size: 14px; color: #1a2340; line-height: 1.55; margin-bottom: 8px;">The factor measured; expected to change in response</div>
+                    <div style="font-size: 13px; color: #666; font-style: italic;">In Redi's experiment: whether maggots appeared</div>
+                </div>
+                <div style="flex: 1; min-width: 180px; padding: 16px 18px;">
+                    <div style="font-size: 14px; color: #2A9D5C; font-weight: bold; margin-bottom: 6px;">Controlled Variables</div>
+                    <div style="font-size: 14px; color: #1a2340; line-height: 1.55; margin-bottom: 8px;">Everything else, held constant across all groups</div>
+                    <div style="font-size: 13px; color: #666; font-style: italic;">In Redi's experiment: type of meat, temperature, jar size</div>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">Why the Control Group Is Not Optional</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">A control group is a group that receives no treatment: it is exposed to the same conditions as the experimental groups except for the independent variable. Without a control group, you have no baseline. Suppose maggots appeared in every one of Redi&rsquo;s covered jars. Without the open jars to compare to, how would you know whether the covering made any difference? You wouldn&rsquo;t. The control group is what makes the comparison possible.</p>
+
+        <!-- Contemporary research callout -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 8px;">&#128161; SCIENCE TODAY &mdash; THE REPRODUCIBILITY CRISIS</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">In recent years, researchers have found that many published scientific studies, when repeated by other scientists, produce different results. This is known as the reproducibility crisis, and it has prompted serious reflection within the scientific community about research design, statistical practices, and publication bias. Scientists are currently exploring open-access data sharing, pre-registration of study designs, and larger sample sizes as potential fixes. The crisis does not undermine science; it illustrates exactly how science is supposed to work: the community identifies a problem, investigates its causes, and works to correct it. A science that cannot critique itself is not science at all.</div>
+        </div>
+    </div>
+
+    <!-- PART 3: Evaluative widget + design activity -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 3 &middot; IDENTIFY THE VARIABLES</div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 16px 0;">A student wants to test whether listening to music while studying affects test scores. She divides 30 students into three groups: one studies in silence, one with classical music, and one with rap music. All students study the same material for the same amount of time and take the same test afterward.</p>
+
+        <!-- Evaluative widget -->
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">&#9889; TRY IT &mdash; IDENTIFY THE VARIABLES</div>
+            <div class="widget-question">Apply the three-variable framework to the music-and-studying experiment above.</div>
+
+            <div class="widget-row" data-correct="1" data-fb="Correct. The type of music (silence, classical, or rap) is what the researcher deliberately changes across the three groups. That makes it the independent variable." data-hint="Ask: what is the researcher deliberately changing between the groups? That is the independent variable.">
+                <div class="widget-row-prompt">1. The independent variable is:</div>
+                <div class="widget-options">
+                    <button data-choice="0">The test score</button>
+                    <button data-choice="1">The type of music (silence, classical, or rap)</button>
+                    <button data-choice="2">The number of students in each group</button>
+                    <button data-choice="3">The amount of time spent studying</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="2" data-fb="Correct. Test score is what the researcher measures to see whether the music treatment had any effect. It is the outcome that may or may not change in response to the independent variable." data-hint="Ask: what is the researcher measuring at the end? That is the dependent variable.">
+                <div class="widget-row-prompt">2. The dependent variable is:</div>
+                <div class="widget-options">
+                    <button data-choice="0">The type of music</button>
+                    <button data-choice="1">The student's preference for music</button>
+                    <button data-choice="2">The test score</button>
+                    <button data-choice="3">Whether the student enjoyed studying</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="0" data-fb="Correct. The group studying in silence serves as the control group: it receives no music treatment and provides the baseline against which the music conditions are compared." data-hint="Which group is not exposed to the independent variable? That is the control group.">
+                <div class="widget-row-prompt">3. Which group is the control group?</div>
+                <div class="widget-options">
+                    <button data-choice="0">The group studying in silence</button>
+                    <button data-choice="1">The group listening to classical music</button>
+                    <button data-choice="2">The group listening to rap music</button>
+                    <button data-choice="3">There is no control group in this experiment</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- Cross-discipline callout -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128279; CONNECTION TO THE WHOLE COURSE</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Every investigation in this course relies on the principles you learned today. When you study Mendel's pea plant experiments in Module 5, you will identify his independent variables (which traits he controlled for pollination) and his dependent variables (which traits appeared in the offspring). When you study ecology in Module 7, you will evaluate whether field studies had adequate controls. The same framework applies from genetics to geology.</div>
+        </div>
+
+        <!-- Experiment design activity -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin: 18px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 10px;">&#9997;&#65039; IN YOUR NOTEBOOK &middot; 8 min</div>
+            <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 10px;">Design a mini-experiment. Choose one of these questions and sketch out your design in your notebook. For each, name: the hypothesis, the independent variable, the dependent variable, two controlled variables, and what the control group would be.</div>
+            <div style="font-size: 16px; color: #0e1c42; line-height: 1.65; padding-left: 16px; border-left: 3px solid #0e1c42; margin-bottom: 8px;">Option A: Does the color of light affect the rate at which plants produce oxygen?</div>
+            <div style="font-size: 16px; color: #0e1c42; line-height: 1.65; padding-left: 16px; border-left: 3px solid #0e1c42;">Option B: Does drinking water before a test affect student performance?</div>
+        </div>
+    </div>
+
+    <!-- VR Session -->
+    <div style="background: #E8F7EE; border-left: 5px solid #2A9D5C; border-top: 3px solid #48C78E; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #1A6B3D; margin-bottom: 12px;">&#127381; YOUR VR SESSION THIS LESSON</div>
+        <div style="font-size: 20px; color: #0e1c42; margin-bottom: 10px; font-weight: bold;">Experiment Design Lab</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 12px;">In ENGAGE VR, you will use a Whiteboard IFX to map out the structure of a scientific investigation, practicing the variable framework you learned in this lesson.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 8px;"><strong>What you will do:</strong></div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">1. Join the Session at the Session ID your teacher provides in the Science Classroom Location.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">2. Place a Whiteboard IFX. Use it to draw a simple three-column diagram labeled: Independent Variable, Dependent Variable, Controlled Variables.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">3. Fill in the columns for the experiment you designed in your notebook activity above. You do not need to write full sentences; key terms and brief phrases are enough.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">4. Add a Sticky Note IFX labeled &ldquo;Control Group&rdquo; and describe your control group briefly.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">5. Take a snapshot of your completed Whiteboard IFX and Sticky Note IFX. Save it to your device for your Assignment 1.2 submission.</div>
+        <div style="font-size: 15px; color: #1A6B3D; margin-top: 10px; font-style: italic;">Estimated time in VR: 20&ndash;25 minutes. This session builds toward your Module 1 VR snapshot.</div>
+    </div>
+
+    <!-- What You'll Do Next -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Assignment 1.2: Experiment Design Challenge</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Submit your experiment design (from your notebook and VR session) as a labeled diagram or written description. Identify all variable types and your control group. Include your VR snapshot. Submit in Canvas.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; THE LONG VIEW</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">Redi was not the most famous scientist of his century. He was a physician who noticed a question that deserved a careful answer and designed the simplest possible test. The elegance of his experiment was in its structure: change one thing, hold everything else constant, compare the results. That three-part logic has not changed in four centuries. Every experiment you encounter this year, from Mendel&rsquo;s pea plants to Rutherford&rsquo;s gold foil, uses it. Once you see it clearly, you will never stop seeing it.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson 1.2 &middot; Designing Scientific Investigations</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

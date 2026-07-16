@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 7 Lesson 3 — Eukaryotic Organelles | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .vc-flow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+        .vc-node { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.25); border-radius: 8px; padding: 14px 16px; }
+        .vc-node .org-name { font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+        .vc-node .org-func { font-size: 12px; color: rgba(255,255,255,0.72); line-height: 1.5; }
+        .vc-arrow { display: flex; align-items: center; justify-content: center; color: #55C8E8; font-size: 20px; padding: 4px 0; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 7, Lesson 3</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 7 · Lesson 3</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Eukaryotic Organelles</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>The Eukaryotic Cell Interior: Division of Labor and Self-Regulation</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD: protein secretion pathway -->
+        <div class="section-label" style="color:#C7922C;">The Secretory Pathway: From Gene to Outside the Cell</div>
+        <div class="visual-card">
+            <h2>How a Secreted Protein Travels Through the Cell</h2>
+            <div class="vc-flow">
+                <div class="vc-node">
+                    <div class="org-name">Nucleus</div>
+                    <div class="org-func">Gene transcribed → mRNA produced and exported through nuclear pores</div>
+                </div>
+                <div class="vc-node">
+                    <div class="org-name">Rough ER</div>
+                    <div class="org-func">Ribosome on ER surface translates mRNA → protein threads into ER lumen; initial folding and glycosylation occur</div>
+                </div>
+                <div class="vc-node">
+                    <div class="org-name">Transport Vesicle</div>
+                    <div class="org-func">Protein packaged in lipid vesicle and budded off from ER; travels to Golgi</div>
+                </div>
+                <div class="vc-node">
+                    <div class="org-name">Golgi Apparatus</div>
+                    <div class="org-func">Protein enters at cis face; modified (further glycosylation, phosphorylation, sorting tags added); exits trans face in secretory vesicle</div>
+                </div>
+                <div class="vc-node">
+                    <div class="org-name">Secretory Vesicle</div>
+                    <div class="org-func">Vesicle travels to plasma membrane; fuses and releases protein outside the cell (exocytosis)</div>
+                </div>
+                <div class="vc-node">
+                    <div class="org-name">Outside Cell</div>
+                    <div class="org-func">Mature protein functions as enzyme, hormone, antibody, or structural molecule</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">Why Compartmentalization Matters</h3>
+        <p class="prose">
+            A prokaryotic cell is chemically busy but undivided: its thousands of chemical reactions all occur in the same space. A eukaryotic cell solves a problem the prokaryote cannot: how do you run incompatible reactions simultaneously? The answer is compartmentalization. By dividing the cell interior into membrane-bounded organelles, the eukaryote can maintain different pH levels, different ion concentrations, different enzyme populations, and different reaction conditions in different places — all at the same time, in the same cell.
+        </p>
+        <p class="prose">
+            The lysosome is the clearest example: its interior is kept at pH 4.5–5.0, optimal for its battery of hydrolytic enzymes that could destroy cellular proteins if released into the neutral cytoplasm. The acidic interior is not a byproduct; it is a regulatory feature — deliberately maintained by proton pumps in the lysosomal membrane. The membrane is not just a container; it is an active regulator of conditions inside.
+        </p>
+
+        <h3 class="section-head">The Nucleus: Information Storage and Access Control</h3>
+        <p class="prose">
+            The nucleus is not simply a bag of DNA. It is a highly organized structure whose primary function is not storage but <strong>regulated access</strong>. The nuclear envelope's pore complexes — enormous protein structures that span both nuclear membranes — selectively transport molecules in both directions: messenger RNA and ribosomal subunits move out; transcription factors, DNA repair proteins, and histones move in. Unregulated access to the genome would be catastrophic; the nuclear pore complex is one of the most important regulatory checkpoints in the cell.
+        </p>
+        <p class="prose">
+            Inside the nucleus, the physical organization of chromatin is itself a regulatory mechanism. Genes that are actively transcribed are associated with loosely packed chromatin (euchromatin), where transcription machinery can reach them. Genes that are silenced are packaged into tightly condensed chromatin (heterochromatin), physically inaccessible to transcription enzymes. The cell regulates gene expression not only through transcription factors but through the three-dimensional architecture of the genome itself. Turning a gene on or off can involve physically repositioning that region of the chromosome.
+        </p>
+
+        <h3 class="section-head">The Endomembrane System: A Manufacturing and Shipping Network</h3>
+        <p class="prose">
+            The rough ER, Golgi apparatus, and vesicles form a functionally unified network for protein production and delivery. The rough ER is where proteins destined for secretion, for the cell membrane, or for lysosomes are synthesized and initially processed. The Golgi is the sorting and modification center: it receives proteins from the ER, applies the finishing modifications (additional glycosylation, sorting signals), and dispatches them in vesicles to their destinations. The address on each vesicle is a molecular tag — a specific combination of protein signals recognized by receptors at the target membrane — so that each vesicle finds the right destination.
+        </p>
+        <p class="prose">
+            The smooth ER is functionally distinct: it synthesizes lipids (phospholipids for membranes, steroid hormones), sequesters and releases calcium ions (a critical signaling function in muscle contraction), and in liver cells detoxifies drugs and metabolic wastes. Liver cells have far more smooth ER than most cell types — a direct reflection of their detoxification function.
+        </p>
+
+        <h3 class="section-head">Lysosomes and Autophagy: The Cell's Quality Control</h3>
+        <p class="prose">
+            The lysosome performs a function that is easy to overlook: it is the mechanism by which the cell eliminates its own damaged or obsolete components. This process — <strong>autophagy</strong>, or self-eating — is not destructive in a harmful sense. It is essential quality control. A cell accumulates damaged proteins, worn-out organelles, and aggregated molecular debris continuously. The lysosomal pathway provides the mechanism to recognize, capture, and digest this material, recycling its molecular components for reuse. When autophagy fails — as in certain lysosomal storage diseases, or in some neurodegenerative conditions — the cell fills with undegraded material that interferes with its function.
+        </p>
+        <p class="prose">
+            Autophagy is also a survival mechanism during starvation: a cell deprived of nutrients will digest its own non-essential organelles to generate the amino acids and fatty acids needed to maintain essential functions. The controlled self-digestion of the cell's own components, in the service of the cell's survival, is one of the more striking examples of cellular self-regulation.
+        </p>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">The reading describes the lysosome's acidic interior as a "safety feature" — if the membrane ruptures, the released enzymes are less active at neutral pH. Does this mean the cell "designed" the lysosome to be safe, or is this safety feature an incidental consequence of the lysosome's pH optimum? Does the distinction matter for how we understand the cell?</div>
+            <div class="ow-reflect" data-widget="reflect-3">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. The cell designed it to be safe — cells are purposeful systems that engineer solutions to problems.</button>
+                    <button class="opt-btn" data-idx="1">B. It's an incidental consequence — the acidic pH evolved to optimize enzyme activity, and the safety property is a byproduct. But this doesn't make the safety feature any less real or any less important.</button>
+                    <button class="opt-btn" data-idx="2">C. The distinction doesn't matter biologically — what matters is that the safety feature exists, not why it evolved.</button>
+                </div>
+                <div class="response-box" data-for="0">This framing is seductive but biologically misleading. Cells do not "design" anything — they do not have intentions, and evolution does not engineer solutions to anticipated problems. What evolution produces is inherited variation acted on by selection. The lysosomal pH was selected for because cells with better enzyme activity at that pH survived better. The safety property was along for the ride. Using the language of design for cellular systems can be useful as a shorthand but can lead to confusion when taken literally.</div>
+                <div class="response-box" data-for="1">This is the most accurate account. The acidic pH of the lysosome is the result of natural selection acting on enzyme function — cells whose lysosomes worked better at low pH digested cellular debris more efficiently and survived better. The fact that this same feature provides a safety margin against membrane rupture is a happy consequence, not a designed solution. Evolution frequently produces structures with multiple consequences, some of which are incidentally beneficial. Recognizing this helps clarify the difference between functional explanation (why a feature persists) and intentional explanation (why a feature was made).</div>
+                <div class="response-box" data-for="2">There's a pragmatic truth here — for understanding how the cell works, the functional description is what matters most. But the distinction does matter for conceptual clarity: it keeps the boundary between biology and intentional design clear, which becomes important when thinking about evolution, about what "function" means in biology, and about how to reason about cellular systems without anthropomorphizing them.</div>
+                <button class="widget-reset" data-target="reflect-3">Reset</button>
+            </div>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row. Feedback will appear after you choose.</p>
+            <table class="ow-select" data-widget="select-3">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>A protein destined for secretion from the cell is synthesized by a ribosome. Where is that ribosome located?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Free in the cytoplasm</button>
+                                <button class="ans-btn" data-val="B">On the surface of the rough ER</button>
+                                <button class="ans-btn" data-val="C">Inside the nucleus</button>
+                            </div>
+                            <div class="feedback">Ribosomes that synthesize secreted proteins are bound to the rough ER membrane (B) — as they synthesize the protein, it threads into the ER lumen for processing. Free cytoplasmic ribosomes (A) synthesize proteins destined to remain in the cytoplasm. Ribosomes are not inside the nucleus (C) — that's where ribosomal subunits are assembled, then exported.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Which organelle modifies and sorts proteins after they leave the rough ER?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Lysosome</button>
+                                <button class="ans-btn" data-val="B">Smooth ER</button>
+                                <button class="ans-btn" data-val="C">Golgi apparatus</button>
+                            </div>
+                            <div class="feedback">The Golgi apparatus (C) receives proteins from the rough ER, applies further modifications (glycosylation, phosphorylation), adds sorting tags, and routes them to their destinations. The lysosome (A) degrades materials. The smooth ER (B) synthesizes lipids and handles calcium — it does not receive secretory proteins from the rough ER.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Autophagy refers to:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">The lysosomal digestion of the cell's own damaged organelles and proteins</button>
+                                <button class="ans-btn" data-val="B">The cell division process in prokaryotes</button>
+                                <button class="ans-btn" data-val="C">The uptake of material from outside the cell by engulfment</button>
+                            </div>
+                            <div class="feedback">Autophagy (from Greek: "self-eating") is the cell's quality-control process for degrading its own damaged or obsolete components via lysosomes (A). Prokaryote division is binary fission (B). Taking material from outside the cell by engulfment is phagocytosis (C) — also lysosome-dependent, but not autophagy.</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: Tour the Eukaryotic Cell Interior</strong></p>
+            <p>In this session you will shrink to molecular scale and travel through the interior of a eukaryotic animal cell. At each organelle you will read a function label and observe a brief animation of the organelle's primary activity.</p>
+            <ul>
+                <li>Visit the nucleus: observe nuclear pores opening to release mRNA. Note the two layers of the nuclear envelope.</li>
+                <li>Visit the rough ER: watch a ribosome synthesize a protein that threads into the ER lumen. Note the ribosomes studding the membrane surface.</li>
+                <li>Visit the Golgi apparatus: follow a vesicle arriving at the cis face and a processed vesicle departing from the trans face.</li>
+                <li>Visit a lysosome: observe the acidic interior and a vesicle containing a damaged organelle fusing with the lysosome for digestion.</li>
+                <li>Visit a mitochondrion: observe the cristae of the inner membrane and the mitochondrial matrix. Note the circular DNA visible inside.</li>
+                <li>Examine the cytoskeleton: identify one example each of microtubules (used as tracks), microfilaments (supporting cell shape), and intermediate filaments (structural support).</li>
+            </ul>
+            <p>After the session: Rank the six organelles you visited from most to least central to the cell's ability to self-regulate. Be prepared to explain your top choice.</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>The Organized Interior</h3>
+            <p>
+                The eukaryotic cell is a self-governing system in the most literal sense: it regulates its own internal environment, controls what enters and exits each compartment, directs its own manufacturing and distribution, and eliminates its own damaged components. No external authority oversees these processes. They arise from the cell's own molecular machinery, responding to internal and external signals.
+            </p>
+            <p>
+                The political philosopher would recognize this as something remarkable: a complex system achieving order without centralized command. The nucleus is sometimes called the "control center," but this is misleading. The nucleus does not issue commands that other organelles obey. It produces RNA, and that RNA moves out through nuclear pores into a cytoplasm that is already organized and capable of interpreting it. The order of the eukaryotic cell is not top-down; it is emergent — arising from thousands of molecular interactions, each following local rules that collectively produce global organization.
+            </p>
+            <p>
+                This is one of the deepest lessons of cell biology, and it connects to questions that extend well beyond science: What makes a complex system self-governing? Is centralized direction necessary for order? The cell answers: no. A system of well-designed components, each responsive to local signals, produces order without a director. Whether that model scales to human societies is a harder question — but it is a genuine question, and the cell is a genuine model for thinking about it.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

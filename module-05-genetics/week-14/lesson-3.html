@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 14 · Lesson 3 — Non-Mendelian Inheritance | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-connection { background: #F0EBF8; border-left: 5px solid #7B52A6; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-connection .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A2280; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 14 · Lesson 3</div>
+  <div><span class="label">Topic:</span> Non-Mendelian Inheritance</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 14 · Lesson 3</div>
+  <h1>When Simple Rules Are Not Enough: Dominance, Blood Type, and Complex Traits</h1>
+  <p class="subtitle">Mendel's laws hold. But they do not describe all the ways alleles interact. Real inheritance is richer, messier, and more interesting than simple dominant-recessive pairs suggest.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Learning Objectives</h2>
+    <ul>
+      <li>I will be able to distinguish incomplete dominance from codominance, and explain how each produces phenotypic ratios different from classic 3:1 Mendelian outcomes.</li>
+      <li>I will be able to explain how multiple alleles work, using ABO blood type as an example.</li>
+      <li>I will be able to predict blood type genotypes and phenotypes and explain the clinical significance of ABO compatibility.</li>
+      <li>I will be able to explain polygenic inheritance and describe why it produces continuous variation rather than discrete phenotypic categories.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Incomplete Dominance: The Blending That Isn't</h2>
+    <p>When Mendel crossed red and white snapdragons, he would have found that the F1 generation was uniformly pink — an outcome that, superficially, looks like blending inheritance. Early naturalists thought inheritance worked this way: traits simply mixed, like paint. But blending inheritance cannot explain how red and white reappear in the F2 generation. The alleles are not blending; they are interacting.</p>
+    <p>In <strong>incomplete dominance</strong>, the heterozygote expresses an intermediate phenotype because neither allele is fully dominant. One copy of the C<sup>R</sup> allele produces half the normal amount of red pigment — enough for pink, not enough for full red. This is a quantitative matter of gene product, not a merging of alleles. The alleles themselves remain distinct and segregate normally. When two pink F1 plants cross, the F2 generation contains red, pink, and white plants in a 1:2:1 ratio — the alleles came apart cleanly, exactly as Mendel's law predicts.</p>
+    <p>The key distinction: in incomplete dominance, the alleles are still intact and behaving by Mendel's rules. What has changed is the molecular outcome when only one copy of each allele is present. The phenotypic ratio (1:2:1 instead of 3:1) reflects the fact that heterozygotes have their own distinct phenotype — they don't look like either homozygote.</p>
+  </div>
+
+  <!-- SVG: comparison of inheritance patterns -->
+  <div class="visual-card">
+    <div class="visual-title">Comparing Dominance Patterns: Three Crosses, Three Outcomes</div>
+    <svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">
+      <rect width="760" height="280" fill="#F7F9FC" rx="8"/>
+
+      <!-- Column 1: Dominant/Recessive -->
+      <rect x="10" y="10" width="220" height="40" rx="6" fill="#0E1C42"/>
+      <text x="120" y="35" text-anchor="middle" fill="#55C8E8" font-size="13" font-weight="700">Complete Dominance</text>
+      <text x="120" y="75" text-anchor="middle" fill="#0E1C42" font-size="12">Cross: Tt x Tt</text>
+      <rect x="40" y="90" width="60" height="30" rx="4" fill="#2A9D5C"/>
+      <text x="70" y="110" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">TT</text>
+      <rect x="110" y="90" width="60" height="30" rx="4" fill="#2A9D5C"/>
+      <text x="140" y="110" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Tt</text>
+      <rect x="40" y="130" width="60" height="30" rx="4" fill="#2A9D5C"/>
+      <text x="70" y="150" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Tt</text>
+      <rect x="110" y="130" width="60" height="30" rx="4" fill="#C0392B"/>
+      <text x="140" y="150" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">tt</text>
+      <text x="120" y="185" text-anchor="middle" fill="#0E1C42" font-weight="700">Phenotypic ratio: 3:1</text>
+      <text x="120" y="202" text-anchor="middle" fill="#2A9D5C">3 tall : 1 short</text>
+      <text x="120" y="240" text-anchor="middle" fill="#6B7A99" font-size="10">Heterozygote looks like</text>
+      <text x="120" y="256" text-anchor="middle" fill="#6B7A99" font-size="10">dominant homozygote</text>
+
+      <!-- Column 2: Incomplete -->
+      <rect x="270" y="10" width="220" height="40" rx="6" fill="#0E1C42"/>
+      <text x="380" y="35" text-anchor="middle" fill="#55C8E8" font-size="13" font-weight="700">Incomplete Dominance</text>
+      <text x="380" y="75" text-anchor="middle" fill="#0E1C42" font-size="12">Cross: C&#x1D31;C&#x1D34; x C&#x1D31;C&#x1D34;</text>
+      <rect x="300" y="90" width="60" height="30" rx="4" fill="#C0392B"/>
+      <text x="330" y="110" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">C&#x1D31;C&#x1D31;</text>
+      <rect x="370" y="90" width="60" height="30" rx="4" fill="#E8A0A0"/>
+      <text x="400" y="110" text-anchor="middle" fill="#5A0000" font-size="11" font-weight="700">C&#x1D31;C&#x1D34;</text>
+      <rect x="300" y="130" width="60" height="30" rx="4" fill="#E8A0A0"/>
+      <text x="330" y="150" text-anchor="middle" fill="#5A0000" font-size="11" font-weight="700">C&#x1D31;C&#x1D34;</text>
+      <rect x="370" y="130" width="60" height="30" rx="4" fill="#fff" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="400" y="150" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">C&#x1D34;C&#x1D34;</text>
+      <text x="380" y="185" text-anchor="middle" fill="#0E1C42" font-weight="700">Phenotypic ratio: 1:2:1</text>
+      <text x="380" y="202" text-anchor="middle" fill="#C0392B">1 red : 2 pink : 1 white</text>
+      <text x="380" y="240" text-anchor="middle" fill="#6B7A99" font-size="10">Heterozygote has its own</text>
+      <text x="380" y="256" text-anchor="middle" fill="#6B7A99" font-size="10">intermediate phenotype</text>
+
+      <!-- Column 3: Codominance -->
+      <rect x="530" y="10" width="220" height="40" rx="6" fill="#0E1C42"/>
+      <text x="640" y="35" text-anchor="middle" fill="#55C8E8" font-size="13" font-weight="700">Codominance</text>
+      <text x="640" y="75" text-anchor="middle" fill="#0E1C42" font-size="12">I&#x1D2C;I&#x1D2e; blood type</text>
+      <!-- AB cell -->
+      <rect x="560" y="90" width="160" height="70" rx="6" fill="#F0EBF8" stroke="#7B52A6" stroke-width="2"/>
+      <text x="640" y="118" text-anchor="middle" fill="#4A2280" font-size="13" font-weight="700">I&#x1D2C;I&#x1D2e;</text>
+      <text x="640" y="138" text-anchor="middle" fill="#4A2280" font-size="11">Blood Type AB</text>
+      <text x="640" y="155" text-anchor="middle" fill="#4A2280" font-size="10">Both antigens expressed</text>
+      <text x="640" y="185" text-anchor="middle" fill="#0E1C42" font-weight="700">Both alleles fully expressed</text>
+      <text x="640" y="202" text-anchor="middle" fill="#7B52A6">A antigen AND B antigen</text>
+      <text x="640" y="240" text-anchor="middle" fill="#6B7A99" font-size="10">Heterozygote shows BOTH</text>
+      <text x="640" y="256" text-anchor="middle" fill="#6B7A99" font-size="10">parental phenotypes together</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>Codominance and Multiple Alleles: ABO Blood Type</h2>
+    <p>In codominance, both alleles are fully expressed in the heterozygote. ABO blood type is the most clinically important example in human genetics. The ABO gene has three alleles in the human population: I<sup>A</sup>, I<sup>B</sup>, and i. Each individual carries two of these three alleles.</p>
+    <p>I<sup>A</sup> directs production of the A antigen on red blood cell surfaces. I<sup>B</sup> directs production of the B antigen. i produces no antigen. I<sup>A</sup> and I<sup>B</sup> are each dominant over i — a person who is I<sup>A</sup>i has blood type A, and a person who is I<sup>B</sup>i has blood type B. But I<sup>A</sup> and I<sup>B</sup> are codominant with each other — a person who is I<sup>A</sup>I<sup>B</sup> produces both the A and the B antigen, and has blood type AB.</p>
+
+    <h3>Why ABO Compatibility Matters</h3>
+    <p>The immune system produces antibodies against antigens it does not recognize as self. A person with blood type A has anti-B antibodies in their plasma. If they receive type B blood, the antibodies attack the donor red blood cells, causing a potentially fatal transfusion reaction. Blood type compatibility requires matching the antigens on donor cells to the recipient's existing antibodies. Type O blood (ii genotype, no antigens) is the universal donor for red blood cells because type O cells carry no A or B antigens to trigger immune attack. Type AB individuals are universal recipients because they have neither anti-A nor anti-B antibodies.</p>
+
+    <h3>Polygenic Inheritance: When Many Genes Shape One Trait</h3>
+    <p>Human skin color, height, weight, and many other traits are controlled by many genes acting together — a pattern called <strong>polygenic inheritance</strong>. Each contributing gene adds a small, additive increment to the phenotype. The result is not a few discrete categories but a continuous range of phenotypes — the bell-shaped distribution that characterizes polygenic traits when graphed across a population.</p>
+    <p>Polygenic traits are also sensitive to the environment. Height is strongly heritable, but nutrition, illness, and other environmental factors during development can raise or lower a person's adult height relative to their genetic potential. This is why identical twins, who share their genotype, still differ in height and other polygenic traits — their environments, even in the womb, are not perfectly identical.</p>
+  </div>
+
+  <div class="callout-connection callout">
+    <div class="callout-label">Cross-Discipline Connection: Genetics to Ecology (Unit 7)</div>
+    <p>Polygenic traits and continuous variation in populations are what natural selection actually acts on in ecological settings. A population of organisms does not usually split cleanly into two categories — "fit" and "unfit." Instead, traits like body size, coloration, disease resistance, or behavioral flexibility vary continuously, and selection shifts the distribution toward better-adapted phenotypes. Understanding polygenic inheritance here is understanding the raw material ecology uses in Unit 7. The bell-shaped distribution of phenotypes in a population is not a curiosity of genetics; it is the foundation of population-level change over time.</p>
+  </div>
+
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A mother with blood type A (I<sup>A</sup>i) and a father with blood type B (I<sup>B</sup>i) have four children. Which blood types are possible for their children, and which are impossible? Choose the best answer.</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">All children will have blood type AB, because the I<sup>A</sup> and I<sup>B</sup> alleles are codominant and will always be expressed together.</button>
+      <button data-idx="1">The possible blood types are A, B, AB, and O. Each child inherits one allele from each parent. The mother can pass I<sup>A</sup> or i; the father can pass I<sup>B</sup> or i. The four possible combinations are I<sup>A</sup>I<sup>B</sup> (AB), I<sup>A</sup>i (A), I<sup>B</sup>i (B), and ii (O).</button>
+      <button data-idx="2">The possible blood types are A and B only. The children will inherit either the mother's I<sup>A</sup> allele or the father's I<sup>B</sup> allele, producing only type A or type B children.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. Codominance applies when I<sup>A</sup> and I<sup>B</sup> are both present in the same individual, producing blood type AB. But each parent here is heterozygous, carrying one dominant allele and one recessive i allele. Each parent can pass either allele to their children. Children who inherit I<sup>A</sup>I<sup>B</sup> will be AB, but children who inherit i from both parents will be type O, and those who inherit I<sup>A</sup>i or I<sup>B</sup>i will be type A or B.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. The cross is I<sup>A</sup>i x I<sup>B</sup>i. Using a Punnett square: I<sup>A</sup>I<sup>B</sup> (AB, 1/4), I<sup>A</sup>i (A, 1/4), I<sup>B</sup>i (B, 1/4), and ii (O, 1/4). All four ABO blood types are possible from this mating. This is a striking example of how even a trait that seems family-specific can produce full diversity in offspring when both parents are heterozygous.</div>
+    <div class="reflect-response" id="reflect1-r2">This reasoning misses the recessive i allele each parent carries. The mother's possible gametes are I<sup>A</sup> and i; the father's are I<sup>B</sup> and i. A child who inherits i from both parents will be ii, producing no antigens — blood type O. A child who inherits I<sup>A</sup> from the mother and I<sup>B</sup> from the father will be type AB. All four blood types are possible.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="false">
+            <td>In incomplete dominance, the alleles of the two parents blend permanently so that the original alleles can no longer be recovered in later generations.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>A person with blood type O (ii genotype) can donate red blood cells to recipients of any ABO blood type because type O red cells carry no A or B antigens.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>Polygenic traits produce continuous variation across a population because many genes each contribute a small additive effect to the phenotype.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="widget-reset" data-target="check1">Reset</button>
+  </div>
+
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Blood Type and Inheritance Patterns</div>
+    <p>In this VR session, you will build three side-by-side comparison panels on Whiteboard IFX in the ENGAGE Session: one for complete dominance, one for incomplete dominance, and one for codominance. For each panel, draw the parent genotypes, the possible gametes, the offspring genotypes, and the resulting phenotypes — color-coding each. Then add a fourth panel for blood type: draw the ABO allele system, show all six possible genotypes, and label the resulting blood type for each. At the bottom of the blood type panel, annotate which genotypes are universal donors, which are universal recipients, and explain why. Capture a snapshot of all four panels and submit with a brief written explanation of what distinguishes codominance from incomplete dominance.</p>
+  </div>
+
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>Mendel Was Not Wrong — He Was Working on a Special Case</h2>
+    <p>Incomplete dominance, codominance, multiple alleles, and polygenic inheritance are sometimes framed as exceptions to Mendel's laws. They are not. Mendel's laws — segregation and independent assortment — still operate in all of these cases. What varies is how the alleles at a locus interact to produce a phenotype, and how many loci contribute to a given trait. Mendel's peas happened to involve genes with simple dominant-recessive relationships. That made the math clean and the patterns clear. Real biology is more complex, and the non-Mendelian patterns of inheritance are not aberrations — they are the common case.</p>
+    <p>The history of genetics after 1900 is, in large part, the history of discovering how many ways alleles can interact and how many genes can contribute to a single trait. Molecular biology eventually revealed the mechanisms: whether a single copy of an allele produces enough gene product to achieve the full phenotype (complete dominance), half the product (incomplete dominance), or both proteins simultaneously (codominance). The molecular explanation was unknowable to Mendel. The genetic logic he established was sound enough to survive it.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 14 &middot; Lesson 3</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? 'Correct' : 'Not quite. See reading.';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected', 'correct', 'wrong'));
+    container.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    container.querySelectorAll('tr[data-answered]').forEach(r => {
+      delete r.dataset.answered;
+      r.querySelectorAll('.row-feedback').forEach(f => { f.textContent = ''; f.classList.remove('visible'); });
+    });
+  }
+});
+</script>
+</body>
+</html>

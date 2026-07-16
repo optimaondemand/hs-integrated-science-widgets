@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 12 · Lesson 2 — The Cell Cycle | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 12 · Lesson 2</div>
+  <div><span class="label">Topic:</span> The Cell Cycle: Interphase, M Phase, and Regulation</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 12 · Lesson 2</div>
+  <h1>The Ordered Life of a Cell</h1>
+  <p class="subtitle">Every cell division is the result of an ordered sequence of phases, each completing before the next begins. The system that enforces this order — cyclins, CDKs, checkpoints — is one of the most elegant regulatory networks in biology. When it breaks down, the consequences are cancer.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>A Cell That Knows What It Is Doing</h2>
+    <p>Right now, in your bone marrow, your intestinal lining, and the base layer of your skin, cells are working through an ordered sequence of events — growing, copying their DNA, and dividing. This sequence is the <strong>cell cycle</strong>: the organized program by which a cell reproduces itself. It is not a simple loop. It is a highly regulated sequence with distinct phases, molecular switches that enforce their order, and surveillance systems that check the quality of the work before allowing the next phase to begin.</p>
+    <p>Understanding the cell cycle means understanding growth, development, wound healing, and the cellular basis of cancer all at once. A cell that cannot divide is not able to replenish the tissues that need constant renewal. A cell that divides without control is the beginning of a tumor. The cell cycle is where biology strikes the balance between these two failures.</p>
+  </div>
+
+  <!-- SVG: Cell cycle diagram -->
+  <div class="visual-card">
+    <div class="visual-title">The Cell Cycle — Phases, Duration, and Key Events</div>
+    <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="700" height="520" fill="#F7F9FC" rx="8"/>
+
+      <!-- Outer circle (interphase ~90%) -->
+      <!-- Segments drawn as arcs around center 350,260 radius 160 -->
+      <!-- G1: ~45% = 162° starting at -90° = top; G1 = from -90 to 72 -->
+      <!-- S: ~30% = 108°; from 72 to 180 -->
+      <!-- G2: ~15% = 54°; from 180 to 234 -->
+      <!-- M: ~10% = 36°; from 234 to 270 -->
+
+      <!-- G1 arc (large segment, navy) -->
+      <path d="M350,260 L350,100 A160,160 0 0,1 498,348 Z" fill="#0E1C42" opacity="0.15"/>
+      <path d="M350,260 L350,100 A160,160 0 0,1 498,348 Z" fill="none" stroke="#0E1C42" stroke-width="3"/>
+
+      <!-- S arc (teal) -->
+      <path d="M350,260 L498,348 A160,160 0 0,1 248,411 Z" fill="#55C8E8" opacity="0.18"/>
+      <path d="M350,260 L498,348 A160,160 0 0,1 248,411 Z" fill="none" stroke="#55C8E8" stroke-width="3"/>
+
+      <!-- G2 arc (green) -->
+      <path d="M350,260 L248,411 A160,160 0 0,1 189,196 Z" fill="#2A9D5C" opacity="0.18"/>
+      <path d="M350,260 L248,411 A160,160 0 0,1 189,196 Z" fill="none" stroke="#2A9D5C" stroke-width="3"/>
+
+      <!-- M arc (gold) -->
+      <path d="M350,260 L189,196 A160,160 0 0,1 350,100 Z" fill="#C7922C" opacity="0.25"/>
+      <path d="M350,260 L189,196 A160,160 0 0,1 350,100 Z" fill="none" stroke="#C7922C" stroke-width="3"/>
+
+      <!-- Center circle -->
+      <circle cx="350" cy="260" r="65" fill="#fff" stroke="#E2E6EF" stroke-width="2"/>
+      <text x="350" y="254" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">CELL</text>
+      <text x="350" y="272" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">CYCLE</text>
+
+      <!-- Phase labels -->
+      <!-- G1 label ~top-right -->
+      <text x="450" y="155" text-anchor="middle" fill="#0E1C42" font-size="16" font-weight="700">G1</text>
+      <text x="450" y="173" text-anchor="middle" fill="#0E1C42" font-size="11">~45% of cycle</text>
+      <text x="450" y="189" text-anchor="middle" fill="#6B7A99" font-size="11">Growth &amp; function</text>
+      <text x="450" y="204" text-anchor="middle" fill="#6B7A99" font-size="11">Restriction point</text>
+
+      <!-- S label right-bottom -->
+      <text x="530" y="375" text-anchor="middle" fill="#0B6E8A" font-size="16" font-weight="700">S</text>
+      <text x="530" y="393" text-anchor="middle" fill="#0B6E8A" font-size="11">~30% of cycle</text>
+      <text x="530" y="409" text-anchor="middle" fill="#6B7A99" font-size="11">DNA replication</text>
+      <text x="530" y="424" text-anchor="middle" fill="#6B7A99" font-size="11">(6–8 hours)</text>
+
+      <!-- G2 label left-bottom -->
+      <text x="175" y="430" text-anchor="middle" fill="#1B6B3A" font-size="16" font-weight="700">G2</text>
+      <text x="175" y="448" text-anchor="middle" fill="#1B6B3A" font-size="11">~15% of cycle</text>
+      <text x="175" y="464" text-anchor="middle" fill="#6B7A99" font-size="11">Growth + spindle</text>
+      <text x="175" y="479" text-anchor="middle" fill="#6B7A99" font-size="11">prep; DNA check</text>
+
+      <!-- M label left-top -->
+      <text x="175" y="155" text-anchor="middle" fill="#7D4E0F" font-size="16" font-weight="700">M</text>
+      <text x="175" y="173" text-anchor="middle" fill="#7D4E0F" font-size="11">~10% of cycle</text>
+      <text x="175" y="189" text-anchor="middle" fill="#6B7A99" font-size="11">Mitosis +</text>
+      <text x="175" y="204" text-anchor="middle" fill="#6B7A99" font-size="11">Cytokinesis</text>
+
+      <!-- Interphase brace label -->
+      <text x="350" y="36" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">INTERPHASE (G1 + S + G2 ≈ 90% of cycle)</text>
+
+      <!-- Arrow showing direction -->
+      <path d="M350,95 A165,165 0 0,1 360,95" fill="none" stroke="#0E1C42" stroke-width="2"/>
+      <!-- Clockwise arrow at top -->
+      <polygon points="365,88 358,98 372,96" fill="#0E1C42"/>
+
+    </svg>
+  </div>
+
+  <!-- Interphase card -->
+  <div class="card">
+    <h2>Interphase: G1, S, and G2</h2>
+    <p>Interphase is not "resting" — it is when most of a cell's work happens. It is divided into three distinct stages:</p>
+    <ul>
+      <li><strong>G1 (First Gap):</strong> The cell grows, synthesizes proteins and organelles, and carries out its specialized functions. G1 is the most variable phase — cells that need to divide quickly can spend only minutes in G1; cells that rarely divide may remain in G1 for years. At the end of G1 lies the <strong>restriction point</strong>: once a cell passes this threshold (driven by cyclin D-CDK4/6 activity), it is committed to completing the division cycle regardless of whether growth signals continue. Cells that withdraw from the cycle before the restriction point enter a quiescent state called <strong>G0</strong> — the state of most neurons and muscle cells in adult humans.</li>
+      <li><strong>S phase (Synthesis):</strong> Every base pair in the genome is replicated using the semiconservative mechanism studied in Week 11. After S phase, the cell's DNA content has doubled. Human somatic cells spend approximately 6–8 hours in S phase.</li>
+      <li><strong>G2 (Second Gap):</strong> The cell continues to grow, synthesizes spindle components, and checks that DNA replication was completed accurately. A G2 checkpoint monitors replication completeness and DNA integrity before allowing mitotic entry. G2 typically takes 3–5 hours.</li>
+    </ul>
+
+    <h3>M Phase: Mitosis and Cytokinesis</h3>
+    <p>M phase is brief but dramatic. <strong>Mitosis</strong> segregates the replicated chromosomes into two daughter nuclei with identical genetic content. <strong>Cytokinesis</strong> then physically divides the cell. The molecular machine that drives chromosome segregation is the <strong>mitotic spindle</strong> — a bipolar array of microtubules nucleated from two centrosomes that capture chromosomes at their kinetochores and pull sister chromatids to opposite poles. The accuracy of this process is non-negotiable: a daughter cell with the wrong chromosome number cannot function.</p>
+  </div>
+
+  <!-- SVG: Cyclins and CDKs -->
+  <div class="visual-card">
+    <div class="visual-title">Cyclin-CDK Complexes — The Cell Cycle's Molecular Switches</div>
+    <svg viewBox="0 0 740 200" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="740" height="200" fill="#F7F9FC" rx="8"/>
+
+      <!-- Timeline bar -->
+      <rect x="20" y="90" width="700" height="12" rx="6" fill="#E2E6EF"/>
+      <!-- G1 segment -->
+      <rect x="20" y="90" width="220" height="12" rx="6" fill="#0E1C42" opacity="0.4"/>
+      <!-- S segment -->
+      <rect x="240" y="90" width="155" height="12" fill="#55C8E8" opacity="0.5"/>
+      <!-- G2 segment -->
+      <rect x="395" y="90" width="100" height="12" fill="#2A9D5C" opacity="0.4"/>
+      <!-- M segment -->
+      <rect x="495" y="90" width="80" height="12" rx="6" fill="#C7922C" opacity="0.5"/>
+      <!-- Restart -->
+      <rect x="575" y="90" width="145" height="12" rx="6" fill="#0E1C42" opacity="0.15"/>
+
+      <!-- Phase labels on bar -->
+      <text x="130" y="120" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">G1</text>
+      <text x="317" y="120" text-anchor="middle" fill="#0B6E8A" font-size="12" font-weight="700">S</text>
+      <text x="445" y="120" text-anchor="middle" fill="#1B6B3A" font-size="12" font-weight="700">G2</text>
+      <text x="535" y="120" text-anchor="middle" fill="#7D4E0F" font-size="12" font-weight="700">M</text>
+
+      <!-- Cyclin D/CDK4-6 arc -->
+      <path d="M20,88 Q130,30 240,88" fill="none" stroke="#0E1C42" stroke-width="3"/>
+      <text x="130" y="28" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">Cyclin D / CDK4-6</text>
+      <text x="130" y="42" text-anchor="middle" fill="#0E1C42" font-size="10">→ phosphorylates Rb</text>
+      <text x="130" y="55" text-anchor="middle" fill="#0E1C42" font-size="10">→ restriction point</text>
+
+      <!-- Cyclin E/CDK2 arc -->
+      <path d="M190,88 Q317,20 395,88" fill="none" stroke="#0B6E8A" stroke-width="3"/>
+      <text x="292" y="19" text-anchor="middle" fill="#0B6E8A" font-size="11" font-weight="700">Cyclin E / CDK2</text>
+      <text x="292" y="33" text-anchor="middle" fill="#0B6E8A" font-size="10">→ G1/S transition</text>
+      <text x="292" y="46" text-anchor="middle" fill="#0B6E8A" font-size="10">→ replication initiation</text>
+
+      <!-- Cyclin B/CDK1 arc -->
+      <path d="M395,88 Q535,30 575,88" fill="none" stroke="#C7922C" stroke-width="3"/>
+      <text x="490" y="28" text-anchor="middle" fill="#7D4E0F" font-size="11" font-weight="700">Cyclin B / CDK1 (MPF)</text>
+      <text x="490" y="42" text-anchor="middle" fill="#7D4E0F" font-size="10">→ mitotic entry</text>
+      <text x="490" y="55" text-anchor="middle" fill="#7D4E0F" font-size="10">→ destroyed at anaphase</text>
+
+      <!-- CKI label -->
+      <text x="370" y="158" text-anchor="middle" fill="#C0392B" font-size="12" font-weight="700">CKIs (CDK Inhibitors) = the brakes</text>
+      <text x="370" y="175" text-anchor="middle" fill="#C0392B" font-size="11">p21, p27 — block cyclin-CDK activity; inactivated to allow cycle progression</text>
+    </svg>
+  </div>
+
+  <!-- Regulation card -->
+  <div class="card">
+    <h2>Cyclins, CDKs, and the Cell's Accelerator</h2>
+    <p>The cell cycle is driven by a system of molecular switches. <strong>Cyclin-dependent kinases (CDKs)</strong> are enzymes that phosphorylate target proteins to advance the cell cycle — but they are active only when bound to their partner proteins, the <strong>cyclins</strong>. Cyclin concentrations oscillate dramatically through the cycle: they rise in the phase they control, then are rapidly destroyed by the proteasome. This oscillation is what gives the cycle its directionality and irreversibility.</p>
+    <ul>
+      <li><strong>Cyclin D / CDK4 or CDK6</strong> — accumulates during G1 in response to external growth signals. Its main target is the retinoblastoma protein (Rb): phosphorylated Rb releases E2F transcription factors, allowing the cell to transcribe genes needed for S phase entry.</li>
+      <li><strong>Cyclin E / CDK2</strong> — drives the G1→S transition and initiates DNA replication at replication origins.</li>
+      <li><strong>Cyclin B / CDK1 (MPF — maturation-promoting factor)</strong> — accumulates during G2, triggers mitotic entry by phosphorylating structural and regulatory targets, and is abruptly destroyed after the metaphase-to-anaphase transition, allowing mitosis to conclude and the cell to return to interphase.</li>
+    </ul>
+    <p>Equally important are the <strong>CKIs (cyclin-dependent kinase inhibitors)</strong> — proteins such as p21 and p27 that bind and inactivate cyclin-CDK complexes. CKIs are the brakes; cyclins and CDKs are the accelerator. The balance between them determines whether a cell advances or pauses. When checkpoints detect problems — DNA damage, incomplete replication, misattached chromosomes — they activate CKIs to halt the cycle until the problem is resolved.</p>
+
+    <h3>Cell Cycle Duration and Cell Type</h3>
+    <p>Cell cycle duration varies by orders of magnitude. Early embryonic cells divide every 30 minutes with virtually no gap phases — the cycle is nearly just S phase and M phase cycling rapidly on maternally deposited reserves. Most adult somatic cells cycle in 18–24 hours. Post-mitotic cells (neurons, mature skeletal muscle cells) exit into G0 and rarely divide again in the adult organism. This variation is not random — it is the appropriate response of each cell type to its role in the organism. A cell that divides too often, or that ignores signals to stop, is the beginning of cancer.</p>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — The Wisdom to Pause</div>
+    <p>The cell cycle has built-in pauses — not failures, but moments of deliberate evaluation. At each checkpoint, the cell asks: Is the work done? Is it done correctly? Only when the answer is yes does the cycle proceed. The willingness to pause and check — rather than rushing forward — is what prevents catastrophic errors.</p>
+    <p>This is exactly what responsibility looks like at a human scale: not simply acting, but pausing before consequential steps to ask whether the conditions are right, whether prior work was completed correctly, and whether proceeding will cause harm. The restriction point in G1, the G2 checkpoint, the spindle assembly checkpoint — each is a model of responsible decision-making embedded in the biology of every living cell. A student who understands checkpoints understands that the most responsible actor is not the fastest one.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A cell passes the G1 restriction point. External growth signals then disappear. Will the cell stop dividing and return to G0? Which answer best explains the biology?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Yes — the cell will immediately stop and return to G0, because it needs ongoing growth signals to continue through the cycle.</button>
+      <button data-idx="1">No — once the restriction point is passed, the cell is committed to completing the division cycle regardless of whether external conditions change. The internal program takes over.</button>
+      <button data-idx="2">It depends on whether the cell is in a renewing tissue or a post-mitotic tissue — only post-mitotic cells can stop after the restriction point; all others continue.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. The restriction point is specifically the threshold beyond which the cell no longer needs external growth signals. Before the restriction point, growth factor withdrawal can halt the cycle; after it, the cell is autonomous. This is why the restriction point is sometimes called the "point of no return."</div>
+    <div class="reflect-response" id="reflect1-r1">Correct. The restriction point is defined as the moment of commitment: before it, the cell needs growth signals; after it, the internal cyclin-CDK program drives the cell through S, G2, and M independently of the extracellular environment. This autonomy is also what makes cancer cells dangerous — many have mutations that constitutively activate the cyclin-CDK pathway, making them permanently "past the restriction point."</div>
+    <div class="reflect-response" id="reflect1-r2">This conflates two different concepts. The restriction point applies to any proliferating cell, regardless of tissue type. Post-mitotic cells (neurons, mature muscle cells) are cells that have permanently exited the cycle and entered G0 — they are not cells that stop partway through a cycle. The question is about a cell that has already begun a new cycle and passed the restriction point.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>Cyclin B / CDK1 activity drives mitotic entry and is then destroyed at the metaphase-anaphase transition, allowing mitosis to end.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Interphase is the phase during which the cell divides; M phase is when the cell grows and prepares for division.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>CDKs are active only when bound to their cyclin partners; the oscillation of cyclin concentration is what drives the directionality of the cell cycle.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Cell Cycle Simulation</div>
+    <p>In the virtual lab for this lesson, you will move a model cell through the cell cycle — advancing through G1, committing at the restriction point, triggering DNA replication in S phase, building the spindle in G2, and entering mitosis. You'll control cyclin levels and observe how CDK activity and CKI inhibition affect cycle progression. Come prepared to explain what cyclin-CDK activity looks like at each transition and what happens when CKI levels are artificially reduced.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>The Cell That Knows When to Stop</h2>
+    <p>The cell cycle is not simply a program for growth — it is a program for <em>controlled</em> growth. The checkpoint network, the CKIs, the restriction point: these are not obstacles to division. They are what make division safe. A cell that passes through each checkpoint successfully earns its right to divide by demonstrating that each phase of preparation is genuinely complete.</p>
+    <p>Understanding this regulation is not just abstract cell biology. It is the foundation for understanding cancer — what goes wrong and why, and why cancer is so difficult to treat. It is the foundation for understanding tissue engineering and regenerative medicine — how to coax cells to divide when and where they are needed. And it connects directly to the next lesson, where the physical mechanics of chromosome segregation will reveal what is actually at stake each time a cell divides.</p>
+    <p>The cell cycle, understood well, is one of the clearest examples in biology of the relationship between order and function. The order is not incidental — it is the function. And the agent responsible for maintaining that order is the molecular machinery of the cell, which is ultimately under the governance of a genome that has been refined over billions of cell divisions to get this right.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 12 &middot; Lesson 2</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

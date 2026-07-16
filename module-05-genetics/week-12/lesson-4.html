@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 12 · Lesson 4 — Checkpoints, Cancer, and Immunotherapy | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 10px; }
+
+  .callout-contemporary { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-contemporary .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 12 · Lesson 4</div>
+  <div><span class="label">Topic:</span> Cell Cycle Checkpoints, Cancer, and Immunotherapy</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 12 · Lesson 4</div>
+  <h1>When the Brakes Fail: Checkpoint Failure and Cancer</h1>
+  <p class="subtitle">Cancer is not a foreign invasion — it is a failure of governance from within. Understanding cancer means understanding the checkpoints that normally prevent it, the mutations that disable those checkpoints, and the remarkable new therapies that use the immune system to correct what the checkpoints could not.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Cancer Is a Disease of the Cell Cycle</h2>
+    <p>Every cancer begins with a cell that has lost the ability to regulate its own division. Not a cell infected by a virus, not a cell from outside the organism — a cell that was once normal and then, through the accumulation of mutations in genes that control cell cycle progression, became capable of dividing without restraint. Understanding cancer at the molecular level requires understanding the checkpoints studied in Lesson 2 — and what happens when those checkpoints are bypassed.</p>
+    <p>Cancer is not one disease. It is a collection of diseases, each defined by which genes are mutated, in which cell type, with what consequences. But all cancers share a common logic: mutations disable the brakes (tumor suppressors) or lock the accelerator in the "on" position (oncogenes), and the cell divides when it should not. This lesson examines the molecular basis of that failure, and the new class of therapies that have transformed treatment for cancers once considered uniformly fatal.</p>
+  </div>
+
+  <!-- SVG: Three checkpoints -->
+  <div class="visual-card">
+    <div class="visual-title">The Three Major Cell Cycle Checkpoints and Their Key Players</div>
+    <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="320" fill="#F7F9FC" rx="8"/>
+
+      <!-- Timeline -->
+      <rect x="30" y="148" width="700" height="10" rx="5" fill="#E2E6EF"/>
+      <!-- G1 -->
+      <rect x="30" y="148" width="210" height="10" rx="5" fill="#0E1C42" opacity="0.35"/>
+      <!-- S -->
+      <rect x="240" y="148" width="155" height="10" fill="#55C8E8" opacity="0.5"/>
+      <!-- G2 -->
+      <rect x="395" y="148" width="120" height="10" fill="#2A9D5C" opacity="0.4"/>
+      <!-- M -->
+      <rect x="515" y="148" width="120" height="10" fill="#C7922C" opacity="0.45"/>
+      <!-- next G1 -->
+      <rect x="635" y="148" width="95" height="10" rx="5" fill="#0E1C42" opacity="0.15"/>
+
+      <!-- Phase labels -->
+      <text x="135" y="175" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">G1</text>
+      <text x="317" y="175" text-anchor="middle" fill="#0B6E8A" font-size="12" font-weight="700">S</text>
+      <text x="455" y="175" text-anchor="middle" fill="#1B6B3A" font-size="12" font-weight="700">G2</text>
+      <text x="575" y="175" text-anchor="middle" fill="#7D4E0F" font-size="12" font-weight="700">M</text>
+
+      <!-- CHECKPOINT 1: G1/S -->
+      <line x1="238" y1="100" x2="238" y2="148" stroke="#C0392B" stroke-width="2.5" stroke-dasharray="5,3"/>
+      <polygon points="233,148 243,148 238,158" fill="#C0392B"/>
+      <rect x="80" y="30" width="316" height="70" rx="6" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="238" y="52" text-anchor="middle" fill="#7B241C" font-size="12" font-weight="700">G1/S Checkpoint (Restriction Point)</text>
+      <text x="238" y="68" text-anchor="middle" fill="#7B241C" font-size="11">Rb (unphosphorylated) holds E2F inactive</text>
+      <text x="238" y="82" text-anchor="middle" fill="#7B241C" font-size="11">Cyclin D/CDK4-6 phosphorylates Rb → releases E2F → S phase entry</text>
+      <text x="238" y="96" text-anchor="middle" fill="#7B241C" font-size="11">DNA damage → p53 → p21 → cycle arrest</text>
+
+      <!-- CHECKPOINT 2: G2/M -->
+      <line x1="515" y1="100" x2="515" y2="148" stroke="#C0392B" stroke-width="2.5" stroke-dasharray="5,3"/>
+      <polygon points="510,148 520,148 515,158" fill="#C0392B"/>
+      <rect x="370" y="30" width="280" height="70" rx="6" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="510" y="52" text-anchor="middle" fill="#7B241C" font-size="12" font-weight="700">G2/M Checkpoint</text>
+      <text x="510" y="68" text-anchor="middle" fill="#7B241C" font-size="11">Cyclin B/CDK1 drives mitotic entry</text>
+      <text x="510" y="82" text-anchor="middle" fill="#7B241C" font-size="11">DNA damage → ATM/ATR → CHK1/2 → p53</text>
+      <text x="510" y="96" text-anchor="middle" fill="#7B241C" font-size="11">→ p21 blocks CDK1 → cycle halts</text>
+
+      <!-- CHECKPOINT 3: SAC (during M) -->
+      <line x1="575" y1="225" x2="575" y2="158" stroke="#C0392B" stroke-width="2.5" stroke-dasharray="5,3"/>
+      <polygon points="570,158 580,158 575,148" fill="#C0392B"/>
+      <rect x="390" y="230" width="370" height="70" rx="6" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="575" y="252" text-anchor="middle" fill="#7B241C" font-size="12" font-weight="700">Spindle Assembly Checkpoint (SAC)</text>
+      <text x="575" y="268" text-anchor="middle" fill="#7B241C" font-size="11">Unattached kinetochores inhibit APC/C</text>
+      <text x="575" y="284" text-anchor="middle" fill="#7B241C" font-size="11">APC/C inactive → no separase activation → metaphase hold</text>
+      <text x="575" y="298" text-anchor="middle" fill="#7B241C" font-size="11">All bioriented → APC/C active → anaphase</text>
+
+      <!-- Legend -->
+      <rect x="30" y="230" width="340" height="70" rx="6" fill="#E8F6FB"/>
+      <text x="200" y="252" text-anchor="middle" fill="#1565A0" font-size="11" font-weight="700">Key tumor suppressors at checkpoints</text>
+      <text x="200" y="268" text-anchor="middle" fill="#1565A0" font-size="11">Rb — G1/S gatekeeper; inactivated in many cancers</text>
+      <text x="200" y="284" text-anchor="middle" fill="#1565A0" font-size="11">p53 — "guardian of the genome"; mutated in ~50% of cancers</text>
+      <text x="200" y="300" text-anchor="middle" fill="#1565A0" font-size="11">Both are loss-of-function mutations (recessive at cellular level)</text>
+    </svg>
+  </div>
+
+  <!-- Checkpoints card -->
+  <div class="card">
+    <h2>The Three Major Checkpoints</h2>
+
+    <h3>G1/S Checkpoint — The Restriction Point</h3>
+    <p>The most important checkpoint in most cells asks: Is the cell large enough? Is the DNA intact? Are growth signals present? The molecular gatekeeper is the <strong>retinoblastoma protein (Rb)</strong>. Unphosphorylated Rb binds and inactivates E2F transcription factors needed for S phase gene expression. When growth conditions are favorable and DNA is intact, cyclin D accumulates and cyclin D-CDK4/6 phosphorylates Rb, releasing E2F and allowing S phase entry. If DNA damage is detected, checkpoint kinases (ATM, ATR) phosphorylate and stabilize <strong>p53</strong>, which induces transcription of the CKI <strong>p21</strong>, blocking CDK activity and arresting the cycle in G1.</p>
+
+    <h3>G2/M Checkpoint</h3>
+    <p>Before entering mitosis, the cell checks: Was all DNA accurately replicated? Are there any damaged DNA strands? If damage or incomplete replication is detected, the same ATM-ATR-CHK1/2-p53 pathway activates p21, which blocks cyclin B-CDK1 (MPF) activity and prevents mitotic entry. This gives the cell time to repair before committing to chromosome segregation.</p>
+
+    <h3>Spindle Assembly Checkpoint (SAC)</h3>
+    <p>During mitosis itself, the SAC monitors kinetochore attachment. Unattached kinetochores continuously produce a diffusible inhibitor of the APC/C (anaphase-promoting complex), the ubiquitin ligase that must be active for anaphase to begin. As long as any kinetochore is unattached, APC/C is suppressed and the cell is held in metaphase. Only when every kinetochore is properly bioriented is APC/C fully activated, triggering separase-mediated cohesin cleavage and anaphase onset.</p>
+  </div>
+
+  <!-- Oncogenes and tumor suppressors -->
+  <div class="card">
+    <h2>Proto-Oncogenes, Oncogenes, and Tumor Suppressors</h2>
+    <p>Cancer mutations cluster in two classes of genes:</p>
+    <ul>
+      <li><strong>Proto-oncogenes</strong> are normal genes that promote cell growth when conditions are appropriate — the cell's accelerator. Mutations that constitutively activate these genes produce <strong>oncogenes</strong> that drive proliferation continuously regardless of signals. Oncogene mutations are <em>gain-of-function</em> and typically dominant: one mutated copy in a diploid cell is sufficient to cause abnormal behavior. Classic examples: <em>RAS</em> (constitutively active GTPase, found in ~30% of human cancers); <em>MYC</em> amplification (overexpression of a transcription factor that drives cell cycle entry).</li>
+      <li><strong>Tumor suppressor genes</strong> encode proteins that restrain cell division — the brakes. Tumor suppressor mutations are <em>loss-of-function</em> and typically recessive at the cellular level: both copies must be inactivated to lose restraint. The two most important: <strong>Rb</strong> — the G1 gatekeeper, inactivated in many cancers; <strong>p53</strong> — the "guardian of the genome," a transcription factor that induces cell cycle arrest or apoptosis in response to DNA damage. Mutations in <em>TP53</em> are found in approximately 50% of all human cancers. A cell without functional p53 cannot properly respond to DNA damage and accumulates mutations rapidly — accelerating the progression toward full malignancy.</li>
+    </ul>
+    <p>Most cancers require the accumulation of four to seven "driver" mutations in these gene classes. This is why cancer risk increases with age (more time for mutations to accumulate) and why cancers with defective DNA repair mechanisms — like the mismatch repair defects studied in Week 11 — progress more rapidly: they accumulate mutations faster.</p>
+  </div>
+
+  <!-- Contemporary callout: Cancer Immunotherapy -->
+  <div class="callout-contemporary callout">
+    <div class="callout-label">Contemporary Research: Cancer Immunotherapy — Releasing the Immune System's Brakes</div>
+    <p>The immune system can recognize and destroy cancer cells. It does so continuously — eliminating most nascent tumors before they become clinically detectable. Cancer cells that survive and grow have typically evolved mechanisms to evade immune surveillance. The most important of these evasion mechanisms exploits <strong>immune checkpoints</strong> — molecular "off switches" on T cells that normally prevent autoimmunity. Cancer cells can activate these switches to silence T cell attacks against them. The best-studied immune checkpoints are <strong>PD-1</strong> (programmed death-1), a receptor on T cells, and its ligand <strong>PD-L1</strong>, which many cancer cells express to signal T cells: "don't kill me." A second pathway, <strong>CTLA-4</strong>, operates earlier in T cell activation and has a similar suppressive effect.</p>
+    <p><strong>Immune checkpoint inhibitors</strong> are drugs — typically monoclonal antibodies — that block PD-1/PD-L1 or CTLA-4 signaling, releasing the T cell brake and allowing the immune system to attack the tumor. James Allison (University of Texas MD Anderson Cancer Center) discovered the principle of CTLA-4 blockade; Tasuku Honjo (Kyoto University) discovered PD-1 and its role in immune suppression. They shared the Nobel Prize in Physiology or Medicine in 2018. Checkpoint inhibitors have produced remarkable, durable remissions in cancers previously considered rapidly fatal — including metastatic melanoma, some lung cancers, and bladder cancer. In some patients, responses are complete and long-lasting.</p>
+    <p>Not every patient responds, and understanding why is one of the central questions in cancer research today. <strong>Tumor mutational burden (TMB)</strong> — the number of mutations in a tumor's genome — is a predictor of response. Heavily mutated cancers produce more abnormal proteins that T cells can recognize as foreign. This creates a counterintuitive situation: cancers with defective DNA repair (and thus higher mutation rates) may respond better to immunotherapy. The cell cycle checkpoints that govern DNA repair are therefore directly relevant to predicting who benefits from these treatments — connecting Week 11 (mismatch repair), this week (checkpoint biology), and the frontier of clinical oncology.</p>
+  </div>
+
+  <!-- SVG: Oncogene vs tumor suppressor comparison -->
+  <div class="visual-card">
+    <div class="visual-title">Oncogenes vs. Tumor Suppressors — How Cancer Mutations Work</div>
+    <svg viewBox="0 0 740 230" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="740" height="230" fill="#F7F9FC" rx="8"/>
+
+      <!-- Left: Oncogene -->
+      <rect x="20" y="20" width="330" height="190" rx="8" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="185" y="46" text-anchor="middle" fill="#7B241C" font-size="14" font-weight="700">ONCOGENE</text>
+      <text x="185" y="62" text-anchor="middle" fill="#7B241C" font-size="11">(mutated proto-oncogene)</text>
+
+      <text x="185" y="85" text-anchor="middle" fill="#1A202C" font-size="12">Proto-oncogene = normal accelerator</text>
+      <text x="185" y="103" text-anchor="middle" fill="#1A202C" font-size="12">Mutation = accelerator stuck "ON"</text>
+
+      <rect x="60" y="115" width="250" height="30" rx="5" fill="#C0392B" opacity="0.15"/>
+      <text x="185" y="135" text-anchor="middle" fill="#7B241C" font-size="12" font-weight="700">Gain-of-function · Dominant</text>
+
+      <text x="185" y="160" text-anchor="middle" fill="#1A202C" font-size="11">One mutated copy sufficient</text>
+      <text x="185" y="176" text-anchor="middle" fill="#1A202C" font-size="11">to drive abnormal proliferation</text>
+      <text x="185" y="194" text-anchor="middle" fill="#7B241C" font-size="11" font-weight="700">Examples: RAS, MYC</text>
+
+      <!-- Right: Tumor suppressor -->
+      <rect x="390" y="20" width="330" height="190" rx="8" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <text x="555" y="46" text-anchor="middle" fill="#1B6B3A" font-size="14" font-weight="700">TUMOR SUPPRESSOR</text>
+      <text x="555" y="62" text-anchor="middle" fill="#1B6B3A" font-size="11">(brake gene)</text>
+
+      <text x="555" y="85" text-anchor="middle" fill="#1A202C" font-size="12">Normal suppressor = working brakes</text>
+      <text x="555" y="103" text-anchor="middle" fill="#1A202C" font-size="12">Mutation = brakes removed</text>
+
+      <rect x="430" y="115" width="250" height="30" rx="5" fill="#2A9D5C" opacity="0.15"/>
+      <text x="555" y="135" text-anchor="middle" fill="#1B6B3A" font-size="12" font-weight="700">Loss-of-function · Recessive</text>
+
+      <text x="555" y="160" text-anchor="middle" fill="#1A202C" font-size="11">Both copies must be inactivated</text>
+      <text x="555" y="176" text-anchor="middle" fill="#1A202C" font-size="11">to lose restraint ("two-hit" model)</text>
+      <text x="555" y="194" text-anchor="middle" fill="#1B6B3A" font-size="11" font-weight="700">Examples: Rb, p53 (~50% of all cancers)</text>
+    </svg>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — What Happens When Oversight Fails</div>
+    <p>The cell cycle checkpoint network is a system of distributed oversight — multiple independent mechanisms that each verify a different condition before allowing the cell to proceed. When all of them function, errors are caught, repaired, or eliminated through apoptosis before they propagate. Cancer is what happens when that oversight system is incrementally dismantled — when the first checkpoint fails, the second becomes more critical; when the second fails, the third must bear the full weight; when the third also fails, there is nothing left to stop unchecked division.</p>
+    <p>This is a model for thinking about accountability in any complex system. No single checkpoint can bear the full weight of oversight. Responsibility distributed across multiple independent layers is far more robust than responsibility concentrated in one place. And when layers of oversight are dismantled — even one at a time, even for seemingly good reasons — the consequences can be catastrophic and difficult to reverse. The biology of cancer is, among other things, a lesson in why redundant systems of accountability matter.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A cancer researcher discovers that a particular tumor has an unusually high number of mutations (high tumor mutational burden) due to a defect in mismatch repair. Counterintuitively, this tumor may actually respond better to checkpoint inhibitor immunotherapy than a tumor with fewer mutations. Why?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Because tumors with more mutations are dividing faster and are therefore more sensitive to any treatment, including immunotherapy.</button>
+      <button data-idx="1">Because a high-mutation tumor produces more abnormal proteins — neoantigens — that the immune system can recognize as foreign. When checkpoint inhibitors release the T cell brake, there are more targets for T cells to attack, so the immune response is more effective.</button>
+      <button data-idx="2">Because mismatch repair-deficient tumors cannot repair the damage done by immunotherapy drugs, making them more vulnerable to the treatment.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Dividing faster does not directly determine immunotherapy response. Chemotherapy targets rapidly dividing cells — that is a different mechanism. Immunotherapy works by activating the immune system against tumor-specific proteins, so what matters is how many immunogenic targets the tumor presents, not how fast it divides.</div>
+    <div class="reflect-response" id="reflect1-r1">Correct. Each mutation has a chance to produce an abnormal protein (neoantigen) that T cells can recognize as non-self. A tumor with many mutations presents many neoantigens — essentially a larger target surface for the immune system. When checkpoint inhibitors release T cells from suppression, those T cells can mount a stronger and more sustained attack on a highly mutated tumor than on one that looks more "self-like." This is why tumor mutational burden has become a clinical biomarker for predicting checkpoint inhibitor response.</div>
+    <div class="reflect-response" id="reflect1-r2">Checkpoint inhibitors are not DNA-damaging drugs — they are antibodies that block immune suppression proteins (PD-1/PD-L1 or CTLA-4). Mismatch repair deficiency affects the tumor's ability to repair replication errors in its own DNA, not its ability to respond to immunological attack. The connection is through mutation burden and neoantigen presentation, not drug repair.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>p53 mutations are found in approximately 50% of all human cancers, making it the most commonly mutated tumor suppressor gene.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Oncogene mutations are recessive at the cellular level — both copies of the gene must be mutated before abnormal proliferation occurs.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>Checkpoint inhibitors work by blocking PD-1/PD-L1 or CTLA-4 signaling, preventing cancer cells from suppressing T cell attacks against them.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Inside a Tumor: Checkpoints and the Immune Response</div>
+    <p>In this virtual lab, you will explore a model tumor microenvironment. First, you'll examine cells with disabled checkpoints — a non-functional p53 that cannot arrest the cycle after DNA damage, and a constitutively active RAS oncogene driving continuous proliferation. Then you'll observe immune evasion: a tumor cell expressing PD-L1 silencing a T cell attack. Finally, you'll apply a checkpoint inhibitor (anti-PD-1 antibody) and watch the T cell response activate. Come prepared to explain the difference between a cell cycle checkpoint and an immune checkpoint — two very different uses of the same word — and why understanding one helps us understand the other.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>The Same Logic, Two Different Systems</h2>
+    <p>This lesson contains an elegant conceptual echo that is worth naming explicitly. The cell cycle has checkpoints — decision points that evaluate conditions before allowing progression, enforced by molecular brakes that hold the system until quality is confirmed. The immune system has checkpoints — molecular off-switches on T cells that prevent autoimmune damage by holding T cell activity in check. Cancer exploits both. It disables cell cycle checkpoints to divide without restraint; it activates immune checkpoints to hide from the immune system that would otherwise destroy it.</p>
+    <p>The same word — checkpoint — refers to two completely different molecular systems. But the logic is identical in both: a brake that holds a powerful process in check until conditions are right. And the therapeutic insight of checkpoint inhibitor immunotherapy is that releasing the right brake at the right time, in the right context, can restore a system that cancer has corrupted.</p>
+    <p>Understanding this connection — across cell biology, immunology, and medicine — is exactly what integrated science is for. The student who sees the logic underlying both systems, and who traces the thread from Walter Flemming's aniline dyes in 1879 to a Nobel Prize in 2018, has understood something that no single-discipline course could have shown them. That is the argument this course has been making from the beginning: it is all one conversation about one world.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 12 &middot; Lesson 4</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

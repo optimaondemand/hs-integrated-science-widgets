@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 4.4 — Water: The Most Important Molecule | Optima Academy Online Integrated Science</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; font-weight: 700; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+
+    /* Layout helpers */
+    .lesson-body { padding: 28px 34px 40px 34px; }
+    .section-title { font-size: 20px; font-weight: 700; color: #0E1C42; border-bottom: 2px solid #55C8E8; padding-bottom: 6px; margin: 32px 0 14px 0; letter-spacing: 0.2px; }
+    .part-label { display: inline-block; background: #0E1C42; color: #55C8E8; font-size: 11px; font-weight: 700; letter-spacing: 1px; border-radius: 4px; padding: 3px 10px; margin-bottom: 10px; }
+    .focus-box { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 6px; padding: 16px 20px; margin: 18px 0; font-size: 16px; color: #0E1C42; line-height: 1.6; }
+    .objectives-box { background: #F4F9FC; border: 1px solid #C5DCE5; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .objectives-box ol { margin: 0; padding-left: 22px; }
+    .objectives-box li { font-size: 15px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; }
+    .materials-box { background: #FFFBF2; border: 1px solid #E8D5A3; border-radius: 8px; padding: 16px 22px; margin: 18px 0; }
+    .materials-box ul { margin: 0; padding-left: 22px; }
+    .materials-box li { font-size: 15px; color: #1a2340; line-height: 1.65; margin-bottom: 4px; }
+    .callout-history { background: #F9F4FF; border: 1px solid #C9B8E8; border-left: 5px solid #7C3AED; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .callout-history .callout-kicker { font-size: 11px; color: #7C3AED; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .callout-cross { background: #F0FBF4; border: 1px solid #B8DFC6; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .callout-cross .callout-kicker { font-size: 11px; color: #2A9D5C; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .notebook-box { background: #FFFDE7; border: 1px solid #F0C040; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .notebook-box .nb-kicker { font-size: 11px; color: #8B6010; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .vr-box { background: linear-gradient(135deg, #E8FBF0 0%, #F4FCF8 100%); border: 1px solid #9FDBB8; border-left: 5px solid #1B8A4E; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .vr-box .vr-kicker { font-size: 11px; color: #1B8A4E; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .next-box { background: #EFF3FF; border: 1px solid #BDC8F0; border-left: 5px solid #3B5BDB; border-radius: 8px; padding: 16px 22px; margin: 24px 0; }
+    .virtue-box { background: #FFF8F0; border: 1px solid #F0CFA0; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .virtue-box .virtue-kicker { font-size: 11px; color: #8B6010; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+
+    /* Property cards */
+    .property-cards { display: flex; flex-direction: column; gap: 16px; margin: 18px 0; }
+    .property-card { background: #F7F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 16px 20px; }
+    .property-card-num { display: inline-block; width: 28px; height: 28px; border-radius: 50%; background: #0E1C42; color: #55C8E8; font-size: 13px; font-weight: 700; text-align: center; line-height: 28px; margin-right: 10px; flex-shrink: 0; }
+    .property-card-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; display: flex; align-items: center; }
+    .property-card-body { font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0; }
+
+    /* H-bond network visual */
+    .hbond-visual { background: #0E1C42; border-radius: 10px; padding: 22px; margin: 20px 0; text-align: center; }
+    .hbond-visual-title { font-size: 13px; color: #55C8E8; font-weight: 700; letter-spacing: 1.2px; margin-bottom: 16px; }
+
+    p { font-size: 15px; color: #1a2340; line-height: 1.7; margin: 10px 0 14px 0; }
+    h2.lesson-title { font-size: 26px; color: #0E1C42; margin-bottom: 4px; font-weight: 800; line-height: 1.25; }
+    .meta-strip { background: #0E1C42; padding: 10px 34px; display: flex; flex-wrap: wrap; gap: 18px; }
+    .meta-strip span { font-size: 12px; color: rgba(255,255,255,0.7); letter-spacing: 0.3px; }
+    .meta-strip span b { color: #55C8E8; }
+</style>
+</head>
+<body>
+
+<!-- PREVIEW BANNER -->
+<div class="preview-banner">
+    <strong>Preview Mode</strong> — This page is hosted on GitHub Pages for embedding in Canvas. Students interact with it via the Canvas iframe. Last updated: Lesson 4.4 &mdash; Water: The Most Important Molecule.
+</div>
+
+<div class="canvas-frame">
+
+    <!-- HEADER -->
+    <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+            <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+            </div>
+            <div>
+                <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+                <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+            </div>
+        </div>
+        <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+    </div>
+
+    <!-- METADATA STRIP -->
+    <div class="meta-strip">
+        <span><b>Q1</b> &middot; Quarter 1</span>
+        <span><b>Module 2</b> &middot; Atomic Theory</span>
+        <span><b>Week 4</b> &middot; Lesson 4.4</span>
+        <span><b>Topic:</b> Properties of Water</span>
+        <span><b>Virtue:</b> Perseverance</span>
+    </div>
+
+    <!-- LESSON BODY -->
+    <div class="lesson-body">
+
+        <!-- TITLE STRIP -->
+        <h2 class="lesson-title">Lesson 4.4 &mdash; Water: The Most Important Molecule</h2>
+
+        <!-- TODAY'S FOCUS -->
+        <div class="focus-box">
+            <strong style="color:#1B6A94; font-size:12px; letter-spacing:0.5px; display:block; margin-bottom:6px;">TODAY'S FOCUS</strong>
+            Water is a tiny molecule. Why does it have properties that almost no other substance shares?
+        </div>
+
+        <!-- OBJECTIVES -->
+        <div class="objectives-box">
+            <div style="font-size: 12px; color: #1B6A94; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 10px;">LEARNING OBJECTIVES</div>
+            <ol>
+                <li>I will be able to explain water&rsquo;s bent molecular geometry and why it makes water polar.</li>
+                <li>I will be able to describe hydrogen bonding and explain how it arises from water&rsquo;s polarity.</li>
+                <li>I will be able to connect water&rsquo;s hydrogen bonding to its anomalous properties: high boiling point, cohesion, adhesion, ice density, specific heat capacity, and solvent ability.</li>
+                <li>I will be able to explain why water&rsquo;s properties are essential for life.</li>
+            </ol>
+        </div>
+
+        <!-- MATERIALS -->
+        <div class="section-title">Materials</div>
+        <div class="materials-box">
+            <ul>
+                <li>Reading 4.4 (complete before this lesson)</li>
+                <li>Science notebook and pencil</li>
+                <li>This lesson page (all interactive activities embedded)</li>
+                <li>ENGAGE VR headset or desktop VR browser for the session at the end of the lesson</li>
+            </ul>
+        </div>
+
+        <!-- ===================== PART 1 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 1</span>&nbsp; Molecular Geometry and Polarity
+        </div>
+
+        <p>You have spent the past three weeks learning about atoms: their subatomic particles, their electron configurations, how electronegativity creates polarity in bonds. Now everything you have studied converges on a single molecule &mdash; H<sub>2</sub>O &mdash; that is so unremarkable in appearance, so abundant, so embedded in ordinary life, that its extraordinary chemistry goes almost unnoticed. It should not.</p>
+
+        <p>A water molecule consists of one oxygen atom bonded to two hydrogen atoms. Oxygen sits in Group 16 of the periodic table and has six valence electrons; it forms two covalent bonds with hydrogen, using two of those electrons per bond. After bonding, oxygen has two additional pairs of electrons left over &mdash; <strong>lone pairs</strong> &mdash; that do not participate in bonding but powerfully influence the molecule&rsquo;s shape.</p>
+
+        <p>Here is the key: those lone pairs take up space. According to <em>valence shell electron pair repulsion</em> (VSEPR) theory, electron pairs &mdash; whether bonding or lone &mdash; arrange themselves as far apart as possible to minimize repulsion. With two bonding pairs and two lone pairs around the oxygen, the lone pairs push the O&ndash;H bonds closer together, bending the molecule into a distinctive <strong>V-shape</strong> (also called bent geometry). The bond angle is approximately 104.5&deg;, slightly less than the 109.5&deg; of a perfect tetrahedral arrangement, compressed by the stronger repulsive force of the two lone pairs.</p>
+
+        <!-- Water geometry SVG visual -->
+        <div style="background: #0E1C42; border-radius: 10px; padding: 22px 28px; margin: 20px 0;">
+            <div style="font-size: 13px; color: #55C8E8; font-weight: 700; letter-spacing: 1.2px; margin-bottom: 16px; text-align: center;">WATER&rsquo;S BENT GEOMETRY &amp; PARTIAL CHARGES</div>
+            <div style="display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 40px;">
+                <!-- SVG: bent water molecule with partial charges -->
+                <svg width="240" height="200" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg" aria-label="Water molecule bent geometry with partial charges">
+                    <!-- Oxygen nucleus -->
+                    <circle cx="120" cy="110" r="28" fill="#C7922C" opacity="0.92"/>
+                    <text x="120" y="108" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">O</text>
+                    <text x="120" y="124" text-anchor="middle" fill="#FFE0A0" font-size="11">&delta;&minus;</text>
+
+                    <!-- Bond to left H -->
+                    <line x1="97" y1="93" x2="52" y2="60" stroke="#55C8E8" stroke-width="3" stroke-linecap="round"/>
+                    <!-- Bond to right H -->
+                    <line x1="143" y1="93" x2="188" y2="60" stroke="#55C8E8" stroke-width="3" stroke-linecap="round"/>
+
+                    <!-- Left H -->
+                    <circle cx="44" cy="52" r="18" fill="#2196D0" opacity="0.9"/>
+                    <text x="44" y="50" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">H</text>
+                    <text x="44" y="63" text-anchor="middle" fill="#A0D4FF" font-size="11">&delta;+</text>
+
+                    <!-- Right H -->
+                    <circle cx="196" cy="52" r="18" fill="#2196D0" opacity="0.9"/>
+                    <text x="196" y="50" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">H</text>
+                    <text x="196" y="63" text-anchor="middle" fill="#A0D4FF" font-size="11">&delta;+</text>
+
+                    <!-- Lone pairs (dashed ellipses) -->
+                    <ellipse cx="102" cy="138" rx="14" ry="8" fill="none" stroke="#FFC87A" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.8" transform="rotate(-20 102 138)"/>
+                    <ellipse cx="138" cy="138" rx="14" ry="8" fill="none" stroke="#FFC87A" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.8" transform="rotate(20 138 138)"/>
+
+                    <!-- Bond angle arc -->
+                    <path d="M 85 90 A 28 28 0 0 1 155 90" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <text x="120" y="79" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-size="10">104.5&deg;</text>
+                </svg>
+
+                <!-- Legend -->
+                <div style="color: rgba(255,255,255,0.8); font-size: 13px; line-height: 1.8; min-width: 200px; padding-top: 20px;">
+                    <div style="margin-bottom: 6px;"><span style="color: #C7922C; font-weight: 700;">Orange nucleus</span> &mdash; Oxygen (high electronegativity: 3.5)</div>
+                    <div style="margin-bottom: 6px;"><span style="color: #55C8E8; font-weight: 700;">Blue bond lines</span> &mdash; Polar O&ndash;H covalent bonds</div>
+                    <div style="margin-bottom: 6px;"><span style="color: #2196D0; font-weight: 700;">Blue nuclei</span> &mdash; Hydrogen (electronegativity: 2.1)</div>
+                    <div style="margin-bottom: 6px;"><span style="color: #FFC87A; font-weight: 700;">Gold dashes</span> &mdash; Lone electron pairs on O</div>
+                    <div style="margin-bottom: 6px;"><span style="color: #FFE0A0;">&delta;&minus;</span> on O, <span style="color: #A0D4FF;">&delta;+</span> on each H &mdash; partial charges</div>
+                    <div style="color: rgba(255,255,255,0.5); font-size: 12px; margin-top: 10px;">Bent (V-shape) geometry &mdash; bond angle ~104.5&deg;</div>
+                </div>
+            </div>
+        </div>
+
+        <p>Because oxygen is far more electronegative than hydrogen (3.5 vs. 2.1 on the Pauling scale), it pulls the shared electrons strongly toward itself. This creates <strong>partial charges</strong>: a partial negative charge (&delta;&minus;) on the oxygen and partial positive charges (&delta;+) on each hydrogen. The O&ndash;H bonds are polar bonds &mdash; not a surprise.</p>
+
+        <p>What makes water remarkable is the consequence of its <em>bent</em> geometry. When bond dipoles point in the same general direction, as they do in water&rsquo;s V-shape, they add together rather than canceling. The result is a <strong>net molecular dipole</strong> &mdash; the molecule as a whole is polar, with one end distinctly negative (the oxygen side) and one end distinctly positive (the hydrogen side). Compare this to carbon dioxide (CO<sub>2</sub>), which has two polar C=O bonds but is a <em>linear</em> molecule: its dipoles point in exactly opposite directions and cancel completely. CO<sub>2</sub> is nonpolar. Water is bent, so its dipoles do not cancel. That single geometric fact &mdash; bent vs. linear &mdash; makes the difference between a gas at room temperature and a liquid that covers two-thirds of a planet.</p>
+
+        <!-- REFLECTIVE WIDGET: CO2 vs H2O -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">REFLECT &middot; PART 1</div>
+            <div class="widget-question">CO<sub>2</sub> has polar C=O bonds but is a nonpolar molecule overall. Water has polar O&ndash;H bonds <em>and</em> is polar overall. What&rsquo;s the difference? Select the response that best captures your thinking.</div>
+            <div class="widget-options">
+                <button data-response="Exactly right. This is the critical distinction. CO₂ is linear: the two C=O bond dipoles point in exactly opposite directions (180° apart) and cancel each other out. The molecule has no net dipole — it is nonpolar. Water is bent: the two O-H bond dipoles point in directions that are roughly 104.5° apart, so they do not cancel. They add together to produce a net molecular dipole pointing toward the oxygen end. Geometry is not decoration — it determines polarity, and polarity determines nearly every unusual property water has.">CO₂ is linear, so its bond dipoles cancel. Water is bent, so its dipoles add together and produce a net dipole. Shape determines polarity.</button>
+                <button data-response="Not quite. Electronegativity differences do matter — they are what make each individual O-H bond polar in the first place. But CO₂ also has a large electronegativity difference between C and O, and it is still nonpolar overall. The reason is geometry, not just electronegativity. In a linear molecule, dipoles of equal magnitude pointing in opposite directions cancel completely, regardless of how large they are.">CO₂ has a smaller electronegativity difference than water, so its bonds are less polar.</button>
+                <button data-response="Close — you have identified that the number of atoms matters in terms of symmetry, but the key is not count but geometry. The crucial factor is whether the bond dipoles are arranged so they cancel or reinforce. A molecule can have many polar bonds and still be nonpolar if it is perfectly symmetrical (like CCl₄ — four polar bonds, tetrahedral geometry, zero net dipole). The reason CO₂'s dipoles cancel and water's don't is the difference between linear and bent geometry.">CO₂ has fewer atoms than water, which changes the polarity.</button>
+                <button data-response="A fair instinct — CO₂ is a gas and H₂O is a liquid at room temperature, and that does tell you something about intermolecular forces. But that difference is a consequence of polarity, not an explanation of it. The explanation starts with geometry: CO₂ is linear (dipoles cancel, nonpolar), water is bent (dipoles add, polar). Polarity then drives hydrogen bonding, which explains why water is liquid. You are reasoning in the right direction, but from effect back to cause.">CO₂ is a gas and water is a liquid, which means CO₂ must be nonpolar.</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- ===================== PART 2 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 2</span>&nbsp; Hydrogen Bonding
+        </div>
+
+        <p>Water&rsquo;s polarity creates an opportunity. The &delta;+ hydrogen of one water molecule is attracted to the &delta;&minus; oxygen of a neighboring molecule. This electrostatic attraction &mdash; between a slightly positive hydrogen of one molecule and the lone pair electrons on the oxygen of another &mdash; is called a <strong>hydrogen bond</strong>.</p>
+
+        <p>A hydrogen bond is not a covalent bond. It carries no shared electrons; it does not create a new molecule. It is a weak electrostatic attraction, roughly 5&ndash;10% as strong as a covalent bond. On its own, a single hydrogen bond would be trivially easy to break. But water does not form one hydrogen bond. Every water molecule can form <strong>up to four hydrogen bonds simultaneously</strong>: two through its hydrogen atoms (acting as donors) and two through its lone pairs on oxygen (acting as acceptors). The result is not a pair of molecules but a vast, constantly rearranging three-dimensional network. In liquid water, billions of hydrogen bonds form and break every nanosecond &mdash; but at any given moment, the network is dense and extensive. That network is the source of almost every unusual property water possesses.</p>
+
+        <!-- H-bond network visual -->
+        <div class="hbond-visual">
+            <div class="hbond-visual-title">HYDROGEN BOND NETWORK</div>
+            <svg width="420" height="280" viewBox="0 0 420 280" xmlns="http://www.w3.org/2000/svg" aria-label="Four water molecules connected by hydrogen bonds shown as dashed lines">
+
+                <!-- ===== MOLECULE 1 (center-left) ===== -->
+                <!-- O atom -->
+                <circle cx="150" cy="140" r="20" fill="#C7922C" opacity="0.92"/>
+                <text x="150" y="138" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">O</text>
+                <text x="150" y="152" text-anchor="middle" fill="#FFE0A0" font-size="10">&delta;&minus;</text>
+                <!-- H left -->
+                <line x1="132" y1="126" x2="100" y2="100" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="92" cy="92" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="92" y="90" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="92" y="102" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+                <!-- H right-down -->
+                <line x1="168" y1="153" x2="196" y2="178" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="204" cy="186" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="204" y="184" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="204" y="196" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+
+                <!-- ===== MOLECULE 2 (top-right) ===== -->
+                <circle cx="290" cy="80" r="20" fill="#C7922C" opacity="0.92"/>
+                <text x="290" y="78" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">O</text>
+                <text x="290" y="92" text-anchor="middle" fill="#FFE0A0" font-size="10">&delta;&minus;</text>
+                <line x1="308" y1="68" x2="334" y2="46" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="342" cy="38" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="342" y="36" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="342" y="48" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+                <line x1="272" y1="68" x2="248" y2="44" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="240" cy="36" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="240" y="34" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="240" y="46" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+
+                <!-- ===== MOLECULE 3 (bottom) ===== -->
+                <circle cx="290" cy="220" r="20" fill="#C7922C" opacity="0.92"/>
+                <text x="290" y="218" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">O</text>
+                <text x="290" y="232" text-anchor="middle" fill="#FFE0A0" font-size="10">&delta;&minus;</text>
+                <line x1="272" y1="232" x2="250" y2="254" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="242" cy="262" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="242" y="260" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="242" y="272" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+                <line x1="308" y1="232" x2="334" y2="254" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="342" cy="262" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="342" y="260" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="342" y="272" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+
+                <!-- ===== MOLECULE 4 (far left) ===== -->
+                <circle cx="42" cy="200" r="20" fill="#C7922C" opacity="0.92"/>
+                <text x="42" y="198" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">O</text>
+                <text x="42" y="212" text-anchor="middle" fill="#FFE0A0" font-size="10">&delta;&minus;</text>
+                <line x1="28" y1="186" x2="14" y2="168" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="10" cy="160" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="10" y="158" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="10" y="170" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+                <line x1="56" y1="214" x2="70" y2="232" stroke="#55C8E8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="78" cy="240" r="14" fill="#2196D0" opacity="0.9"/>
+                <text x="78" y="238" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">H</text>
+                <text x="78" y="250" text-anchor="middle" fill="#A0D4FF" font-size="9">&delta;+</text>
+
+                <!-- ===== HYDROGEN BONDS (dashed) ===== -->
+                <!-- M1 H-right to M3 O -->
+                <line x1="216" y1="184" x2="278" y2="210" stroke="#FFC87A" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85"/>
+                <!-- M1 H-left toward M4 O -->
+                <line x1="78" y1="96" x2="56" y2="152" stroke="#FFC87A" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85"/>
+                <!-- M2 H-left to M1 O -->
+                <line x1="228" y1="42" x2="162" y2="128" stroke="#FFC87A" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85"/>
+                <!-- M2 O to M1 H via lone pair -->
+                <line x1="278" y1="88" x2="204" y2="136" stroke="#FFC87A" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85"/>
+
+                <!-- Legend -->
+                <rect x="2" y="2" width="175" height="32" rx="4" fill="rgba(0,0,0,0.3)"/>
+                <line x1="10" y1="18" x2="38" y2="18" stroke="#FFC87A" stroke-width="2" stroke-dasharray="5 4"/>
+                <text x="44" y="22" fill="rgba(255,255,255,0.8)" font-size="11">Hydrogen bond (H-bond)</text>
+            </svg>
+            <p style="color: rgba(255,255,255,0.6); font-size: 12px; margin: 10px 0 0 0; text-align: center;">Each O forms up to 4 H-bonds (2 as donor through H, 2 as acceptor through lone pairs). In liquid water, billions of H-bonds connect molecules into a dynamic network.</p>
+        </div>
+
+        <p>It is worth emphasizing what hydrogen bonding is <em>not</em>. It is not a covalent bond &mdash; no electrons are shared. It is not an ionic bond &mdash; no electrons are transferred. It is a weak electrostatic interaction, the kind that forms between the positive end of one polar molecule and the negative end of another. What makes it unusual is the combination of water&rsquo;s small size, its high polarity, and its ability to act as both donor and acceptor simultaneously &mdash; four bonds per molecule, in all directions. The resulting network is what elevates water from an ordinary small molecule to the extraordinary substance it is.</p>
+
+        <!-- ===================== PART 3 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 3</span>&nbsp; Water&rsquo;s Six Anomalous Properties
+        </div>
+
+        <p>For a molecule with a molecular weight of only 18 g/mol &mdash; lighter than oxygen gas (32 g/mol) or nitrogen gas (28 g/mol) &mdash; water is bizarre. Almost every measurable property it has is far outside the range you would predict for a molecule of its size. Each anomaly traces back to hydrogen bonding, and each one matters enormously for life on Earth.</p>
+
+        <div class="property-cards">
+
+            <!-- Property 1 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">1</span>
+                    High Boiling Point (100&deg;C)
+                </div>
+                <p class="property-card-body">To boil, a liquid must overcome the intermolecular forces holding its molecules together. For water, those forces are the extensive hydrogen bond network. Each of the four hydrogen bonds per molecule must be broken or disrupted before water can escape into the gas phase &mdash; and that requires a great deal of energy. Hydrogen sulfide (H<sub>2</sub>S), the compound directly below water on the periodic table, has similarly sized molecules but cannot form hydrogen bonds (sulfur is not electronegative enough, and the S&ndash;H bond is too weak to be a hydrogen-bond donor). As a result, H<sub>2</sub>S boils at &minus;60&deg;C. If water behaved like a &ldquo;normal&rdquo; molecule of its size, it would boil well below 0&deg;C and Earth would have no liquid water. Life as we know it requires water to remain liquid across the temperature range that characterizes Earth&rsquo;s surface, and it does &mdash; because of hydrogen bonding.</p>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">2</span>
+                    Cohesion and Surface Tension
+                </div>
+                <p class="property-card-body"><strong>Cohesion</strong> is the tendency of water molecules to stick to <em>each other</em>, driven by hydrogen bonding. Water molecules at the surface have no neighbors above them, so they experience a net inward pull from the molecules below &mdash; producing <strong>surface tension</strong>, a thin elastic &ldquo;skin&rdquo; across the water&rsquo;s surface. Water has one of the highest surface tensions of any common liquid: about 72 mN/m at room temperature. This is why a water strider can walk across a pond without breaking through &mdash; its legs are supported by the surface tension created by water&rsquo;s hydrogen bond network. It is also why raindrops are spherical and why small insects drown in water far more readily than in other liquids.</p>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">3</span>
+                    Adhesion and Capillary Action
+                </div>
+                <p class="property-card-body"><strong>Adhesion</strong> is water&rsquo;s tendency to stick to <em>other polar surfaces</em>. When water contacts a polar or charged surface &mdash; glass, soil particles, or the cellulose walls of plant cells &mdash; the &delta;+ hydrogens and &delta;&minus; oxygen are attracted to the charges in that surface, pulling water toward it. This underlies <strong>capillary action</strong>: the ability of water to climb upward through narrow tubes against gravity. In a narrow glass tube, adhesion draws water molecules toward the glass walls; cohesion pulls the rest of the water column up behind them. Capillary action is how water and dissolved nutrients move from soil up through the roots, stem, and veins of a plant. A tall tree &mdash; some exceeding 100 meters in height &mdash; has no pump; it uses capillary action combined with evaporation at the leaves to draw water upward continuously.</p>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">4</span>
+                    Ice Is Less Dense Than Liquid Water
+                </div>
+                <p class="property-card-body">Most substances are denser in their solid form than in their liquid form &mdash; their molecules pack more tightly when they stop moving. Water is a famous exception. In liquid water, hydrogen bonds are constantly forming and breaking; the molecules are free to move, and on average they are relatively close together. When water freezes, the hydrogen bonds &ldquo;lock in&rdquo; permanently, forcing the molecules into a <strong>hexagonal lattice</strong> in which every oxygen is bonded to exactly four hydrogens in a rigid, open framework. This lattice has <em>more empty space</em> than liquid water, so ice is about 9% less dense than liquid water at 4&deg;C. The consequence is that ice floats. This seems trivial until you consider the alternative: if ice sank, ponds and lakes would freeze solid from the bottom up, killing everything in them. Instead, ice floats and forms an insulating layer at the surface, trapping liquid water beneath it and allowing aquatic life to survive winter &mdash; including virtually all of Florida&rsquo;s freshwater ecosystems during unusually cold snaps.</p>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">5</span>
+                    High Specific Heat Capacity
+                </div>
+                <p class="property-card-body">Specific heat capacity measures how much energy it takes to raise the temperature of one gram of a substance by one degree Celsius. Water&rsquo;s specific heat (4.18 J/g&deg;C) is extraordinarily high &mdash; higher than almost any other common substance. The reason is that much of the energy added to water goes not into speeding up the molecules (which is what we measure as temperature) but into disrupting hydrogen bonds. Before water can get hotter, a significant fraction of incoming energy must be spent breaking the H-bond network. This makes water a powerful <strong>thermal buffer</strong>. Oceans warm up slowly and cool down slowly, moderating the climate of coastal regions. Florida&rsquo;s Gulf and Atlantic coasts are significantly milder than inland areas at the same latitude partly because the surrounding ocean absorbs and releases heat slowly. Inside your body, water&rsquo;s high specific heat prevents your temperature from spiking dangerously during intense exercise or fever.</p>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="property-card">
+                <div class="property-card-title">
+                    <span class="property-card-num">6</span>
+                    Universal Solvent
+                </div>
+                <p class="property-card-body">Water is often called the &ldquo;universal solvent&rdquo; because it dissolves more substances than any other liquid. The mechanism is rooted in polarity. When an ionic compound like sodium chloride (NaCl) is placed in water, the &delta;&minus; oxygen atoms are attracted to the positive Na<sup>+</sup> ions and the &delta;+ hydrogens are attracted to the negative Cl<sup>&minus;</sup> ions. Water molecules cluster around each ion in a process called <strong>hydration</strong>, pulling the ions away from the crystal lattice one by one and surrounding them in solution. Polar organic molecules dissolve by similar electrostatic interactions. Nonpolar molecules &mdash; oils, waxes, fats &mdash; do <em>not</em> dissolve in water because they cannot interact favorably with the polar water network; this is the <strong>hydrophobic effect</strong>, and it drives some of the most important structures in biology (cell membranes, protein folding) as you will see in Module 3.</p>
+            </div>
+
+        </div>
+
+        <!-- EVALUATIVE WIDGET -->
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">CHECK YOUR UNDERSTANDING &middot; PART 3</div>
+            <div class="widget-question">Each question below describes an observation. Match it to the property of water &mdash; and trace it to hydrogen bonding. Select the best answer for each row.</div>
+
+            <div class="widget-row"
+                 data-correct="B"
+                 data-fb="Correct. When water evaporates from your skin, it carries away large amounts of heat energy — because it takes so much energy to break water's hydrogen bond network (high specific heat and high heat of vaporization). This is the mechanism of evaporative cooling. The energy used to overcome H-bonds is taken from your skin, lowering your temperature. Sweating is water's hydrogen-bonding network working as a heat sink."
+                 data-hint="Think about which property explains why water carries away so much energy when it evaporates. What is it about water's intermolecular forces that makes evaporation so energy-intensive?">
+                <div class="widget-row-prompt">After intense exercise, sweat evaporating from your skin cools your body significantly. Which property of water is primarily responsible, and why?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Cohesion — water molecules stick together and carry heat away as a unit.</button>
+                    <button data-choice="B">High specific heat / heat of vaporization — overcoming H-bonds requires large energy input, which is drawn from your skin.</button>
+                    <button data-choice="C">Adhesion — water sticks to your skin surface and removes heat by contact.</button>
+                    <button data-choice="D">Low density — water vapor is lighter than air and rises, taking heat with it.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="C"
+                 data-fb="Correct. The meniscus — the curved surface of water in a glass tube — forms because adhesion (water's attraction to the polar glass surface) pulls water upward along the walls. Cohesion then pulls the rest of the water column upward behind it. The water 'climbs' the glass slightly. In a nonpolar tube or with a nonpolar liquid, the meniscus would be flat or convex rather than concave."
+                 data-hint="In a narrow glass tube, water forms a concave curved surface (meniscus). This reflects water's tendency to stick to the glass walls — which property is that?">
+                <div class="widget-row-prompt">In a narrow glass tube, water forms a concave meniscus — it curves upward at the edges. Which property best explains this, and what is the mechanism?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Cohesion — water molecules pull each other toward the center of the tube, creating a dome shape.</button>
+                    <button data-choice="B">Low density — lighter water rises to the edges where there is less pressure.</button>
+                    <button data-choice="C">Adhesion — water's polar molecules are attracted to the polar glass surface and pull upward along the walls, creating a concave curve.</button>
+                    <button data-choice="D">High specific heat — glass and water exchange heat, changing the surface tension.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="A"
+                 data-fb="Correct. Ice floats because it is less dense than liquid water — and that is because ice's hydrogen bonds lock into an open hexagonal lattice with more empty space than liquid water. If ice were denser than liquid water (as is true for almost every other substance), it would sink to the bottom of ponds and lakes, which would freeze solid from the bottom up. Floating ice insulates the liquid water below, allowing aquatic life to survive."
+                 data-hint="Think about what allows fish to survive in frozen ponds. What unusual density property of ice is involved, and what determines that density?">
+                <div class="widget-row-prompt">Fish survive winter in a frozen pond by living in the liquid water beneath the ice. What property of water makes this possible, and how does it arise from molecular structure?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Ice is less dense than liquid water because hydrogen bonds in ice form an open hexagonal lattice — so ice floats and insulates the liquid below.</button>
+                    <button data-choice="B">Ice is denser than liquid water, so it sinks and traps warm water near the surface.</button>
+                    <button data-choice="C">Water's high specific heat keeps the pond from freezing all the way to the bottom.</button>
+                    <button data-choice="D">Adhesion holds water molecules to the pond floor, preventing complete freezing.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="D"
+                 data-fb="Correct. Salt (NaCl) dissolves in water because water molecules are polar: their δ− oxygen atoms are attracted to Na⁺ ions, and their δ+ hydrogen atoms are attracted to Cl⁻ ions. This electrostatic hydration pulls the ions away from the crystal lattice and keeps them separated in solution. Oil doesn't dissolve because it is nonpolar and cannot interact favorably with the polar water network — this is the hydrophobic effect."
+                 data-hint="Why does salt dissolve in water but oil doesn't? Focus on polarity and the nature of the interactions between water molecules and each solute.">
+                <div class="widget-row-prompt">Salt (NaCl) dissolves readily in water; cooking oil does not. What molecular property of water explains this difference?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Water's high specific heat allows it to absorb the energy needed to break the salt crystal, but not enough to dissolve oil.</button>
+                    <button data-choice="B">Water's cohesion keeps salt ions trapped at the surface while repelling oil.</button>
+                    <button data-choice="C">Ice-like hydrogen bonding in liquid water only interacts with crystalline solids like salt.</button>
+                    <button data-choice="D">Water is polar, so its δ− and δ+ ends attract and surround the ions in salt (hydration). Oil is nonpolar and cannot interact favorably with polar water — it is excluded (hydrophobic effect).</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- CROSS-DISCIPLINE CALLOUT -->
+        <div class="callout-cross">
+            <div class="callout-kicker">CROSS-UNIT CONNECTION &rarr; MODULE 3: MACROMOLECULES &amp; MODULE 7: ECOLOGY</div>
+            <p style="font-size: 15px; color: #1A3A2A; margin: 0 0 10px 0;">Water is the bridge from Module 2 to everything else in this course. <strong>Module 3 (Macromolecules):</strong> The hydrophobic effect &mdash; the tendency of nonpolar molecules to be excluded from water &mdash; is the driving force behind protein folding and cell membrane self-assembly. Proteins fold into specific three-dimensional shapes because their nonpolar (hydrophobic) amino acid side chains cluster together to avoid the surrounding water, while polar and charged side chains face outward. Cell membranes form spontaneously because phospholipids have a polar head that interacts with water and a nonpolar tail that does not; they self-assemble into bilayers to minimize contact between the nonpolar tails and the aqueous environment. Both structures &mdash; every enzyme, every cell membrane &mdash; depend on water&rsquo;s polarity at the molecular level. <strong>Module 7 (Ecology):</strong> Water&rsquo;s high specific heat moderates Florida&rsquo;s coastal climate. The Atlantic Ocean and Gulf of Mexico store heat in summer and release it slowly in winter, buffering coastal temperatures. This is not a metaphor &mdash; it is hydrogen bonding determining what ecosystems can exist where.</p>
+        </div>
+
+        <!-- HISTORY / SCIENCE CALLOUT (blue) -->
+        <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 24px 0;">
+            <div style="font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px;">SCIENCE AS PERSEVERANCE</div>
+            <div style="font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 10px;">What We Still Don&rsquo;t Know About Water</div>
+            <p style="font-size: 15px; color: #1a2340; margin-top: 0;">Water is the most studied molecule on Earth, and scientists still argue about it. Understanding water&rsquo;s precise molecular structure required generations of effort: the development of X-ray crystallography in the early twentieth century let researchers visualize the hexagonal lattice of ice. Neutron and X-ray scattering in the mid-twentieth century revealed the average geometry of liquid water. Nuclear magnetic resonance and ultrafast infrared spectroscopy in the late twentieth and early twenty-first centuries began to capture hydrogen bonds forming and breaking in real time. What emerged from all that work is a picture of liquid water not as a static structure but as a constantly fluctuating network that exists somewhere between order and disorder &mdash; and the exact nature of that fluctuation is still actively debated. Competing structural models of liquid water remain an open research question. Some questions require not one generation&rsquo;s perseverance, but many. The molecule you use to brush your teeth, the substance that makes up most of your body &mdash; it is not yet fully understood. That is the nature of science, and it is an invitation.</p>
+        </div>
+
+        <!-- NOTEBOOK ACTIVITY -->
+        <div class="section-title">Notebook Activity</div>
+        <div class="notebook-box">
+            <div class="nb-kicker">SCIENCE NOTEBOOK</div>
+            <p style="font-size: 15px; color: #3a2800; margin-top: 0;"><strong>Step 1 &mdash; Draw water and its neighbors.</strong> In your science notebook, draw a central water molecule and two neighboring water molecules (one above, one to the side). Label all of the following on your diagram: the bent geometry of each molecule, the &delta;+ on each hydrogen, the &delta;&minus; on each oxygen, and at least two hydrogen bonds shown as dashed lines between molecules. Include the approximate bond angle (104.5&deg;) on at least one molecule.</p>
+            <p style="font-size: 15px; color: #3a2800;"><strong>Step 2 &mdash; Written explanation.</strong> Below your diagram, write 3&ndash;4 sentences that do the following: Pick any two of water&rsquo;s special properties from Part 3. For each one, trace the causal chain from molecular structure to the observed property. Your explanation should be specific: name the partial charges, name the hydrogen bonds, and name the structural feature (bent geometry, hexagonal lattice, hydration shell, etc.) that produces the property you are describing. Do not simply state &ldquo;water has hydrogen bonds.&rdquo; Explain what hydrogen bonds do, structurally, to produce the effect.</p>
+            <p style="font-size: 14px; color: #6b4f1d; margin-bottom: 0;"><em>You will not submit this notebook activity separately &mdash; it prepares you for the VR session and for Assignment 4.4.</em></p>
+        </div>
+
+        <!-- VR SESSION -->
+        <div class="section-title">VR Laboratory Session</div>
+        <div class="vr-box">
+            <div class="vr-kicker">VR SESSION &mdash; EXPLORE A WATER MOLECULE IN 3D</div>
+            <div style="font-size: 16px; font-weight: 700; color: #0E3D22; margin-bottom: 8px;">Explore a Water Molecule in 3D</div>
+            <p style="font-size: 15px; color: #1A3A2A; margin-top: 0;">In this VR session, you will enter a molecular visualization environment and manipulate a water molecule in three dimensions. You will rotate the molecule to observe its bent geometry from multiple angles, visualize the electron density cloud (which concentrates around the oxygen), and observe a cluster of water molecules with hydrogen bonds highlighted as dynamic connections between molecules.</p>
+            <p style="font-size: 15px; color: #1A3A2A;"><strong>You are expected to complete all three tasks below</strong> before the session ends. The system will prompt you with questions at each stage.</p>
+            <div style="background: rgba(27,138,78,0.08); border-radius: 6px; padding: 14px 16px; margin-top: 10px;">
+                <div style="font-size: 12px; color: #1B8A4E; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 8px;">OBSERVE &rarr; QUESTION &rarr; PREDICT &rarr; INVESTIGATE &rarr; ANALYZE &rarr; DEFEND &rarr; EXTEND</div>
+                <ul style="font-size: 14px; color: #1A3A2A; line-height: 1.8; margin: 0; padding-left: 20px;">
+                    <li><strong>Identify polarity:</strong> Rotate the molecule and identify which end is &delta;&minus; (oxygen) and which ends are &delta;+ (hydrogens). Be prepared to explain why the electron density cloud is asymmetric.</li>
+                    <li><strong>Partial charges:</strong> In the electron density map view, identify where the electron cloud is most concentrated. Confirm that this matches the bent geometry described in today&rsquo;s lesson.</li>
+                    <li><strong>Two hydrogen bonds:</strong> In the cluster view, identify at least two hydrogen bonds: one where the central water molecule acts as a <em>donor</em> (its H is the bridge to a neighbor&rsquo;s O) and one where it acts as an <em>acceptor</em> (a neighbor&rsquo;s H bridges to its O lone pair). Explain why each bond forms where it does.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- WHAT YOU'LL DO NEXT -->
+        <div class="section-title">What You&rsquo;ll Do Next</div>
+        <div class="next-box">
+            <p style="font-size: 15px; color: #1a2340; margin: 0;">Your next step is <strong>Assignment 4.4</strong>, which applies the molecular reasoning from this lesson: connecting water&rsquo;s geometry to its polarity, tracing each anomalous property to hydrogen bonding, and writing a short CER argument connecting at least one of water&rsquo;s properties to a phenomenon you can observe.</p>
+        </div>
+
+        <!-- THE LONG VIEW -->
+        <div class="section-title">The Long View &mdash; Perseverance</div>
+        <div class="virtue-box">
+            <div class="virtue-kicker">VIRTUE OF THE WEEK &middot; PERSEVERANCE</div>
+            <div style="font-size: 16px; font-weight: 700; color: #5A3000; margin-bottom: 10px;">Water Is the Meeting Point</div>
+            <p style="font-size: 15px; color: #3a2000; margin-top: 0;">You began Module 2 with an atom: Democritus&rsquo;s indivisible particle, 2,500 years of philosophical argument, then Dalton, then Thomson, then Rutherford, then the quantum model. You learned about atomic number and mass number, about electron shells and energy levels, about electronegativity and polar bonds. You may have wondered, somewhere along the way, where all of this was going.</p>
+            <p style="font-size: 15px; color: #3a2000;">It was going here. To a molecule with a molecular weight of 18, a bent geometry forced by two lone pairs, partial charges that arise from a difference in electronegativity, and a network of hydrogen bonds that makes liquid water possible, that keeps ice floating, that lets trees reach 100 meters, that moderates the climate of every coastline on Earth. The atom studied for 2,500 years arrives, at the end of Module 2, at the molecule that makes life possible.</p>
+            <p style="font-size: 15px; color: #3a2000; margin-bottom: 0;">Every cell membrane you will study in Module 3, every DNA strand in Module 6, every enzyme that drives the reactions of life &mdash; all of it exists in a water environment. The course continues outward, from molecule to macromolecule to cell to ecosystem to cosmos, but the water you studied today runs through all of it. Perseverance means staying with a question long enough to see where it leads. Module 2 has been that journey. Now you know what it was building toward.</p>
+        </div>
+
+    </div><!-- end lesson-body -->
+
+    <!-- FOOTER -->
+    <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+        <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 2 &mdash; Atomic Theory</div>
+        <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

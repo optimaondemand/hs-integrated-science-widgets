@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 6.4: ATP</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA STRIP -->
+  <div style="background: #EEF1F8; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; font-size: 13px; color: #4A5568; display: flex; flex-wrap: wrap; gap: 18px;">
+    <span><strong style="color: #0E1C42;">Q1 &middot; Module 3</strong></span>
+    <span>Lesson 6.4</span>
+    <span>Topic: <strong style="color: #0E1C42;">ATP: Structure, Hydrolysis, and the Energy Cycle</strong></span>
+    <span>Module Theme: <strong style="color: #0E1C42;">Macromolecules</strong></span>
+  </div>
+
+  <!-- BODY -->
+  <div style="padding: 24px 34px;">
+
+    <!-- TITLE STRIP -->
+    <div style="background: #EEF1F8; border-left: 6px solid #0E1C42; border-radius: 4px; padding: 16px 22px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px;">Module 3 &mdash; Macromolecules &nbsp;|&nbsp; Week 6 &nbsp;|&nbsp; Lesson 4</div>
+      <div style="font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3;">Lesson 6.4 &mdash; ATP: The Universal Energy Currency of Living Cells</div>
+      <div style="font-size: 13px; color: #6B7280; margin-top: 6px;">Virtue of the Module: <strong style="color: #C7922C;">Honesty</strong></div>
+    </div>
+
+    <!-- TODAY'S FOCUS -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">Today's Focus</div>
+      <div style="font-size: 17px; color: #0E1C42; line-height: 1.6; font-style: italic;">Every process you have studied in Module 3 &mdash; protein folding, enzyme catalysis, DNA replication &mdash; requires energy. That energy, wherever it comes from originally, arrives at the cellular worksite in the form of one molecule. Understanding ATP closes the Module 3 loop: it connects the macromolecules to the work they do.</div>
+    </div>
+
+    <!-- OBJECTIVES -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 14px; color: #0E1C42; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 14px;">Learning Objectives</div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">1</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to identify the three components of ATP and explain where the energy available for hydrolysis comes from.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">2</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to explain how ATP hydrolysis is coupled to endergonic reactions, and how phosphorylation activates target molecules.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">3</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to evaluate the &ldquo;energy currency&rdquo; analogy: where it is accurate and where it breaks down.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT YOU NEED -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You Need</div>
+      <ul style="margin: 0; padding-left: 20px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li>Reading 6.4 completed before this lesson</li>
+        <li>Science notebook open and ready</li>
+        <li>ENGAGE VR headset charged and available</li>
+      </ul>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 1 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 1</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">The Structure of ATP and Where Its Energy Lives</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;"><strong>Adenosine triphosphate (ATP)</strong> is a modified nucleotide &mdash; the same type of molecule that serves as the monomer of RNA. Its three components are adenine (a nitrogenous base), ribose (a five-carbon sugar), and three phosphate groups linked in sequence. Adenine + ribose = adenosine. Adenosine + one phosphate = AMP. Adenosine + two phosphates = ADP. Adenosine + three phosphates = ATP.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">The chemical energy available in ATP is stored in the bonds between its second and third phosphate groups. These bonds are sometimes called &ldquo;high-energy phosphate bonds,&rdquo; though the energy does not literally reside in the bond itself &mdash; it is more accurate to say that the electrons in these bonds are not in their lowest possible energy state. The adjacent negatively charged phosphate groups repel each other; breaking the bond between them allows the electrons to move to a more stable configuration, releasing energy in the process.</p>
+
+      <!-- ATP STRUCTURE VISUAL -->
+      <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px;">
+        <div style="font-size: 12px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; font-weight: 700;">ATP Structure at a Glance</div>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 0; flex-wrap: wrap;">
+          <div style="background: #2A9D5C; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 80px;">
+            <div style="font-size: 20px; color: #FFFFFF; font-weight: 700;">A</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 4px;">Adenine</div>
+          </div>
+          <div style="width: 20px; height: 3px; background: #aac8e8;"></div>
+          <div style="background: #1B6A94; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 80px;">
+            <div style="font-size: 20px; color: #FFFFFF; font-weight: 700;">R</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 4px;">Ribose</div>
+          </div>
+          <div style="width: 20px; height: 3px; background: #aac8e8;"></div>
+          <div style="background: #5B6EAA; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 60px;">
+            <div style="font-size: 20px; color: #FFFFFF; font-weight: 700;">P</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 4px;">&alpha;</div>
+          </div>
+          <div style="width: 16px; height: 3px; background: #aac8e8;"></div>
+          <div style="background: #5B6EAA; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 60px;">
+            <div style="font-size: 20px; color: #FFFFFF; font-weight: 700;">P</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 4px;">&beta;</div>
+          </div>
+          <div style="width: 16px; height: 3px; background: #C7922C; border-style: dashed;"></div>
+          <div style="background: #C7922C; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 60px; border: 2px solid #f0c87a;">
+            <div style="font-size: 20px; color: #FFFFFF; font-weight: 700;">P</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.9); margin-top: 4px;">&gamma;</div>
+          </div>
+        </div>
+        <div style="color: rgba(255,255,255,0.6); font-size: 13px; margin-top: 14px; text-align: center;">Energy is released when the &gamma;-phosphate is cleaved (hydrolysis). The dashed line marks where the bond breaks.<br>ATP + H<sub>2</sub>O &rarr; ADP + P<sub>i</sub> + ~7.3 kcal/mol</div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0;">The hydrolysis reaction releases approximately 7.3 kilocalories per mole under standard conditions, and somewhat more under the conditions inside a living cell (where ATP concentration is relatively low and ADP concentration is higher, thermodynamically favoring hydrolysis). This is enough energy to drive most cellular reactions that require energy input. It is not so much energy that releasing it would be dangerously exothermic &mdash; ATP is a controlled, metered energy currency, not a bomb.</p>
+    </div>
+
+    <!-- VIRTUE THREAD -->
+    <div style="background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 4px; padding: 14px 18px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Virtue Thread &mdash; Honesty</div>
+      <p style="font-size: 15px; color: #3d2c00; line-height: 1.6; margin: 0;">ATP is the honest accounting system of the cell. A cell cannot fake having energy it does not possess: if the ATP pool is depleted, work stops. There is no deficit spending, no borrowing against future production. The energy books balance, exactly, every time. Thermodynamics is the reason &mdash; and it is also a model. The virtue of honesty requires a similar kind of accounting in our own reasoning: not spending credibility we have not earned, not claiming certainty about things we do not actually know.</p>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 2 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 2</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Coupled Reactions and Phosphorylation</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">ATP does not simply release energy into the cell to be picked up by whatever reaction needs it. Energy released from ATP is <strong>coupled</strong> to a specific endergonic reaction &mdash; the two reactions are linked so that the energy released by ATP hydrolysis directly drives the other reaction forward. This coupling is usually accomplished through <strong>phosphorylation</strong>: the terminal phosphate group released by ATP is transferred directly to a target molecule (a protein, a substrate, a transport molecule) rather than released as free inorganic phosphate.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">When a molecule is phosphorylated, its shape often changes &mdash; the addition of a negatively charged phosphate group alters electrostatic interactions within the protein, triggering a conformational change. This shape change can activate an enzyme (switch it from inactive to active), alter the binding affinity of a transporter, or change the shape of a motor protein so that it steps along a cytoskeletal track. Phosphorylation is the cell&rsquo;s most common molecular switch: on/off, active/inactive, open/closed.</p>
+
+      <div style="background: #EEF1F8; border-radius: 8px; padding: 20px 24px; margin-bottom: 18px;">
+        <div style="font-size: 13px; color: #0E1C42; font-weight: 700; margin-bottom: 14px;">How Coupling Works: A Simple Example</div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: #C0392B; color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 15px; color: #1a2340;">Glucose + phosphate &rarr; glucose-6-phosphate requires +3.3 kcal/mol (endergonic &mdash; cannot happen spontaneously).</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: #C0392B; color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 15px; color: #1a2340;">ATP hydrolysis releases &minus;7.3 kcal/mol (exergonic).</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: #2A9D5C; color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 15px; color: #1a2340;">Coupled reaction: Glucose + ATP &rarr; glucose-6-phosphate + ADP releases net &minus;4.0 kcal/mol. The coupling makes the endergonic step thermodynamically favorable.</div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0;">The ATP cycle is continuous and rapid. A human at rest produces and consumes approximately 40 kilograms of ATP per day &mdash; roughly equal to body weight, turned over continuously. No cell stores significant amounts of ATP; instead, ATP is regenerated from ADP almost as quickly as it is consumed. The energy sources for this regeneration are cellular respiration (in the mitochondria, using glucose and oxygen) and photosynthesis (in chloroplasts, using light energy). Both processes will be studied in detail in Module 4.</p>
+    </div>
+
+    <!-- REFLECT WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">REFLECT &mdash; THE ENERGY CURRENCY ANALOGY</div>
+      <div class="widget-question">The reading compares ATP to money: not the original source of value, but a convenient medium of exchange that can be spent on many different things. Every analogy has limits. Where does the money analogy for ATP break down?</div>
+      <div class="widget-options">
+        <button data-response="Precise thinking. Money can be stored indefinitely: a bank account does not drain to zero if you stop spending. ATP cannot be stored in large quantities — cells maintain only a small pool and must continuously regenerate it. If ATP regeneration stops (if oxygen is cut off, killing cellular respiration), the ATP pool is depleted in seconds, and work stops. There is no 'savings account' of ATP. The analogy also breaks down in that ATP is recycled — ADP becomes ATP again — while spent money does not become new money automatically. The recycling aspect makes ATP less like currency and more like a rechargeable battery.">Money can be stored; ATP cannot. Cells have no ATP savings account — it must be regenerated constantly.</button>
+        <button data-response="Good point. Every bill has the same face value; one dollar buys the same thing as any other dollar. But ATP's energy delivery depends on the coupled reaction it drives — the same ATP molecule delivers exactly the right amount of energy for one specific reaction, not a general reservoir that any reaction can draw from in any amount. The coupling mechanism makes ATP specific in ways that money is not. On the other hand, ATP is used across all types of cellular work (mechanical, chemical, transport), which is exactly what makes it currency-like. The analogy holds in some ways and fails in others — which is true of all analogies.">Money has the same value everywhere; ATP's energy delivery depends on the specific coupled reaction.</button>
+        <button data-response="Sharp. Money is created by governments through deliberate decisions. ATP is regenerated by physical chemistry — wherever there is a sufficiently exergonic reaction (cellular respiration, photosynthesis) the energy can drive ATP synthesis. No decision is made; thermodynamics makes it happen. Also, governments can print more money, potentially creating inflation; cells cannot print more ATP than their metabolic rate allows. The analogy is useful for explaining that ATP is an intermediate, not an original source of energy — but it fails to capture the strict thermodynamic constraints that govern ATP use.">Money is created by institutions; ATP regeneration is governed by thermodynamics, not decisions.</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 3 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 3</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Why ATP, and Not Something Else?</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Every living thing on Earth uses ATP as its energy currency &mdash; from the simplest known bacterium to the human nervous system. This universality is striking. Why ATP, specifically? The answer has two parts.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">The first is functional: ATP has the right properties. It is chemically stable enough to be synthesized and briefly stored without spontaneously hydrolysing, but reactive enough to be hydrolysed quickly by the enzymes that use it. Its hydrolysis releases approximately the right amount of energy &mdash; enough to drive most cellular reactions, not so much that the release is wasteful or damaging. Other possible high-energy phosphate compounds exist (creatine phosphate, PEP), but ATP is the central hub to which they all connect. The ATP/ADP ratio is also an excellent sensor of the cell&rsquo;s energy state: when ATP is high and ADP is low, the cell is energetically replete; when ADP accumulates, it signals a need for more ATP production, triggering metabolic acceleration.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">The second is evolutionary. ATP is a modified adenosine nucleotide &mdash; the same base, the same ribose, as in RNA. This may not be a coincidence. The <strong>RNA world hypothesis</strong> proposes that early life used RNA both as an information molecule and as a catalyst (since RNA can fold into three-dimensional shapes and catalyze reactions, as rRNA does in the ribosome today). In an RNA world, adenosine nucleotides with phosphate groups attached would already be present and available. ATP may have evolved its energy role before proteins took over catalysis &mdash; a vestige of the chemistry of early life carried forward because it worked, and because the biochemical machinery built around it was already too deeply embedded to replace.</p>
+
+      <!-- CONTEMPORARY CONNECTION -->
+      <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin-bottom: 18px;">
+        <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Contemporary Science &mdash; CRISPR and ATP</div>
+        <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Gene Editing Runs on the Same Currency</div>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">CRISPR-Cas9 gene editing &mdash; the technology that allows scientists to cut and rewrite DNA sequences with precision &mdash; depends entirely on ATP at every step. Transcribing the guide RNA that directs Cas9 to the target sequence requires ATP for the RNA polymerase enzyme. Repairing the DNA cut made by Cas9 requires ATP for the DNA repair enzymes. The entire cellular machinery that makes gene editing possible is ATP-powered.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">This connection matters because it illustrates the integration of Module 3: CRISPR uses proteins (Cas9 is a protein whose active site shape you now understand), nucleic acids (guide RNA directs the protein; DNA is the target), and ATP (energy for every enzymatic step). Every macromolecule class from this module is present in one biotechnology. Module 3 is not a list of topics &mdash; it is a set of tools that work together.</p>
+      </div>
+    </div>
+
+    <!-- CHECK UNDERSTANDING -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">CHECK YOUR UNDERSTANDING &mdash; ATP</div>
+      <div class="widget-question">Answer each question by selecting the best response.</div>
+
+      <div class="widget-row" data-correct="b" data-fb="Correct. ATP is adenosine triphosphate: adenine (the nitrogenous base) + ribose (a five-carbon sugar, the same as in RNA — not the deoxyribose of DNA) + three phosphate groups. The energy is stored in the bonds between the second and third phosphate groups." data-hint="ATP is a modified nucleotide. What are the three components of any nucleotide? Which sugar does ATP use — ribose or deoxyribose?">
+        <div class="widget-row-prompt">1. ATP is composed of which three components?</div>
+        <div class="widget-options">
+          <button data-choice="a">Adenine + deoxyribose + three phosphate groups</button>
+          <button data-choice="b">Adenine + ribose + three phosphate groups</button>
+          <button data-choice="c">Guanine + ribose + two phosphate groups</button>
+          <button data-choice="d">Adenine + glucose + three phosphate groups</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="d" data-fb="Correct. ATP hydrolysis releases energy; building a protein (forming peptide bonds) requires energy. In a coupled reaction, the energy released by ATP hydrolysis is used directly to drive the endergonic synthesis reaction. Without this coupling, the synthesis would not proceed spontaneously at the temperatures and concentrations found in living cells." data-hint="Remember: coupling means linking an exergonic reaction (ATP hydrolysis) to an endergonic one. Which answer pairs ATP hydrolysis with a reaction that needs energy?">
+        <div class="widget-row-prompt">2. Which of the following is the best example of ATP hydrolysis coupled to an endergonic reaction?</div>
+        <div class="widget-options">
+          <button data-choice="a">Glucose breaks down to pyruvate, releasing energy and producing ATP.</button>
+          <button data-choice="b">ADP is converted back to ATP using energy from cellular respiration.</button>
+          <button data-choice="c">A phosphate group is released from ATP as heat.</button>
+          <button data-choice="d">ATP hydrolysis provides energy to form a peptide bond during protein synthesis.</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="a" data-fb="Correct. ATP universality — the fact that every living organism uses the same energy currency — is one of the strongest evidence lines for the common ancestry of all life. If ATP evolved independently in different lineages, there would be no reason to expect them all to use the same molecule. The fact that all life shares ATP, ADP, and the same ATP synthase machinery reflects deep shared evolutionary history." data-hint="Think about what ATP universality implies about the relationship between all living organisms. Why would every known organism use exactly the same molecule for this role?">
+        <div class="widget-row-prompt">3. The universality of ATP across all known life is considered evidence for which scientific concept?</div>
+        <div class="widget-options">
+          <button data-choice="a">Common ancestry — all life shares a common evolutionary origin.</button>
+          <button data-choice="b">Spontaneous generation — ATP forms wherever water and phosphate are present.</button>
+          <button data-choice="c">Intelligent design — ATP is too complex to have evolved by chance.</button>
+          <button data-choice="d">Convergent evolution — all organisms independently developed the same energy system.</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Cross-Discipline Connection</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Module 4 (Cells): ATP Is the Currency of Metabolism</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">The most important forward connection in this course: everything you study in Module 4 (Cells) is built on ATP. Glycolysis, the Krebs cycle, oxidative phosphorylation, the electron transport chain, photosynthesis &mdash; each of these is either a process that <em>produces</em> ATP from nutrients or light, or a process that <em>uses</em> ATP to do cellular work. You cannot understand cellular metabolism without ATP, and you cannot understand ATP without the macromolecule chemistry of Module 3.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;"><strong>Also connected &mdash; Module 3 synthesis:</strong> ATP is itself a nucleotide (Lesson 6.3 connection), its hydrolysis is catalyzed by ATPase enzymes whose function depends on induced fit and active-site shape (Lesson 6.2 connection), and the ATP synthase protein that makes ATP in the mitochondria is a protein machine whose function depends entirely on its quaternary structure (Lesson 6.1 connection). Module 3 is not a list of disconnected topics. It is one story.</p>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div style="background: #FDF3E3; border: 1px solid #E8C87A; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Notebook Activity &mdash; Synthesis Map</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Week 6 Module Integration: All Four Lessons in One Diagram</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">This is your final Week 6 notebook entry. Draw a concept map connecting all four lessons of this week. Your map should include:</p>
+      <ul style="font-size: 15px; color: #1a2340; line-height: 1.8; margin: 0 0 10px 20px;">
+        <li>One box for each of the four topics: Protein Structure, Enzymes, Nucleic Acids, ATP</li>
+        <li>At least one connecting arrow between each topic, with a label explaining the connection</li>
+        <li>A note on how DNA (nucleic acid) specifies protein structure</li>
+        <li>A note on how ATP powers enzyme-catalyzed reactions</li>
+        <li>A note on what denaturation has in common with loss of enzyme function</li>
+      </ul>
+      <p style="font-size: 14px; color: #6B4F1D; font-style: italic; margin: 0;">A complete map should have no isolated nodes. Everything in Module 3 connects to everything else &mdash; your map should make that visible.</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div style="background: #E8F7EE; border: 1px solid #B2D8C0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1A6B3D; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">VR Session &mdash; ENGAGE Platform</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Build and Hydrolyze an ATP Molecule in 3D</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">In this session you will construct an ATP molecule from its components at molecular scale, perform a hydrolysis event, and observe the energy released driving a coupled endergonic reaction.</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px;">
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Starting Point</div>
+          <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">Component pieces of ATP (adenine, ribose, three phosphate groups) float in the workspace. An ATPase enzyme and a target molecule requiring phosphorylation are nearby.</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Your Task</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.7;">
+            <li>Assemble ATP correctly, labeling &alpha;, &beta;, &gamma; phosphates</li>
+            <li>Dock ATP into the ATPase active site and trigger hydrolysis</li>
+            <li>Observe the &gamma;-phosphate transferred to the target molecule; watch its shape change</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 10px 14px;">
+        <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 4px;">Expected Outcome</div>
+        <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Sketch the before-and-after of the coupled reaction in your notebook: ATP + target molecule &rarr; ADP + phosphorylated target. Note what changed in the target molecule&rsquo;s shape and one functional consequence of that change.</p>
+      </div>
+    </div>
+
+    <!-- WHAT'S NEXT -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You'll Do Next</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.6; margin: 0 0 8px 0;">Complete <strong>Assignment 6.4</strong> in Canvas. It asks you to draw and label an ATP diagram, explain a coupled reaction, and evaluate the energy-currency analogy.</p>
+      <p style="font-size: 14px; color: #4A5568; margin: 0 0 8px 0;">Then complete the <strong>Week 6 Reading Quiz</strong> in Canvas &mdash; 10 questions covering all four readings of this week.</p>
+      <p style="font-size: 14px; color: #4A5568; margin: 0;">Week 7 begins Module 3&rsquo;s final topic: <strong>Properties of Water</strong> &mdash; hydrogen bonding, cohesion, adhesion, specific heat capacity, and why water&rsquo;s unusual properties are essential for life as we know it.</p>
+    </div>
+
+    <!-- LONG VIEW -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">The Long View &mdash; Honesty and Accounting</div>
+      <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">The Books Always Balance</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">Thermodynamics is, at its core, an honesty system. Energy cannot be created or destroyed &mdash; only converted from one form to another, always with some loss to entropy along the way. A cell that claims to have done more work than its ATP pool allowed has violated thermodynamic law. No such cell exists. The books always balance.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">This is the final Honesty thread of Week 6: a virtue named in the context of a course on natural science is not separate from the science. Honesty, in the molecular world, is the impossibility of pretending to have resources you lack. Honesty, in the scientific world, is the requirement to report what you actually observed, give credit to who actually contributed, and follow the evidence wherever it leads &mdash; even when it leads somewhere inconvenient.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">You have now studied four of the five major classes of macromolecules &mdash; proteins, enzymes (a category of proteins), nucleic acids, and ATP (a modified nucleotide). Each connects to the others. Each is a chapter in the same story: how matter, organized by chemistry, becomes something that lives. Week 7 closes the Module 3 loop with water &mdash; the medium in which all of this chemistry takes place.</p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

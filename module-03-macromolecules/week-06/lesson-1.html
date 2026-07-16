@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 6.1: Protein Structure</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA STRIP -->
+  <div style="background: #EEF1F8; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; font-size: 13px; color: #4A5568; display: flex; flex-wrap: wrap; gap: 18px;">
+    <span><strong style="color: #0E1C42;">Q1 &middot; Module 3</strong></span>
+    <span>Lesson 6.1</span>
+    <span>Topic: <strong style="color: #0E1C42;">Protein Structure: Four Levels and Denaturation</strong></span>
+    <span>Module Theme: <strong style="color: #0E1C42;">Macromolecules</strong></span>
+  </div>
+
+  <!-- BODY -->
+  <div style="padding: 24px 34px;">
+
+    <!-- 1. TITLE STRIP -->
+    <div style="background: #EEF1F8; border-left: 6px solid #0E1C42; border-radius: 4px; padding: 16px 22px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px;">Module 3 &mdash; Macromolecules &nbsp;|&nbsp; Week 6 &nbsp;|&nbsp; Lesson 1</div>
+      <div style="font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3;">Lesson 6.1 &mdash; From Chain to Shape: The Four Levels of Protein Structure</div>
+      <div style="font-size: 13px; color: #6B7280; margin-top: 6px;">Virtue of the Module: <strong style="color: #C7922C;">Honesty</strong></div>
+    </div>
+
+    <!-- 2. TODAY'S FOCUS -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">Today's Focus</div>
+      <div style="font-size: 17px; color: #0E1C42; line-height: 1.6; font-style: italic;">Your DNA contains the recipe, but a protein is not the recipe &mdash; it is the dish. A linear sequence of amino acids somehow becomes a precise three-dimensional machine. How does a chain know how to fold into the right shape, and what happens to function when the shape is lost?</div>
+    </div>
+
+    <!-- 3. OBJECTIVES -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 14px; color: #0E1C42; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 14px;">Learning Objectives</div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">1</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to describe the four levels of protein structure and identify the type of bond or interaction responsible for each level.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">2</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to explain what denaturation is, name conditions that cause it, and connect loss of shape to loss of function.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">3</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to explain how Linus Pauling determined the alpha helix structure and what his method reveals about structure-first reasoning in science.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. WHAT YOU NEED -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You Need</div>
+      <ul style="margin: 0; padding-left: 20px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li>Reading 6.1 completed before this lesson</li>
+        <li>Science notebook open and ready</li>
+        <li>ENGAGE VR headset charged and available</li>
+      </ul>
+    </div>
+
+    <!-- DIVIDER -->
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 1 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 1</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Primary and Secondary Structure: The Backbone Takes Shape</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">A protein&rsquo;s <strong>primary structure</strong> is simply its amino acid sequence &mdash; the order in which amino acids are linked by peptide bonds. This sequence is entirely determined by the gene that encodes the protein: DNA specifies mRNA, mRNA is read by a ribosome, and the ribosome links amino acids in the order specified by the codons. The primary structure is the foundation of everything else. Two proteins with identical sequences will fold into identical shapes; one amino acid changed in the wrong position can completely alter function, as in sickle cell disease.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Once a polypeptide chain is synthesized, its backbone begins to organize itself through hydrogen bonds. These are bonds between the amino (&mdash;NH) and carbonyl (&mdash;C=O) groups of the backbone itself &mdash; not between R groups. These backbone interactions produce the <strong>secondary structure</strong>: regular, repeating patterns of folding that appear regardless of which amino acids are present.</p>
+
+      <!-- VISUAL: FOUR LEVELS -->
+      <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin-bottom: 18px;">
+        <div style="font-size: 12px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; font-weight: 700;">The Four Levels of Protein Structure</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px;">
+          <div style="background: #1B3060; border: 2px solid #C7922C; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #f0c87a; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Primary</div>
+            <div style="font-size: 14px; color: #FFFFFF; line-height: 1.5;">Amino acid sequence<br><span style="color: #aac8e8; font-size: 13px;">Bond: peptide (covalent)</span></div>
+          </div>
+          <div style="background: #1B3060; border: 2px solid #55C8E8; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #55C8E8; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Secondary</div>
+            <div style="font-size: 14px; color: #FFFFFF; line-height: 1.5;">Alpha helix / beta sheet<br><span style="color: #aac8e8; font-size: 13px;">Bond: H-bonds (backbone)</span></div>
+          </div>
+          <div style="background: #1B3060; border: 2px solid #4CAF8A; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #90e0c0; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Tertiary</div>
+            <div style="font-size: 14px; color: #FFFFFF; line-height: 1.5;">Overall 3D shape<br><span style="color: #aac8e8; font-size: 13px;">Bonds: R group interactions</span></div>
+          </div>
+          <div style="background: #1B3060; border: 2px solid #9B59B6; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #D7BDE2; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Quaternary</div>
+            <div style="font-size: 14px; color: #FFFFFF; line-height: 1.5;">Multiple subunits<br><span style="color: #aac8e8; font-size: 13px;">Bonds: same as tertiary</span></div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Two patterns dominate secondary structure. The <strong>alpha helix</strong> forms when the backbone coils into a tight right-handed spiral, stabilized by hydrogen bonds between amino acids four positions apart along the chain. R groups project outward from the coil. The <strong>beta pleated sheet</strong> forms when segments of the backbone stretch out and lie side by side, with hydrogen bonds forming between adjacent strands. The surface looks corrugated or pleated, with R groups projecting alternately above and below. Many proteins contain both: alpha-helical segments connected by loops to beta-sheet segments, all in the same molecule.</p>
+
+      <!-- VIRTUE THREAD -->
+      <div style="background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 4px; padding: 14px 18px; margin-bottom: 16px;">
+        <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Virtue Thread &mdash; Honesty</div>
+        <p style="font-size: 15px; color: #3d2c00; line-height: 1.6; margin: 0;">A protein&rsquo;s shape does not flatter it. The backbone will adopt whatever configuration the physics of hydrogen bonding demands &mdash; not what is convenient or wished for. The shape is an honest expression of the chemistry. This is the kind of honesty we should aspire to in our own reasoning: not the shape we want the argument to take, but the shape the evidence actually supports.</p>
+      </div>
+    </div>
+
+    <!-- REFLECT WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">REFLECT &mdash; SECONDARY STRUCTURE</div>
+      <div class="widget-question">Alpha helices and beta sheets are both formed by hydrogen bonds along the backbone &mdash; not between R groups. Why do you think the backbone bonds, rather than the R group bonds, produce these regular repeating patterns?</div>
+      <div class="widget-options">
+        <button data-response="Good thinking. The backbone is the same in every amino acid &mdash; it is the constant, repeating part of the chain. Because it is constant, its hydrogen-bonding potential is also constant and predictable. The result is a regular, repeating pattern: a helix or a sheet, not a random tangle. The R groups vary enormously between amino acids, so they cannot produce a regular pattern along the chain's length. What they can do is fold the chain back on itself in unique, protein-specific ways &mdash; which is exactly what happens at the tertiary level.">Because the backbone is the same in every amino acid, its bonding is regular and predictable.</button>
+        <button data-response="Exactly. If secondary structure depended on specific R group interactions, it would vary dramatically between proteins and could not produce the reliable, repeating patterns we actually see. The backbone is constant regardless of which amino acids are present — so its hydrogen bonds produce the same helix or sheet geometry every time. This is why the alpha helix was predictable from first principles: Pauling could reason about backbone geometry without knowing the sequence of any specific protein.">R group bonds vary too much between amino acids to produce a regular pattern.</button>
+        <button data-response="Interesting hypothesis, but this isn't quite right. Disulfide bonds between cysteine R groups do stabilize tertiary structure — but they are R group interactions, not backbone interactions, and they are not responsible for the regular patterns of secondary structure. Secondary structure requires the consistency that only backbone bonds can provide.">Because disulfide bonds form in the backbone and create the coiled structure.</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- DIVIDER -->
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 2 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 2</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Tertiary and Quaternary Structure: R Groups and Subunits</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;"><strong>Tertiary structure</strong> is the overall three-dimensional shape of a single polypeptide chain: how the alpha helices and beta sheets fold back on themselves to produce the final compact conformation. This level of folding is driven by interactions between R groups, which vary across the twenty amino acids and which can attract or repel one another across the full length of the chain.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Four types of interaction stabilize tertiary structure:</p>
+
+      <ul style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 18px 20px;">
+        <li><strong>Hydrophobic interactions (most common):</strong> Nonpolar R groups are repelled by the watery interior of the cell and cluster together in the protein&rsquo;s core, away from the aqueous environment. This hydrophobic core is the primary driving force of tertiary folding.</li>
+        <li><strong>Hydrogen bonds:</strong> Between polar R groups across the chain.</li>
+        <li><strong>Ionic bonds:</strong> Between positively and negatively charged R groups (electrostatic attraction).</li>
+        <li><strong>Disulfide bonds:</strong> Strong covalent bonds between two cysteine amino acids whose sulfur-containing R groups react with each other. These are the strongest interactions in tertiary structure.</li>
+      </ul>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Many functional proteins are assemblies of two or more polypeptide chains called <strong>subunits</strong>. The arrangement of these subunits is the <strong>quaternary structure</strong>. Hemoglobin, which carries oxygen in red blood cells, is the classic example: four subunits (two alpha chains and two beta chains) associate into a single functional unit. Quaternary structure often enables sophisticated regulation &mdash; binding of a molecule to one subunit can change the behavior of adjacent subunits, a phenomenon called <em>cooperativity</em>. Not every protein has quaternary structure; many are functional as single polypeptide chains.</p>
+    </div>
+
+    <!-- HISTORY CALLOUT -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">History of Science &mdash; Structure Before Sequence</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Linus Pauling and the Alpha Helix (1951)</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">In the late 1940s, Linus Pauling set out to determine the secondary structure of proteins not by sequencing them &mdash; which was not yet technically possible &mdash; but by reasoning from what he knew about the geometry of chemical bonds. He and his colleagues Robert Corey and Herman Branson built physical models from cardboard and wire, using precise measurements of bond lengths and angles from simpler amino acid crystals that had already been analyzed by X-ray diffraction. They asked: given these constraints, what shapes can a polypeptide backbone actually adopt?</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">The answer, published in 1951, was the alpha helix. Pauling showed that if the backbone adopts certain bond angles and every possible hydrogen bond forms, the chain must coil into a right-handed helix with a specific number of amino acids per turn. The geometry was not a guess &mdash; it was the only shape consistent with the constraints. The prediction was confirmed when X-ray data from helical proteins matched the model.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">What makes this episode instructive is the method: Pauling determined structure by reasoning from bond geometry before he had a single complete protein sequence. The physical chemistry came first. The sequence was, in a sense, irrelevant to secondary structure &mdash; because secondary structure is formed by the backbone, which is the same in every amino acid. His approach shows that scientific reasoning can sometimes predict what observation later confirms, when the underlying logic is sound.</p>
+    </div>
+
+    <!-- DIVIDER -->
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 3 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 3</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Denaturation: When the Shape Is Lost</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;"><strong>Denaturation</strong> is the disruption of a protein&rsquo;s secondary, tertiary, and/or quaternary structure &mdash; without breaking the peptide bonds of the primary structure. The amino acid sequence survives; the three-dimensional shape is destroyed. And since function depends on shape, a denatured protein cannot do its job.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Three conditions denature proteins:</p>
+
+      <ul style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 18px 20px;">
+        <li><strong>Heat:</strong> Thermal energy disrupts hydrogen bonds and hydrophobic interactions, causing the chain to unfold randomly. A cooked egg is the familiar example &mdash; the albumin proteins, normally soluble and transparent, denature and aggregate into solid white.</li>
+        <li><strong>Extreme pH:</strong> Acids and bases protonate or deprotonate charged R groups, destroying the ionic interactions that stabilize tertiary structure and altering the protein&rsquo;s overall shape.</li>
+        <li><strong>Denaturing chemicals:</strong> Agents such as urea compete with the protein&rsquo;s internal hydrogen bonds, breaking them by providing alternative bonding partners and causing the structure to unfold.</li>
+      </ul>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Can a denatured protein refold? Sometimes &mdash; but usually not. Small, simple proteins in dilute solution can refold spontaneously when denaturing conditions are removed, and this provides evidence that the amino acid sequence contains, in principle, the information needed to specify the final shape. But inside a real cell, denaturation is usually permanent: the unfolded chain is exposed to other proteins, aggregates with them, and cannot find its way back to the correct fold. Cellular quality control systems called <strong>chaperones</strong> exist precisely to prevent this: they bind to newly synthesized or partially unfolded proteins and guide correct folding. Without chaperones, even normal proteins in a normal cell would often misfold.</p>
+    </div>
+
+    <!-- CHECK UNDERSTANDING WIDGET -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">CHECK YOUR UNDERSTANDING &mdash; PROTEIN STRUCTURE AND DENATURATION</div>
+      <div class="widget-question">Answer each question by selecting the best response.</div>
+
+      <div class="widget-row" data-correct="b" data-fb="Correct. Secondary structure (alpha helices and beta sheets) is formed by hydrogen bonds between backbone atoms — specifically between the amino group of one amino acid and the carbonyl group of another, four positions away along the chain. R groups are not involved at this level." data-hint="Think about which part of the amino acid is the same in all twenty amino acids — the backbone or the R group. Secondary structure is formed by the constant part.">
+        <div class="widget-row-prompt">1. Which bonds are responsible for secondary protein structure (alpha helices and beta pleated sheets)?</div>
+        <div class="widget-options">
+          <button data-choice="a">Disulfide bonds between cysteine R groups</button>
+          <button data-choice="b">Hydrogen bonds between backbone amino and carbonyl groups</button>
+          <button data-choice="c">Ionic bonds between charged R groups</button>
+          <button data-choice="d">Peptide bonds between adjacent amino acids</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="c" data-fb="Correct. Hydrophobic interactions are the most common and dominant force in tertiary folding. Nonpolar R groups are repelled by the aqueous cell interior and cluster together in the protein's core, driving the chain into its compact three-dimensional shape." data-hint="Consider which R group interaction affects the most amino acids and is strongest overall. Remember that many amino acids have nonpolar R groups, and that proteins fold in an aqueous environment.">
+        <div class="widget-row-prompt">2. Which interaction is the most dominant force driving tertiary structure folding?</div>
+        <div class="widget-options">
+          <button data-choice="a">Ionic bonds between charged R groups</button>
+          <button data-choice="b">Disulfide bonds between cysteine residues</button>
+          <button data-choice="c">Hydrophobic interactions among nonpolar R groups</button>
+          <button data-choice="d">Hydrogen bonds between polar R groups</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="a" data-fb="Correct. Denaturation disrupts the higher-order structure — secondary, tertiary, quaternary — by breaking the noncovalent interactions that maintain the protein's shape. But the covalent peptide bonds of the primary structure are not broken by heat or pH change. The sequence is intact; the shape is gone." data-hint="Denaturation destroys shape without destroying the amino acid sequence. Which level of structure is defined by the sequence of amino acids linked by covalent peptide bonds?">
+        <div class="widget-row-prompt">3. A protein is denatured by high heat. Which level of structure is preserved after denaturation?</div>
+        <div class="widget-options">
+          <button data-choice="a">Primary structure (amino acid sequence)</button>
+          <button data-choice="b">Secondary structure (alpha helices)</button>
+          <button data-choice="c">Tertiary structure (overall 3D shape)</button>
+          <button data-choice="d">Quaternary structure (subunit arrangement)</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Cross-Discipline Connection</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Module 5 &mdash; Genetics: Where Primary Structure Comes From</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">Everything you studied today ultimately traces back to the gene. The sequence of amino acids that defines a protein&rsquo;s primary structure is specified by the nucleotide sequence of a gene in DNA. In Module 5 you will study how DNA is transcribed into messenger RNA, how mRNA is read by ribosomes, and how each three-nucleotide codon specifies a particular amino acid. The reason one amino acid substitution can cause sickle cell disease &mdash; changing the shape and therefore the function of hemoglobin &mdash; is exactly what you learned today: primary structure determines tertiary structure, and tertiary structure determines function.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;"><strong>Also coming in Module 4 &mdash; Cells:</strong> The enzymes you will study in Lesson 6.2 are proteins with precisely shaped active sites. Everything about enzyme function depends on tertiary structure. Denaturation is not just a chemistry topic &mdash; it is one of the primary mechanisms by which fever damages cell function.</p>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div style="background: #FDF3E3; border: 1px solid #E8C87A; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Notebook Activity &mdash; Diagram and Labeling</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">The Four Levels in Your Own Hand</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">In your science notebook, create a four-panel diagram showing each level of protein structure. For each panel:</p>
+      <ol style="font-size: 15px; color: #1a2340; line-height: 1.8; margin: 0 0 10px 20px;">
+        <li><strong>Draw a simple representation</strong> of the structural level (boxes for amino acids linked in a chain; a coil for the helix; a folded blob for tertiary; multiple blobs for quaternary).</li>
+        <li><strong>Label</strong> the structural level by name.</li>
+        <li><strong>Identify the bond or interaction type</strong> that produces or stabilizes this level.</li>
+        <li><strong>Add one sentence</strong> describing what is the same and what is different about this level compared with the one before it.</li>
+      </ol>
+      <p style="font-size: 14px; color: #6B4F1D; font-style: italic; margin: 0;">Precision matters here more than artistic quality. A clearly labeled simple diagram outperforms an elaborate unlabeled one. The goal is to show that you understand the progression from sequence to function.</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div style="background: #E8F7EE; border: 1px solid #B2D8C0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1A6B3D; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">VR Session &mdash; ENGAGE Platform</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Fold a Protein Through Its Four Levels of Structure</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">In this VR session you will guide a protein through each level of structural organization at molecular scale, experiencing the progression from a linear chain to a folded functional shape.</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px;">
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Starting Point</div>
+          <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">Begin with a primary sequence displayed as a linear chain of labeled amino acid tiles in 3D space.</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Your Task</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.7;">
+            <li>Step through each structural level using the progression controls</li>
+            <li>At each level, identify and label the bond type responsible</li>
+            <li>Record the visual change at each step in your notebook</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 10px 14px;">
+        <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 4px;">Expected Outcome</div>
+        <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Label all four structural levels with correct bond type at each. Observe how the final folded protein has a distinct surface shape. Describe in one sentence what would happen to this surface if the protein were denatured.</p>
+      </div>
+    </div>
+
+    <!-- WHAT'S NEXT -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You'll Do Next</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.6; margin: 0 0 8px 0;">Complete <strong>Assignment 6.1</strong> in Canvas. It asks you to diagram all four levels of protein structure, identify bond types at each level, and write a short explanation of how denaturation affects function.</p>
+      <p style="font-size: 14px; color: #4A5568; margin: 0;">Then proceed to <strong>Lesson 6.2 &mdash; Enzymes</strong>, where you will study how protein shape enables catalysis and what happens when enzyme shape is disrupted.</p>
+    </div>
+
+    <!-- LONG VIEW -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">The Long View &mdash; Honesty</div>
+      <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">Shape Does Not Lie</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">The virtue of this module is <strong>Honesty</strong>, and today&rsquo;s lesson connects to it in a specific way. A protein&rsquo;s shape is an honest expression of its chemistry. It cannot be what its chemistry does not allow. The alpha helix that Linus Pauling predicted from bond angles was not a convenient story about what the helix might look like; it was the only shape consistent with the underlying constraints. Pauling was not free to choose a more elegant or surprising structure. The physics chose it.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">Denaturation is, in its way, a story about the limits of pretending. A protein that has lost its shape cannot pretend to function. There is no workaround, no rebranding. Either the structure is intact, or the function is gone. That kind of unambiguous accountability &mdash; structure determines function, no exceptions &mdash; is something worth learning from the molecules we are made of.</p>
+    </div>
+
+  </div><!-- end body -->
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 14 · Lesson 4 — Sex-Linked Inheritance and Pedigree Analysis | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-connection { background: #F0EBF8; border-left: 5px solid #7B52A6; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-connection .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A2280; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 14 · Lesson 4</div>
+  <div><span class="label">Topic:</span> Sex-Linked Inheritance and Pedigree Analysis</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 14 · Lesson 4</div>
+  <h1>Reading the Family Record: Sex-Linked Genes and the Pedigree</h1>
+  <p class="subtitle">When a gene lives on the X chromosome, inheritance follows a distinctive pattern that has shaped families, royal dynasties, and medical histories across centuries. Learning to read a pedigree is learning to see inheritance in action.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Learning Objectives</h2>
+    <ul>
+      <li>I will be able to explain why X-linked recessive traits appear more frequently in males than females, using the concept of hemizygosity.</li>
+      <li>I will be able to predict the outcomes of crosses involving X-linked traits, including identifying carrier females and affected males.</li>
+      <li>I will be able to read a pedigree chart and identify the inheritance pattern (autosomal dominant, autosomal recessive, X-linked recessive) from the pattern of affected individuals.</li>
+      <li>I will be able to identify obligate carriers in a pedigree from the pattern of affected relatives.</li>
+    </ul>
+  </div>
+
+  <div class="callout-history callout">
+    <div class="callout-label">History of Science: Barbara McClintock and Genes That Move</div>
+    <p>In the 1940s and 1950s, Barbara McClintock was studying the genetics of corn at Cold Spring Harbor Laboratory and making one of the strangest discoveries in the history of genetics: genes that move. She found that certain genetic elements could jump from one position in the genome to another, causing changes in gene expression — including changes in the color patterns of corn kernels. She called these elements "transposons" and presented her findings to the genetics community in 1951.</p>
+    <p>The response was silence, skepticism, and dismissal. The prevailing view was that genomes were stable and fixed; the idea of elements that could relocate themselves was, to most geneticists, incomprehensible. McClintock largely withdrew from presenting her findings and continued working quietly on her own. She was not angry, by most accounts — she simply continued doing the work. Decades later, after molecular biology had developed the tools to directly observe and sequence DNA, transposable elements were found to be ubiquitous across virtually all genomes. In humans, transposons and their remnants make up roughly 45% of the genome. McClintock received the Nobel Prize in Physiology or Medicine in 1983 — thirty years after the discovery, and the only Nobel ever awarded for work in corn genetics. She was 81.</p>
+    <p>McClintock's story is not primarily one of injustice, though there is justice in it. It is a story about the courage to follow evidence into territory that no one else yet understands — and about the patience of a scientist who trusted her data more than she needed her peers' approval.</p>
+  </div>
+
+  <div class="card">
+    <h2>The Asymmetry of Sex Chromosomes</h2>
+    <p>In humans, sex is determined by a pair of chromosomes that are not fully homologous: the X chromosome (large, roughly 800 genes) and the Y chromosome (much smaller, roughly 70 protein-coding genes). Females inherit two X chromosomes (XX); males inherit one X and one Y (XY). The Y chromosome carries very few genes, most of which are related to male sex determination and sperm development.</p>
+    <p>This asymmetry matters for inheritance: many genes on the X chromosome have no corresponding gene on the Y chromosome. For any such X-linked gene, males have exactly one copy — the allele on their single X chromosome. They cannot be heterozygous for X-linked genes. Whatever allele they inherit, they express. This condition is called <strong>hemizygosity</strong>.</p>
+    <p>For females, X-linked inheritance follows the usual rules for autosomes: a dominant X-linked allele is expressed in one or two copies; a recessive X-linked allele is expressed only when both X chromosomes carry it. A female carrying one recessive X-linked allele and one dominant allele will appear unaffected — she is a <strong>carrier</strong>. She carries the allele and can pass it to her offspring without showing the trait herself.</p>
+
+    <h3>Why X-Linked Recessive Traits Are More Common in Males</h3>
+    <p>A male needs only one copy of an X-linked recessive allele to express the trait — he has no second X chromosome to provide a dominant allele. A female needs two copies. The probability of inheriting two copies of a recessive allele is much lower than inheriting one, which is why X-linked recessive traits — red-green color blindness, hemophilia A, Duchenne muscular dystrophy — are far more common in males than females. Approximately 8% of males have red-green color blindness; fewer than 0.5% of females do.</p>
+  </div>
+
+  <!-- SVG: X-linked cross and pedigree symbols -->
+  <div class="visual-card">
+    <div class="visual-title">X-Linked Recessive Cross: Carrier Mother × Unaffected Father</div>
+    <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">
+      <rect width="760" height="320" fill="#F7F9FC" rx="8"/>
+
+      <!-- Left: Cross diagram -->
+      <!-- Mother -->
+      <circle cx="140" cy="60" r="38" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <text x="140" y="54" text-anchor="middle" fill="#1565A0" font-weight="700" font-size="11">Mother</text>
+      <text x="140" y="70" text-anchor="middle" fill="#1565A0" font-size="13" font-weight="700">X&#x1D34;X&#x02B0;</text>
+      <text x="140" y="86" text-anchor="middle" fill="#1565A0" font-size="10">(carrier)</text>
+
+      <text x="240" y="66" text-anchor="middle" fill="#C7922C" font-size="24" font-weight="700">×</text>
+
+      <!-- Father -->
+      <rect x="282" y="22" width="76" height="76" rx="8" fill="#F7F9FC" stroke="#0E1C42" stroke-width="2"/>
+      <text x="320" y="54" text-anchor="middle" fill="#0E1C42" font-weight="700" font-size="11">Father</text>
+      <text x="320" y="70" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">X&#x1D34;Y</text>
+      <text x="320" y="86" text-anchor="middle" fill="#0E1C42" font-size="10">(unaffected)</text>
+
+      <!-- Gametes -->
+      <text x="140" y="126" text-anchor="middle" fill="#2196D0" font-size="11" font-weight="700">Gametes: X&#x1D34; and X&#x02B0;</text>
+      <text x="320" y="126" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">Gametes: X&#x1D34; and Y</text>
+
+      <!-- Punnett -->
+      <rect x="40" y="145" width="80" height="40" fill="#0E1C42"/>
+      <text x="80" y="170" text-anchor="middle" fill="#55C8E8" font-weight="700">X&#x1D34;</text>
+      <rect x="120" y="145" width="80" height="40" fill="#0E1C42"/>
+      <text x="160" y="170" text-anchor="middle" fill="#55C8E8" font-weight="700">Y</text>
+
+      <rect x="0" y="185" width="40" height="55" fill="#0E1C42"/>
+      <text x="20" y="216" text-anchor="middle" fill="#55C8E8" font-weight="700">X&#x1D34;</text>
+      <rect x="0" y="240" width="40" height="55" fill="#0E1C42"/>
+      <text x="20" y="271" text-anchor="middle" fill="#55C8E8" font-weight="700">X&#x02B0;</text>
+
+      <rect x="40" y="185" width="80" height="55" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="80" y="208" text-anchor="middle" fill="#1B6B3A" font-weight="700" font-size="11">X&#x1D34;X&#x1D34;</text>
+      <text x="80" y="228" text-anchor="middle" fill="#1B6B3A" font-size="10">unaffected daughter</text>
+
+      <rect x="120" y="185" width="80" height="55" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="160" y="208" text-anchor="middle" fill="#1B6B3A" font-weight="700" font-size="11">X&#x1D34;Y</text>
+      <text x="160" y="228" text-anchor="middle" fill="#1B6B3A" font-size="10">unaffected son</text>
+
+      <rect x="40" y="240" width="80" height="55" fill="#E8F6FB" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="80" y="263" text-anchor="middle" fill="#1565A0" font-weight="700" font-size="11">X&#x1D34;X&#x02B0;</text>
+      <text x="80" y="283" text-anchor="middle" fill="#1565A0" font-size="10">carrier daughter</text>
+
+      <rect x="120" y="240" width="80" height="55" fill="#FDECEA" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="160" y="263" text-anchor="middle" fill="#7B241C" font-weight="700" font-size="11">X&#x02B0;Y</text>
+      <text x="160" y="283" text-anchor="middle" fill="#7B241C" font-size="10">affected son</text>
+
+      <!-- Right: Pedigree symbols guide -->
+      <rect x="420" y="20" width="320" height="270" rx="8" fill="#fff" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="580" y="46" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">PEDIGREE SYMBOLS</text>
+
+      <!-- Square unaffected male -->
+      <rect x="450" y="65" width="30" height="30" rx="3" fill="#F7F9FC" stroke="#0E1C42" stroke-width="2"/>
+      <text x="490" y="85" fill="#0E1C42" font-size="11">Unaffected male</text>
+
+      <!-- Square affected male -->
+      <rect x="450" y="110" width="30" height="30" rx="3" fill="#0E1C42" stroke="#0E1C42" stroke-width="2"/>
+      <text x="490" y="130" fill="#0E1C42" font-size="11">Affected male</text>
+
+      <!-- Circle unaffected female -->
+      <circle cx="465" cy="168" r="15" fill="#F7F9FC" stroke="#0E1C42" stroke-width="2"/>
+      <text x="490" y="173" fill="#0E1C42" font-size="11">Unaffected female</text>
+
+      <!-- Circle affected female -->
+      <circle cx="465" cy="218" r="15" fill="#0E1C42" stroke="#0E1C42" stroke-width="2"/>
+      <text x="490" y="223" fill="#0E1C42" font-size="11">Affected female</text>
+
+      <!-- Half-filled circle (carrier) -->
+      <circle cx="465" cy="265" r="15" fill="#F7F9FC" stroke="#0E1C42" stroke-width="2"/>
+      <path d="M465,250 A15,15,0,0,1,465,280 Z" fill="#0E1C42"/>
+      <text x="490" y="270" fill="#0E1C42" font-size="11">Carrier female</text>
+
+      <!-- Generation labels -->
+      <text x="380" y="205" fill="#6B7A99" font-size="10">I</text>
+      <text x="380" y="260" fill="#6B7A99" font-size="10">II</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>Reading Pedigree Charts</h2>
+    <p>A pedigree is a family history diagram. It lets geneticists and physicians trace how a trait moves through generations — and, from the pattern of affected individuals, infer the mode of inheritance. Pedigrees use standard symbols: squares for males, circles for females; filled symbols for affected individuals; half-filled circles for carrier females; horizontal lines connecting mated pairs; vertical and branching lines connecting parents to offspring.</p>
+
+    <h3>Identifying the Inheritance Pattern</h3>
+    <p>Three questions guide interpretation:</p>
+    <ul>
+      <li><strong>Is the trait dominant or recessive?</strong> If two unaffected parents have an affected child, the trait must be recessive — both parents are carriers. If every affected individual has at least one affected parent, the trait may be dominant.</li>
+      <li><strong>Is the trait autosomal or X-linked?</strong> If affected males are far more common than affected females, and if the trait never passes from father to son, suspect X-linked recessive. Autosomal traits affect both sexes approximately equally.</li>
+      <li><strong>Who must be a carrier?</strong> A female who is unaffected but has an affected father and an affected son is certainly a carrier — she must carry the X-linked recessive allele, even though she does not express it. These "obligate carriers" can be identified from pedigree logic alone, without any genetic testing.</li>
+    </ul>
+
+    <h3>The Diagnostic Power of Pedigrees</h3>
+    <p>Before molecular genetics existed, pedigrees were the primary tool for tracing hereditary conditions through families. They remain important in genetic counseling: identifying the likely inheritance pattern from family history allows counselors to estimate the probability that a given individual carries a disease allele or will be affected, even before any molecular test is run. The reasoning is exactly the same as Mendel's — following alleles through generations using the laws of segregation and independent assortment.</p>
+  </div>
+
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — The Weight of What We Carry</div>
+    <p>Carrier status for a recessive condition is invisible. A carrier looks exactly like a non-carrier. They may live their entire life without knowing. But carriers can pass a condition to children who will be affected. Genetic information about carrier status is, therefore, not simply personal information — it is information that has consequences for people who do not yet exist. The question of whether to pursue carrier screening, what to do with the information when received, and how to share it with relatives who may also be at risk are questions that modern genetics has made real for millions of families. They are also profoundly ethical questions that no genetic test can answer. Responsibility, here, means asking: what do I owe the people who will inherit what I carry?</p>
+  </div>
+
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A woman is a carrier for red-green color blindness (X<sup>B</sup>X<sup>b</sup>). Her husband has normal color vision (X<sup>B</sup>Y). Which of the following correctly describes the probabilities for their children?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">All sons will be color blind and all daughters will be carriers. The mother always passes the recessive allele, so every son will be affected and every daughter will carry it.</button>
+      <button data-idx="1">Half of all sons will be color blind (X<sup>b</sup>Y) and half will have normal vision (X<sup>B</sup>Y). Half of all daughters will be carriers (X<sup>B</sup>X<sup>b</sup>) and half will have normal, non-carrier vision (X<sup>B</sup>X<sup>B</sup>). No daughters will be color blind.</button>
+      <button data-idx="2">One quarter of all children will be color blind. Color blindness affects sons and daughters equally in this cross because the trait is caused by a recessive allele.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. The carrier mother has two X chromosomes: X<sup>B</sup> and X<sup>b</sup>. She passes one or the other with equal probability. Sons who receive X<sup>b</sup> will be color blind (X<sup>b</sup>Y), but sons who receive X<sup>B</sup> will have normal vision (X<sup>B</sup>Y). So only half of sons are affected. Similarly, daughters receive either X<sup>B</sup> or X<sup>b</sup> from their mother, and always X<sup>B</sup> from their father (who has normal vision and passes his X to daughters). No daughter inherits two X<sup>b</sup> alleles, so no daughter is affected.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. The Punnett square for X<sup>B</sup>X<sup>b</sup> x X<sup>B</sup>Y gives four possible offspring: X<sup>B</sup>X<sup>B</sup> (normal daughter), X<sup>B</sup>X<sup>b</sup> (carrier daughter), X<sup>B</sup>Y (normal son), X<sup>b</sup>Y (color-blind son). Each occurs with 1/4 probability. Among sons (XY), half are color blind. Among daughters (XX), none are color blind (though half are carriers). This is the classic X-linked recessive pattern: only males are affected in this cross.</div>
+    <div class="reflect-response" id="reflect1-r2">X-linked traits do not affect both sexes equally. Males need only one X-linked recessive allele to be affected; females need two. Since the father in this cross has normal vision (X<sup>B</sup>Y), every daughter receives an X<sup>B</sup> from him and cannot be color blind regardless of what she receives from her mother. Only sons can be affected in this cross, and only half of them will be.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="false">
+            <td>An X-linked recessive trait can be passed from an affected father directly to his sons.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>A female who is unaffected but has both an affected father and an affected son must be a carrier for the X-linked recessive trait.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>If two unaffected parents have an affected child, the trait must be dominant, because dominant traits appear in every generation.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="widget-reset" data-target="check1">Reset</button>
+  </div>
+
+  <div class="callout-connection callout">
+    <div class="callout-label">Cross-Discipline Connection: Genetics to Evolution (Unit 6)</div>
+    <p>X-linked recessive traits illustrate an important evolutionary principle: the exposure of recessive alleles to selection is different depending on sex. A harmful recessive allele on the X chromosome is hidden in heterozygous females — selection cannot see it there. But in males, that same allele is always expressed, always exposed to selection. This means X-linked recessive alleles are purged from the population more efficiently in males than females, and can be "stored" in carrier females for many generations. The dynamics of X-linked inheritance are part of why certain conditions have the frequency they do in human populations. Evolutionary biology of Unit 6 will revisit exactly this question — how quickly selection can act on an allele depends in part on how often it is exposed to selection.</p>
+  </div>
+
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Pedigree Construction and Module Snapshot Preparation</div>
+    <p>This is the final VR session of Module 5. In this session, you will construct a three-generation pedigree in ENGAGE using Whiteboard IFX and standard pedigree symbols. The pedigree should show a family in which red-green color blindness appears in two males in Generation III, trace their inheritance back through a carrier female in Generation II, and identify the obligate carrier in Generation I. Use sticky notes to annotate the genotype of each individual. Then, for the Module 5 VR Snapshot, compile all your VR work from this module into a coherent summary scene: include your meiosis model (Week 13), your monohybrid cross (Lesson 1), your dihybrid grid (Lesson 2), your inheritance pattern comparisons (Lesson 3), and your pedigree (this session). Capture a spatial recording walking through the full scene, narrating the Module 5 story from meiosis through pedigree analysis. This recording is your snapshot submission.</p>
+  </div>
+
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>From Peas to Palaces: What Pedigrees Have Revealed</h2>
+    <p>The most famous pedigree in the history of genetics traces hemophilia A through the royal families of nineteenth-century Europe. Queen Victoria of England was a carrier. Through her many children, married into the royal families of Russia, Spain, and Prussia, the allele spread across European courts. Her grandson Alexei Romanov, heir to the Russian throne, had hemophilia — a condition that made any injury potentially fatal and that shaped the course of the last years of the Russian Empire. A single recessive allele on a single X chromosome, carried invisibly through a woman who ruled the most powerful empire on earth, left its mark on the history of three countries.</p>
+    <p>The pedigree is, in one sense, just a diagram. In another sense, it is the record of what biology is: inheritance, running through real people, shaping real lives, across real time. When you learn to read one, you are learning to see the laws you have studied this module playing out in the actual history of actual families. That is not a small thing.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 14 &middot; Lesson 4</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? 'Correct' : 'Not quite. See reading.';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected', 'correct', 'wrong'));
+    container.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    container.querySelectorAll('tr[data-answered]').forEach(r => {
+      delete r.dataset.answered;
+      r.querySelectorAll('.row-feedback').forEach(f => { f.textContent = ''; f.classList.remove('visible'); });
+    });
+  }
+});
+</script>
+</body>
+</html>

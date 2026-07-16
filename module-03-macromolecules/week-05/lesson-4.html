@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 5.4: Proteins</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+
+/* Page-level styles */
+.lesson-title-strip { background: #0E1C42; padding: 20px 34px 18px; border-bottom: 3px solid #55C8E8; margin-bottom: 0; }
+.lesson-title-strip h1 { margin: 0 0 4px; font-size: 26px; color: #ffffff; font-weight: 700; letter-spacing: 0.2px; }
+.lesson-title-strip .subtitle { font-size: 14px; color: #55C8E8; letter-spacing: 0.5px; }
+
+.body-content { padding: 24px 34px; }
+
+.focus-box { background: #EAF4FB; border-left: 5px solid #2196D0; border-radius: 6px; padding: 16px 20px; margin: 18px 0 24px; }
+.focus-box .kicker { font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+.focus-box p { margin: 0; font-size: 16px; color: #0E1C42; line-height: 1.65; font-style: italic; }
+
+.objectives-block { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.objectives-block h3 { margin: 0 0 12px; font-size: 13px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700; }
+.objectives-block ol { margin: 0; padding-left: 20px; }
+.objectives-block ol li { font-size: 15px; color: #0E1C42; line-height: 1.65; margin-bottom: 8px; }
+.objectives-block ol li:last-child { margin-bottom: 0; }
+
+.section-heading { font-size: 20px; color: #0E1C42; font-weight: 700; margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #55C8E8; }
+.section-sub { font-size: 16px; color: #1B2B5E; line-height: 1.7; margin: 0 0 14px; }
+
+.amino-structure { background: #FAFBFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 22px; margin: 16px 0; }
+.amino-structure h4 { margin: 0 0 12px; font-size: 14px; color: #0E1C42; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+.amino-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.amino-part { background: #ffffff; border: 1px solid #C5DCE5; border-radius: 6px; padding: 10px 14px; }
+.amino-part .part-label { font-size: 13px; font-weight: 700; color: #1B6A94; margin-bottom: 4px; }
+.amino-part .part-desc { font-size: 13px; color: #3A4A6E; line-height: 1.5; }
+
+.r-group-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+.r-group-table th { background: #0E1C42; color: #ffffff; padding: 9px 14px; text-align: left; font-weight: 600; font-size: 13px; }
+.r-group-table td { padding: 9px 14px; border-bottom: 1px solid #E5EAF4; color: #1a2340; line-height: 1.5; }
+.r-group-table tr:nth-child(even) td { background: #F4F7FC; }
+
+.dark-visual { background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin: 22px 0; color: #ffffff; }
+.dark-visual .vis-title { font-size: 13px; color: #55C8E8; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 16px; }
+.dark-visual .vis-body { font-size: 15px; color: rgba(255,255,255,0.88); line-height: 1.7; }
+
+.peptide-diagram { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.amino-box { background: rgba(255,255,255,0.12); border: 1.5px solid rgba(85,200,232,0.5); border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 130px; }
+.amino-box .aa-label { font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; margin-bottom: 6px; font-weight: 700; }
+.amino-box .aa-groups { font-size: 13px; color: rgba(255,255,255,0.9); line-height: 1.6; }
+.arrow-block { font-size: 26px; color: #55C8E8; font-weight: 700; }
+.result-box { background: rgba(42,157,92,0.18); border: 1.5px solid #2A9D5C; border-radius: 8px; padding: 12px 16px; text-align: center; min-width: 160px; }
+.result-box .r-label { font-size: 11px; color: #7FD3A4; letter-spacing: 0.5px; margin-bottom: 6px; font-weight: 700; }
+.result-box .r-detail { font-size: 13px; color: rgba(255,255,255,0.9); line-height: 1.6; }
+.terminus-row { display: flex; justify-content: space-between; margin-top: 14px; font-size: 13px; color: rgba(255,255,255,0.7); }
+.terminus-badge { background: rgba(255,255,255,0.1); border-radius: 4px; padding: 4px 10px; font-style: italic; }
+
+.sickle-callout { background: #FDF3E3; border: 1px solid #C7922C; border-left: 5px solid #C7922C; border-radius: 8px; padding: 16px 20px; margin: 16px 0; }
+.sickle-callout .sc-kicker { font-size: 11px; color: #6b4f1d; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px; }
+.sickle-callout p { margin: 0; font-size: 15px; color: #3A2A10; line-height: 1.65; }
+
+.virtue-thread { background: #F0F4FF; border: 1px solid #B8C8F0; border-left: 5px solid #3D5AFE; border-radius: 8px; padding: 16px 20px; margin: 18px 0; }
+.virtue-thread .vt-kicker { font-size: 11px; color: #3D5AFE; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+.virtue-thread p { margin: 0; font-size: 15px; color: #1a2340; line-height: 1.65; font-style: italic; }
+
+.protein-function-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 10px; margin-top: 16px; }
+.pf-card { background: rgba(255,255,255,0.1); border: 1px solid rgba(85,200,232,0.35); border-radius: 8px; padding: 13px 14px; }
+.pf-card .pf-cat { font-size: 13px; color: #55C8E8; font-weight: 700; margin-bottom: 5px; }
+.pf-card .pf-examples { font-size: 12px; color: rgba(255,255,255,0.78); line-height: 1.55; }
+
+.cross-discipline { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+.cross-discipline h3 { margin: 0 0 12px; font-size: 13px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700; }
+.cross-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.cross-link-card { flex: 1; min-width: 220px; background: #ffffff; border: 1px solid #C5DCE5; border-radius: 6px; padding: 12px 16px; }
+.cross-link-card .clc-module { font-size: 11px; font-weight: 700; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px; }
+.cross-link-card p { margin: 0; font-size: 14px; color: #1a2340; line-height: 1.55; }
+
+.notebook-activity { background: #F4F9FC; border: 1px solid #C5DCE5; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+.notebook-activity h3 { margin: 0 0 10px; font-size: 15px; color: #0E1C42; font-weight: 700; }
+.notebook-activity .na-kicker { font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 8px; }
+.notebook-activity ul { margin: 10px 0 0; padding-left: 20px; }
+.notebook-activity ul li { font-size: 14px; color: #1a2340; line-height: 1.65; margin-bottom: 4px; }
+.notebook-activity .na-prompt { margin: 12px 0 0; font-size: 15px; color: #0E1C42; line-height: 1.65; }
+
+.vr-session { background: #1A3A2A; border: 1px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 22px 0; }
+.vr-session .vr-kicker { font-size: 11px; color: #7FD3A4; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 8px; }
+.vr-session h3 { margin: 0 0 10px; font-size: 17px; color: #ffffff; font-weight: 700; }
+.vr-session p { margin: 0 0 10px; font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.65; }
+.vr-session .vr-details { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+.vr-detail-item { background: rgba(255,255,255,0.08); border-radius: 6px; padding: 10px 14px; flex: 1; min-width: 160px; }
+.vr-detail-item .vd-label { font-size: 11px; color: #7FD3A4; font-weight: 700; letter-spacing: 0.4px; margin-bottom: 4px; }
+.vr-detail-item .vd-text { font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.5; }
+
+.next-up { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 16px 22px; margin: 22px 0; display: flex; align-items: center; gap: 16px; }
+.next-up .nu-icon { font-size: 28px; flex-shrink: 0; }
+.next-up .nu-label { font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 4px; }
+.next-up .nu-title { font-size: 17px; color: #0E1C42; font-weight: 700; }
+.next-up .nu-desc { font-size: 14px; color: #3A4A6E; margin-top: 2px; line-height: 1.5; }
+
+.long-view { background: #0E1C42; border-radius: 10px; padding: 22px 28px; margin: 26px 0 10px; }
+.long-view .lv-kicker { font-size: 11px; color: #55C8E8; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 10px; }
+.long-view p { margin: 0; font-size: 16px; color: rgba(255,255,255,0.9); line-height: 1.75; font-style: italic; }
+
+.what-you-need { background: #F8F9FC; border: 1px solid #D0D9E8; border-radius: 8px; padding: 16px 22px; margin: 18px 0; }
+.what-you-need h3 { margin: 0 0 10px; font-size: 13px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700; }
+.need-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.need-item { background: #ffffff; border: 1px solid #C5DCE5; border-radius: 20px; padding: 5px 14px; font-size: 14px; color: #1a2340; }
+
+.metadata-bar { background: #F0F4FF; border-bottom: 1px solid #D0D9E8; padding: 8px 34px; display: flex; flex-wrap: wrap; gap: 18px; }
+.meta-pill { font-size: 12px; color: #3A4A8E; }
+.meta-pill strong { color: #0E1C42; }
+</style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+  <!-- PREVIEW BANNER -->
+  <div class="preview-banner">
+    <strong>Preview Mode:</strong> This page is formatted for Canvas LMS delivery. All interactive widgets are fully functional. &mdash; Optima Academy Online &middot; Integrated Science
+  </div>
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA BAR -->
+  <div class="metadata-bar">
+    <span class="meta-pill"><strong>Q1</strong> &middot; Module 3</span>
+    <span class="meta-pill"><strong>Lesson 5.4</strong></span>
+    <span class="meta-pill"><strong>Topic:</strong> Proteins</span>
+    <span class="meta-pill"><strong>Module Theme:</strong> Macromolecules</span>
+    <span class="meta-pill"><strong>Virtue:</strong> Honesty</span>
+  </div>
+
+  <!-- LESSON TITLE STRIP -->
+  <div class="lesson-title-strip">
+    <h1>Lesson 5.4 &mdash; Proteins: The Worker Molecules of Life</h1>
+    <div class="subtitle">MODULE 3 &middot; MACROMOLECULES &middot; WEEK 5 &middot; LESSON 4</div>
+  </div>
+
+  <!-- BODY CONTENT -->
+  <div class="body-content">
+
+    <!-- TODAY'S FOCUS -->
+    <div class="focus-box">
+      <div class="kicker">Today's Focus</div>
+      <p>There are only 20 amino acids. From those 20, your body builds tens of thousands of different proteins &mdash; each with a unique shape and a specific job. How?</p>
+    </div>
+
+    <!-- OBJECTIVES -->
+    <div class="objectives-block">
+      <h3>Learning Objectives</h3>
+      <ol>
+        <li>I will be able to describe the general structure of an amino acid and explain the role of the R group in determining its properties.</li>
+        <li>I will be able to explain how peptide bonds form through dehydration synthesis and identify what a polypeptide is.</li>
+        <li>I will be able to define primary structure and explain why the sequence of amino acids determines a protein's ultimate function.</li>
+      </ol>
+    </div>
+
+    <!-- WHAT YOU NEED -->
+    <div class="what-you-need">
+      <h3>What You Need</h3>
+      <div class="need-list">
+        <span class="need-item">Science notebook</span>
+        <span class="need-item">Pencil or pen</span>
+        <span class="need-item">Colored pencils (optional)</span>
+        <span class="need-item">VR headset (for VR session)</span>
+      </div>
+    </div>
+
+    <!-- PART 1: AMINO ACIDS -->
+    <div class="section-heading">Part 1 &mdash; Amino Acids: The Building Blocks</div>
+
+    <p class="section-sub">Every protein in your body is assembled from the same small set of building blocks: <strong>amino acids</strong>. There are 20 of them. That's it. Twenty molecules, and from them your cells construct hemoglobin, insulin, collagen, antibodies, enzymes, and thousands more.</p>
+
+    <div class="amino-structure">
+      <h4>General Structure of an Amino Acid</h4>
+      <p style="font-size: 14px; color: #3A4A6E; line-height: 1.65; margin: 0 0 14px;">Every amino acid shares the same backbone. Four components are always present, bonded to a central <strong>alpha carbon</strong>:</p>
+      <div class="amino-parts">
+        <div class="amino-part">
+          <div class="part-label">Alpha Carbon (C&alpha;)</div>
+          <div class="part-desc">The central carbon atom to which all other groups attach. The hub of the molecule.</div>
+        </div>
+        <div class="amino-part">
+          <div class="part-label">Amino Group (&minus;NH&#8322;)</div>
+          <div class="part-desc">A nitrogen-hydrogen group. This is the "amino" in amino acid. It forms the N-terminus end of a peptide chain.</div>
+        </div>
+        <div class="amino-part">
+          <div class="part-label">Carboxyl Group (&minus;COOH)</div>
+          <div class="part-desc">An acidic carbon-oxygen group. This is the "acid" in amino acid. It forms the C-terminus end of a chain.</div>
+        </div>
+        <div class="amino-part">
+          <div class="part-label">Hydrogen (&minus;H)</div>
+          <div class="part-desc">A single hydrogen atom. Present in every amino acid, same position, no variation.</div>
+        </div>
+        <div class="amino-part" style="border-left: 3px solid #2196D0;">
+          <div class="part-label" style="color: #2196D0;">R Group (Side Chain)</div>
+          <div class="part-desc"><strong>The variable part.</strong> This is what makes each of the 20 amino acids different from the others. Everything else is identical.</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="section-sub">The R group is the key. Twenty different R groups. Twenty different amino acids. R groups range from simple (&minus;H in glycine) to complex ringed structures (tryptophan). Their chemical character determines everything:</p>
+
+    <table class="r-group-table">
+      <thead>
+        <tr>
+          <th>R Group Type</th>
+          <th>Character</th>
+          <th>Behavior in Water</th>
+          <th>Effect on Protein</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nonpolar / aliphatic</td>
+          <td>Carbon-hydrogen chains; no charge</td>
+          <td>Hydrophobic &mdash; avoids water</td>
+          <td>Tends to fold inward, away from aqueous environment</td>
+        </tr>
+        <tr>
+          <td>Polar / uncharged</td>
+          <td>Contains &minus;OH, &minus;SH, or &minus;NH groups</td>
+          <td>Hydrophilic &mdash; interacts with water</td>
+          <td>Tends to face outward; can form hydrogen bonds</td>
+        </tr>
+        <tr>
+          <td>Electrically charged</td>
+          <td>Positive or negative charge at cell pH</td>
+          <td>Strongly hydrophilic</td>
+          <td>Drives ionic interactions; critical for enzyme active sites</td>
+        </tr>
+        <tr>
+          <td>Aromatic</td>
+          <td>Ring structures; partially nonpolar</td>
+          <td>Mostly hydrophobic</td>
+          <td>Stacking interactions; structural stability</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="section-sub">The R group determines how each amino acid interacts with its neighbors and with water &mdash; and therefore how the protein folds into its three-dimensional shape. Shape determines function. It all begins here, with the R group.</p>
+
+    <!-- REFLECTIVE WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">OW-REFLECT &middot; STOP AND THINK</div>
+      <div class="widget-question">There are only 20 amino acids, but your body makes tens of thousands of different proteins. How is that possible from just 20 building blocks?</div>
+      <div class="widget-options">
+        <button data-response="Exactly right. The key is sequence and length. With 20 amino acids and chains hundreds of amino acids long, the number of possible combinations is astronomical &mdash; more than enough to encode tens of thousands of unique proteins with different shapes and functions. It's like an alphabet: 26 letters, infinite words.">The sequence and order can vary infinitely &mdash; like letters forming different words</button>
+        <button data-response="Not quite. While cells can modify proteins after assembly (post-translational modifications), that's not how the basic diversity of proteins is generated. The real answer is about sequence variation &mdash; the specific order of amino acids along the chain creates unique shapes and functions.">Cells chemically modify the amino acids to create new ones</button>
+        <button data-response="Close, but the emphasis is misplaced. Cells don't combine amino acids into entirely new types &mdash; the 20 stay as 20. The diversity comes from the order in which those 20 are arranged in chains of varying length. Sequence is the source of variety.">Each protein uses a unique combination of only a few of the 20 amino acids</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- PART 2: PEPTIDE BONDS -->
+    <div class="section-heading">Part 2 &mdash; Peptide Bonds and Polypeptides</div>
+
+    <p class="section-sub">Amino acids must be linked together to build proteins. That linkage is formed by a specific type of covalent bond: the <strong>peptide bond</strong>.</p>
+
+    <p class="section-sub">The process is <strong>dehydration synthesis</strong> &mdash; the same mechanism that links glucose monomers into starch and glycerol with fatty acids into lipids. Here, the <strong>carboxyl group (&minus;COOH)</strong> of one amino acid reacts with the <strong>amino group (&minus;NH&#8322;)</strong> of the next. A molecule of water (H&#8322;O) is released. What remains is a <strong>C&minus;N peptide bond</strong> connecting the two amino acids.</p>
+
+    <div class="dark-visual">
+      <div class="vis-title">Peptide Bond Formation</div>
+      <div class="vis-body">
+
+        <div class="peptide-diagram">
+          <div class="amino-box">
+            <div class="aa-label">Amino Acid 1</div>
+            <div class="aa-groups">
+              H&#8322;N&minus;CH(R&#8321;)&minus;<span style="color:#FFD166;">&minus;COOH</span>
+            </div>
+          </div>
+          <div style="font-size: 14px; color: rgba(255,255,255,0.6); font-style: italic;">+</div>
+          <div class="amino-box">
+            <div class="aa-label">Amino Acid 2</div>
+            <div class="aa-groups">
+              <span style="color:#FFD166;">H&#8322;N&minus;</span>CH(R&#8322;)&minus;COOH
+            </div>
+          </div>
+          <div class="arrow-block">&rarr;</div>
+          <div class="result-box">
+            <div class="r-label">Dipeptide + Water</div>
+            <div class="r-detail">H&#8322;N&minus;CH(R&#8321;)&minus;<span style="color:#7FD3A4;font-weight:700;">C(O)&minus;N(H)</span>&minus;CH(R&#8322;)&minus;COOH<br/>
+            <span style="font-size: 11px; margin-top: 4px; display:block; color: rgba(255,255,255,0.6);">+ H&#8322;O released</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top: 12px; font-size: 14px; color: rgba(255,255,255,0.8); line-height: 1.65;">
+          The <strong style="color:#7FD3A4;">highlighted C&minus;N bond</strong> is the peptide bond. It is a covalent bond with partial double-bond character &mdash; rigid, planar, and not freely rotating. This rigidity constrains how the backbone can fold, and becomes important when you study secondary structure in the next lesson.
+        </div>
+
+        <div class="terminus-row">
+          <div class="terminus-badge">&#8592; N-terminus (free amino group, &minus;NH&#8322;)</div>
+          <div class="terminus-badge">C-terminus (free carboxyl group, &minus;COOH) &#8594;</div>
+        </div>
+
+      </div>
+    </div>
+
+    <p class="section-sub">A chain of amino acids linked by peptide bonds is called a <strong>polypeptide</strong>. The polypeptide has two ends: the <strong>N-terminus</strong> (the free amino group end) and the <strong>C-terminus</strong> (the free carboxyl group end). This directionality is not trivial &mdash; when the ribosome builds a protein, it always reads from 5&prime; to 3&prime; on the mRNA and builds the polypeptide from N-terminus to C-terminus. You will revisit this in Module 5 when you study translation.</p>
+
+    <div class="virtue-thread">
+      <div class="vt-kicker">Virtue &middot; Honesty</div>
+      <p>The peptide bond forms by the rules of chemistry &mdash; exactly where it forms, exactly what is released, exactly what constraints it places on the backbone. There is no ambiguity here, no room for approximation. A scientist who understands this structure must represent it honestly, because misrepresenting even the directionality of the chain (N to C vs. C to N) would lead to incorrect predictions about how the protein is built and how it behaves.</p>
+    </div>
+
+    <!-- PART 3: PRIMARY STRUCTURE -->
+    <div class="section-heading">Part 3 &mdash; Primary Structure: Sequence Is Everything</div>
+
+    <p class="section-sub">Proteins have four levels of structure. This lesson focuses on the first: <strong>primary structure</strong>.</p>
+
+    <p class="section-sub"><strong>Primary structure</strong> is the exact linear sequence of amino acids in a polypeptide, read from the N-terminus to the C-terminus. It is written like a string of abbreviations: Met-Ala-Gly-Leu-Val&hellip; or in one-letter code: MAGLV&hellip;</p>
+
+    <p class="section-sub">Primary structure is determined by the gene that encodes the protein. The DNA sequence specifies the mRNA sequence, which specifies the amino acid sequence &mdash; the central dogma. This is the connection to Module 5 (Genetics). For now, understand this: <em>the primary structure is a molecular instruction set written in DNA.</em></p>
+
+    <p class="section-sub" style="margin-top: 14px;"><strong>Why does sequence matter so much?</strong> Because the primary structure directly determines the secondary, tertiary, and quaternary structures &mdash; that is, how the protein folds. And folding determines shape. And shape determines function. A single amino acid substitution in the wrong position can collapse that entire chain of consequence.</p>
+
+    <div class="sickle-callout">
+      <div class="sc-kicker">Real-World Connection &middot; Sickle Cell Disease</div>
+      <p>Hemoglobin &mdash; the protein that carries oxygen in red blood cells &mdash; contains two alpha chains and two beta chains. In sickle cell disease, a single nucleotide change in the DNA results in <strong>valine</strong> being inserted at position 6 of the beta chain instead of <strong>glutamic acid</strong>. One amino acid out of 146. Glutamic acid has a charged, hydrophilic R group; valine has a nonpolar, hydrophobic R group. That single substitution causes the hemoglobin molecules to stick together under low-oxygen conditions, distorting the red blood cells into a sickle shape. The cells become rigid, clog vessels, and break apart. One amino acid. Thousands of lives affected. You will return to this in the Module 5 CER assignment.</p>
+    </div>
+
+    <div class="virtue-thread">
+      <div class="vt-kicker">Virtue &middot; Honesty &mdash; The Molecule Does Not Forgive Errors</div>
+      <p>The protein sequence does not forgive errors. One wrong amino acid in the right place and the molecule fails &mdash; or worse, it fails in a way that causes harm. The chemistry tells the truth about what was encoded in the DNA. A scientist who studies proteins carries a particular obligation to honesty: to report sequences accurately, to acknowledge substitutions, to not smooth over the data. The molecule is already being honest. The scientist studying it should be, too.</p>
+    </div>
+
+    <!-- PROTEIN FUNCTION PREVIEW -->
+    <div class="dark-visual">
+      <div class="vis-title">What Proteins Do &mdash; Six Categories of Function</div>
+      <div class="vis-body">
+        <p style="margin: 0 0 14px; font-size: 14px; color: rgba(255,255,255,0.75);">Proteins are the most functionally diverse molecules in biology. The same basic polymer &mdash; amino acids linked by peptide bonds &mdash; can fold into a shape that catalyzes a reaction, carries oxygen, transmits a hormone signal, or forms the structural scaffold of your hair. The function follows entirely from the structure, which follows entirely from the sequence.</p>
+        <div class="protein-function-grid">
+          <div class="pf-card">
+            <div class="pf-cat">Enzymes</div>
+            <div class="pf-examples">Amylase (digests starch), DNA polymerase (replicates DNA), pepsin (digests proteins)</div>
+          </div>
+          <div class="pf-card">
+            <div class="pf-cat">Structural</div>
+            <div class="pf-examples">Keratin (hair, nails), collagen (connective tissue), elastin (skin elasticity)</div>
+          </div>
+          <div class="pf-card">
+            <div class="pf-cat">Transport</div>
+            <div class="pf-examples">Hemoglobin (carries O&#8322;), channel proteins (move ions across membranes)</div>
+          </div>
+          <div class="pf-card">
+            <div class="pf-cat">Signaling / Hormones</div>
+            <div class="pf-examples">Insulin (regulates blood glucose), growth hormone, glucagon</div>
+          </div>
+          <div class="pf-card">
+            <div class="pf-cat">Defense</div>
+            <div class="pf-examples">Antibodies (immunoglobulins) that recognize and neutralize pathogens</div>
+          </div>
+          <div class="pf-card">
+            <div class="pf-cat">Motor / Movement</div>
+            <div class="pf-examples">Myosin and actin (muscle contraction), dynein and kinesin (cell transport)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EVALUATIVE WIDGET -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">OW-SELECT &middot; CHECK YOUR UNDERSTANDING</div>
+      <div class="widget-question">Answer each question below. Select the best response.</div>
+
+      <div class="widget-row"
+           data-correct="A"
+           data-fb="Correct. The R group (side chain) is the variable component of an amino acid. All 20 amino acids share the same backbone &mdash; alpha carbon, amino group, carboxyl group, and hydrogen. Only the R group differs, and those differences in chemical character produce the 20 distinct amino acids."
+           data-hint="Not quite. Think about what part of an amino acid is different between, say, glycine and tryptophan. The backbone (amino group, carboxyl group, alpha carbon) is the same in all 20. What varies?">
+        <div class="widget-row-prompt">1. Which part of an amino acid varies among the 20 different types?</div>
+        <div class="widget-options">
+          <button data-choice="A">The R group (side chain)</button>
+          <button data-choice="B">The amino group (&minus;NH&#8322;)</button>
+          <button data-choice="C">The carboxyl group (&minus;COOH)</button>
+          <button data-choice="D">The alpha carbon</button>
+        </div>
+      </div>
+
+      <div class="widget-row"
+           data-correct="B"
+           data-fb="Correct. Amino acids in a polypeptide are linked by peptide bonds &mdash; covalent C&minus;N bonds formed between the carboxyl group of one amino acid and the amino group of the next, with water released in the process (dehydration synthesis)."
+           data-hint="Not quite. The bond between amino acids is not a glycosidic bond (that links monosaccharides) or an ester bond (that links fatty acids to glycerol). Review the mechanism of peptide bond formation &mdash; which groups react, and what is released?">
+        <div class="widget-row-prompt">2. What type of bond links amino acids together in a polypeptide?</div>
+        <div class="widget-options">
+          <button data-choice="A">Glycosidic bond</button>
+          <button data-choice="B">Peptide bond</button>
+          <button data-choice="C">Ester bond</button>
+          <button data-choice="D">Hydrogen bond</button>
+        </div>
+      </div>
+
+      <div class="widget-row"
+           data-correct="C"
+           data-fb="Correct. A protein's primary structure &mdash; the exact linear sequence of amino acids &mdash; is determined by the gene (DNA sequence) that encodes that protein. The DNA sequence specifies the mRNA codon sequence, which the ribosome uses to assemble the amino acid chain. This is the central dogma, previewed here and fully developed in Module 5."
+           data-hint="Not quite. The primary structure is not determined by the protein itself, the environment, or random assembly. Something encoded in the nucleus specifies exactly which amino acid goes in each position. What molecule carries that instruction?">
+        <div class="widget-row-prompt">3. What determines the primary structure (amino acid sequence) of a protein?</div>
+        <div class="widget-options">
+          <button data-choice="A">The shape of the protein's active site</button>
+          <button data-choice="B">The temperature and pH of the cell environment</button>
+          <button data-choice="C">The gene (DNA sequence) that encodes the protein</button>
+          <button data-choice="D">Random assembly by the ribosome</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset All</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE CALLOUT -->
+    <div class="cross-discipline">
+      <h3>Cross-Discipline Connection</h3>
+      <p style="font-size: 14px; color: #3A4A6E; margin: 0 0 10px; line-height: 1.6;">Proteins connect this module in two directions &mdash; backward to what you already know, and forward to what you are building toward.</p>
+      <div class="cross-links">
+        <div class="cross-link-card">
+          <div class="clc-module">Forward &rarr; Module 5 &middot; Genetics</div>
+          <p>The sequence of amino acids in a protein is encoded in DNA and transcribed into mRNA. The ribosome reads that mRNA (codon by codon) and assembles the polypeptide from N-terminus to C-terminus. The central dogma &mdash; DNA &rarr; RNA &rarr; Protein &mdash; is the molecular explanation for why primary structure is determined by the gene. Sickle cell disease will be revisited as a CER case study.</p>
+        </div>
+        <div class="cross-link-card">
+          <div class="clc-module">Backward &larr; Module 2 &middot; Atomic Theory</div>
+          <p>The interactions that shape a protein &mdash; hydrogen bonds between polar R groups, hydrophobic clustering of nonpolar R groups, ionic attractions between charged R groups &mdash; are exactly the types of atomic-level forces studied in Module 2. Electronegativity, partial charges, and bond polarity are not abstract concepts. They are the forces that fold every protein in your body right now.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div class="notebook-activity">
+      <div class="na-kicker">Notebook Activity</div>
+      <h3>Draw and Explain: Peptide Bond Formation</h3>
+      <p style="font-size: 15px; color: #0E1C42; margin: 0 0 10px; line-height: 1.65;">In your science notebook, complete the following:</p>
+      <p style="font-size: 14px; font-weight: 700; color: #1B6A94; margin: 0 0 6px;">Part A &mdash; Diagram</p>
+      <p style="font-size: 14px; color: #1a2340; margin: 0 0 10px; line-height: 1.65;">Draw two amino acids and show the formation of a peptide bond between them. Your diagram must label all of the following:</p>
+      <ul>
+        <li>Amino group (&minus;NH&#8322;)</li>
+        <li>Carboxyl group (&minus;COOH)</li>
+        <li>R group (side chain) on each amino acid &mdash; they can be different</li>
+        <li>The peptide bond (C&minus;N) that forms</li>
+        <li>The water molecule (H&#8322;O) released</li>
+        <li>N-terminus of the resulting dipeptide</li>
+        <li>C-terminus of the resulting dipeptide</li>
+      </ul>
+      <p style="font-size: 14px; font-weight: 700; color: #1B6A94; margin: 12px 0 6px;">Part B &mdash; Written Response</p>
+      <p class="na-prompt">Write 2&ndash;3 sentences: <em>Why does the primary structure (amino acid sequence) of a protein determine its function?</em> Use the terms "R group," "folding," and "shape" in your response.</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div class="vr-session">
+      <div class="vr-kicker">VR Session &middot; Module 3</div>
+      <h3>Build a Polypeptide in 3D</h3>
+      <p>Put on your headset. In this session, you will work with amino acid tiles and link them together using peptide bonds in a three-dimensional workspace. Pay close attention to the R groups &mdash; each tile shows the side chain, and you will be able to observe how different R group characters (nonpolar vs. polar vs. charged) affect the orientation of each amino acid as you build the chain.</p>
+      <div class="vr-details">
+        <div class="vr-detail-item">
+          <div class="vd-label">Starting Condition</div>
+          <div class="vd-text">5 amino acid tiles &mdash; mixed R group types provided in the workspace</div>
+        </div>
+        <div class="vr-detail-item">
+          <div class="vd-label">Expected Outcome</div>
+          <div class="vd-text">Build a 5-amino-acid polypeptide chain; label all 4 peptide bonds, the N-terminus, and the C-terminus</div>
+        </div>
+        <div class="vr-detail-item">
+          <div class="vd-label">Observation Prompt</div>
+          <div class="vd-text">Note which R groups face away from the chain and which cluster together &mdash; your first preview of protein folding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT YOU'LL DO NEXT -->
+    <div class="next-up">
+      <div class="nu-icon">&#128196;</div>
+      <div>
+        <div class="nu-label">What You'll Do Next</div>
+        <div class="nu-title">Assignment 5.4</div>
+        <div class="nu-desc">Apply what you learned about amino acid structure, peptide bond formation, and primary structure. You will analyze a protein sequence scenario and explain the consequences of an amino acid substitution.</div>
+      </div>
+    </div>
+
+    <!-- THE LONG VIEW -->
+    <div class="long-view">
+      <div class="lv-kicker">The Long View &middot; Honesty</div>
+      <p>Twenty amino acids. Thousands of proteins. The difference between a functional enzyme and a misfolded one can be a single wrong amino acid &mdash; as sickle cell disease makes plain. The molecule does not lie about what was encoded in the DNA. It builds exactly what it was told to build. If there is an error in the sequence, the protein will carry that error, and the organism may carry the consequences. The scientist who studies proteins inherits that same obligation: to report what is actually there, not what was hoped for. To acknowledge the substitution, name the residue, describe the effect. Honesty in science is not just a virtue &mdash; it is the condition that makes discovery possible. The molecule is already being honest. So must the scientist be.</p>
+    </div>
+
+  </div><!-- /.body-content -->
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div><!-- /.canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

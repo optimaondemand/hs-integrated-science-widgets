@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 13 · Lesson 4 — Nondisjunction and Chromosomal Aneuploidy | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 20px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-contemporary { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-contemporary .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+  /* condition cards */
+  .condition-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0; }
+  .condition-card { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 16px 18px; }
+  .condition-card .cc-label { font-size: 12px; font-weight: 700; color: #0E1C42; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
+  .condition-card .cc-karyo { font-size: 18px; font-weight: 700; color: #2196D0; margin-bottom: 6px; }
+  .condition-card p { font-size: 13px; line-height: 1.6; color: #1A202C; margin-bottom: 0; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 13 · Lesson 4</div>
+  <div><span class="label">Topic:</span> Nondisjunction and Chromosomal Aneuploidy</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 13 · Lesson 4</div>
+  <h1>When Meiosis Errs: Nondisjunction and Its Consequences</h1>
+  <p class="subtitle">Meiosis normally segregates chromosomes with extraordinary precision — but not always. When chromosome separation fails, the result is aneuploidy: cells with the wrong chromosome number. Understanding how meiotic errors occur, what conditions they produce, and what science can now detect about them before birth is both a biological and a human story.</p>
+</div>
+
+<div class="page-body">
+
+  <!-- Opening card -->
+  <div class="card">
+    <h2>The Accuracy Problem</h2>
+    <p>The spindle assembly checkpoint, the precise regulation of cohesin, the shugoshin protection mechanism — all of the machinery studied in the past three lessons exists to ensure that every gamete receives exactly one copy of each chromosome. Most of the time, it works. But meiosis is not perfect, and errors in chromosome segregation are, in fact, surprisingly common in human reproduction.</p>
+    <p>The term for a failure of chromosomes or chromatids to separate properly during meiosis is <strong>nondisjunction</strong>. It can occur during Meiosis I — when homologous chromosomes fail to separate — or during Meiosis II — when sister chromatids fail to separate. In either case, the result is gametes with either one extra chromosome (n + 1) or one missing chromosome (n − 1). When a gamete with the wrong chromosome number fertilizes a normal gamete, the resulting embryo has either 47 chromosomes (<strong>trisomy</strong>, 2n + 1) or 45 chromosomes (<strong>monosomy</strong>, 2n − 1).</p>
+    <p>Most aneuploid embryos do not survive to birth. The miscarriage rate from chromosomal aneuploidy is very high — many early pregnancies are lost before a woman even knows she is pregnant, and chromosomal errors are the most common single cause. But some aneuploidies are compatible with development and birth.</p>
+  </div>
+
+  <!-- SVG: Nondisjunction diagram -->
+  <div class="visual-card">
+    <div class="visual-title">Nondisjunction in Meiosis I vs. Meiosis II — Comparison of Outcomes</div>
+    <svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="340" fill="#F7F9FC" rx="8"/>
+
+      <!-- Left column: Normal Meiosis -->
+      <text x="105" y="22" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">Normal Meiosis</text>
+      <text x="105" y="36" text-anchor="middle" fill="#6B7A99" font-size="10">All gametes: n = 23</text>
+
+      <!-- Starting diploid cell -->
+      <ellipse cx="105" cy="72" rx="44" ry="28" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <rect x="86" y="66" width="10" height="20" rx="3" fill="#C7922C"/>
+      <rect x="96" y="66" width="10" height="20" rx="3" fill="#C7922C" opacity=".5"/>
+      <rect x="108" y="66" width="10" height="20" rx="3" fill="#0E1C42"/>
+      <rect x="118" y="66" width="10" height="20" rx="3" fill="#0E1C42" opacity=".5"/>
+      <text x="105" y="113" text-anchor="middle" fill="#1565A0" font-size="10">2n, before meiosis</text>
+
+      <!-- Normal M1 outputs -->
+      <line x1="105" y1="122" x2="60" y2="142" stroke="#2196D0" stroke-width="1.5"/>
+      <line x1="105" y1="122" x2="150" y2="142" stroke="#2196D0" stroke-width="1.5"/>
+      <ellipse cx="60" cy="160" rx="34" ry="24" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="46" y="154" width="10" height="16" rx="3" fill="#C7922C"/>
+      <rect x="56" y="154" width="10" height="16" rx="3" fill="#C7922C" opacity=".5"/>
+      <ellipse cx="150" cy="160" rx="34" ry="24" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="136" y="154" width="10" height="16" rx="3" fill="#0E1C42"/>
+      <rect x="146" y="154" width="10" height="16" rx="3" fill="#0E1C42" opacity=".5"/>
+      <text x="105" y="200" text-anchor="middle" fill="#1B6B3A" font-size="10">After Meiosis I: 2 haploid cells</text>
+
+      <!-- Normal M2 outputs -->
+      <line x1="60" y1="185" x2="28" y2="210" stroke="#2A9D5C" stroke-width="1.5"/>
+      <line x1="60" y1="185" x2="92" y2="210" stroke="#2A9D5C" stroke-width="1.5"/>
+      <line x1="150" y1="185" x2="118" y2="210" stroke="#2A9D5C" stroke-width="1.5"/>
+      <line x1="150" y1="185" x2="182" y2="210" stroke="#2A9D5C" stroke-width="1.5"/>
+
+      <ellipse cx="28" cy="228" rx="26" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="22" y="223" width="12" height="10" rx="2" fill="#C7922C"/>
+      <ellipse cx="92" cy="228" rx="26" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="86" y="223" width="12" height="10" rx="2" fill="#C7922C" opacity=".7"/>
+      <ellipse cx="118" cy="228" rx="26" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="112" y="223" width="12" height="10" rx="2" fill="#0E1C42"/>
+      <ellipse cx="182" cy="228" rx="26" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="176" y="223" width="12" height="10" rx="2" fill="#0E1C42" opacity=".7"/>
+
+      <text x="105" y="264" text-anchor="middle" fill="#1B6B3A" font-size="10">4 gametes, each n = 23</text>
+      <text x="28" y="278" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+      <text x="92" y="278" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+      <text x="118" y="278" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+      <text x="182" y="278" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+
+      <!-- Divider -->
+      <line x1="220" y1="15" x2="220" y2="320" stroke="#E2E6EF" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+      <!-- Middle column: Nondisjunction Meiosis I -->
+      <text x="390" y="22" text-anchor="middle" fill="#C0392B" font-size="12" font-weight="700">Nondisjunction in Meiosis I</text>
+      <text x="390" y="36" text-anchor="middle" fill="#6B7A99" font-size="10">Homologs fail to separate</text>
+
+      <ellipse cx="390" cy="72" rx="44" ry="28" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <rect x="371" y="66" width="10" height="20" rx="3" fill="#C7922C"/>
+      <rect x="381" y="66" width="10" height="20" rx="3" fill="#C7922C" opacity=".5"/>
+      <rect x="393" y="66" width="10" height="20" rx="3" fill="#0E1C42"/>
+      <rect x="403" y="66" width="10" height="20" rx="3" fill="#0E1C42" opacity=".5"/>
+
+      <!-- Nondisjunction M1: both homologs go to same cell -->
+      <line x1="390" y1="102" x2="340" y2="142" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="390" y1="102" x2="440" y2="142" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <ellipse cx="340" cy="160" rx="38" ry="24" fill="#FDECEA" stroke="#C0392B" stroke-width="2"/>
+      <rect x="320" y="154" width="10" height="16" rx="3" fill="#C7922C"/>
+      <rect x="330" y="154" width="10" height="16" rx="3" fill="#C7922C" opacity=".5"/>
+      <rect x="342" y="154" width="10" height="16" rx="3" fill="#0E1C42"/>
+      <rect x="352" y="154" width="10" height="16" rx="3" fill="#0E1C42" opacity=".5"/>
+      <text x="340" y="178" text-anchor="middle" fill="#C0392B" font-size="9">n+1 (both</text>
+      <text x="340" y="189" text-anchor="middle" fill="#C0392B" font-size="9">homologs)</text>
+      <ellipse cx="440" cy="160" rx="34" ry="24" fill="#FDECEA" stroke="#C0392B" stroke-width="2"/>
+      <text x="440" y="163" text-anchor="middle" fill="#C0392B" font-size="11">—</text>
+      <text x="440" y="178" text-anchor="middle" fill="#C0392B" font-size="9">n−1 (no chr)</text>
+
+      <!-- M2 outputs from M1 nondisjunction -->
+      <line x1="340" y1="195" x2="305" y2="220" stroke="#C0392B" stroke-width="1.5"/>
+      <line x1="340" y1="195" x2="375" y2="220" stroke="#C0392B" stroke-width="1.5"/>
+      <line x1="440" y1="186" x2="408" y2="220" stroke="#C0392B" stroke-width="1.5"/>
+      <line x1="440" y1="186" x2="472" y2="220" stroke="#C0392B" stroke-width="1.5"/>
+
+      <ellipse cx="305" cy="238" rx="26" ry="18" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="305" y="242" text-anchor="middle" fill="#C0392B" font-size="10" font-weight="700">n+1</text>
+      <ellipse cx="375" cy="238" rx="26" ry="18" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="375" y="242" text-anchor="middle" fill="#C0392B" font-size="10" font-weight="700">n+1</text>
+      <ellipse cx="408" cy="238" rx="26" ry="18" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="408" y="242" text-anchor="middle" fill="#C0392B" font-size="10" font-weight="700">n−1</text>
+      <ellipse cx="472" cy="238" rx="26" ry="18" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="472" y="242" text-anchor="middle" fill="#C0392B" font-size="10" font-weight="700">n−1</text>
+
+      <text x="390" y="275" text-anchor="middle" fill="#C0392B" font-size="10">2 trisomy-capable + 2 monosomy-capable gametes</text>
+
+      <!-- Divider 2 -->
+      <line x1="510" y1="15" x2="510" y2="320" stroke="#E2E6EF" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+      <!-- Right column: Nondisjunction Meiosis II -->
+      <text x="635" y="22" text-anchor="middle" fill="#C0392B" font-size="12" font-weight="700">Nondisjunction in Meiosis II</text>
+      <text x="635" y="36" text-anchor="middle" fill="#6B7A99" font-size="10">Sister chromatids fail to separate</text>
+
+      <!-- After Meiosis I (normal) -->
+      <ellipse cx="590" cy="90" rx="34" ry="22" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="576" y="84" width="10" height="16" rx="3" fill="#C7922C"/>
+      <rect x="586" y="84" width="10" height="16" rx="3" fill="#C7922C" opacity=".5"/>
+      <text x="590" y="126" text-anchor="middle" fill="#1B6B3A" font-size="9">Normal Meiosis I outputs</text>
+      <ellipse cx="680" cy="90" rx="34" ry="22" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <rect x="666" y="84" width="10" height="16" rx="3" fill="#0E1C42"/>
+      <rect x="676" y="84" width="10" height="16" rx="3" fill="#0E1C42" opacity=".5"/>
+
+      <!-- Nondisjunction in Meiosis II (one cell fails) -->
+      <line x1="590" y1="113" x2="558" y2="148" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="590" y1="113" x2="622" y2="148" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+      <ellipse cx="558" cy="166" rx="30" ry="20" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <rect x="544" y="160" width="10" height="14" rx="2" fill="#C7922C"/>
+      <rect x="554" y="160" width="10" height="14" rx="2" fill="#C7922C" opacity=".6"/>
+      <text x="558" y="196" text-anchor="middle" fill="#C0392B" font-size="9">n+1</text>
+
+      <ellipse cx="622" cy="166" rx="30" ry="20" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
+      <text x="622" y="170" text-anchor="middle" fill="#C0392B" font-size="11">—</text>
+      <text x="622" y="196" text-anchor="middle" fill="#C0392B" font-size="9">n−1</text>
+
+      <!-- Normal Meiosis II for second cell -->
+      <line x1="680" y1="113" x2="654" y2="148" stroke="#2A9D5C" stroke-width="1.5"/>
+      <line x1="680" y1="113" x2="706" y2="148" stroke="#2A9D5C" stroke-width="1.5"/>
+      <ellipse cx="654" cy="166" rx="28" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <text x="654" y="170" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+      <ellipse cx="706" cy="166" rx="28" ry="18" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <text x="706" y="170" text-anchor="middle" fill="#2A9D5C" font-size="9">n</text>
+
+      <text x="635" y="222" text-anchor="middle" fill="#C0392B" font-size="10">1 n+1, 1 n−1, 2 normal gametes</text>
+      <text x="635" y="235" text-anchor="middle" fill="#6B7A99" font-size="9">(nondisjunction affects only one of the two cells)</text>
+    </svg>
+  </div>
+
+  <!-- Conditions card -->
+  <div class="card">
+    <h2>Chromosomal Conditions from Nondisjunction</h2>
+    <p>A small number of aneuploid conditions are compatible with development and survival. The most studied involve either chromosome 21 or the sex chromosomes.</p>
+
+    <h3>Trisomy 21 — Down Syndrome</h3>
+    <p>Trisomy 21 (three copies of chromosome 21) is the most common viable autosomal trisomy in humans, occurring in approximately 1 in 700 live births. Down syndrome is associated with intellectual disability of variable degree, a characteristic range of physical features, and significantly elevated risk of congenital heart defects. Chromosome 21 carries the <em>APP</em> gene (amyloid precursor protein), which is why individuals with trisomy 21 have an elevated lifetime risk of early-onset Alzheimer's disease — an extra copy of <em>APP</em> accelerates amyloid plaque accumulation.</p>
+    <p>Most cases (about 95%) result from nondisjunction in Meiosis I of the mother: both copies of chromosome 21 fail to separate. The probability of nondisjunction increases steeply with maternal age, because women's primary oocytes are formed before birth and remain arrested in Prophase I for decades before completing meiosis. Chromosomes held in the synaptonemal complex for thirty or forty years show increased rates of segregation errors.</p>
+
+    <div class="condition-grid">
+      <div class="condition-card">
+        <div class="cc-label">Turner Syndrome</div>
+        <div class="cc-karyo">45, X (Monosomy X)</div>
+        <p>~1 in 2,500 female live births. One X chromosome; no second sex chromosome. Features include short stature, infertility (streak gonads), and often a webbed neck. Most 45,X embryos are spontaneously miscarried — only ~1% survive to birth. The most common chromosomal cause of female infertility.</p>
+      </div>
+      <div class="condition-card">
+        <div class="cc-label">Klinefelter Syndrome</div>
+        <div class="cc-karyo">47, XXY</div>
+        <p>~1 in 650 male live births. Two X chromosomes plus one Y; develops as male. Features include tall stature, small testes, infertility, and in some individuals mild language difficulties. Intelligence is generally normal. Many individuals are never diagnosed. One of the most common chromosomal conditions.</p>
+      </div>
+      <div class="condition-card">
+        <div class="cc-label">Triple X Syndrome</div>
+        <div class="cc-karyo">47, XXX</div>
+        <p>~1 in 1,000 female live births. Three X chromosomes; develops as female. Often associated with tall stature and in some cases mild learning differences. Many individuals lead entirely typical lives and are never diagnosed.</p>
+      </div>
+      <div class="condition-card">
+        <div class="cc-label">47, XYY</div>
+        <div class="cc-karyo">47, XYY</div>
+        <p>~1 in 1,000 male live births. One X and two Y chromosomes; develops as male. Generally associated with tall stature; most individuals have no significant medical or developmental differences and are never diagnosed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contemporary callout -->
+  <div class="callout-contemporary callout">
+    <div class="callout-label">Contemporary Research: Prenatal Genetic Testing — Science, Ethics, and the Limits of Prediction</div>
+    <p>Prenatal genetic testing has undergone a revolution in the past decade. <strong>Cell-free fetal DNA (cfDNA) testing</strong> — also called noninvasive prenatal testing, or NIPT — analyzes fragments of fetal DNA that circulate in the maternal bloodstream as early as 10 weeks of gestation. A simple blood draw from the mother can detect trisomy 21, trisomy 18, trisomy 13, and sex chromosome aneuploidies with high sensitivity and specificity — no risk to the fetus. NIPT is now a standard part of prenatal care for higher-risk pregnancies, and increasingly for all pregnancies.</p>
+    <p>The science is advancing faster than the ethical frameworks for using it. Expanded NIPT panels can now screen for microdeletions (small chromosomal deletions) and whole-genome sequencing of fetal DNA is technically feasible. Several live debates are underway:</p>
+    <p><strong>The scope of screening:</strong> Should prenatal testing be limited to medically serious conditions, or expanded to any detectable variant? Who decides what constitutes "serious"?</p>
+    <p><strong>The limits of prediction:</strong> Most chromosomal conditions are associated with a <em>range</em> of outcomes, not a single fixed one. A diagnosis of 47, XXY predicts a risk pattern — not a specific person. A test result that is certain about the karyotype is not certain about what the person's life will be like.</p>
+    <p><strong>The disability rights perspective:</strong> Many disability-rights advocates argue that prenatal screening for conditions like Down syndrome, delivered in a cultural context that frames those conditions as undesirable, sends a message about the value of people living with those conditions — and shapes reproductive decisions in ways that reduce human diversity. This is a serious argument that scientists and clinicians are grappling with.</p>
+    <p><strong>Reproductive autonomy:</strong> What information do people have a right to access about their own pregnancies? What decisions are theirs to make? The biology of nondisjunction does not answer these questions — it only makes them possible to ask with greater precision. A scientifically literate person can interpret cfDNA results accurately and still recognize that the question of what to do with that information is not one the biology resolves.</p>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — When Knowledge Becomes Obligation</div>
+    <p>The development of NIPT illustrates a pattern that appears repeatedly in science: a new capability arrives before the ethical frameworks needed to govern it. We can now know, at ten weeks of gestation, whether a fetus has trisomy 21. That capability generates responsibilities — for clinicians to communicate results accurately and compassionately, for societies to support families raising children with chromosomal conditions, for researchers to improve the precision of risk estimates, and for all of us to think carefully about what we want our knowledge to mean.</p>
+    <p>Responsibility, in this context, means not treating knowledge as automatically justifying action. The fact that we <em>can</em> know something does not determine what we <em>should</em> do with the knowledge. That determination requires the kind of careful ethical reasoning that scientific training prepares you to do — but does not do for you.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A cfDNA test result indicates a high probability of trisomy 21. A student says: "This test tells you what the child will be like." What is wrong with this claim, and what does the test actually tell you?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Nothing is wrong — a confirmed trisomy 21 karyotype determines exactly which developmental outcomes the child will have, so the test provides complete predictive information.</button>
+      <button data-idx="1">The test tells you the likely karyotype with high probability — it does not tell you what the person will be like. Trisomy 21 is associated with a range of outcomes: some individuals have mild intellectual disability and live largely independently; others have more significant support needs. The karyotype is a risk pattern, not a determined outcome. The test is certain about the chromosome count; it is silent about the individual's capabilities, relationships, experiences, or flourishing.</button>
+      <button data-idx="2">The test is too unreliable to provide any meaningful information — cfDNA testing has too many false positives to be clinically useful.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">This overstates what a karyotype tells us. Chromosomal conditions are associated with a range of outcomes — they increase certain probabilities and risks, but they do not write a fixed phenotypic script. Two people with trisomy 21 may have very different cognitive abilities, health profiles, and life experiences. The test is definitive about chromosome number; it is not definitive about the person.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. The karyotype gives you information about chromosome number — with high (though not absolute) confidence. It does not give you a biography. The range of outcomes associated with trisomy 21 is genuinely wide: some individuals live semi-independently, hold jobs, and form meaningful relationships; support needs vary greatly. Treating a prenatal diagnosis as a complete prediction collapses a probability distribution into a single point — which is both scientifically wrong and ethically consequential.</div>
+    <div class="reflect-response" id="reflect1-r2">This is inaccurate. NIPT has high sensitivity and specificity for the major aneuploidies — it is one of the most accurate screening tests in prenatal medicine. False positives do occur at low rates (especially for rarer conditions), and positive results are often confirmed with diagnostic testing, but dismissing the test as too unreliable misrepresents its clinical performance.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>Nondisjunction in Meiosis I produces gametes in which both copies of a chromosome go to the same cell, while the other cell receives none — resulting in two n+1 and two n−1 gametes if Meiosis II proceeds normally.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>The maternal age effect on trisomy 21 risk is explained by the fact that women's oocytes are arrested in Prophase I from before birth and may remain there for decades, increasing the chance of segregation errors.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Turner syndrome (45, X) and Klinefelter syndrome (47, XXY) are both caused by trisomy of autosomal chromosomes.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>The Consequences of Meiotic Fidelity — and Its Failure</h2>
+    <p>This week's four lessons tell a single story. Meiosis I separates homologs, generating diversity through crossing over and independent assortment. Meiosis II separates sister chromatids, completing the transformation from one diploid cell to four haploid gametes. When the process works, it produces genetic diversity that makes every human being a genetic original. When it fails — when homologs or chromatids fail to separate — the result is aneuploidy, and the consequences range from early miscarriage to chromosomal conditions that shape entire lives.</p>
+    <p>The science you have studied this week connects directly forward to Week 14 and Mendelian genetics. Mendel's laws are statistical descriptions of what meiosis does. The Law of Segregation describes how homologs separate in Meiosis I; the Law of Independent Assortment describes how different chromosome pairs orient independently. Mendel did not know about chromosomes — he discovered the laws empirically, by counting peas. The chromosomal theory of heredity came later, and Lesson 3's Morgan-Sturtevant story is the moment those two threads were braided together: statistical patterns in inheritance revealing physical distances between genes on chromosomes.</p>
+    <p>And the story connects backwards through this entire module. The DNA whose sequence is studied in Week 11 is carried on the chromosomes that segregate in meiosis. The mutations studied in Week 12 arise in the DNA that meiosis distributes to gametes. The cell cycle checkpoints of Week 12 operate in meiosis as well as mitosis. Module 5 has been, from the beginning, one story: the structure of hereditary information, its occasional alteration, its faithful replication, its distribution to daughter cells, and — this week — its shuffling into new combinations for the next generation.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 13 &middot; Lesson 4</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

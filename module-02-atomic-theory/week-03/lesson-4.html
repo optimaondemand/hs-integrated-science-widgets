@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 3.4 — Atomic Structure | Optima Academy Online Integrated Science</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+
+    /* Layout helpers */
+    .lesson-body { padding: 28px 34px 40px 34px; }
+    .section-title { font-size: 20px; font-weight: 700; color: #0E1C42; border-bottom: 2px solid #55C8E8; padding-bottom: 6px; margin: 32px 0 14px 0; letter-spacing: 0.2px; }
+    .part-label { display: inline-block; background: #0E1C42; color: #55C8E8; font-size: 11px; font-weight: 700; letter-spacing: 1px; border-radius: 4px; padding: 3px 10px; margin-bottom: 10px; }
+    .focus-box { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 6px; padding: 16px 20px; margin: 18px 0; font-size: 16px; color: #0E1C42; line-height: 1.6; }
+    .objectives-box { background: #F4F9FC; border: 1px solid #C5DCE5; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .objectives-box ol { margin: 0; padding-left: 22px; }
+    .objectives-box li { font-size: 15px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; }
+    .materials-box { background: #FFFBF2; border: 1px solid #E8D5A3; border-radius: 8px; padding: 16px 22px; margin: 18px 0; }
+    .materials-box ul { margin: 0; padding-left: 22px; }
+    .materials-box li { font-size: 15px; color: #1a2340; line-height: 1.65; margin-bottom: 4px; }
+    .callout-history { background: #F9F4FF; border: 1px solid #C9B8E8; border-left: 5px solid #7C3AED; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .callout-history .callout-kicker { font-size: 11px; color: #7C3AED; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .callout-cross { background: #F0FBF4; border: 1px solid #B8DFC6; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .callout-cross .callout-kicker { font-size: 11px; color: #2A9D5C; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .notebook-box { background: #FFFDE7; border: 1px solid #F0C040; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .notebook-box .nb-kicker { font-size: 11px; color: #8B6010; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .vr-box { background: linear-gradient(135deg, #E8FBF0 0%, #F4FCF8 100%); border: 1px solid #9FDBB8; border-left: 5px solid #1B8A4E; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .vr-box .vr-kicker { font-size: 11px; color: #1B8A4E; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+    .next-box { background: #EFF3FF; border: 1px solid #BDC8F0; border-left: 5px solid #3B5BDB; border-radius: 8px; padding: 16px 22px; margin: 24px 0; }
+    .virtue-box { background: #FFF8F0; border: 1px solid #F0CFA0; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 24px 0; }
+    .virtue-box .virtue-kicker { font-size: 11px; color: #8B6010; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; }
+
+    /* Subatomic particles table */
+    .particle-table-wrap { overflow-x: auto; margin: 18px 0; }
+    .particle-table { width: 100%; border-collapse: collapse; background: #0E1C42; border-radius: 10px; overflow: hidden; min-width: 480px; }
+    .particle-table caption { background: #0E1C42; color: #55C8E8; font-size: 13px; font-weight: 700; letter-spacing: 1px; padding: 12px 16px 6px 16px; text-align: left; caption-side: top; }
+    .particle-table th { background: #162550; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; padding: 10px 16px; text-align: left; border-bottom: 2px solid #55C8E8; }
+    .particle-table td { padding: 11px 16px; font-size: 15px; color: #FFFFFF; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .particle-table tr:last-child td { border-bottom: none; }
+    .particle-table .particle-name { font-weight: 700; color: #55C8E8; }
+    .particle-table .charge-pos { color: #FFC87A; font-weight: 700; }
+    .particle-table .charge-neg { color: #A0D4FF; font-weight: 700; }
+    .particle-table .charge-neu { color: #C0C8D8; }
+
+    /* Bohr diagram SVG area */
+    .bohr-row { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin: 18px 0; }
+    .bohr-card { background: #0E1C42; border-radius: 10px; padding: 16px 18px; text-align: center; min-width: 200px; flex: 1; max-width: 260px; }
+    .bohr-card .bohr-title { color: #55C8E8; font-size: 13px; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 10px; }
+    .bohr-card svg { display: block; margin: 0 auto; }
+
+    p { font-size: 15px; color: #1a2340; line-height: 1.7; margin: 10px 0 14px 0; }
+    h2.lesson-title { font-size: 26px; color: #0E1C42; margin-bottom: 4px; font-weight: 800; line-height: 1.25; }
+    .meta-strip { background: #0E1C42; padding: 10px 34px; display: flex; flex-wrap: wrap; gap: 18px; }
+    .meta-strip span { font-size: 12px; color: rgba(255,255,255,0.7); letter-spacing: 0.3px; }
+    .meta-strip span b { color: #55C8E8; }
+</style>
+</head>
+<body>
+
+<!-- PREVIEW BANNER -->
+<div class="preview-banner">
+    <strong>Preview Mode</strong> — This page is hosted on GitHub Pages for embedding in Canvas. Students interact with it via the Canvas iframe. Last updated: Lesson 3.4 &mdash; Atomic Structure.
+</div>
+
+<div class="canvas-frame">
+
+    <!-- HEADER -->
+    <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+            <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+            </div>
+            <div>
+                <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+                <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+            </div>
+        </div>
+        <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+    </div>
+
+    <!-- METADATA STRIP -->
+    <div class="meta-strip">
+        <span><b>Q1</b> &middot; Quarter 1</span>
+        <span><b>Module 2</b> &middot; Atomic Theory</span>
+        <span><b>Week 3</b> &middot; Lesson 3.4</span>
+        <span><b>Topic:</b> Inside the Atom</span>
+        <span><b>Virtue:</b> Perseverance</span>
+    </div>
+
+    <!-- LESSON BODY -->
+    <div class="lesson-body">
+
+        <!-- TITLE STRIP -->
+        <h2 class="lesson-title">Lesson 3.4 &mdash; Atomic Structure: Protons, Neutrons, Electrons, Isotopes, and Ions</h2>
+
+        <!-- TODAY'S FOCUS -->
+        <div class="focus-box">
+            <strong style="color:#1B6A94; font-size:12px; letter-spacing:0.5px; display:block; margin-bottom:6px;">TODAY'S FOCUS</strong>
+            Every atom of gold has 79 protons. Why does that number &mdash; and nothing else &mdash; make it gold?
+        </div>
+
+        <!-- OBJECTIVES -->
+        <div class="objectives-box">
+            <div style="font-size: 12px; color: #1B6A94; font-weight: 700; letter-spacing: 0.6px; margin-bottom: 10px;">LEARNING OBJECTIVES</div>
+            <ol>
+                <li>I will be able to identify the charge, mass, and location of protons, neutrons, and electrons in an atom.</li>
+                <li>I will be able to use atomic number and mass number to determine the composition of an atom, including isotopes.</li>
+                <li>I will be able to distinguish between an atom and an ion and explain how ions form.</li>
+            </ol>
+        </div>
+
+        <!-- MATERIALS -->
+        <div class="section-title">Materials</div>
+        <div class="materials-box">
+            <ul>
+                <li>Science notebook and pencil (for Bohr diagram activity)</li>
+                <li>Periodic table (digital or printed &mdash; you will refer to it throughout this lesson)</li>
+                <li>This lesson page (all activities are embedded)</li>
+                <li>VR headset or desktop VR browser for the session at the end of the lesson</li>
+            </ul>
+        </div>
+
+        <!-- ===================== PART 1 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 1</span>&nbsp; The Three Particles
+        </div>
+
+        <p>In 1909, Ernest Rutherford's graduate students Hans Geiger and Ernest Marsden aimed a stream of alpha particles at a thin sheet of gold foil. Most passed straight through. A few bounced back. Rutherford later said it was "as if you fired a 15-inch shell at tissue paper and it came back and hit you." That experiment &mdash; discussed in Lesson 3.3 &mdash; revealed the nuclear atom: a dense positive core surrounded by mostly empty space.</p>
+
+        <p>Now the question deepens. What, exactly, is inside? The answer arrived across several decades and the work of many researchers. By the 1930s, physicists had identified three fundamental particles that make up every atom you will ever encounter: the <strong>proton</strong>, the <strong>neutron</strong>, and the <strong>electron</strong>. Each has a precise location, a charge, and a mass. Together, they determine everything about what an atom is and how it behaves.</p>
+
+        <!-- Subatomic particles table -->
+        <div class="particle-table-wrap">
+            <table class="particle-table">
+                <caption>SUBATOMIC PARTICLES</caption>
+                <thead>
+                    <tr>
+                        <th>Particle</th>
+                        <th>Location</th>
+                        <th>Charge</th>
+                        <th>Relative Mass</th>
+                        <th>Discovered By</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="particle-name">Proton</td>
+                        <td>Nucleus</td>
+                        <td class="charge-pos">+1</td>
+                        <td>1 amu</td>
+                        <td>Rutherford, 1919</td>
+                    </tr>
+                    <tr>
+                        <td class="particle-name">Neutron</td>
+                        <td>Nucleus</td>
+                        <td class="charge-neu">0 (neutral)</td>
+                        <td>1 amu</td>
+                        <td>Chadwick, 1932</td>
+                    </tr>
+                    <tr>
+                        <td class="particle-name">Electron</td>
+                        <td>Orbitals (electron cloud)</td>
+                        <td class="charge-neg">&minus;1</td>
+                        <td>~1/1836 amu</td>
+                        <td>Thomson, 1897</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>Three things about this table are worth pausing on. First, protons and neutrons share the nucleus: a region so small that if the nucleus of a hydrogen atom were the size of a marble, the full atom would be roughly the size of a football stadium. Second, electrons are genuinely tiny &mdash; about 1,836 times lighter than a proton, which is why, for nearly all practical purposes, the mass of an atom is just the mass of its protons and neutrons. Third, notice that the nucleus is positively charged (protons) and the electron cloud is negatively charged. A neutral atom has equal numbers of protons and electrons, so the charges cancel.</p>
+
+        <p><strong>The proton is the identity card of the element.</strong> Every atom with 6 protons is carbon. Every atom with 79 protons is gold. Change the proton count and you change the element entirely. The number of neutrons can vary (that gives you isotopes), and the number of electrons can vary (that gives you ions), but as long as the proton count stays the same, the element stays the same. That is what makes the proton count &mdash; the <em>atomic number</em> &mdash; the most fundamental fact about any atom.</p>
+
+        <!-- REFLECTIVE WIDGET -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">REFLECT &middot; PART 1</div>
+            <div class="widget-question">Atomic number = number of protons. If you change the number of protons, you change the element. If you change the number of neutrons, you change the isotope. If you change the number of electrons, you change the ion.<br><br>Which change is most fundamental to what an element <em>is</em> &mdash; and why?</div>
+            <div class="widget-options">
+                <button data-response="Exactly right. The proton count is the atomic number &mdash; the single number on the periodic table that defines the element. You can take a carbon atom and add or remove neutrons (isotopes) or electrons (ions) and it remains carbon. The moment you add or remove a proton, the element changes entirely. That is why protons are the identity of an element, not merely a property of it.">Changing protons, because that changes the identity of the element itself.</button>
+                <button data-response="A thoughtful instinct. Electrons govern chemical behavior &mdash; all of bonding, all of reactivity &mdash; and losing or gaining an electron transforms a neutral atom into an ion with very different properties. But the atom is still the same element: a sodium ion (Na+) is still sodium. To change the element, you must change the protons. Electron count is crucial for chemistry, but not for elemental identity.">Changing electrons, because electrons determine all chemical behavior.</button>
+                <button data-response="Neutrons matter significantly for stability and mass. Isotopes with different neutron counts can be radioactive and biologically distinct &mdash; carbon-14 vs. carbon-12, for example, behave nearly identically in chemistry but very differently in nuclear stability. However, both are still carbon. The element identity stays anchored to the proton count regardless of how many neutrons are present.">Changing neutrons, because that affects the stability and mass of the atom.</button>
+                <button data-response="A fair philosophical position. All three changes transform the atom in real ways &mdash; protons define the element, neutrons define the isotope, electrons define the ion and all chemical behavior. But the fact that chemistry and biology distinguish Na from Na+ (sodium vs. sodium ion) while still calling them both sodium suggests that elemental identity is specifically anchored to proton count. The other changes produce variants; the proton change produces a new element entirely.">All three changes are equally fundamental in different contexts.</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- ===================== PART 2 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 2</span>&nbsp; Atomic Number and Mass Number
+        </div>
+
+        <p>Two numbers define the composition of any atom. The first is the <strong>atomic number (Z)</strong>: the count of protons in the nucleus. For carbon, Z = 6. For oxygen, Z = 8. For gold, Z = 79. The atomic number is what the periodic table is organized by &mdash; every element has a unique Z, and no two elements share one.</p>
+
+        <p>The second is the <strong>mass number (A)</strong>: the total count of protons and neutrons. Since electrons are so light, they contribute negligibly to atomic mass. The formula is straightforward:</p>
+
+        <div style="background:#0E1C42; border-radius:8px; padding:16px 22px; margin:16px 0; display:flex; flex-wrap:wrap; gap:18px; align-items:center;">
+            <div style="color:#55C8E8; font-size:18px; font-weight:700; letter-spacing:0.5px;">A = Z + N</div>
+            <div style="color:rgba(255,255,255,0.75); font-size:14px; line-height:1.6;">where <b style="color:#fff;">A</b> = mass number &nbsp;|&nbsp; <b style="color:#fff;">Z</b> = atomic number (protons) &nbsp;|&nbsp; <b style="color:#fff;">N</b> = number of neutrons<br>Rearranged: <b style="color:#FFC87A;">N = A &minus; Z</b></div>
+        </div>
+
+        <p>Carbon gives us a clear example. A neutral carbon atom always has 6 protons (Z = 6) and 6 electrons (to balance the protons). The common form, <strong>carbon-12</strong>, has a mass number of 12, which means 12 &minus; 6 = 6 neutrons. Another form, <strong>carbon-14</strong>, has a mass number of 14, which means 14 &minus; 6 = 8 neutrons. Both are carbon &mdash; both have 6 protons, 6 electrons, and identical chemical behavior &mdash; but they differ in neutron count. These are <em>isotopes</em> of carbon.</p>
+
+        <!-- Bohr diagrams for C-12 and C-14 -->
+        <div class="bohr-row">
+            <div class="bohr-card">
+                <div class="bohr-title">Carbon-12 &nbsp;(&#x2076;&#xB9;&#xB2;C)</div>
+                <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-label="Bohr diagram of Carbon-12">
+                    <!-- Nucleus -->
+                    <circle cx="80" cy="80" r="18" fill="#C7922C" opacity="0.9"/>
+                    <text x="80" y="77" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">6p</text>
+                    <text x="80" y="89" text-anchor="middle" fill="#fff" font-size="10">6n</text>
+                    <!-- Shell 1 -->
+                    <circle cx="80" cy="80" r="36" fill="none" stroke="#55C8E8" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                    <circle cx="80" cy="44" r="5" fill="#55C8E8"/>
+                    <circle cx="80" cy="116" r="5" fill="#55C8E8"/>
+                    <!-- Shell 2 -->
+                    <circle cx="80" cy="80" r="60" fill="none" stroke="#55C8E8" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                    <circle cx="80" cy="20" r="5" fill="#55C8E8"/>
+                    <circle cx="131" cy="50" r="5" fill="#55C8E8"/>
+                    <circle cx="131" cy="110" r="5" fill="#55C8E8"/>
+                    <circle cx="80" cy="140" r="5" fill="#55C8E8"/>
+                </svg>
+                <div style="color:rgba(255,255,255,0.7); font-size:12px; margin-top:8px; line-height:1.5;">6 protons &middot; 6 neutrons &middot; 6 electrons<br>Shell 1: 2e &nbsp; Shell 2: 4e</div>
+            </div>
+            <div class="bohr-card">
+                <div class="bohr-title">Carbon-14 &nbsp;(&#x2076;&#xB9;&#x2074;C)</div>
+                <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-label="Bohr diagram of Carbon-14">
+                    <!-- Nucleus -->
+                    <circle cx="80" cy="80" r="20" fill="#7C3AED" opacity="0.85"/>
+                    <text x="80" y="77" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">6p</text>
+                    <text x="80" y="89" text-anchor="middle" fill="#fff" font-size="10">8n</text>
+                    <!-- Shell 1 -->
+                    <circle cx="80" cy="80" r="38" fill="none" stroke="#55C8E8" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                    <circle cx="80" cy="42" r="5" fill="#55C8E8"/>
+                    <circle cx="80" cy="118" r="5" fill="#55C8E8"/>
+                    <!-- Shell 2 -->
+                    <circle cx="80" cy="80" r="62" fill="none" stroke="#55C8E8" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                    <circle cx="80" cy="18" r="5" fill="#55C8E8"/>
+                    <circle cx="133" cy="50" r="5" fill="#55C8E8"/>
+                    <circle cx="133" cy="110" r="5" fill="#55C8E8"/>
+                    <circle cx="80" cy="142" r="5" fill="#55C8E8"/>
+                </svg>
+                <div style="color:rgba(255,255,255,0.7); font-size:12px; margin-top:8px; line-height:1.5;">6 protons &middot; <strong style="color:#FFC87A;">8 neutrons</strong> &middot; 6 electrons<br>Shell 1: 2e &nbsp; Shell 2: 4e</div>
+            </div>
+        </div>
+        <p style="font-size:13px; color:#7A8AAA; text-align:center; margin-top:0;">The electron configurations are identical. The nuclei differ in neutron count. That difference &mdash; and nothing else &mdash; makes carbon-14 radioactively unstable.</p>
+
+        <!-- EVALUATIVE WIDGET: Atomic Number / Mass Number -->
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">CHECK YOUR UNDERSTANDING &middot; PART 2</div>
+            <div class="widget-question">Use atomic number (Z) and mass number (A) to answer each question. Select the best answer for each row.</div>
+
+            <div class="widget-row"
+                 data-correct="B"
+                 data-fb="Correct. Z = 8 means 8 protons, which defines oxygen (O). A = 17, so N = 17 &minus; 8 = 9 neutrons. A neutral atom has 8 electrons. This is oxygen-17."
+                 data-hint="Remember: Z is the atomic number (protons), which determines the element. Find the element with 8 protons on your periodic table.">
+                <div class="widget-row-prompt">An atom has Z = 8 and A = 17. Which statement correctly identifies this atom?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Nitrogen with 9 neutrons</button>
+                    <button data-choice="B">Oxygen with 9 neutrons</button>
+                    <button data-choice="C">Oxygen with 8 neutrons</button>
+                    <button data-choice="D">Fluorine with 9 neutrons</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="C"
+                 data-fb="Correct. Cl-35 has Z = 17, A = 35 (18 neutrons). Cl-37 has Z = 17, A = 37 (20 neutrons). Same element (same Z = 17), different neutron counts &mdash; these are isotopes of chlorine."
+                 data-hint="Two atoms are isotopes if they have the same atomic number (same element) but different mass numbers (different neutron counts). Compare Z for both.">
+                <div class="widget-row-prompt">Chlorine-35 and Chlorine-37 both have Z = 17. Chlorine-35 has A = 35; Chlorine-37 has A = 37. What is the relationship between these two atoms?</div>
+                <div class="widget-options">
+                    <button data-choice="A">They are different elements because they have different mass numbers.</button>
+                    <button data-choice="B">They are ions because one has more electrons than the other.</button>
+                    <button data-choice="C">They are isotopes of chlorine because they have the same atomic number but different neutron counts.</button>
+                    <button data-choice="D">They are the same atom in different energy states.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="A"
+                 data-fb="Correct. Atom X has Z = 6 (carbon), A = 13, so N = 7. Atom Y has Z = 7 (nitrogen), A = 13, so N = 6. Same mass number, different elements &mdash; these are called isobars. They are NOT isotopes (isotopes require the same Z)."
+                 data-hint="Isotopes share the same atomic number (Z). Check whether both atoms have the same Z before deciding they are isotopes.">
+                <div class="widget-row-prompt">Atom X has Z = 6 and A = 13. Atom Y has Z = 7 and A = 13. A student claims these are isotopes because they have the same mass number. Is the student correct?</div>
+                <div class="widget-options">
+                    <button data-choice="A">No &mdash; they are different elements. Isotopes must have the same Z (same element) but different A. These atoms have different Z values.</button>
+                    <button data-choice="B">Yes &mdash; they are isotopes because they have the same mass number (A = 13).</button>
+                    <button data-choice="C">Yes &mdash; they are isotopes because they have the same number of neutrons.</button>
+                    <button data-choice="D">No &mdash; they are ions because one has gained an electron.</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- ===================== HISTORY OF SCIENCE CALLOUT ===================== -->
+        <div class="callout-history">
+            <div class="callout-kicker">HISTORY OF SCIENCE</div>
+            <div style="font-size: 16px; font-weight: 700; color: #3B1A6A; margin-bottom: 10px;">Marie Curie and the Discovery That Atoms Can Change</div>
+            <p style="font-size: 15px; color: #2a1a4a; margin-top: 0;">In the late 1890s, a Polish physicist working in a leaking shed in Paris noticed something that did not fit the prevailing model of the atom. Certain elements &mdash; uranium, thorium &mdash; emitted energy spontaneously, without any chemical reaction, without any external energy source. Marie Curie coined the word <em>radioactivity</em> to describe the phenomenon. She and her husband Pierre then did something extraordinary: they processed tons of pitchblende ore by hand, boiling and filtering and evaporating it in batches over four years, to isolate two previously unknown elements. She named one polonium, after her homeland of Poland, then under foreign occupation. She named the other radium, for the radiation it emitted so intensely that it glowed in the dark.</p>
+            <p style="font-size: 15px; color: #2a1a4a;">Curie's discovery forced a conceptual revolution. The atom, which chemists had long treated as the fixed, indivisible unit of an element, was not stable in the way anyone had assumed. Radioactive atoms were <em>transforming</em> &mdash; emitting particles, changing their own nuclear composition, becoming different elements over time. This was the first evidence that the nucleus itself had internal structure, and that it could change. The concept of the radioactive isotope &mdash; an atom of a given element whose nucleus is unstable and decays &mdash; grew directly from Curie's work. She won two Nobel Prizes, in Physics and in Chemistry, the only person to have done so across two different sciences. She also died, almost certainly, from decades of unprotected exposure to the radiation she spent her life investigating. She followed the evidence wherever it led, and she did not stop.</p>
+        </div>
+
+        <!-- ===================== PART 3 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 3</span>&nbsp; Isotopes
+        </div>
+
+        <p>The word <em>isotope</em> comes from the Greek <em>isos</em> (equal) + <em>topos</em> (place): same place on the periodic table, different mass. Isotopes are atoms of the same element &mdash; same atomic number, same number of protons and electrons &mdash; that differ only in the number of neutrons in the nucleus.</p>
+
+        <p>Carbon has three naturally occurring isotopes: <strong>carbon-12</strong> (6 protons, 6 neutrons), <strong>carbon-13</strong> (6 protons, 7 neutrons), and <strong>carbon-14</strong> (6 protons, 8 neutrons). Carbon-12 and carbon-13 are stable; their nuclei do not spontaneously change. Carbon-14, however, is <strong>radioactive</strong>: its nucleus is unstable, and over time it decays, emitting a particle and transforming into nitrogen-14. The half-life of carbon-14 is approximately 5,730 years &mdash; meaning that in 5,730 years, half of any given sample of carbon-14 will have decayed.</p>
+
+        <p>Radioactive isotopes have become indispensable scientific and medical tools. Two examples connect directly to the rest of this course:</p>
+        <ul style="font-size: 15px; color: #1a2340; line-height: 1.75; padding-left: 22px;">
+            <li><strong>Carbon-14 dating (radiocarbon dating)</strong> exploits the predictable decay rate of carbon-14 to determine the age of organic materials up to roughly 50,000 years old. Living organisms continuously exchange carbon with the atmosphere; when they die, they stop exchanging it, and the carbon-14 in their tissues begins to decay at a known rate. By measuring how much carbon-14 remains, scientists can calculate when the organism died. You will return to this technique in <em>Module 8: Geology</em>, where it becomes one of the tools for understanding deep time and dating ancient materials.</li>
+            <li><strong>PET scans (positron emission tomography)</strong> use radioactive isotopes &mdash; typically fluorine-18 &mdash; injected into the body to image metabolic activity. Cancer cells, which consume glucose rapidly, accumulate the tracer and appear as bright spots. This is nuclear physics in the service of medicine: Curie's radioactivity, a century later, helping diagnose disease.</li>
+        </ul>
+
+        <!-- Cross-unit: Geology -->
+        <div class="callout-cross">
+            <div class="callout-kicker">CROSS-UNIT CONNECTION &rarr; MODULE 8: GEOLOGY</div>
+            <p style="font-size: 15px; color: #1A3A2A; margin: 0;">The isotopes you are studying now are the same tools geologists use to date ancient rocks, fossils, and artifacts. Carbon-14 is useful for organic materials up to about 50,000 years old. For much older materials &mdash; rocks that formed hundreds of millions of years ago &mdash; geologists use other isotope pairs with longer half-lives, such as uranium-238 decaying to lead-206 (half-life: 4.5 billion years). The deep history of the Earth, which makes evolution and plate tectonics possible, is readable precisely because radioactive isotopes decay on predictable timescales. The atom studied in Module 2 becomes the clock in Module 8.</p>
+        </div>
+
+        <!-- ===================== PART 4 ===================== -->
+        <div class="section-title">
+            <span class="part-label">PART 4</span>&nbsp; Ions
+        </div>
+
+        <p>A neutral atom has equal numbers of protons and electrons. The positive charges (protons) and negative charges (electrons) cancel exactly. But atoms do not always stay neutral. Under the right conditions &mdash; especially when forming chemical bonds &mdash; atoms gain or lose electrons. When they do, the charge balance breaks, and the atom becomes an <strong>ion</strong>.</p>
+
+        <p>The rule is simple and worth remembering:</p>
+        <div style="background:#0E1C42; border-radius:8px; padding:14px 22px; margin:14px 0; display:flex; flex-wrap:wrap; gap:20px;">
+            <div style="color:#FFC87A; font-size:15px; line-height:1.7;"><strong style="color:#fff; font-size:13px; display:block; margin-bottom:2px;">LOSE ELECTRONS &rarr; CATION (positive ion)</strong>More protons than electrons &rarr; net positive charge<br>Example: Na &rarr; Na<sup>+</sup> (loses 1 electron)</div>
+            <div style="color:#A0D4FF; font-size:15px; line-height:1.7;"><strong style="color:#fff; font-size:13px; display:block; margin-bottom:2px;">GAIN ELECTRONS &rarr; ANION (negative ion)</strong>More electrons than protons &rarr; net negative charge<br>Example: Cl &rarr; Cl<sup>&minus;</sup> (gains 1 electron)</div>
+        </div>
+
+        <p>The names come from Greek: <em>kation</em> means "going down" (toward the negative electrode in an electric field) and <em>anion</em> means "going up" (toward the positive electrode). You do not need to memorize the etymology, but it is a useful clue: a cation carries a positive charge, an anion carries a negative charge.</p>
+
+        <p>Common examples from chemistry and biology:</p>
+        <ul style="font-size: 15px; color: #1a2340; line-height: 1.8; padding-left: 22px;">
+            <li><strong>Na<sup>+</sup></strong> (sodium ion) &mdash; sodium loses 1 electron; essential for nerve signal transmission</li>
+            <li><strong>Cl<sup>&minus;</sup></strong> (chloride ion) &mdash; chlorine gains 1 electron; pairs with sodium to form table salt (NaCl)</li>
+            <li><strong>Ca<sup>2+</sup></strong> (calcium ion) &mdash; calcium loses 2 electrons; required for muscle contraction and bone structure</li>
+            <li><strong>Mg<sup>2+</sup></strong> (magnesium ion) &mdash; magnesium loses 2 electrons; sits at the center of every chlorophyll molecule (a preview of Module 4)</li>
+        </ul>
+
+        <p><em>Why do atoms form ions?</em> The short answer involves electron stability, which you will study in depth next week when you examine chemical bonding (Week 4). The preview: atoms in groups 1 and 2 of the periodic table have outer electrons that are relatively easy to remove, making cations common. Atoms in groups 16 and 17 are close to completing their outer electron shell and readily gain electrons, making anions common. The driving force is always stability: atoms behave in ways that move them toward lower-energy electron arrangements.</p>
+
+        <!-- EVALUATIVE WIDGET: Ions -->
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">CHECK YOUR UNDERSTANDING &middot; PART 4</div>
+            <div class="widget-question">Identify cations and anions from changes in electron count. Select the best answer for each row.</div>
+
+            <div class="widget-row"
+                 data-correct="B"
+                 data-fb="Correct. Potassium (K) has 19 protons. If the ion has 18 electrons, there are more protons (19) than electrons (18), giving a net charge of +1. This is a cation: K+. Potassium ions are critical for heart muscle function."
+                 data-hint="Compare the number of protons (from the element's atomic number) to the number of electrons. More protons = positive ion (cation). More electrons = negative ion (anion).">
+                <div class="widget-row-prompt">A potassium atom (atomic number 19) loses one electron. The resulting ion has 18 electrons. What type of ion is formed and what is its charge?</div>
+                <div class="widget-options">
+                    <button data-choice="A">An anion with a charge of &minus;1 (K<sup>&minus;</sup>)</button>
+                    <button data-choice="B">A cation with a charge of +1 (K<sup>+</sup>)</button>
+                    <button data-choice="C">A cation with a charge of +2 (K<sup>2+</sup>)</button>
+                    <button data-choice="D">The atom remains neutral because it still has 19 protons.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="C"
+                 data-fb="Correct. Sulfur (S) has 16 protons. Gaining 2 electrons gives it 18 electrons: more electrons than protons, so the net charge is &minus;2. This is the sulfide anion, S2&minus;. Sulfur gains electrons rather than losing them because it is two electrons short of a complete outer shell."
+                 data-hint="Sulfur's atomic number is 16. If it gains 2 electrons, how many total electrons does it now have? Compare to its proton count.">
+                <div class="widget-row-prompt">A sulfur atom (atomic number 16) gains two electrons, giving it 18 total electrons. What ion is formed?</div>
+                <div class="widget-options">
+                    <button data-choice="A">A cation with charge +2 (S<sup>2+</sup>)</button>
+                    <button data-choice="B">A cation with charge +1 (S<sup>+</sup>)</button>
+                    <button data-choice="C">An anion with charge &minus;2 (S<sup>2&minus;</sup>)</button>
+                    <button data-choice="D">An anion with charge &minus;1 (S<sup>&minus;</sup>)</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- Cross-discipline: Ions and macromolecules -->
+        <div class="callout-cross">
+            <div class="callout-kicker">CROSS-DISCIPLINE CONNECTION &rarr; MODULE 3: MACROMOLECULES &amp; WEEK 4: BONDING</div>
+            <p style="font-size: 15px; color: #1A3A2A; margin: 0;">The ions you studied in this section are not just chemistry abstractions &mdash; they are the same particles that appear throughout biology, geology, and medicine. Next week, when you study ionic bonding, you will see how Na<sup>+</sup> and Cl<sup>&minus;</sup> attract each other to form sodium chloride (table salt): a lattice held together by electrostatic attraction between opposite charges. In Module 3 (Macromolecules), similar ionic interactions &mdash; plus hydrogen bonds and van der Waals forces &mdash; stabilize the three-dimensional structures of proteins. The shape of an enzyme, which determines whether it can do its job in a living cell, depends in part on the arrangement of charged amino acid side chains. The ion is not just a chemistry concept; it is one of the organizing forces of life.</p>
+        </div>
+
+        <!-- ===================== NOTEBOOK ACTIVITY ===================== -->
+        <div class="section-title">Notebook Activity</div>
+        <div class="notebook-box">
+            <div class="nb-kicker">SCIENCE NOTEBOOK</div>
+            <p style="font-size: 15px; color: #3a2800; margin-top: 0;"><strong>Step 1 &mdash; Draw Bohr diagrams.</strong> In your science notebook, draw Bohr diagrams for <strong>carbon-12</strong> and <strong>carbon-14</strong> side by side. Label the following for each: the number of protons in the nucleus, the number of neutrons in the nucleus, the number of electrons in each shell, and the total electron count. Use the Bohr diagrams on this page as a reference, but draw your own versions from memory once you have studied them.</p>
+            <p style="font-size: 15px; color: #3a2800;"><strong>Step 2 &mdash; Write a short explanation.</strong> Below your diagrams, write 3&ndash;5 sentences answering this question: <em>"What does it mean that two atoms can be the same element but have different mass numbers? How can carbon-12 and carbon-14 both be carbon if one is radioactive and the other is not?"</em> Draw on the vocabulary from this lesson: atomic number, mass number, neutrons, isotopes, nuclear stability.</p>
+            <p style="font-size: 14px; color: #6b4f1d; margin-bottom: 0;"><em>You will not submit this notebook activity separately &mdash; it prepares you for the VR session and for Assignment 3.4.</em></p>
+        </div>
+
+        <!-- ===================== VR SESSION ===================== -->
+        <div class="section-title">VR Laboratory Session</div>
+        <div class="vr-box">
+            <div class="vr-kicker">VR SESSION &mdash; ATOMIC STRUCTURE LAB</div>
+            <div style="font-size: 16px; font-weight: 700; color: #0E3D22; margin-bottom: 8px;">Build a Bohr Diagram of the First 10 Elements in 3D</div>
+            <p style="font-size: 15px; color: #1A3A2A; margin-top: 0;">In this VR session, you will enter a three-dimensional atomic construction environment and build accurate Bohr diagrams for the first ten elements of the periodic table (hydrogen through neon). You will place protons and neutrons in the nucleus, then populate the electron shells according to the correct filling rules (shell 1: max 2 electrons; shell 2: max 8 electrons).</p>
+            <p style="font-size: 15px; color: #1A3A2A;"><strong>You are expected to complete at least three full Bohr diagrams</strong> with correct electron configurations. The system will verify your particle counts and electron shell placements before you advance.</p>
+            <div style="background: rgba(27,138,78,0.08); border-radius: 6px; padding: 12px 16px; margin-top: 10px;">
+                <div style="font-size: 12px; color: #1B8A4E; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 6px;">OBSERVE &rarr; QUESTION &rarr; PREDICT &rarr; INVESTIGATE &rarr; ANALYZE &rarr; DEFEND &rarr; EXTEND</div>
+                <p style="font-size: 14px; color: #1A3A2A; margin: 0;">As you build each element, ask yourself: <em>Why does the number of electrons in the outer shell change the chemical properties of an element? What pattern do you notice as you move from hydrogen to neon?</em> You will be asked to defend a claim about this pattern before the session ends.</p>
+            </div>
+        </div>
+
+        <!-- ===================== WHAT'S NEXT ===================== -->
+        <div class="section-title">What You'll Do Next</div>
+        <div class="next-box">
+            <p style="font-size: 15px; color: #1a2340; margin: 0;">Your next step is <strong>Assignment 3.4</strong>, which applies the concepts from this lesson: identifying subatomic particles from nuclear notation, determining isotopes vs. different elements, and classifying ions. You will also complete one short CER prompt connecting isotopes to a real-world application of your choice &mdash; carbon dating, medical imaging, or another use discussed in this lesson.</p>
+        </div>
+
+        <!-- ===================== THE LONG VIEW ===================== -->
+        <div class="section-title">The Long View &mdash; Perseverance</div>
+        <div class="virtue-box">
+            <div class="virtue-kicker">VIRTUE OF THE WEEK &middot; PERSEVERANCE</div>
+            <div style="font-size: 16px; font-weight: 700; color: #5A3000; margin-bottom: 10px;">Marie Curie Didn't Stop</div>
+            <p style="font-size: 15px; color: #3a2000; margin-top: 0;">Marie Curie did not work in a laboratory with proper ventilation, radiation shielding, or safety protocols &mdash; because none of those things existed yet. She worked in an unheated shed. She carried radioactive test tubes in her coat pockets. Her notebooks, to this day, are too radioactive to handle without protective equipment and are kept in lead-lined boxes at the Biblioth&egrave;que nationale de France. Researchers who wish to read them must sign a liability waiver.</p>
+            <p style="font-size: 15px; color: #3a2000;">She spent years doing work that seemed to lead nowhere &mdash; processing ton after ton of pitchblende, boiling and filtering and concentrating material in conditions that were, we now know, slowly harming her. She lost her husband Pierre to a street accident in 1906, continued the research alone, and eventually became the first woman to hold a professorship at the University of Paris. She was refused membership in the French Academy of Sciences &mdash; because she was a woman &mdash; and continued anyway.</p>
+            <p style="font-size: 15px; color: #3a2000; margin-bottom: 0;">Perseverance is not the same as stubbornness. Curie was not persevering toward a conclusion she had already reached. She was persevering through uncertainty &mdash; through years of inconclusive results, physical hardship, and institutional resistance &mdash; because the question was real and the evidence was there to be found. That is the kind of perseverance that builds scientific knowledge: not the refusal to change your mind, but the refusal to give up before the evidence is in.</p>
+        </div>
+
+    </div><!-- end lesson-body -->
+
+    <!-- FOOTER -->
+    <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+        <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 2 &mdash; Atomic Theory</div>
+        <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

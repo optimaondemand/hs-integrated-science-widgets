@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson 3.1 — From Philosophy to Experiment | Integrated Science | Optima Academy Online</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+        .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+        .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+        .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+        .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+        .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+        .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+        .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+        .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+        .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+        .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+        .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+        .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+        .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+        .widget-feedback.show { display: block; }
+        .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+        .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+        .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+        .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+        .widget-reset:hover { background: #FDF3E3; }
+    </style>
+</head>
+<body>
+<div class="canvas-frame">
+
+    <!-- HEADER -->
+    <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+            <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+            </div>
+            <div>
+                <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+                <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+            </div>
+        </div>
+        <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+    </div>
+
+    <!-- METADATA STRIP -->
+    <div style="background: #F4F6FA; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center;">
+        <span style="font-size: 12px; color: #1B6A94; font-weight: 600; letter-spacing: 0.5px;">Q1</span>
+        <span style="color: #C7922C; font-size: 12px;">&#9679;</span>
+        <span style="font-size: 12px; color: #1a2340;">Module 2 &mdash; <strong>Atomic Theory</strong></span>
+        <span style="color: #C7922C; font-size: 12px;">&#9679;</span>
+        <span style="font-size: 12px; color: #1a2340;">Week 3 &mdash; Lesson 3.1</span>
+        <span style="color: #C7922C; font-size: 12px;">&#9679;</span>
+        <span style="font-size: 12px; color: #1a2340;">Topic: <em>From Philosophy to Experiment</em></span>
+    </div>
+
+    <!-- BODY -->
+    <div style="padding: 24px 34px;">
+
+        <!-- TITLE STRIP -->
+        <div style="border-left: 5px solid #C7922C; padding: 14px 20px; background: #FAFBFD; margin-bottom: 22px; border-radius: 0 6px 6px 0;">
+            <div style="font-size: 11px; color: #C7922C; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 4px; text-transform: uppercase;">Lesson 3.1</div>
+            <div style="font-size: 26px; color: #0E1C42; font-weight: 700; line-height: 1.25;">From Philosophy to Experiment: The Atomic Theory Story</div>
+            <div style="font-size: 13px; color: #5a6880; margin-top: 6px;">Virtue of the Week &mdash; <strong style="color: #C7922C;">Perseverance</strong></div>
+        </div>
+
+        <!-- TODAY'S FOCUS -->
+        <div style="border-top: 4px solid #C7922C; background: #FFFBF2; border-radius: 0 0 8px 8px; padding: 18px 22px; margin-bottom: 22px; border: 1px solid #E8D9B8; border-top: 4px solid #C7922C;">
+            <div style="font-size: 11px; color: #C7922C; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; text-transform: uppercase;">Today's Focus &mdash; Essential Question</div>
+            <div style="font-size: 20px; color: #0E1C42; font-style: italic; line-height: 1.5; font-weight: 600;">"How did scientists come to know what an atom is?"</div>
+            <div style="font-size: 14px; color: #5a6880; margin-top: 10px; line-height: 1.6;">Today you will trace 2,400 years of human curiosity — from a Greek philosopher who never ran a single experiment, to a British chemist who weighed combining gases, to a physicist who bent invisible rays. Each step did not replace the one before it; each step <em>refined</em> it.</div>
+        </div>
+
+        <!-- LEARNING OBJECTIVES -->
+        <div style="margin-bottom: 26px;">
+            <div style="font-size: 13px; color: #0E1C42; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 14px; border-bottom: 2px solid #55C8E8; padding-bottom: 6px;">Learning Objectives</div>
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; align-items: flex-start; gap: 14px;">
+                    <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex-shrink: 0; margin-top: 1px;">1</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;">I will be able to <strong>trace the development of atomic theory</strong> from Democritus through Thomson, explaining what evidence drove each change.</div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px;">
+                    <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex-shrink: 0; margin-top: 1px;">2</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;">I will be able to <strong>describe Dalton's atomic theory</strong> and explain how mass ratios provided experimental evidence for atoms.</div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px;">
+                    <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex-shrink: 0; margin-top: 1px;">3</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;">I will be able to <strong>explain how Thomson's cathode ray experiment</strong> changed the atomic model and what it revealed about atomic structure.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WHAT YOU NEED -->
+        <div style="background: #F4F6FA; border: 1px solid #D0D9E8; border-radius: 8px; padding: 14px 20px; margin-bottom: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+            <div style="font-size: 12px; color: #1B6A94; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; white-space: nowrap;">What You Need</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+                <span style="font-size: 14px; color: #1a2340; background: #fff; border: 1px solid #C5DCE5; border-radius: 6px; padding: 5px 12px;">&#x1F4D6; Reading 3.1 (completed)</span>
+                <span style="font-size: 14px; color: #1a2340; background: #fff; border: 1px solid #C5DCE5; border-radius: 6px; padding: 5px 12px;">&#x1F4D3; Science Notebook</span>
+                <span style="font-size: 14px; color: #1a2340; background: #fff; border: 1px solid #C5DCE5; border-radius: 6px; padding: 5px 12px;">&#x1F4A1; ENGAGE VR Headset</span>
+            </div>
+        </div>
+
+        <!-- PART 1 — THE PHILOSOPHICAL ATOM -->
+        <div style="margin-bottom: 28px;">
+            <div style="font-size: 13px; color: #2196D0; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 6px;">Part 1</div>
+            <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; border-bottom: 2px solid #E8D9B8; padding-bottom: 8px;">The Philosophical Atom</div>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Around 400 BCE, a Greek philosopher named <strong>Democritus</strong> asked a question that sounds simple but cuts to the heart of everything: <em>if you kept cutting a piece of matter in half, again and again, would you ever reach a piece so small it could not be cut?</em> He thought the answer was yes. He called this smallest possible piece the <em>atomos</em> — Greek for "uncuttable." Matter, he argued, was made of tiny, indivisible particles moving through empty space.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">This was a remarkable intellectual leap. It was also, in the deepest sense, <em>just an idea</em> — a thought experiment with no measurement behind it, no repeatable test, no way for anyone to check his reasoning against the world. Democritus had no microscope, no balance, no cathode ray tube. He had only his mind and his willingness to follow an argument wherever it led.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">So why did it take nearly <strong>2,000 years</strong> for atomic theory to become science? Two forces conspired to bury Democritus' idea. The first was <strong>Aristotle</strong>, perhaps the most influential thinker in Western history. Aristotle rejected the atomic idea entirely, preferring a model in which matter was continuous — made of four elements (earth, air, fire, water) in varying combinations. Because Aristotle's authority was accepted almost without question for centuries, Democritus' atomism was treated as fringe speculation.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">The second force was the <strong>absence of experimental method</strong>. Even thinkers who were curious about atoms had no way to test their curiosity. Without a systematic procedure for measuring, varying, and repeating observations — without what we now call the scientific method — atomic theory could never escape the realm of philosophy. A question without a method is not yet a scientific question.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">This is where <strong>perseverance</strong> looks different than we expect. We sometimes imagine perseverance as the same person pushing harder. But the 2,000-year gap between Democritus and Dalton teaches us something else: some questions require tools that do not yet exist. The atom waited — not because people were not curious enough, not because they were not smart enough, but because the methods were not ready. The virtue of perseverance here belongs to the entire human enterprise of inquiry — the slow, generational commitment to keep asking questions even when the answers are not yet available.</p>
+
+            <!-- REFLECTIVE WIDGET -->
+            <div class="optima-widget ow-reflect">
+                <div class="widget-kicker">REFLECT &mdash; CHECK YOUR INTUITION</div>
+                <div class="widget-question">When you think about matter being made of tiny, invisible particles — does that feel obvious to you, or strange?</div>
+                <div class="widget-options">
+                    <button data-response="It feels obvious now because you have grown up in a world where atoms are taught as fact in elementary school. But that familiarity is not the same as evidence — it is the product of 2,400 years of accumulated science. Democritus had none of that background. His idea was genuinely radical, and it took extraordinary intellectual courage to articulate it.">It feels obvious — I've always known matter is made of atoms.</button>
+                    <button data-response="That honest uncertainty is exactly the right instinct. Atomic theory is deeply counterintuitive: the table you touch feels solid, not like a cloud of empty space with tiny particles. The reason we accept it is not because it 'feels right' — it is because the experimental evidence built up, piece by piece, over two centuries of careful measurement.">It feels strange — I can't see or feel atoms, so it's hard to believe.</button>
+                    <button data-response="Holding both reactions at once is scientifically mature. The idea is familiar enough that it doesn't shock you — but strange enough that you notice it requires justification. That's the right posture for a scientist: accepting what the evidence shows while staying curious about why it's true.">Both — familiar from school but strange when I really think about it.</button>
+                </div>
+                <div class="widget-feedback"></div>
+                <button class="widget-reset">Reset</button>
+            </div>
+        </div>
+
+        <!-- HISTORY OF SCIENCE CALLOUT -->
+        <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 20px 24px; margin-bottom: 28px;">
+            <div style="font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 10px; text-transform: uppercase;">History of Science &mdash; The Atom's 2,000-Year Journey</div>
+            <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">From Philosophical Idea to Experimental Fact</div>
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+                <div style="display: flex; gap: 14px; align-items: flex-start;">
+                    <div style="background: #2196D0; color: #fff; border-radius: 4px; padding: 4px 10px; font-size: 12px; font-weight: 700; white-space: nowrap; margin-top: 2px;">~400 BCE</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.65;"><strong>Democritus</strong> proposes the <em>atomos</em> — an indivisible unit of matter — through pure philosophical reasoning. No experiment. No measurement. No way to check. His idea is largely dismissed after Aristotle argues against it, and it remains philosophical speculation for over two millennia.</div>
+                </div>
+                <div style="display: flex; gap: 14px; align-items: flex-start;">
+                    <div style="background: #C7922C; color: #fff; border-radius: 4px; padding: 4px 10px; font-size: 12px; font-weight: 700; white-space: nowrap; margin-top: 2px;">1803</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.65;"><strong>John Dalton</strong> publishes his atomic theory — the first account of the atom that is rooted in experimental evidence. By carefully measuring the masses of elements that combine to form compounds, Dalton showed that matter behaves <em>as if</em> it is made of discrete, countable particles with fixed relative masses. The atom was no longer just an idea; it was a hypothesis with numbers behind it.</div>
+                </div>
+                <div style="font-size: 14px; color: #1B6A94; line-height: 1.6; background: #fff; border-radius: 6px; padding: 10px 14px; border: 1px solid #C5DCE5; margin-top: 4px;">The leap from Democritus to Dalton is not a leap of intelligence — it is a leap of <em>method</em>. Dalton did not think harder than Democritus. He had the tools of quantitative chemistry: the balance, the law of definite proportions, and a culture of systematic measurement that simply did not exist in ancient Greece. Science advances when method catches up with curiosity.</div>
+            </div>
+        </div>
+
+        <!-- PART 2 — DALTON'S ATOMIC THEORY -->
+        <div style="margin-bottom: 28px;">
+            <div style="font-size: 13px; color: #2196D0; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 6px;">Part 2</div>
+            <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; border-bottom: 2px solid #E8D9B8; padding-bottom: 8px;">Dalton's Atomic Theory</div>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">In 1803, English chemist <strong>John Dalton</strong> did something Democritus never could: he connected the idea of atoms to measurable, repeatable data. Dalton was studying the <strong>law of definite proportions</strong> — the observation that when elements combine to form a compound, they always do so in fixed ratios by mass. Water, for instance, always contains hydrogen and oxygen in an 1:8 mass ratio, no matter where on Earth you collect it.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Dalton asked: <em>why would nature behave this way?</em> The answer, he proposed, was atoms. If each element is made of identical, indivisible particles — and if compounds form by atoms combining in specific whole-number ratios — then fixed mass ratios follow naturally. The law of definite proportions is not a mystery; it is exactly what you would predict if atoms exist.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">From these combining ratios, Dalton was also able to estimate <strong>relative atomic masses</strong>. He could not know the actual mass of a hydrogen atom — that would require another century of physics — but he could determine that an oxygen atom is about 16 times heavier than a hydrogen atom, simply by measuring how much oxygen combines with a fixed amount of hydrogen. This gave atomic theory its first quantitative foothold.</p>
+
+            <!-- DALTON'S FIVE POSTULATES BOX -->
+            <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin: 20px 0;">
+                <div style="font-size: 13px; color: #55C8E8; font-weight: 700; letter-spacing: 0.9px; text-transform: uppercase; margin-bottom: 16px;">Dalton's Five Postulates</div>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <div style="display: flex; gap: 14px; align-items: flex-start;">
+                        <div style="width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">1</div>
+                        <div style="font-size: 15px; color: #e8edf5; line-height: 1.6;">All matter is composed of extremely small particles called <strong style="color: #55C8E8;">atoms</strong>.</div>
+                    </div>
+                    <div style="display: flex; gap: 14px; align-items: flex-start;">
+                        <div style="width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">2</div>
+                        <div style="font-size: 15px; color: #e8edf5; line-height: 1.6;">Atoms of the <strong style="color: #55C8E8;">same element are identical</strong> — same mass, same chemical properties. Atoms of different elements differ in mass and properties.</div>
+                    </div>
+                    <div style="display: flex; gap: 14px; align-items: flex-start;">
+                        <div style="width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">3</div>
+                        <div style="font-size: 15px; color: #e8edf5; line-height: 1.6;">Atoms <strong style="color: #55C8E8;">cannot be created, divided, or destroyed</strong> in a chemical reaction. (We now know nuclear reactions can change atoms — but for chemistry, this holds.)</div>
+                    </div>
+                    <div style="display: flex; gap: 14px; align-items: flex-start;">
+                        <div style="width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">4</div>
+                        <div style="font-size: 15px; color: #e8edf5; line-height: 1.6;">Atoms of different elements <strong style="color: #55C8E8;">combine in simple, whole-number ratios</strong> to form compounds.</div>
+                    </div>
+                    <div style="display: flex; gap: 14px; align-items: flex-start;">
+                        <div style="width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0;">5</div>
+                        <div style="font-size: 15px; color: #e8edf5; line-height: 1.6;">In a chemical reaction, atoms are <strong style="color: #55C8E8;">rearranged, combined, or separated</strong> — but the total number of each type of atom is conserved.</div>
+                    </div>
+                </div>
+                <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.12); font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.6;">Note: Postulates 2 and 3 were later revised — atoms of the same element can differ in mass (isotopes), and nuclear reactions can split or merge atoms. But Dalton's framework correctly described the chemistry of his era and provided the foundation every later model was built on.</div>
+            </div>
+        </div>
+
+        <!-- PART 3 — THOMSON AND THE ELECTRON -->
+        <div style="margin-bottom: 28px;">
+            <div style="font-size: 13px; color: #2196D0; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 6px;">Part 3</div>
+            <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; border-bottom: 2px solid #E8D9B8; padding-bottom: 8px;">Thomson and the Electron</div>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Dalton's atom was a solid, indivisible sphere — like a microscopic billiard ball. It had mass, it had an element-specific identity, and it was the smallest unit of matter that could participate in chemistry. For nearly a century, this model was sufficient. Then, in 1897, <strong>J.J. Thomson</strong> ran an experiment that changed everything.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Thomson was working with <strong>cathode ray tubes</strong> — sealed glass tubes with the air pumped out, connected to a high-voltage electrical source. When voltage was applied, a beam of invisible "rays" streamed from the negative electrode (cathode) to the positive electrode (anode). These rays could make a screen glow, cast a shadow, and were deflected by electric and magnetic fields. The question was: <em>what were they?</em></p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Thomson measured how the beam bent in electric and magnetic fields, and from these deflections calculated the ratio of charge to mass for the beam's particles. His critical finding: the same charge-to-mass ratio appeared regardless of what metal the cathode was made of or what gas (if any) remained in the tube. The particles were not specific to any element — they appeared to come from <em>all matter</em>.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Thomson concluded that cathode rays were streams of negatively charged particles far smaller than the smallest atom. He called them <strong>corpuscles</strong> — we now call them <strong>electrons</strong>. And their existence had a staggering implication: <em>atoms are not indivisible</em>. If electrons come from atoms, atoms must have parts. Dalton's billiard ball had to be replaced.</p>
+
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.75; margin: 0 0 14px 0;">Thomson proposed what became known as the <strong>plum pudding model</strong> (sometimes called the "raisin bun" model). Imagine a positively charged cloud of matter spread evenly through the volume of the atom — the "pudding." Embedded within this cloud are the negatively charged electrons — the "plums." The atom as a whole is electrically neutral because the positive and negative charges balance. This was the first atomic model with internal structure, and it replaced Dalton's model not by discarding it, but by revealing that there was more going on inside.</p>
+
+            <!-- EVALUATIVE WIDGET -->
+            <div class="optima-widget ow-select">
+                <div class="widget-kicker">CHECK FOR UNDERSTANDING &mdash; THOMSON AND ATOMIC MODELS</div>
+                <div class="widget-question">For each statement, select the best answer.</div>
+
+                <div class="widget-row" data-correct="B" data-fb="Correct. Thomson's key finding was that electrons appeared regardless of the cathode material — this meant they were a universal component of matter, not specific to one element." data-hint="Think about what Thomson measured. The key was that the charge-to-mass ratio was the same no matter what metal the cathode was made of.">
+                    <div class="widget-row-prompt">Thomson's most important discovery was that cathode ray particles had the same charge-to-mass ratio regardless of the cathode material. This meant electrons are...</div>
+                    <div class="widget-options">
+                        <button data-choice="A">specific to certain elements only</button>
+                        <button data-choice="B">a universal component found in all atoms</button>
+                        <button data-choice="C">the same as the positive particles Dalton described</button>
+                    </div>
+                </div>
+
+                <div class="widget-row" data-correct="A" data-fb="Correct. In the plum pudding model, electrons are embedded within a diffuse positive charge — the positive charge is spread throughout the atom's volume, not concentrated in a center." data-hint="In the plum pudding model, picture pudding (the positive charge) with plums (electrons) scattered through it. Where is the positive charge?">
+                    <div class="widget-row-prompt">In Thomson's plum pudding model, the positive charge in an atom is...</div>
+                    <div class="widget-options">
+                        <button data-choice="A">spread evenly through the atom's volume</button>
+                        <button data-choice="B">concentrated in a tiny central nucleus</button>
+                        <button data-choice="C">absent — only electrons carry charge</button>
+                    </div>
+                </div>
+
+                <div class="widget-row" data-correct="C" data-fb="Correct. Dalton's model was a solid, indivisible sphere with no internal structure. Thomson's model had internal components (electrons embedded in positive matter). The key difference is that Dalton's atom had no parts; Thomson's did." data-hint="Compare the internal structure of each model. What was inside Dalton's atom? What was inside Thomson's?">
+                    <div class="widget-row-prompt">What is the most significant difference between Dalton's atomic model and Thomson's plum pudding model?</div>
+                    <div class="widget-options">
+                        <button data-choice="A">Dalton's model had electrons; Thomson's did not</button>
+                        <button data-choice="B">Thomson's model was smaller than Dalton's</button>
+                        <button data-choice="C">Thomson's model had internal structure; Dalton's was a solid, indivisible sphere</button>
+                    </div>
+                </div>
+
+                <button class="widget-reset">Reset</button>
+            </div>
+        </div>
+
+        <!-- NOTEBOOK ACTIVITY -->
+        <div style="border-left: 5px solid #C7922C; background: #FFFBF2; border-radius: 0 8px 8px 0; padding: 18px 22px; margin-bottom: 26px; border: 1px solid #E8D9B8; border-left: 5px solid #C7922C;">
+            <div style="font-size: 11px; color: #C7922C; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; text-transform: uppercase;">Science Notebook Activity &mdash; 5 Minutes</div>
+            <div style="font-size: 16px; color: #0E1C42; font-weight: 600; margin-bottom: 10px; line-height: 1.45;">Narration: The Changing Atom</div>
+            <div style="font-size: 15px; color: #1a2340; line-height: 1.7; margin-bottom: 10px;">In your science notebook, write a 4–6 sentence narration that answers the following prompt:</div>
+            <div style="font-size: 16px; color: #0E1C42; font-style: italic; background: #fff; border-radius: 6px; padding: 12px 16px; border: 1px solid #E8D9B8; line-height: 1.6; margin-bottom: 10px;">"In your own words, describe how the atomic model changed from Democritus to Thomson. What was the key evidence at each step?"</div>
+            <div style="font-size: 13px; color: #7a6030; line-height: 1.6;"><strong>Narration tip:</strong> Don't just list facts — explain the <em>logic</em>. Why did each model replace the one before it? What piece of evidence forced the change? A strong narration shows you understand not just what changed, but why.</div>
+        </div>
+
+        <!-- CROSS-DISCIPLINE CALLOUT -->
+        <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #55C8E8; border-radius: 0 8px 8px 0; padding: 18px 22px; margin-bottom: 26px;">
+            <div style="font-size: 11px; color: #1B6A94; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; text-transform: uppercase;">Cross-Discipline Connection &mdash; Module 10: The Universe</div>
+            <div style="font-size: 16px; color: #0E1C42; font-weight: 600; margin-bottom: 10px;">The Atoms in Your Body Were Made in Stars</div>
+            <div style="font-size: 15px; color: #1a2340; line-height: 1.7; margin-bottom: 8px;">The atoms you are studying in this module — the hydrogen, carbon, oxygen, and iron that make up everything on Earth — were not here from the beginning of the universe. Hydrogen was. But nearly every heavier element was forged in the nuclear furnaces of stars, or ejected violently into space when massive stars collapsed and exploded as supernovae.</div>
+            <div style="font-size: 15px; color: #1a2340; line-height: 1.7; margin-bottom: 8px;">This process is called <strong>stellar nucleosynthesis</strong>, and it is the reason the periodic table looks the way it does. When you study the periodic table in Week 4, remember: the pattern you see there is not just a human classification system — it is a record of how the universe builds matter, one nuclear reaction at a time.</div>
+            <div style="font-size: 13px; color: #1B6A94; line-height: 1.6; background: #fff; border-radius: 6px; padding: 10px 14px; border: 1px solid #C5DCE5;">We will return to this in <strong>Module 10 (The Universe)</strong>. For now, keep it in the back of your mind: the atom is not just a chemistry topic. It is the fundamental unit of everything the universe has ever built.</div>
+        </div>
+
+        <!-- VR SESSION -->
+        <div style="background: #E8F7EE; border: 1px solid #B8DEC5; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 18px 22px; margin-bottom: 26px;">
+            <div style="font-size: 11px; color: #1A6B3D; font-weight: 700; letter-spacing: 0.8px; margin-bottom: 8px; text-transform: uppercase;">ENGAGE VR Session &mdash; Lesson 3.1</div>
+            <div style="font-size: 18px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">"Walk the Timeline of Atomic Models"</div>
+            <div style="font-size: 15px; color: #1a2340; line-height: 1.7; margin-bottom: 12px;">Put on your ENGAGE VR headset and join today's session. You will be transported inside the atomic models themselves — standing at the scale of the atom, moving from one model to the next as the timeline advances. This is not a video about atomic models; you will be <em>inside</em> them.</div>
+            <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px;">
+                <div style="background: #fff; border: 1px solid #B8DEC5; border-radius: 6px; padding: 12px 16px;">
+                    <div style="font-size: 13px; color: #1A6B3D; font-weight: 700; margin-bottom: 4px;">Stop 1 — Dalton's Billiard Ball Model</div>
+                    <div style="font-size: 14px; color: #1a2340; line-height: 1.6;">You begin inside Dalton's solid sphere — a dense, featureless volume with no internal structure. Observe its uniformity. Notice what is <em>absent</em>: there are no electrons, no internal components, no nucleus. This is the simplest possible atom: an indivisible unit of matter with mass but no architecture.</div>
+                </div>
+                <div style="background: #fff; border: 1px solid #B8DEC5; border-radius: 6px; padding: 12px 16px;">
+                    <div style="font-size: 13px; color: #1A6B3D; font-weight: 700; margin-bottom: 4px;">Stop 2 — Thomson's Plum Pudding Model</div>
+                    <div style="font-size: 14px; color: #1a2340; line-height: 1.6;">The model shifts. Now you are inside a diffuse cloud of positive charge, and embedded around you are small, negatively charged electrons — the "plums" suspended in "pudding." Notice the atom now has internal structure. It is no longer indivisible. The discovery of the electron has opened the atom up.</div>
+                </div>
+            </div>
+            <div style="background: #D8F0DD; border-radius: 6px; padding: 12px 16px; border: 1px solid #B8DEC5;">
+                <div style="font-size: 13px; color: #1A6B3D; font-weight: 700; margin-bottom: 6px;">Your Task During the VR Session</div>
+                <div style="font-size: 14px; color: #1a2340; line-height: 1.6;">In your science notebook, <strong>sketch and label each model</strong> as you observe it. For each model, note: (1) what components are visible, and (2) what piece of evidence caused scientists to move to this model. You will use these sketches in Assignment 3.1.</div>
+            </div>
+        </div>
+
+        <!-- WHAT YOU'LL DO NEXT -->
+        <div style="background: #F4F6FA; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 22px; margin-bottom: 26px;">
+            <div style="font-size: 13px; color: #0E1C42; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 10px; border-bottom: 2px solid #55C8E8; padding-bottom: 6px;">What You'll Do Next &mdash; Assignment 3.1</div>
+            <div style="font-size: 15px; color: #1a2340; line-height: 1.7; margin-bottom: 10px;">In Assignment 3.1, you will demonstrate your understanding of this lesson by completing the following tasks in Canvas:</div>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+                <div style="display: flex; gap: 10px; align-items: flex-start;">
+                    <div style="color: #C7922C; font-weight: 700; font-size: 16px; flex-shrink: 0; margin-top: 1px;">&#x2192;</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;"><strong>Timeline comparison:</strong> Using your VR sketches, create a labeled diagram showing the Dalton and Thomson atomic models side by side. For each model, identify what evidence introduced it and what evidence would eventually replace it.</div>
+                </div>
+                <div style="display: flex; gap: 10px; align-items: flex-start;">
+                    <div style="color: #C7922C; font-weight: 700; font-size: 16px; flex-shrink: 0; margin-top: 1px;">&#x2192;</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;"><strong>Short-answer analysis:</strong> Explain why Democritus' atomic idea did not count as science in the modern sense. What would have been needed to transform it from philosophy into a testable hypothesis?</div>
+                </div>
+                <div style="display: flex; gap: 10px; align-items: flex-start;">
+                    <div style="color: #C7922C; font-weight: 700; font-size: 16px; flex-shrink: 0; margin-top: 1px;">&#x2192;</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6;"><strong>Virtue reflection:</strong> In 3–5 sentences, connect the virtue of <strong>Perseverance</strong> to the 2,000-year journey of atomic theory. What does this history reveal about scientific progress?</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- THE LONG VIEW -->
+        <div style="border-top: 3px solid #C7922C; padding-top: 20px; margin-bottom: 10px;">
+            <div style="font-size: 13px; color: #C7922C; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 10px;">The Long View</div>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 14px 0;">The story of the atom is not a story about genius. It is a story about the accumulation of better tools, better methods, and better questions — each generation building on what the last left behind. Democritus had the right instinct 2,400 years ago. But instinct without method is philosophy, not science. Dalton gave the atom its first experimental footing. Thomson cracked it open and found something inside. And the journey was not over — Rutherford, Bohr, and the quantum physicists would follow.</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 14px 0;">As you move through this course, you will see this pattern again and again: science does not replace old ideas with new ones so much as it <em>refines</em> them. Dalton did not erase Democritus — he gave Democritus' intuition a language that experiments could test. Thomson did not erase Dalton — he revealed a deeper layer of structure. This is what scientific progress actually looks like: not a series of revolutions, but a long, patient process of making the picture sharper.</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0;">That is perseverance — not the perseverance of any single scientist, but the perseverance of the whole human enterprise of asking: <em>what is matter, really?</em> That question is still being answered. The atom you are studying this week has been revised many times, and it will be revised again. You are not learning a finished story. You are learning to read the evidence — which is exactly what Dalton and Thomson did.</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+        <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 2 &mdash; Atomic Theory</div>
+        <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

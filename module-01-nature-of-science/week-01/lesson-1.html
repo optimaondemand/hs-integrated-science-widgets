@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<!-- Lesson 1.1 — What Is Science? The Nature of Inquiry -->
+<!-- Module 1: Nature of Science | Week 1 | Standards: SC.912.N.1.1, SC.912.N.2.1 -->
+<!-- Virtue: Wonder | GitHub-deployed interactive lesson — NOT a Canvas RCE paste -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integrated Science &mdash; Lesson 1.1: What Is Science?</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- HEADER -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+        </div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 12px; color: #666;">Nature of Science</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Lesson 1.1</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">What Is Science?</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Nature of Science</div>
+    </div>
+</div>
+
+<!-- BODY -->
+<div style="padding: 24px 34px;">
+
+    <!-- Title strip -->
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Lesson 1.1</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">What Is Science? The Nature of Inquiry</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+    </div>
+
+    <!-- Today's Focus -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">Where does science begin?</div>
+        <div style="font-size: 18px; color: #1a2340; line-height: 1.65;">Every scientific investigation begins with wonder: the unsettled feeling that the world is doing something you do not yet understand. In this lesson, you will look carefully at what science actually is, what it can and cannot do, and how it differs from other ways of knowing. This is the first and most important question of the course, because the answer is the lens through which every discovery that follows must be viewed.</div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> distinguish between scientific and non-scientific questions using the three criteria for a scientific question.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> differentiate between an observation and an inference, and give an example of each.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain why science depends on empirical evidence and identify one thing science cannot settle on its own.</div>
+        </div>
+    </div>
+
+    <!-- Materials -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Science notebook or journal and a pen</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Reading 1 completed (What Is Science?)</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">ENGAGE VR headset or desktop client (for the VR session at the end)</div>
+        </div>
+    </div>
+
+    <!-- PART 1: Opening -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 1 &middot; WHERE SCIENCE BEGINS</div>
+
+        <!-- Reflective check-in widget -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">&#9889; QUICK CHECK-IN &mdash; No wrong answer. Just check in with yourself.</div>
+            <div class="widget-question">Before we go further: when you hear the word "science," what comes to mind first?</div>
+            <div class="widget-options">
+                <button data-response="That's a common starting point. Labs and experiments are one expression of science, but they're the middle of the story, not the beginning. Science starts with a question no one has answered yet.">&#128300; Labs and experiments</button>
+                <button data-response="You're already thinking like a scientist. Facts are the products of science, but science itself is the process of finding and testing them. The process is what makes the facts trustworthy.">&#128214; Facts and information</button>
+                <button data-response="Interesting. The formulas are models, distilled from years of observation and argument. We'll talk in Lesson 1.4 about what models are and why they're never the whole picture.">&#128202; Formulas and equations</button>
+                <button data-response="That's exactly where we're starting. Science begins in curiosity, and curiosity begins in noticing that the world is doing something you don't understand. That unsettled feeling is the engine.">&#10067; Questions I can't answer</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">The Spirit of Inquiry</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Science is one of humanity's oldest and most consequential projects. It is the disciplined practice of asking questions about the natural world and finding honest answers. The word &ldquo;disciplined&rdquo; is important: science is not just curiosity. It is curiosity organized by method, accountable to evidence, and checked by other careful minds.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">What makes science different from other ways of knowing is its commitment to <em>empirical evidence</em>: information gathered from the world itself through observation and measurement. When a claim rests on what someone observed, tested, and reported, rather than on what someone believed, inherited, or felt, it is in the domain of science.</p>
+
+        <!-- History of science callout: Aristotle -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128161; HISTORY OF SCIENCE &mdash; THE FIRST SCIENTIST?</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Before the word &ldquo;scientist&rdquo; existed, there was natural philosophy, the systematic investigation of what the world is and why it behaves as it does. Aristotle of Stagira (384&ndash;322 BCE) was among the most systematic practitioners of this inquiry. He wrote detailed studies of animals, plants, weather, and the properties of matter, moving from careful observation to proposed explanations. He made mistakes, some of them enormous. But his method, looking carefully at the thing itself before drawing a conclusion, was a gift to every person who came after him. The impulse to look, to ask, to categorize, and to reason from what you find: that impulse did not begin in a modern laboratory. It is ancient, and it belongs to you as much as it belonged to him.</div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 10px 0 0 0;">Every unit in this course is a chapter in one ongoing human story. The atom, the cell, the species, the planet, the galaxy: each was once unknown, and someone had to be curious enough to look. Your job this year is to learn not just what they found, but how they found it, and to ask what questions remain open. That is the nature of science.</p>
+    </div>
+
+    <!-- PART 2: Observation, Inference, and the Boundary of Science -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 2 &middot; LOOKING CAREFULLY: OBSERVATION AND INFERENCE</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">Two Indispensable Tools</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">All science begins with observation: a direct, uninterpreted report of what the senses detect. &ldquo;The liquid changed from clear to blue&rdquo; is an observation. Observations can be checked by others because they are, in principle, repeatable. Anyone with the same materials can see what you saw.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">An inference is one step further: it is a conclusion drawn from observations, using prior knowledge. &ldquo;The solution became basic&rdquo; is an inference. To get from the blue color to &ldquo;basic,&rdquo; you need to know that the indicator turns blue in the presence of bases. That extra knowledge is what makes it an inference rather than an observation.</p>
+
+        <!-- Inline visual: Observation vs. Inference -->
+        <div style="background: #0E1C42; border-radius: 10px; padding: 20px 24px; margin: 16px 0;">
+            <div style="font-size: 13px; color: #55C8E8; margin-bottom: 14px; letter-spacing: 0.5px;">OBSERVATION vs. INFERENCE</div>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 200px; background: rgba(255,255,255,0.08); border-radius: 8px; padding: 14px 18px;">
+                    <div style="font-size: 15px; color: #55C8E8; margin-bottom: 8px; font-weight: bold;">OBSERVATION</div>
+                    <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 6px;">What the senses detect directly</div>
+                    <div style="font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.55;">No extra knowledge required. Can be checked by anyone present.</div>
+                    <div style="font-size: 14px; color: #C7922C; margin-top: 10px; font-style: italic;">"The metal rod is longer after heating."</div>
+                </div>
+                <div style="flex: 1; min-width: 200px; background: rgba(255,255,255,0.08); border-radius: 8px; padding: 14px 18px;">
+                    <div style="font-size: 15px; color: #C7922C; margin-bottom: 8px; font-weight: bold;">INFERENCE</div>
+                    <div style="font-size: 14px; color: #ffffff; line-height: 1.6; margin-bottom: 6px;">A conclusion drawn from observations using prior knowledge</div>
+                    <div style="font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.55;">Requires interpretation. Can be questioned and revised.</div>
+                    <div style="font-size: 14px; color: #C7922C; margin-top: 10px; font-style: italic;">"Metals expand when heated."</div>
+                </div>
+            </div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 10px 0 10px 0;">The distinction matters because observations are the raw material of science and inferences are the conclusions. Mixing them up leads to weak science, because then you are not sure what the evidence actually shows and what you have added from your own assumptions.</p>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">What Science Cannot Do</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Science is powerful, but it is not unlimited. It can only address questions about the natural world that are answerable through observation and evidence. Questions about value, beauty, meaning, and moral obligation lie outside its scope, not because they are unimportant, but because evidence alone cannot settle them. A scientist can tell you exactly how many photons hit your retina when you see a sunset; she cannot tell you whether the sunset is beautiful. Both questions are worth asking. Only one is scientific.</p>
+
+        <!-- Cross-discipline callout -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128279; CONNECTION TO THE WHOLE COURSE</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">This lesson is the foundation of every lesson that follows. When you study atomic theory in Module 2, you will ask: how did scientists know? When you study genetics in Module 5, you will ask: what is the evidence? When you study ecology in Module 7, you will ask: how was this tested? The nature of science is not one module among ten. It is the lens through which every discovery in this course must be examined.</div>
+        </div>
+    </div>
+
+    <!-- PART 3: What Makes a Question Scientific? (Evaluative widget) -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 3 &middot; WHAT MAKES A QUESTION SCIENTIFIC?</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">Three Criteria</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">A scientific question must meet three criteria. First, it must be about the natural world. Second, it must be answerable through observation and evidence. Third, it must be <em>falsifiable</em>: there must be some possible evidence that would show the proposed answer is wrong. A question that cannot possibly receive the answer &ldquo;no&rdquo; from evidence is not a scientific question, no matter how interesting it is.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 16px 0;">Consider: &ldquo;Do bees prefer yellow flowers over red flowers?&rdquo; This is testable. You could set up controlled conditions, present bees with both colors, and count visits. If the data showed no preference, the question has a falsifiable answer. Now consider: &ldquo;Do bees find yellow flowers more joyful?&rdquo; No experimental design can access a bee&rsquo;s sense of joy. The question is not scientific.</p>
+
+        <!-- Evaluative widget: classify the question -->
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">&#9889; TRY IT &mdash; SCIENTIFIC OR NOT?</div>
+            <div class="widget-question">For each question below, decide: is it scientific (testable, falsifiable, about the natural world) or not scientific?</div>
+
+            <div class="widget-row" data-correct="0" data-fb="Correct. This question is testable: you can measure plant height under different temperature conditions and compare the results. A falsifiable answer is possible." data-hint="Think again. Can you design an experiment with a measurable outcome that could come out either way?">
+                <div class="widget-row-prompt">1. Does temperature affect how quickly seeds germinate?</div>
+                <div class="widget-options">
+                    <button data-choice="0">Scientific</button>
+                    <button data-choice="1">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="1" data-fb="Correct. This question invokes beauty, which is a matter of aesthetic judgment, not empirical evidence. No observation could settle it. It's a meaningful question but not a scientific one." data-hint="Ask yourself: what observation or measurement could prove this wrong? If none comes to mind, the question is not scientific.">
+                <div class="widget-row-prompt">2. Is the night sky more beautiful than the ocean?</div>
+                <div class="widget-options">
+                    <button data-choice="0">Scientific</button>
+                    <button data-choice="1">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="0" data-fb="Correct. This is falsifiable: you could measure caffeine levels in coffee and tea samples using laboratory methods. An observable, measurable answer exists." data-hint="Consider whether there is a way to measure the answer. If you could set up an experiment that could come out either yes or no, the question is likely scientific.">
+                <div class="widget-row-prompt">3. Does coffee contain more caffeine than green tea?</div>
+                <div class="widget-options">
+                    <button data-choice="0">Scientific</button>
+                    <button data-choice="1">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="1" data-fb="Correct. This question is about moral value, not natural phenomena. It requires ethical reasoning, not empirical evidence. Science can inform the conversation, but it cannot answer the question on its own." data-hint="This question asks whether something should be done, not what is the case. Should questions require ethics, not just evidence.">
+                <div class="widget-row-prompt">4. Should humans stop using fossil fuels?</div>
+                <div class="widget-options">
+                    <button data-choice="0">Scientific</button>
+                    <button data-choice="1">Not scientific</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- Narration activity -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin: 18px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 10px;">&#9997;&#65039; IN YOUR NOTEBOOK &middot; 5 min</div>
+            <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 10px;">Write 3&ndash;4 sentences in your own words: What is science, and what distinguishes it from other ways of knowing? Do not copy the lesson text. Put it in your own words, then add one example of a question science can answer and one it cannot.</div>
+            <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin-top: 10px;">
+                <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #C7922C;">&#9654;</span>&nbsp; Check your thinking after you have written your answer</summary>
+                <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">Science is the disciplined investigation of the natural world through observation and empirical evidence. It differs from other ways of knowing because it requires that claims be testable and falsifiable; personal opinion, tradition, or authority alone cannot settle a scientific question. Example scientific question: Does exercise lower resting heart rate in healthy adults? (Testable and falsifiable.) Non-scientific question: Is exercise meaningful? (Requires a value judgment, not evidence.)</div>
+            </details>
+        </div>
+    </div>
+
+    <!-- VR Session -->
+    <div style="background: #E8F7EE; border-left: 5px solid #2A9D5C; border-top: 3px solid #48C78E; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #1A6B3D; margin-bottom: 12px;">&#127381; YOUR VR SESSION THIS LESSON</div>
+        <div style="font-size: 20px; color: #0e1c42; margin-bottom: 10px; font-weight: bold;">Observations in the Field</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 12px;">In ENGAGE VR, you will enter a natural environment Location and practice the most fundamental scientific skill: looking carefully and recording what you see.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 8px;"><strong>What you will do:</strong></div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">1. Join the Session at the Session ID provided by your teacher in the Location called <em>Nature Reserve</em> (or the natural-environment Location your teacher designates).</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">2. Spend 8&ndash;10 minutes exploring the Location. Use the 3D Pen IFX to mark 5 things you notice: sights, arrangements, patterns, or any phenomenon that catches your attention.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">3. Place two Sticky Note IFX: one labeled <strong>OBSERVATION</strong> (what you directly see) and one labeled <strong>INFERENCE</strong> (what you conclude from what you see). Write one item under each label.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">4. Take a snapshot of your Sticky Note IFX. You will use this as raw material for your module VR snapshot at the end of Module 1.</div>
+        <div style="font-size: 15px; color: #1A6B3D; margin-top: 10px; font-style: italic;">Estimated time in VR: 20&ndash;25 minutes. This session builds toward your Module 1 VR snapshot.</div>
+    </div>
+
+    <!-- What You'll Do Next -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Assignment 1.1: Observations and Inferences Notebook</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Apply what you learned by categorizing a set of statements as observations or inferences, then write and explain one of your own. Submit in Canvas.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; THE LONG VIEW</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">Science begins in wonder. The capacity to notice something the world is doing that you do not understand, and to want to understand it, is older than any laboratory, any instrument, and any textbook. In the lessons ahead, you will watch the great questions of nature unfold: what matter is made of, how life works, how the planet moves, how the cosmos began. Each of those stories began exactly where this lesson began, with someone who was curious enough to look carefully and honest enough to follow where the evidence led.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson 1.1 &middot; What Is Science? The Nature of Inquiry</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
+
+</body>
+</html>

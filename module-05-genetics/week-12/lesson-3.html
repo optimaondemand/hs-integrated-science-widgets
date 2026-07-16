@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 12 · Lesson 3 — Mitosis: Prophase through Telophase | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+
+  /* Stage timeline */
+  .stage-row { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+  .stage-pill { flex: 1 1 120px; background: #0E1C42; color: #55C8E8; border-radius: 6px; padding: 8px 10px; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .stage-pill.active { background: #55C8E8; color: #0E1C42; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 12 · Lesson 3</div>
+  <div><span class="label">Topic:</span> Mitosis: Prophase through Telophase and Cytokinesis</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 12 · Lesson 3</div>
+  <h1>Dividing the Genome Without Losing Any of It</h1>
+  <p class="subtitle">Mitosis is the process by which a eukaryotic cell distributes an exact copy of its genome to each daughter cell. The problem it solves is one of the most demanding in biology: sorting forty-six chromosomes into two identical sets, reliably, every time, in every tissue, throughout an organism's life.</p>
+</div>
+
+<div class="page-body">
+
+  <!-- History callout: Walter Flemming -->
+  <div class="callout-history callout">
+    <div class="callout-label">Historical Context: Walter Flemming and the First View of Cell Division (1879)</div>
+    <p>Walter Flemming (1843–1905) was a German anatomist who did something few scientists of his generation bothered to do: he looked very carefully. Working with aniline dyes — the same synthetic pigments being used to color textiles in the new industrial dye industry — Flemming discovered that certain cellular structures absorbed these dyes with extraordinary intensity. He called the material "chromatin," from the Greek word for color. Under his microscope, in sections of salamander larvae, he saw something that had never been described: the chromatin seemed to duplicate, organize into distinct threads, move toward opposite poles of the cell, and then disappear as two new cells formed. He named the process "mitosis," from the Greek for thread.</p>
+    <p>Flemming had no idea what chromatin was chemically. He did not know it contained DNA. He did not know what it carried or why it had to be distributed so carefully. He was simply describing what he saw with meticulous precision — the precision of a natural philosopher who believed that observation, done honestly, was worth recording even when you did not understand what you were seeing. His 1882 book <em>Zellsubstanz, Kern und Zelltheilung</em> (Cell Substance, Nucleus, and Cell Division) is one of the founding texts of cell biology. He died in 1905, three years before the word "gene" was coined — but the chromosomes he described so carefully would soon be recognized as the carriers of Mendel's hereditary factors.</p>
+    <p>Flemming's story is a reminder that seeing clearly, even without understanding, is an essential scientific act. He gave future scientists the right vocabulary — chromatin, mitosis — and the right picture. Understanding came later, built on what he had seen.</p>
+  </div>
+
+  <!-- Opening card -->
+  <div class="card">
+    <h2>The Problem Mitosis Solves</h2>
+    <p>After S phase, a human cell contains 92 chromatids — 46 chromosomes, each consisting of two sister chromatids joined at the centromere. The cell must distribute exactly 46 chromatids to each daughter nucleus: one copy of every chromosome, no more and no less. An extra chromosome 21 in a daughter cell causes Down syndrome; missing a copy of chromosome 5 causes a severe developmental disorder. The stakes are absolute. Mitosis is the molecular machinery that achieves this sorting reliably enough that your body has executed it approximately 37 trillion times since you were a single fertilized cell.</p>
+    <p>Mitosis is a continuous process conventionally divided into five stages: <strong>prophase, prometaphase, metaphase, anaphase,</strong> and <strong>telophase</strong>. These stages are observational conveniences, not discrete events. Mitosis is followed immediately by <strong>cytokinesis</strong>, which divides the cytoplasm and produces two separate cells.</p>
+  </div>
+
+  <!-- SVG: Mitosis stages -->
+  <div class="visual-card">
+    <div class="visual-title">Mitosis — Five Stages and Cytokinesis</div>
+    <svg viewBox="0 0 780 280" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="780" height="280" fill="#F7F9FC" rx="8"/>
+
+      <!-- Helper: each cell is ~105px wide, spaced at 115px intervals -->
+      <!-- Prophase: cx=65 -->
+      <!-- Prometaphase: cx=185 -->
+      <!-- Metaphase: cx=305 -->
+      <!-- Anaphase: cx=430 -->
+      <!-- Telophase: cx=555 -->
+      <!-- Cytokinesis: cx=680 -->
+
+      <!-- Stage labels (top) -->
+      <text x="65" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">PROPHASE</text>
+      <text x="185" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">PROMETAPHASE</text>
+      <text x="305" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">METAPHASE</text>
+      <text x="430" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">ANAPHASE</text>
+      <text x="555" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">TELOPHASE</text>
+      <text x="680" y="20" text-anchor="middle" fill="#0E1C42" font-size="11" font-weight="700">CYTOKINESIS</text>
+
+      <!-- Arrows between stages -->
+      <text x="125" y="135" text-anchor="middle" fill="#6B7A99" font-size="18">→</text>
+      <text x="245" y="135" text-anchor="middle" fill="#6B7A99" font-size="18">→</text>
+      <text x="368" y="135" text-anchor="middle" fill="#6B7A99" font-size="18">→</text>
+      <text x="492" y="135" text-anchor="middle" fill="#6B7A99" font-size="18">→</text>
+      <text x="617" y="135" text-anchor="middle" fill="#6B7A99" font-size="18">→</text>
+
+      <!-- PROPHASE: cell outline + condensing chromosomes + spindle forming -->
+      <ellipse cx="65" cy="130" rx="48" ry="48" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <!-- nuclear envelope intact (dashed) -->
+      <ellipse cx="65" cy="130" rx="32" ry="32" fill="none" stroke="#0E1C42" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- condensing chromatids (X shapes) -->
+      <line x1="52" y1="118" x2="65" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="78" y1="118" x2="65" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="52" y1="142" x2="65" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="78" y1="142" x2="65" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <!-- centrosomes -->
+      <circle cx="65" cy="85" r="5" fill="#2A9D5C"/>
+      <circle cx="65" cy="175" r="5" fill="#2A9D5C"/>
+      <text x="65" y="195" text-anchor="middle" fill="#1565A0" font-size="9">Chromosomes</text>
+      <text x="65" y="206" text-anchor="middle" fill="#1565A0" font-size="9">condense; spindle</text>
+      <text x="65" y="217" text-anchor="middle" fill="#1565A0" font-size="9">assembles</text>
+
+      <!-- PROMETAPHASE: nuclear envelope gone, spindle fibers -->
+      <ellipse cx="185" cy="130" rx="48" ry="48" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <!-- spindle fibers -->
+      <line x1="185" y1="84" x2="170" y2="120" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="185" y1="84" x2="185" y2="115" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="185" y1="84" x2="200" y2="120" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="185" y1="176" x2="170" y2="140" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="185" y1="176" x2="185" y2="145" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="185" y1="176" x2="200" y2="140" stroke="#55C8E8" stroke-width="1.5"/>
+      <!-- chromosomes (X) being captured -->
+      <line x1="172" y1="122" x2="185" y2="132" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="198" y1="122" x2="185" y2="132" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="172" y1="142" x2="185" y2="132" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="198" y1="142" x2="185" y2="132" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="185" cy="84" r="5" fill="#2A9D5C"/>
+      <circle cx="185" cy="176" r="5" fill="#2A9D5C"/>
+      <text x="185" y="198" text-anchor="middle" fill="#1565A0" font-size="9">Nuclear envelope</text>
+      <text x="185" y="209" text-anchor="middle" fill="#1565A0" font-size="9">breaks down;</text>
+      <text x="185" y="220" text-anchor="middle" fill="#1565A0" font-size="9">kinetochores captured</text>
+
+      <!-- METAPHASE: chromosomes aligned at plate -->
+      <ellipse cx="305" cy="130" rx="48" ry="48" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <line x1="305" y1="84" x2="295" y2="126" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="305" y1="84" x2="305" y2="120" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="305" y1="84" x2="315" y2="126" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="305" y1="176" x2="295" y2="134" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="305" y1="176" x2="305" y2="140" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="305" y1="176" x2="315" y2="134" stroke="#55C8E8" stroke-width="1.5"/>
+      <!-- metaphase plate chromosomes -->
+      <line x1="291" y1="126" x2="305" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="319" y1="126" x2="305" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="291" y1="134" x2="305" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <line x1="319" y1="134" x2="305" y2="130" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
+      <!-- metaphase plate line -->
+      <line x1="257" y1="130" x2="353" y2="130" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <circle cx="305" cy="84" r="5" fill="#2A9D5C"/>
+      <circle cx="305" cy="176" r="5" fill="#2A9D5C"/>
+      <text x="305" y="198" text-anchor="middle" fill="#1565A0" font-size="9">All chromosomes</text>
+      <text x="305" y="209" text-anchor="middle" fill="#1565A0" font-size="9">aligned at metaphase</text>
+      <text x="305" y="220" text-anchor="middle" fill="#1565A0" font-size="9">plate; checkpoint active</text>
+
+      <!-- ANAPHASE: chromatids pulled apart -->
+      <ellipse cx="430" cy="130" rx="48" ry="55" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <!-- top chromatids -->
+      <circle cx="420" cy="100" r="5" fill="#C7922C"/>
+      <circle cx="440" cy="100" r="5" fill="#C7922C"/>
+      <!-- bottom chromatids -->
+      <circle cx="420" cy="160" r="5" fill="#C7922C"/>
+      <circle cx="440" cy="160" r="5" fill="#C7922C"/>
+      <!-- spindle pulling -->
+      <line x1="430" y1="82" x2="420" y2="106" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="430" y1="82" x2="440" y2="106" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="430" y1="178" x2="420" y2="154" stroke="#55C8E8" stroke-width="1.5"/>
+      <line x1="430" y1="178" x2="440" y2="154" stroke="#55C8E8" stroke-width="1.5"/>
+      <circle cx="430" cy="82" r="5" fill="#2A9D5C"/>
+      <circle cx="430" cy="178" r="5" fill="#2A9D5C"/>
+      <text x="430" y="202" text-anchor="middle" fill="#1565A0" font-size="9">Cohesin cleaved;</text>
+      <text x="430" y="213" text-anchor="middle" fill="#1565A0" font-size="9">sister chromatids</text>
+      <text x="430" y="224" text-anchor="middle" fill="#1565A0" font-size="9">pulled to opposite poles</text>
+
+      <!-- TELOPHASE: two nuclei forming -->
+      <ellipse cx="555" cy="130" rx="48" ry="48" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <!-- top nucleus -->
+      <ellipse cx="555" cy="106" rx="22" ry="16" fill="none" stroke="#0E1C42" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <circle cx="548" cy="102" r="4" fill="#C7922C"/>
+      <circle cx="562" cy="104" r="4" fill="#C7922C"/>
+      <!-- bottom nucleus -->
+      <ellipse cx="555" cy="154" rx="22" ry="16" fill="none" stroke="#0E1C42" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <circle cx="548" cy="158" r="4" fill="#C7922C"/>
+      <circle cx="562" cy="156" r="4" fill="#C7922C"/>
+      <text x="555" y="195" text-anchor="middle" fill="#1B6B3A" font-size="9">Chromosomes arrive;</text>
+      <text x="555" y="206" text-anchor="middle" fill="#1B6B3A" font-size="9">nuclear envelopes</text>
+      <text x="555" y="217" text-anchor="middle" fill="#1B6B3A" font-size="9">reform; spindle gone</text>
+
+      <!-- CYTOKINESIS: pinched cell -->
+      <ellipse cx="680" cy="108" rx="38" ry="32" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <ellipse cx="680" cy="158" rx="38" ry="32" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <!-- cleavage furrow line -->
+      <line x1="642" y1="133" x2="718" y2="133" stroke="#C7922C" stroke-width="2" stroke-dasharray="4,3"/>
+      <text x="680" y="204" text-anchor="middle" fill="#1B6B3A" font-size="9">Cleavage furrow</text>
+      <text x="680" y="215" text-anchor="middle" fill="#1B6B3A" font-size="9">pinches cell in two;</text>
+      <text x="680" y="226" text-anchor="middle" fill="#1B6B3A" font-size="9">two daughter cells</text>
+
+      <!-- Legend -->
+      <circle cx="30" cy="250" r="5" fill="#C7922C"/>
+      <text x="40" y="254" fill="#1A202C" font-size="10">Chromosomes/chromatids</text>
+      <circle cx="200" cy="250" r="5" fill="#2A9D5C"/>
+      <text x="210" y="254" fill="#1A202C" font-size="10">Centrosome</text>
+      <line x1="330" y1="250" x2="355" y2="250" stroke="#55C8E8" stroke-width="2"/>
+      <text x="360" y="254" fill="#1A202C" font-size="10">Spindle microtubules</text>
+      <line x1="510" y1="250" x2="535" y2="250" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="540" y="254" fill="#1A202C" font-size="10">Metaphase plate</text>
+    </svg>
+  </div>
+
+  <!-- Stages card -->
+  <div class="card">
+    <h2>The Five Stages of Mitosis</h2>
+
+    <h3>Prophase</h3>
+    <p>The chromosomes — each consisting of two sister chromatids joined at the centromere, the product of S-phase replication — condense from diffuse chromatin into compact, visible structures. Outside the nucleus, the two centrosomes (duplicated during S phase) begin to separate toward opposite ends of the cell and nucleate the mitotic spindle from microtubules. The nucleolus disappears as ribosomal RNA genes are silenced for the duration of mitosis. The nuclear envelope remains intact through prophase.</p>
+
+    <h3>Prometaphase</h3>
+    <p>The nuclear envelope breaks down — a critical event that allows spindle microtubules to access the chromosomes. Spindle microtubules grow and shrink dynamically, probing the interior of the cell until they contact the <strong>kinetochore</strong> — a multi-protein complex assembled on each chromatid at the centromere. Proper attachment requires that each pair of sister chromatids is bioriented: one kinetochore attached to microtubules from one pole, and its partner kinetochore attached to microtubules from the opposite pole. This biorientation guarantees that when separation occurs, one copy goes to each pole.</p>
+
+    <h3>Metaphase</h3>
+    <p>All chromosomes have been bioriented and have migrated to the center of the cell, aligning at the <strong>metaphase plate</strong> — an imaginary equatorial plane equidistant from both poles. This alignment is actively maintained by the balance of pulling forces from opposite poles. The <strong>spindle assembly checkpoint</strong> remains active, monitoring every kinetochore: as long as any kinetochore is unattached or improperly attached, the checkpoint sends a "wait" signal that prevents anaphase from beginning. A single unattached kinetochore is sufficient to hold the entire cell in metaphase.</p>
+
+    <h3>Anaphase</h3>
+    <p>When all kinetochores are properly bioriented, the spindle checkpoint releases. The protein <strong>separase</strong> is activated, cleaving the <strong>cohesin</strong> complexes that hold sister chromatids together at the centromere. The sister chromatids — now individual chromosomes — are pulled toward opposite poles by the shortening of kinetochore microtubules. Simultaneously, non-kinetochore microtubules elongate and push the poles apart, lengthening the cell. Anaphase is the critical event: after cohesin cleavage, each pole has one copy of every chromosome.</p>
+
+    <h3>Telophase</h3>
+    <p>The chromosomes arrive at opposite poles, decondense back into diffuse chromatin, and new nuclear envelopes reassemble around each set. The nucleolus reappears as rRNA gene transcription resumes. The mitotic spindle disassembles. At the end of telophase, a single cell contains two complete nuclei — genetically identical to each other and to the parent cell.</p>
+
+    <h3>Cytokinesis</h3>
+    <p>In animal cells, a <strong>contractile ring</strong> of actin and myosin assembles just inside the plasma membrane at the site of the former metaphase plate. The ring contracts like a purse string, pinching the cell in two — a process called <strong>cleavage</strong>. In plant cells, which have rigid cell walls, cytokinesis proceeds differently: Golgi-derived vesicles fuse at the <strong>cell plate</strong>, building a new cell wall between the daughter cells from the inside out. The result in both cases is two daughter cells, each with one nucleus and a roughly equal share of cytoplasm and organelles.</p>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — Accuracy as a Form of Care</div>
+    <p>The spindle assembly checkpoint will hold an entire cell in metaphase, indefinitely, because a single chromosome is improperly attached. It does not proceed until the work is correct. This is not inefficiency — it is the highest form of responsibility: refusing to pass an error on to the next generation of cells when the cost of that error is so high.</p>
+    <p>Walter Flemming modeled a related form of responsibility in his science: he described what he saw, carefully and in full, without claiming to understand it. He did not let the absence of a theory prevent him from recording the observation. He did not let ambition push him toward premature conclusions. That discipline — the responsibility to be accurate before being explanatory — is as much a scientific virtue as any. Flemming's chromosomes waited seventy years for the theory that would explain what they were. The description was ready when the theory arrived.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">The spindle assembly checkpoint (SAC) will hold a cell in metaphase as long as a single kinetochore is unattached. Why is this extreme sensitivity important rather than wasteful?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">It prevents the cell from spending extra energy on spindle assembly by pausing the cycle until the spindle is ready — a purely metabolic consideration.</button>
+      <button data-idx="1">Because chromosome segregation errors are irreversible once anaphase begins — if a kinetochore is not properly bioriented, the chromosome will go to the wrong pole, producing a daughter cell with the wrong chromosome number (aneuploidy), which causes cancer or cell death. One error justifies a full stop.</button>
+      <button data-idx="2">Because the SAC requires input from all kinetochores simultaneously, and the cell has no other mechanism to detect whether all chromosomes have been captured — so it must wait for each one individually.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Metabolic efficiency is real but it is not the main point. The SAC is about error prevention, not energy conservation. A cell that enters anaphase with one chromosome improperly attached will produce a daughter cell with the wrong chromosome number — a consequence far more costly than the time spent waiting. The sensitivity of the SAC reflects the severity of the error it prevents, not the cost of the check itself.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. Aneuploidy — the wrong number of chromosomes in a daughter cell — is not a minor error. It can kill the cell outright, trigger developmental defects, or drive cancer. The SAC treats the risk seriously: the "wait" signal from a single unattached kinetochore is sufficient to hold the entire cell. This is proportionate — the sensitivity of the checkpoint matches the severity of the error it prevents.</div>
+    <div class="reflect-response" id="reflect1-r2">This describes the mechanism but not the purpose. The SAC does indeed receive input from each kinetochore, but the reason the signal from a single kinetochore is sufficient to halt the cell is not a technical limitation — it is a deliberate design. The checkpoint is sensitive because the error it prevents is catastrophic. The mechanism is built to match the consequence.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="false">
+            <td>The nuclear envelope breaks down during prophase, allowing spindle microtubules to capture chromosomes.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>Cohesin cleavage by separase is the key event of anaphase onset that allows sister chromatids to move to opposite poles.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>In plant cells, cytokinesis occurs by the same cleavage furrow mechanism as in animal cells, because both cell types use actin-myosin contractile rings.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Mitosis Walkthrough</div>
+    <p>In this session, you will walk through a dividing cell at human scale, observing each stage of mitosis from the inside. You'll watch chromosomes condense in prophase, see the nuclear envelope dissolve in prometaphase and spindle fibers reach for kinetochores, observe the metaphase plate alignment and the SAC in action, trigger anaphase by completing biorientation, and watch the nuclear envelopes reassemble in telophase before the cell pinches in two. Come prepared to identify each stage by its key structural features and to explain what event marks the transition between each pair of stages.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>The Thread That Flemming Followed</h2>
+    <p>Walter Flemming named the chromatin threads he saw without knowing what they were. He named the process mitosis — division by threads — without knowing why threads were necessary. Today we know: the threads are chromosomes; the threads are necessary because DNA is so long and so precisely organized that distributing it to daughter cells requires a mechanical system of extraordinary precision — the spindle, the kinetochores, the checkpoints.</p>
+    <p>The molecular machinery of mitosis is the answer to a question Flemming saw but could not yet ask: How does a cell divide without losing anything? The answer required seventy years of biochemistry, electron microscopy, genetics, and molecular biology. But it started with a German anatomist and a salamander, a new dye, and the discipline to describe exactly what he saw.</p>
+    <p>The story of mitosis is the story of the entire course in miniature: a phenomenon observed long before it was understood, explained by the accumulation of work across generations of scientists who built on what came before. Understanding this history is not supplementary to understanding the biology — it is what shows the student that science is a human project, not a closed book.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 12 &middot; Lesson 3</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

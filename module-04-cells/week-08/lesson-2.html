@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 8 Lesson 2 — Passive Transport | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .transport-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+        .t-cell { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.25); border-radius: 8px; padding: 14px 16px; }
+        .t-cell .ttype { font-size: 13px; font-weight: 700; color: #55C8E8; margin-bottom: 8px; }
+        .t-cell .tdetail { font-size: 12px; color: rgba(255,255,255,0.78); line-height: 1.55; }
+        .t-cell .texample { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 8px; font-style: italic; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-history p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-history p:last-child { margin-bottom: 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 8, Lesson 2</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 8 · Lesson 2</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Passive Transport: Diffusion, Facilitated Diffusion &amp; Osmosis</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>Passive Transport: Moving with the Gradient — Freely, with Assistance, or as Water</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">Three Types of Passive Transport Compared</div>
+        <div class="visual-card">
+            <h2>Passive Transport — No ATP Required</h2>
+            <div class="transport-grid">
+                <div class="t-cell">
+                    <div class="ttype">Simple Diffusion</div>
+                    <div class="tdetail">Molecule dissolves into lipid bilayer and crosses directly. No protein needed. High → low concentration only.</div>
+                    <div class="texample">O₂, CO₂, steroid hormones, lipid-soluble vitamins</div>
+                </div>
+                <div class="t-cell">
+                    <div class="ttype">Facilitated Diffusion</div>
+                    <div class="tdetail">Protein channel or carrier provides pathway. Still high → low concentration; no ATP required.</div>
+                    <div class="texample">Glucose (GLUT proteins), ions (K⁺, Na⁺, Cl⁻ channels), water (aquaporins)</div>
+                </div>
+                <div class="t-cell">
+                    <div class="ttype">Osmosis</div>
+                    <div class="tdetail">Net movement of water across a selectively permeable membrane from lower to higher solute concentration.</div>
+                    <div class="texample">Water through aquaporins; regulates cell volume, turgor pressure, kidney function</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">What Makes Transport "Passive"</h3>
+        <p class="prose">
+            Passive transport requires no energy expenditure by the cell because it moves substances in the thermodynamically favored direction — from high to low concentration (or from high to low water concentration, in the case of osmosis). The energy driving the movement is already stored in the concentration gradient itself. The gradient is a form of potential energy, analogous to water held at height behind a dam: the concentration difference stores energy that can be released when the gradient is allowed to dissipate. Passive transport is the cell opening the floodgate — not pumping water uphill.
+        </p>
+        <p class="prose">
+            This does not mean passive transport is uncontrolled. The cell governs which molecules can use which pathways, and when channel proteins are open or closed, through the composition and gating state of its membrane proteins. The energy for movement comes from the gradient; the control comes from the cell.
+        </p>
+
+        <h3 class="section-head">Aquaporins: The Water Channels</h3>
+        <p class="prose">
+            Water crosses the phospholipid bilayer very slowly by simple diffusion — the membrane is not impermeable to water, but unaided diffusion is too slow for many biological needs. The discovery of <strong>aquaporins</strong> by Peter Agre in 1992 (published) explained the mystery of how cells that need to move large volumes of water — kidney tubule cells, red blood cells, plant root cells — do so orders of magnitude faster than simple diffusion would allow. Aquaporins form hourglass-shaped channels through the membrane that are specifically sized and lined with polar residues to allow water molecules to pass in single file at rates of up to 3 billion molecules per second per channel, while excluding ions completely.
+        </p>
+        <p class="prose">
+            The selectivity of aquaporins for water over ions is achieved by two mechanisms: the channel's narrow diameter excludes larger molecules and ions based on size, and a positively charged arginine residue in the channel creates an electrostatic barrier that repels the protons (H⁺) that would otherwise accompany water flow. This prevents aquaporins from dissipating the proton gradients that drive ATP synthesis — a crucial design feature that allows high-volume water transport without disrupting cellular energy metabolism.
+        </p>
+
+        <!-- HISTORY CALLOUT -->
+        <div class="callout-history">
+            <div class="callout-label">History of Science — Peter Agre and the Discovery of Aquaporins</div>
+            <p>For most of the twentieth century, how water moved rapidly through cell membranes was an open question. Physiologists knew it was too fast to be simple diffusion, and they hypothesized that specific water channels must exist — but no one had identified the protein responsible. Peter Agre's laboratory at Johns Hopkins University was studying a different problem entirely: they were trying to identify and purify a red blood cell membrane protein. In the course of this work, they isolated a 28 kDa protein of unknown function that was present in enormous quantities in red blood cells and kidney tubule cells — exactly the cell types where rapid water movement was most important.</p>
+            <p>Agre's group expressed the protein in frog egg cells (Xenopus oocytes), which normally swell slowly when placed in hypotonic solutions. Oocytes expressing the new protein swelled rapidly and lysed — exactly as would be expected if a water channel had been introduced. Blocking the channel with mercury prevented the swelling. The protein was aquaporin-1, and its identification resolved the decades-old mystery of rapid cellular water transport. Agre shared the 2003 Nobel Prize in Chemistry with Roderick MacKinnon, who had determined the three-dimensional structure of potassium ion channels — two discoveries about membrane transport proteins, in the same year, with profoundly complementary implications.</p>
+            <p>Agre's discovery is a good example of scientific serendipity disciplined by careful observation: the protein was found while looking for something else, but recognizing its significance required knowing enough about the unsolved water-transport problem to connect the finding to it. Serendipity in science almost always requires a prepared mind.</p>
+        </div>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">Osmosis moves water from low solute concentration to high solute concentration. A student says: "This doesn't make sense — why would water move toward where there's less of it?" How would you explain osmosis in a way that makes it intuitively clear?</div>
+            <div class="ow-reflect" data-widget="reflect-8-2">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. The solute molecules repel the water molecules and push them across the membrane.</button>
+                    <button class="opt-btn" data-idx="1">B. Water moves from where water molecules are more concentrated (fewer solutes) to where water molecules are less concentrated (more solutes). Water is following its own concentration gradient — from high to low water concentration.</button>
+                    <button class="opt-btn" data-idx="2">C. Osmosis is a special exception to the general rule of diffusion — water uniquely moves from low to high concentration because of its small size.</button>
+                </div>
+                <div class="response-box" data-for="0">Solute molecules do not repel water — in fact, most dissolved molecules attract water molecules through hydrogen bonding or ion-dipole interactions. This explanation inverts the chemistry and would predict the opposite direction of movement.</div>
+                <div class="response-box" data-for="1">This is the most precise and accurate explanation. Osmosis is not an exception to the rule of diffusion — it is diffusion, applied to water. In a solution with many dissolved solutes, water molecules are less concentrated (more of the volume is occupied by solutes). Water moves from where water is more concentrated (pure water or dilute solution) to where water is less concentrated (concentrated solution). It is following its own concentration gradient, from high to low — the same direction as every other diffusing substance.</div>
+                <div class="response-box" data-for="2">Osmosis is not an exception — it is a special case of diffusion. Thinking of it as an exception prevents the student from developing the general principle. Water moves down its own concentration gradient, exactly as solutes do. What makes osmosis distinctive is not that it violates diffusion rules, but that it involves the solvent (water) rather than a solute, and occurs across a selectively permeable membrane that restricts the solute but not the water.</div>
+                <button class="widget-reset" data-target="reflect-8-2">Reset</button>
+            </div>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row.</p>
+            <table class="ow-select" data-widget="select-8-2">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="C">
+                        <td>Which of the following molecules crosses the cell membrane by simple diffusion?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Glucose</button>
+                                <button class="ans-btn" data-val="B">Na⁺ ions</button>
+                                <button class="ans-btn" data-val="C">Oxygen (O₂)</button>
+                            </div>
+                            <div class="feedback">Glucose (A) is a large polar molecule that requires GLUT carrier proteins. Na⁺ (B) is a charged ion that cannot cross the hydrophobic bilayer and requires specific ion channels. O₂ (C) is a small, nonpolar molecule that dissolves readily into the lipid bilayer and crosses by simple diffusion — no protein needed.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="B">
+                        <td>What distinguishes facilitated diffusion from simple diffusion?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Facilitated diffusion requires ATP; simple diffusion does not</button>
+                                <button class="ans-btn" data-val="B">Facilitated diffusion requires a membrane protein; simple diffusion does not</button>
+                                <button class="ans-btn" data-val="C">Facilitated diffusion moves substances against their concentration gradient; simple diffusion moves with it</button>
+                            </div>
+                            <div class="feedback">Neither form of diffusion requires ATP (A) — both are passive. Facilitated diffusion still moves substances down their concentration gradient, not against it (C) — that would be active transport. The key distinction (B) is that facilitated diffusion requires a membrane protein (channel or carrier) to provide a pathway, while simple diffusion occurs directly through the lipid bilayer.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Aquaporins allow rapid water transport but prevent ion transport. Which feature of aquaporin structure explains how ions are excluded?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">A narrow channel with a positively charged arginine residue that creates an electrostatic barrier to protons and cations</button>
+                                <button class="ans-btn" data-val="B">A valve that physically blocks ions while allowing water to slip through</button>
+                                <button class="ans-btn" data-val="C">Ions are too small to fit through the aquaporin channel</button>
+                            </div>
+                            <div class="feedback">There is no mechanical valve (B) — selectivity is molecular. Ions are not too small (C) — Na⁺ is actually smaller than a water molecule; size alone cannot explain ion exclusion. The correct answer (A) describes the actual mechanism: the channel's geometry and the positive arginine residue together exclude protons and cations via electrostatic repulsion, preventing ion flow while accommodating polar but neutral water molecules.</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: Diffusion and Osmosis at Molecular Scale</strong></p>
+            <p>In this session you will observe diffusion and osmosis at the scale of individual molecules, with the ability to pause, reverse, and manipulate concentration gradients.</p>
+            <ul>
+                <li>Observe O₂ molecules crossing the bilayer by simple diffusion: watch individual molecules dissolve into the lipid phase and emerge on the other side. Notice that movement is bidirectional but net flux is from high to low concentration.</li>
+                <li>Observe glucose molecules being transported by GLUT carrier proteins: watch the protein bind glucose, change conformation, and release it on the other side. Compare the speed to simple diffusion.</li>
+                <li>Explore osmosis: adjust solute concentration on one side of the membrane and observe the direction and rate of water movement through aquaporin channels. What happens when the concentrations are equalized?</li>
+                <li>Observe a gated K⁺ channel opening and closing in response to a voltage change. Note that the ion moves passively — the gate controls access, but the K⁺ gradient provides the driving force.</li>
+            </ul>
+            <p>After the session: Explain in one sentence why a gated K⁺ channel that opens in response to voltage is still passive transport, not active transport.</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>Governed, Not Uncontrolled</h3>
+            <p>
+                Passive transport is sometimes described as if the cell has nothing to do with it — gradients exist, things flow downhill, the cell simply allows it. This framing is misleading. The cell governs every aspect of passive transport except the direction: it determines which channels are present in its membrane, how many, and whether they are open or closed. The K⁺ gradient that drives neural signaling is itself maintained by active transport (the Na⁺/K⁺ pump). The aquaporin channels that allow kidney tubule cells to reabsorb water are inserted and removed in response to ADH levels controlled by the hypothalamus. The GLUT4 glucose transporters in muscle cells are sequestered in internal vesicles until insulin signals the cell to insert them in the plasma membrane.
+            </p>
+            <p>
+                None of this is passive in the sense of being without regulation. The cell uses active transport to establish the gradients that passive transport then dissipates in a controlled direction, for specific purposes, at specific times. Passive and active transport are not competing mechanisms; they are complementary halves of a regulatory system. Understanding either in isolation misses how the system actually works.
+            </p>
+            <p>
+                The virtue of <strong>self-government</strong> appears here in a specific way: the cell does not expend energy on everything. It invests energy (ATP) in establishing the conditions — the gradients — that then allow needed transport to proceed without further cost. This is thermodynamically intelligent. A self-governing system does not try to control everything directly; it sets conditions that produce the outcomes it needs. The Na⁺/K⁺ pump is, in this sense, governance by infrastructure rather than moment-to-moment command.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

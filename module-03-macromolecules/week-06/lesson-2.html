@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 6.2: Enzymes</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA STRIP -->
+  <div style="background: #EEF1F8; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; font-size: 13px; color: #4A5568; display: flex; flex-wrap: wrap; gap: 18px;">
+    <span><strong style="color: #0E1C42;">Q1 &middot; Module 3</strong></span>
+    <span>Lesson 6.2</span>
+    <span>Topic: <strong style="color: #0E1C42;">Enzymes: Activation Energy, Induced Fit, Factors</strong></span>
+    <span>Module Theme: <strong style="color: #0E1C42;">Macromolecules</strong></span>
+  </div>
+
+  <!-- BODY -->
+  <div style="padding: 24px 34px;">
+
+    <!-- TITLE STRIP -->
+    <div style="background: #EEF1F8; border-left: 6px solid #0E1C42; border-radius: 4px; padding: 16px 22px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px;">Module 3 &mdash; Macromolecules &nbsp;|&nbsp; Week 6 &nbsp;|&nbsp; Lesson 2</div>
+      <div style="font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3;">Lesson 6.2 &mdash; Enzymes: Shape, Speed, and the Chemistry of Life at Work</div>
+      <div style="font-size: 13px; color: #6B7280; margin-top: 6px;">Virtue of the Module: <strong style="color: #C7922C;">Honesty</strong></div>
+    </div>
+
+    <!-- TODAY'S FOCUS -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">Today's Focus</div>
+      <div style="font-size: 17px; color: #0E1C42; line-height: 1.6; font-style: italic;">Without enzymes, the chemical reactions that keep you alive would proceed at roughly the pace of a stone dissolving in rain. With them, the same reactions take milliseconds. How does one protein molecule accelerate a reaction by a factor of a million &mdash; without being consumed or permanently changed?</div>
+    </div>
+
+    <!-- OBJECTIVES -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 14px; color: #0E1C42; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 14px;">Learning Objectives</div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">1</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to explain how enzymes lower activation energy and why this speeds up chemical reactions without changing which reactions are possible.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">2</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to compare the lock-and-key and induced fit models of enzyme-substrate interaction and explain why induced fit is more accurate.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">3</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to identify and explain how temperature, pH, substrate concentration, and inhibitors affect enzyme activity.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT YOU NEED -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You Need</div>
+      <ul style="margin: 0; padding-left: 20px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li>Reading 6.2 completed before this lesson</li>
+        <li>Science notebook open and ready</li>
+        <li>ENGAGE VR headset charged and available</li>
+      </ul>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 1 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 1</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Activation Energy and the Role of the Catalyst</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Every chemical reaction &mdash; even one that releases energy overall &mdash; requires an initial energy input to begin. Reactant molecules must collide with enough energy, in the right orientation, to start forming or breaking bonds. The minimum energy required is called the <strong>activation energy (E<sub>a</sub>)</strong>. Think of it as a hill: reactants must climb to the top before they can roll down into the lower-energy products. The higher the hill, the slower the reaction.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">An <strong>enzyme</strong> is a biological catalyst &mdash; a molecule (almost always a protein) that speeds up a reaction by <em>lowering the activation energy hill</em>. Enzymes do not change which reactions are thermodynamically possible, and they do not add energy to the system. What they do is provide an alternative pathway that requires less activation energy to traverse. By binding the substrate in the active site, stabilizing the transition state, and orienting the reactants precisely, an enzyme reduces the energy barrier that would otherwise slow the reaction to a crawl.</p>
+
+      <!-- VISUAL: ACTIVATION ENERGY DIAGRAM -->
+      <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin-bottom: 18px;">
+        <div style="font-size: 12px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; font-weight: 700;">Activation Energy: With and Without Enzyme</div>
+        <div style="display: flex; align-items: flex-end; justify-content: center; gap: 32px; flex-wrap: wrap;">
+          <div style="text-align: center;">
+            <div style="font-size: 13px; color: #aac8e8; margin-bottom: 8px;">Without Enzyme</div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+              <div style="width: 120px; height: 8px; background: #C0392B; border-radius: 4px; opacity: 0.8;"></div>
+              <div style="font-size: 12px; color: #e08070;">High E<sub>a</sub></div>
+              <div style="width: 120px; height: 50px; background: transparent; position: relative;">
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: #55C8E8; border-radius: 2px;"></div>
+                <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 4px; height: 46px; background: #C0392B; opacity: 0.6;"></div>
+              </div>
+              <div style="font-size: 12px; color: #aac8e8;">Reactants</div>
+            </div>
+          </div>
+          <div style="font-size: 28px; color: #55C8E8;">vs.</div>
+          <div style="text-align: center;">
+            <div style="font-size: 13px; color: #90e0c0; margin-bottom: 8px;">With Enzyme</div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+              <div style="width: 120px; height: 8px; background: #2A9D5C; border-radius: 4px; opacity: 0.8; margin-top: 28px;"></div>
+              <div style="font-size: 12px; color: #90e0c0;">Lower E<sub>a</sub></div>
+              <div style="width: 120px; height: 22px; background: transparent; position: relative;">
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: #55C8E8; border-radius: 2px;"></div>
+                <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 4px; height: 18px; background: #2A9D5C; opacity: 0.6;"></div>
+              </div>
+              <div style="font-size: 12px; color: #aac8e8;">Reactants</div>
+            </div>
+          </div>
+        </div>
+        <div style="color: rgba(255,255,255,0.55); font-size: 13px; margin-top: 16px; text-align: center;">The products are the same energy level in both cases &mdash; the enzyme only lowers the hill, not the destination.</div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0;">Enzymes are extraordinarily efficient. A single enzyme molecule can catalyze thousands of reactions per second, and it emerges from each catalytic cycle unchanged and ready to bind another substrate. This is the key distinction between a catalyst and a reactant: catalysts are not consumed. A cell that made enzymes by the billions and destroyed them after each use would spend most of its energy on enzyme synthesis rather than on the work the enzymes were meant to do.</p>
+    </div>
+
+    <!-- VIRTUE THREAD -->
+    <div style="background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 4px; padding: 14px 18px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Virtue Thread &mdash; Honesty</div>
+      <p style="font-size: 15px; color: #3d2c00; line-height: 1.6; margin: 0;">An enzyme is honest in its function: it does exactly what its shape allows, and nothing else. Substrate specificity is a form of precision &mdash; a molecule that processes one substrate and ignores everything else, because its active site is shaped for one thing. There is no approximation, no &ldquo;good enough.&rdquo; When Linus Pauling reasoned from bond geometry to protein shape, and when James Sumner proved enzymes were proteins by crystallizing one, both were practicing the same discipline: following the evidence to its honest conclusion, regardless of what was expected or convenient.</p>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 2 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 2</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">The Active Site: From Lock-and-Key to Induced Fit</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Every enzyme has an <strong>active site</strong>: a specific pocket or cleft in its three-dimensional structure whose shape, charge distribution, and chemical properties are complementary to those of the <strong>substrate</strong> (the molecule the enzyme acts on). Substrates bind into the active site through the same types of noncovalent interactions that stabilize protein structure: hydrogen bonds, ionic bonds, and hydrophobic interactions. Once bound, the substrate and enzyme form an <strong>enzyme-substrate complex</strong>. The reaction occurs while they are bound; the products are then released, and the enzyme is free to bind another substrate.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Early models described enzyme-substrate binding as a <em>lock and key</em>: the active site is a rigid lock shaped precisely to fit only the correct substrate key. This model captures specificity well. But it was refined by the <strong>induced fit model</strong>, which is now the accepted description. In induced fit, the active site is not a rigid, pre-formed lock. Instead, both the enzyme and the substrate undergo conformational changes when they interact. As the substrate enters the active site, the enzyme molds itself around it &mdash; a shape change driven by the same noncovalent interactions that will eventually stabilize the transition state. The enzyme&rsquo;s change of shape as it binds the substrate also helps ensure that the active site becomes fully complementary only when the <em>correct</em> substrate is present. A molecule that fits loosely but should not be processed will not trigger the full induced-fit conformational change, reducing the chance of a catalytic error.</p>
+
+      <!-- HISTORY CALLOUT -->
+      <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0;">
+        <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">History of Science &mdash; Proving Enzymes Are Proteins</div>
+        <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">James Sumner and the Crystallization of Urease (1926)</div>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">In 1926, James Sumner, an American biochemist at Cornell University, achieved something his colleagues thought was impossible: he crystallized an enzyme. Working with urease &mdash; the enzyme that catalyzes the breakdown of urea in plants and bacteria &mdash; Sumner purified it from jack bean extracts and produced pure crystals. Chemical analysis of those crystals showed they were protein. Enzymes, he concluded, were proteins.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">The claim was not welcomed. Richard Willst&auml;tter &mdash; a Nobel laureate, widely respected, and one of the most prominent chemists of the era &mdash; rejected Sumner&rsquo;s conclusion. Willst&auml;tter had done his own enzyme purifications and found no protein in his preparations, leading him to believe enzymes were not proteins but some other, poorly understood catalytic entity. His authority carried weight. Sumner was largely ignored for years.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">John Northrop and colleagues subsequently crystallized pepsin and other digestive enzymes and confirmed that they were proteins. The evidence accumulated; Willst&auml;tter&rsquo;s view was abandoned. In 1946, Sumner shared the Nobel Prize in Chemistry. The lesson is not that famous scientists are always wrong, but that authority is not evidence. The crystal in the flask was a more reliable witness than the most celebrated chemist in Europe.</p>
+      </div>
+    </div>
+
+    <!-- REFLECT WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">REFLECT &mdash; LOCK-AND-KEY VS. INDUCED FIT</div>
+      <div class="widget-question">Both models explain why enzymes are specific: they only catalyze reactions with the right substrate. What does the induced fit model explain that the lock-and-key model cannot?</div>
+      <div class="widget-options">
+        <button data-response="Good answer. The lock-and-key model says the active site already has the right shape before the substrate arrives. It explains why only the correct substrate can enter — but it says nothing about what happens structurally when binding occurs. The induced fit model adds that the enzyme changes shape during binding, and this conformational change is part of what makes the transition state easier to reach. The lock-and-key is a static picture; induced fit is a dynamic one.">The enzyme changes shape during binding — that shape change is part of how catalysis works.</button>
+        <button data-response="Sharp thinking. One of induced fit's advantages is that the active site only becomes fully complementary to the substrate after the conformational change triggered by the correct substrate. A molecule that fits loosely might enter the active site but won't trigger the full shape change — so the enzyme is less likely to accidentally process the wrong molecule. The lock-and-key model has no mechanism for this kind of discrimination.">It explains how an enzyme can reject molecules that almost fit the active site.</button>
+        <button data-response="Partially right — induced fit does imply greater flexibility, which is useful for enzyme regulation. But the main advantage of the induced fit model is not just flexibility in general. It explains that the conformational change upon substrate binding is functionally important: the enzyme-substrate complex is not just substrate in a slot, but a new, changed molecular machine in which both partners have shifted to enable catalysis. This is more than a stylistic update to the lock-and-key model.">It shows that enzymes are more flexible than previously thought.</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 3 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 3</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">Factors Affecting Enzyme Activity</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Because enzyme function depends on three-dimensional shape, and because that shape is maintained by noncovalent interactions, enzyme activity is sensitive to conditions that disrupt protein structure. Four factors are most significant:</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 18px;">
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">Temperature</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Increasing temperature raises reaction rate &mdash; until the optimum. Above it, heat disrupts hydrogen bonds and denatures the enzyme. Activity drops sharply. Human enzymes peak near 37&deg;C.</p>
+        </div>
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">pH</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Alters ionization of R groups in and around the active site. Each enzyme has an optimal pH. Pepsin: pH 2 (stomach). Most cellular enzymes: pH ~7. Extreme pH denatures the active site.</p>
+        </div>
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">Substrate Concentration</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Increases rate until all enzyme active sites are occupied (saturation). At saturation, adding more substrate has no effect &mdash; the rate is limited by enzyme availability, not substrate.</p>
+        </div>
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">Inhibitors</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;"><strong>Competitive:</strong> block the active site by resembling the substrate. <strong>Noncompetitive:</strong> bind at a different site (allosteric), altering active site shape indirectly. Many drugs work this way.</p>
+        </div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0;">Notice that temperature and pH effects at extremes are ultimately denaturation effects &mdash; the same process you studied in Lesson 6.1. Denaturation is not just a chemistry topic. It is the mechanism by which a high fever (above 40&deg;C) becomes medically dangerous: human enzymes begin to denature at these temperatures, and cellular chemistry breaks down.</p>
+    </div>
+
+    <!-- CHECK UNDERSTANDING -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">CHECK YOUR UNDERSTANDING &mdash; ENZYMES</div>
+      <div class="widget-question">Answer each question by selecting the best response.</div>
+
+      <div class="widget-row" data-correct="c" data-fb="Correct. Enzymes lower the activation energy by stabilizing the transition state — the high-energy intermediate between reactants and products. They do not change the energy of the reactants or products themselves, so the overall energy released or consumed by the reaction is unchanged." data-hint="Remember: enzymes are catalysts. They change the rate of the reaction, not its overall energy balance. The products are at the same energy level whether or not an enzyme is present.">
+        <div class="widget-row-prompt">1. An enzyme lowers the activation energy of a reaction from 50 kJ/mol to 20 kJ/mol. What effect does this have on the overall energy released by the reaction?</div>
+        <div class="widget-options">
+          <button data-choice="a">The reaction releases 30 kJ/mol more energy than before.</button>
+          <button data-choice="b">The reaction releases 30 kJ/mol less energy than before.</button>
+          <button data-choice="c">The overall energy released is unchanged; only the rate is affected.</button>
+          <button data-choice="d">The reaction becomes endergonic because the enzyme uses energy.</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="b" data-fb="Correct. A competitive inhibitor resembles the substrate closely enough to enter the active site and block the substrate from binding. Adding more substrate can overcome competitive inhibition — eventually, substrate molecules outcompete the inhibitor for active site access. Noncompetitive inhibitors bind elsewhere and cannot be overcome by adding substrate." data-hint="Think about where each type of inhibitor binds. One competes with the substrate for the active site; the other binds at a different location entirely.">
+        <div class="widget-row-prompt">2. A drug works by occupying the active site of an enzyme, preventing the substrate from binding. This drug is a:</div>
+        <div class="widget-options">
+          <button data-choice="a">Noncompetitive inhibitor</button>
+          <button data-choice="b">Competitive inhibitor</button>
+          <button data-choice="c">Cofactor</button>
+          <button data-choice="d">Allosteric activator</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="d" data-fb="Correct. At enzyme saturation, all active sites are occupied. No matter how much additional substrate is added, the rate cannot increase — it is limited by the number of enzyme molecules available, not by substrate availability. This is why rate plateaus at high substrate concentrations." data-hint="At saturation, the limiting factor is not substrate. Think about what limits the rate when every enzyme molecule already has a substrate in its active site.">
+        <div class="widget-row-prompt">3. The rate of an enzyme-catalyzed reaction stops increasing when substrate concentration is raised above a certain point. What explains this plateau?</div>
+        <div class="widget-options">
+          <button data-choice="a">The substrate begins to inhibit the enzyme at high concentrations.</button>
+          <button data-choice="b">The enzyme runs out of ATP at high substrate concentrations.</button>
+          <button data-choice="c">High substrate concentration raises the pH, denaturing the enzyme.</button>
+          <button data-choice="d">All enzyme active sites are occupied; the enzyme is saturated.</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Cross-Discipline Connection</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Enzymes Everywhere: Module 4 (Cells) and Module 5 (Genetics)</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;"><strong>Module 4 &mdash; Cells:</strong> Every metabolic pathway you will study &mdash; glycolysis, the Krebs cycle, the electron transport chain, photosynthesis &mdash; is a sequence of enzyme-catalyzed reactions. The enzymes of Module 6.2 are not a side topic; they are the machinery of everything in Module 4. A cell without enzymes has chemistry but no metabolism.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;"><strong>Module 5 &mdash; Genetics:</strong> The CRISPR-Cas9 system used in gene editing works because the Cas9 protein is an enzyme: its active site is shaped to cut DNA at a specific location guided by an RNA molecule. The enzyme-substrate concept you learned today is directly at work in one of the most consequential biotechnologies of the current century.</p>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div style="background: #FDF3E3; border: 1px solid #E8C87A; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Notebook Activity &mdash; Graph and Analysis</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Activation Energy Diagram</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">In your science notebook, draw an activation energy diagram (energy on the y-axis, reaction progress on the x-axis) for a single exergonic reaction. On the same diagram, draw:</p>
+      <ol style="font-size: 15px; color: #1a2340; line-height: 1.8; margin: 0 0 10px 20px;">
+        <li>The curve for the uncatalyzed reaction (higher activation energy peak)</li>
+        <li>The curve for the enzyme-catalyzed reaction (lower activation energy peak)</li>
+        <li>Labels: reactants, products, activation energy (both curves), the transition state, and the energy released by the reaction</li>
+      </ol>
+      <p style="font-size: 14px; color: #6B4F1D; font-style: italic; margin: 0;">Then write two sentences: (1) Why are the reactants and products at the same energy levels on both curves? (2) Why does the catalyzed curve show a faster reaction even though the products contain the same amount of energy?</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div style="background: #E8F7EE; border: 1px solid #B2D8C0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1A6B3D; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">VR Session &mdash; ENGAGE Platform</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Enzyme-Substrate Interaction and Denaturation</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">In this session you will observe the enzyme-substrate interaction at molecular scale, watch induced fit occur in real time, observe the activation energy graph respond to catalysis, and trigger denaturation by altering pH.</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px;">
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Starting Point</div>
+          <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">Begin with an enzyme and substrate molecule floating in solution. The active site is visible as a highlighted surface region.</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Your Task</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.7;">
+            <li>Complete 2 successful catalytic cycles; observe the enzyme emerge unchanged</li>
+            <li>Watch the activation energy graph respond as the enzyme binds substrate</li>
+            <li>Trigger denaturation by changing the pH slider; observe the active site deform</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 10px 14px;">
+        <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 4px;">Expected Outcome</div>
+        <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Describe in your notebook: (1) what changes in the enzyme shape during induced fit; (2) what happens to the activation energy graph when the enzyme is present; (3) what you observe when pH is shifted to 2 or 12.</p>
+      </div>
+    </div>
+
+    <!-- WHAT'S NEXT -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You'll Do Next</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.6; margin: 0 0 8px 0;">Complete <strong>Assignment 6.2</strong> in Canvas, which asks you to draw and explain an activation energy diagram and analyze a scenario involving enzyme inhibition.</p>
+      <p style="font-size: 14px; color: #4A5568; margin: 0;">Then proceed to <strong>Lesson 6.3 &mdash; Nucleic Acids</strong>, where you will study the molecules that carry the instructions for building every protein in your body.</p>
+    </div>
+
+    <!-- LONG VIEW -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">The Long View &mdash; Honesty</div>
+      <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">Evidence Over Authority</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">James Sumner crystallized an enzyme and showed it was a protein. Richard Willst&auml;tter, one of the most decorated chemists of his era, said Sumner was wrong &mdash; and was believed, for years, because of who he was. Sumner was right. Willst&auml;tter was wrong. The crystal in the flask was more trustworthy than the Nobel laureate&rsquo;s intuition.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">Science requires that we treat authority and evidence differently. Authority &mdash; the judgment of experts &mdash; is worth taking seriously as a starting point, especially in fields where you do not yet have the background to evaluate the evidence yourself. But it is not a substitute for evidence. When evidence and authority conflict, evidence wins &mdash; eventually, reluctantly, and sometimes only after the authority dies. The honesty required of a scientist includes the willingness to say, even about your own conclusions: &ldquo;I might be wrong. What does the evidence show?&rdquo;</p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 5: The CER Framework | Integrated Science | Optima Academy Online</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; color: #1a2340; line-height: 1.65; background: #F4F6FA; }
+
+  /* PREVIEW BANNER */
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.3px; }
+  .preview-banner a { color: #fff; text-decoration: underline; }
+
+  /* HEADER */
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header .brand-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .site-header .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 28px; color: #ffffff; line-height: 1.2; }
+  .site-header .brand-tag { font-size: 12px; color: #55c8e8; }
+  .site-header .course-title { font-size: 36px; color: #ffffff; margin-bottom: 0; }
+
+  /* METADATA STRIP */
+  .meta-strip { background: #0E1C42; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 10px 34px; display: flex; flex-wrap: wrap; gap: 6px 24px; }
+  .meta-strip .meta-item { font-size: 13px; color: rgba(255,255,255,0.65); }
+  .meta-strip .meta-item span { color: #55C8E8; font-weight: 600; }
+
+  /* MAIN CONTENT */
+  .lesson-wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 40px 20px; }
+
+  /* LESSON TITLE CARD */
+  .lesson-title-card { background: #FFFFFF; border: 1px solid #D0D9E8; border-top: 5px solid #0E1C42; border-radius: 8px; padding: 28px 30px 22px 30px; margin-bottom: 24px; }
+  .lesson-kicker { font-size: 12px; color: #6b7a99; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px; }
+  .lesson-title { font-size: 30px; font-weight: 700; color: #0E1C42; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-subtitle { font-size: 16px; color: #6b7a99; margin-bottom: 0; }
+
+  /* CARDS */
+  .card { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 26px 30px; margin-bottom: 20px; }
+  .card-heading { font-size: 20px; font-weight: 700; color: #0E1C42; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+  .card-heading .card-icon { font-size: 22px; }
+  .card h3 { font-size: 17px; font-weight: 700; color: #0E1C42; margin: 20px 0 8px 0; }
+  .card p { margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 24px; margin-bottom: 14px; }
+  .card li { margin-bottom: 8px; }
+
+  /* OBJECTIVES LIST */
+  .obj-list { list-style: none; padding: 0; margin: 0; }
+  .obj-list li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px solid #EEF1F8; font-size: 16px; }
+  .obj-list li:last-child { border-bottom: none; }
+  .obj-list .obj-num { background: #0E1C42; color: #55C8E8; font-size: 12px; font-weight: 700; border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+
+  /* MATERIALS LIST */
+  .materials-list { list-style: none; padding: 0; margin: 0; }
+  .materials-list li { padding: 7px 0; border-bottom: 1px solid #EEF1F8; font-size: 16px; color: #1a2340; }
+  .materials-list li:last-child { border-bottom: none; }
+
+  /* SECTION DIVIDERS */
+  .section-label { font-size: 11px; font-weight: 700; color: #6b7a99; text-transform: uppercase; letter-spacing: 0.6px; margin: 30px 0 10px 0; }
+
+  /* CER LABELED BLOCK */
+  .cer-block { border: 1px solid #D0D9E8; border-radius: 8px; overflow: hidden; margin: 16px 0; }
+  .cer-block-header { background: #0E1C42; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; padding: 10px 18px; text-transform: uppercase; }
+  .cer-row { padding: 14px 18px; border-bottom: 1px solid #EEF1F8; }
+  .cer-row:last-child { border-bottom: none; }
+  .cer-row:nth-child(even) { background: #F9FAFB; }
+  .cer-label { font-size: 11px; font-weight: 700; color: #6b7a99; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px; }
+  .cer-text { font-size: 16px; color: #1a2340; line-height: 1.6; }
+
+  /* CALLOUT BOXES */
+  .callout-info { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 6px; padding: 18px 22px; margin: 20px 0; }
+  .callout-info-title { font-size: 14px; font-weight: 700; color: #1B6A94; margin-bottom: 10px; }
+  .callout-gold { background: #FDF3E3; border-left: 5px solid #C7922C; border-top: 3px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin: 20px 0; }
+  .callout-gold-title { font-size: 14px; font-weight: 700; color: #7A5A1A; margin-bottom: 10px; }
+  .callout-cross { background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 18px 22px; margin: 20px 0; }
+  .callout-cross-title { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 10px; }
+  .callout-vr { background: linear-gradient(135deg, #0E1C42 0%, #1B3270 100%); border-radius: 8px; padding: 22px 26px; margin: 20px 0; color: #fff; }
+  .callout-vr-title { font-size: 15px; font-weight: 700; color: #55C8E8; margin-bottom: 10px; }
+  .callout-vr p { color: rgba(255,255,255,0.88); font-size: 16px; margin-bottom: 10px; }
+  .callout-vr p:last-child { margin-bottom: 0; }
+  .callout-vr ul { padding-left: 22px; color: rgba(255,255,255,0.88); font-size: 16px; }
+  .callout-vr li { margin-bottom: 7px; }
+
+  /* CONTRAST TABLE */
+  .contrast-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  .contrast-table th { background: #0E1C42; color: #fff; text-align: left; padding: 10px 14px; font-size: 13px; letter-spacing: 0.3px; }
+  .contrast-table td { padding: 10px 14px; border-bottom: 1px solid #EEF1F8; color: #1a2340; vertical-align: top; }
+  .contrast-table tr:nth-child(even) td { background: #F4F6FA; }
+  .contrast-table tr:last-child td { border-bottom: none; }
+
+  /* WRAP-UP */
+  .wrapup { background: #0E1C42; border-radius: 8px; padding: 26px 30px; margin: 28px 0 0 0; color: #fff; font-size: 17px; line-height: 1.7; font-style: italic; border-left: 5px solid #55C8E8; }
+
+  /* NEXT STEPS */
+  .next-card { background: #EEF1F8; border: 1px solid #D0D9E8; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 20px 0; }
+  .next-card-title { font-size: 14px; font-weight: 700; color: #7A5A1A; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.4px; }
+
+  /* WIDGETS */
+  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; text-transform: uppercase; font-weight: 700; }
+  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+  .widget-row:last-of-type { margin-bottom: 0; }
+  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+  .widget-feedback.show { display: block; }
+  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+  .widget-reset:hover { background: #FDF3E3; }
+
+  /* FOOTER */
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .site-footer .footer-main { font-size: 18px; color: #ffffff; margin-bottom: 6px; }
+  .site-footer .footer-main .accent { color: #55c8e8; }
+  .site-footer .footer-lesson { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+  .site-footer .footer-copy { font-size: 12px; color: rgba(255,255,255,0.4); }
+
+  @media (max-width: 600px) {
+    .site-header { padding: 16px 18px; }
+    .lesson-wrap { padding: 16px 12px 32px 12px; }
+    .card { padding: 20px 18px; }
+    .lesson-title-card { padding: 20px 18px; }
+    .lesson-title { font-size: 22px; }
+    .site-header .course-title { font-size: 24px; }
+    .meta-strip { padding: 8px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- PREVIEW BANNER -->
+<div class="preview-banner">
+  &#9654; Interactive Lesson &mdash; Optima Academy Online &middot; Integrated Science &middot; This page is embedded in Canvas via iframe.
+</div>
+
+<!-- HEADER -->
+<div class="site-header">
+  <div class="brand-row">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="brand-name">Optima Academy Online</div>
+      <div class="brand-tag">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div class="meta-strip">
+  <div class="meta-item">Quarter: <span>Q1</span></div>
+  <div class="meta-item">Module: <span>1 &mdash; Nature of Science</span></div>
+  <div class="meta-item">Week: <span>2</span></div>
+  <div class="meta-item">Lesson: <span>5 of Module 1</span></div>
+  <div class="meta-item">Virtue Thread: <span>Wonder</span></div>
+</div>
+
+<!-- MAIN -->
+<div class="lesson-wrap">
+
+  <!-- LESSON TITLE CARD -->
+  <div class="lesson-title-card">
+    <div class="lesson-kicker">Lesson 5 &middot; Week 2, Lesson 1</div>
+    <div class="lesson-title">The CER Framework: Claim, Evidence, Reasoning</div>
+    <div class="lesson-subtitle">How scientists turn observations into arguments — and how you will too.</div>
+  </div>
+
+  <!-- LEARNING OBJECTIVES -->
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#127919;</span> Learning Objectives</div>
+    <p style="font-size: 15px; color: #6b7a99; margin-bottom: 14px;">By the end of this lesson, you will be able to:</p>
+    <ul class="obj-list">
+      <li><div class="obj-num">1</div><div>Identify the three components of a CER response: Claim, Evidence, and Reasoning.</div></li>
+      <li><div class="obj-num">2</div><div>Distinguish between evidence (data and observations) and reasoning (the explanation connecting evidence to the claim).</div></li>
+      <li><div class="obj-num">3</div><div>Evaluate a scientific argument by checking whether the evidence actually supports the claim.</div></li>
+      <li><div class="obj-num">4</div><div>Write a complete CER response to a scientific question.</div></li>
+    </ul>
+  </div>
+
+  <!-- MATERIALS -->
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#128203;</span> Materials for This Lesson</div>
+    <ul class="materials-list">
+      <li>&#9989; Completed Reading 1: The CER Framework in Science</li>
+      <li>&#9989; Science notebook or digital document (for notes and the VR session task)</li>
+    </ul>
+  </div>
+
+  <!-- PART 1: WHAT MAKES A GOOD CLAIM? -->
+  <div class="section-label">Part 1</div>
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#128161;</span> What Makes a Good Claim?</div>
+
+    <!-- Widget 1: Reflective -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">&#128221; Before We Begin &mdash; Quick Reflection</div>
+      <div class="widget-question">Think about the last time you had to convince someone of something. What did you use?</div>
+      <div class="widget-options">
+        <button data-response="Personal stories are powerful precisely because they are real and specific. CER takes that same specificity and asks you to make it repeatable: something another person could verify. Your instinct to make it concrete is already half the scientific argument.">A personal story</button>
+        <button data-response="A fact or statistic is the closest thing to what CER calls evidence. The next step CER adds is the reasoning: why does that number mean what you think it means? Evidence without reasoning is just a number floating in the air.">A fact or statistic</button>
+        <button data-response="An explanation of why is actually the reasoning part of CER. Interestingly, people who lead with explanation often have a strong instinct for the logic of an argument. CER formalizes that by requiring the explanation to rest on specific, verifiable evidence.">An explanation of why</button>
+        <button data-response="'Because I said so' is not evidence or reasoning. That is authority. Much of the history of science is the story of moving away from appeals to authority and toward claims that anyone can check. CER is the tool scientists use to make that move.">I just said I was right</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <p>A claim is a direct answer to a scientific question. Not a hypothesis, not a possibility, not a hope: a specific statement about what is true in the world, presented as something that could be tested. The word "claim" implies ownership. You are putting your name on a statement and saying: this is what the evidence shows.</p>
+
+    <p>Two things disqualify a statement from being a strong claim. The first is vagueness. "Sunlight is probably important for plants" is not a claim; it is a gesture toward a claim. The second is opinion. "I think plants look healthier in sunlight" is not a claim; it is an impression. Neither can be evaluated by another scientist.</p>
+
+    <table class="contrast-table">
+      <thead>
+        <tr>
+          <th style="width: 50%;">Weak (not a scientific claim)</th>
+          <th style="width: 50%;">Strong (a scientific claim)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Plants probably need sunlight.</td>
+          <td>Plants grown with six hours of daily sunlight grow taller than plants grown in complete darkness under identical conditions.</td>
+        </tr>
+        <tr>
+          <td>I think hand washing is good for you.</td>
+          <td>Students who wash their hands before lunch report fewer sick days per month than students who do not.</td>
+        </tr>
+        <tr>
+          <td>Exercise might affect heart rate somehow.</td>
+          <td>Running for ten minutes raises average resting heart rate by at least 20 beats per minute in healthy teenagers.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Notice that strong claims are falsifiable: it is possible, in principle, to collect data that would prove them wrong. That is not a weakness. It is the mark of a claim that is doing real scientific work.</p>
+  </div>
+
+  <!-- PART 2: WHAT COUNTS AS EVIDENCE? -->
+  <div class="section-label">Part 2</div>
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#128202;</span> What Counts as Evidence?</div>
+
+    <p>Evidence is data: measurements, observations, and experimental results gathered through careful, systematic investigation. The crucial word is <em>systematic</em>. A casual impression is not evidence. A rumor is not evidence. Even a widely shared belief is not evidence, no matter how many people hold it.</p>
+
+    <p>There is a useful test: could someone else, using the same procedure, collect the same data independently? If yes, you have evidence. If no, you have something else.</p>
+
+    <h3>Strong vs. weak evidence</h3>
+    <table class="contrast-table">
+      <thead>
+        <tr>
+          <th>Weak evidence (or not evidence at all)</th>
+          <th>Strong evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>"Everyone knows plants need sunlight."</td>
+          <td>"Plants in sunlight averaged 9.4 cm of growth; plants in darkness averaged 1.2 cm."</td>
+        </tr>
+        <tr>
+          <td>"I read online that hand washing works."</td>
+          <td>"In a controlled study of 200 students, daily hand-washing reduced reported illness by 42%."</td>
+        </tr>
+        <tr>
+          <td>"It seems like the planet is getting warmer."</td>
+          <td>"Global average surface temperature rose approximately 1.1&#176;C between 1850 and 2020, based on multiple independent records."</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>The right column is specific, measurable, and repeatable. That is the standard. When you write a CER response, your evidence should always be precise enough that a skeptical reader could say: "Okay, I see the number. Now explain what it means."</p>
+
+    <!-- Widget 2: Evidence Sorter -->
+    <div class="optima-widget ow-select" style="margin-top: 20px;">
+      <div class="widget-kicker">&#9989; Check Your Understanding &mdash; Evidence Sorter</div>
+      <div class="widget-question">Which of these is evidence: not a claim, not reasoning, just evidence? For each statement, choose your answer.</div>
+
+      <div class="widget-row" data-correct="evidence">
+        <div class="widget-row-prompt">"Plants kept in sunlight grew an average of 4.2 cm in one week."</div>
+        <div class="widget-options">
+          <button data-choice="evidence" data-fb="Correct. This is a specific measurement: a number, a condition, and a time period. That is exactly what evidence looks like.">Evidence</button>
+          <button data-choice="not-evidence" data-fb="Look again. This statement contains a specific measurement. Evidence does not interpret; it records.">Not evidence</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="not-evidence">
+        <div class="widget-row-prompt">"Sunlight is obviously good for plants."</div>
+        <div class="widget-options">
+          <button data-choice="evidence" data-fb="This is not evidence. The word 'obviously' is the giveaway: it signals a belief, not a measurement. What was actually measured?">Evidence</button>
+          <button data-choice="not-evidence" data-fb="Correct. 'Obviously' signals a belief, not a data point. No measurement was made; no observation was recorded. This is an assumption dressed as a fact." data-hint="This is a belief, not a measurement.">Not evidence</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="not-evidence">
+        <div class="widget-row-prompt">"Plants need sunlight to perform photosynthesis."</div>
+        <div class="widget-options">
+          <button data-choice="evidence" data-fb="This is not evidence. It is a piece of scientific knowledge explaining a process. That belongs in the reasoning section, not the evidence section.">Evidence</button>
+          <button data-choice="not-evidence" data-fb="Correct. This is scientific background knowledge explaining a mechanism. It belongs in the reasoning column: it helps explain WHY the evidence supports the claim, but it is not itself a data point." data-hint="This is reasoning/background knowledge, not a data point.">Not evidence</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="evidence">
+        <div class="widget-row-prompt">"The control group plants kept in darkness grew 0.8 cm in one week."</div>
+        <div class="widget-options">
+          <button data-choice="evidence" data-fb="Correct. Specific measurement, specific condition, specific time frame. This is textbook evidence. Notice that the control group data is just as valuable as the experimental group data.">Evidence</button>
+          <button data-choice="not-evidence" data-fb="Look again. This statement records a measurement from a control group. That is evidence, and control group data is especially important for comparison.">Not evidence</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+  </div>
+
+  <!-- PART 3: WHAT DOES REASONING DO? -->
+  <div class="section-label">Part 3</div>
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#9889;</span> What Does Reasoning Do?</div>
+
+    <p>Reasoning is the bridge. It connects the evidence to the claim by explaining, in scientific terms, why one leads to the other. Without reasoning, a CER response is essentially: "Here is my claim. Here is some data. Trust me." That is not an argument.</p>
+
+    <p>Strong reasoning does three things. First, it draws on scientific knowledge: a process, a mechanism, a principle, or a relationship that is already understood. Second, it explains the <em>causal</em> connection: not just that A happened alongside B, but why A causes or produces B. Third, it addresses the specific evidence: it does not float above the data in vague generalities, but directly links each piece of evidence back to the claim.</p>
+
+    <h3>A common mistake: restating evidence as reasoning</h3>
+    <p>Many students write reasoning that is really just a second copy of the evidence, worded slightly differently. Compare:</p>
+    <table class="contrast-table">
+      <thead>
+        <tr><th>Weak reasoning (evidence restated)</th><th>Strong reasoning (causal explanation)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>"The plants in sunlight grew more, which shows that sunlight helps plants grow."</td>
+          <td>"Plants use light as the energy source for photosynthesis, the process that produces the glucose they need to build new cells. Without that energy input, the dark-grown plants could not sustain normal growth rates, which explains the 8.2 cm difference in average height."</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The weak version circles back to the claim and calls that an explanation. The strong version introduces a scientific mechanism (photosynthesis, glucose, cell production) that explains the causal chain from sunlight to height.</p>
+
+    <!-- Francis Bacon callout — woven into the narrative, not a separate box -->
+    <p>The demand for this kind of explanation has deep roots. In the early 1600s, Francis Bacon (1561&#8211;1626) argued that genuine knowledge must be built from careful observation and systematic reasoning, not inherited from ancient authorities. Bacon called this the inductive method: start with particular observations, find the pattern, and construct the explanation from the ground up. He was driven by a kind of disciplined wonder: a refusal to accept that the world's workings were already fully understood, and a conviction that patient watching would reveal what authority could not. The CER framework is that same demand, formalized. Bacon would recognize it immediately.</p>
+  </div>
+
+  <!-- HISTORY OF SCIENCE CALLOUT: Francis Bacon -->
+  <div class="callout-info">
+    <div class="callout-info-title">&#128214; A Scientist Who Came Before the Word "Scientist"</div>
+    <p style="font-size: 16px; margin-bottom: 10px; color: #1a2340;">Francis Bacon (1561&#8211;1626) was an English philosopher and statesman who spent much of his life arguing for a revolution in how people acquired knowledge. In his era, learned men still settled questions by consulting Aristotle or citing the Church Fathers. Bacon thought this was backwards. He insisted that knowledge of the natural world had to be earned through observation: through careful, recorded, repeatable watching of how things actually behave.</p>
+    <p style="font-size: 16px; margin-bottom: 10px; color: #1a2340;">He called his approach the <em>inductive method</em>: gather specific observations, look for patterns, and build up to general principles from the evidence, rather than deducing specifics from grand inherited theories. He was suspicious of the mind's tendency to see patterns that were not there and to ignore evidence that contradicted a cherished belief.</p>
+    <p style="font-size: 16px; margin-bottom: 0; color: #1a2340;">Bacon never performed the famous experiments of his era; he was more architect than builder. But the structure students are learning in this lesson is a direct descendant of what he argued for in the early seventeenth century: a claim grounded in observation, evidence carefully recorded, and a reasoned explanation that connects one to the other.</p>
+  </div>
+
+  <!-- PART 4: PUTTING IT TOGETHER -->
+  <div class="section-label">Part 4</div>
+  <div class="card">
+    <div class="card-heading"><span class="card-icon">&#128221;</span> Putting It Together: A Worked Example</div>
+
+    <p>Here is a complete CER response to a real scientific question. Read through it once, then check: does the evidence directly support the claim? Does the reasoning explain the mechanism, or does it just restate the evidence?</p>
+
+    <p><strong>Question:</strong> Is hand washing effective at reducing the spread of illness among students?</p>
+
+    <p><strong>Scenario:</strong> A middle school conducted a study over one semester. In one wing of the building, students were required to wash their hands with soap for at least 20 seconds before lunch and after using the restroom. In the other wing, standard behavior was unchanged. Attendance records showed that students in the hand-washing wing missed an average of 1.2 sick days per month, while students in the control wing missed an average of 2.8 sick days per month.</p>
+
+    <div class="cer-block">
+      <div class="cer-block-header">Complete CER Response</div>
+      <div class="cer-row">
+        <div class="cer-label">Claim</div>
+        <div class="cer-text">Required hand washing significantly reduces the number of sick days students miss per month compared to students in a setting without enforced hand-washing protocols.</div>
+      </div>
+      <div class="cer-row">
+        <div class="cer-label">Evidence</div>
+        <div class="cer-text">
+          <ul style="margin: 0; padding-left: 20px;">
+            <li style="margin-bottom: 6px;">Students in the hand-washing wing averaged 1.2 sick days per month.</li>
+            <li style="margin-bottom: 6px;">Students in the control wing averaged 2.8 sick days per month.</li>
+            <li>The study ran for one full semester, and both wings had similar class sizes and demographic profiles.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cer-row">
+        <div class="cer-label">Reasoning</div>
+        <div class="cer-text">Many common illnesses, including influenza and gastroenteritis, are transmitted when pathogens from contaminated surfaces are transferred to the mouth, nose, or eyes by unwashed hands. Soap disrupts the lipid membranes of many viruses and bacteria and mechanically removes pathogens from the skin. Requiring students to wash hands before eating and after restroom use interrupts the primary transmission pathway at two high-risk moments. The 1.6 sick-days-per-month difference between the two wings represents a 57% reduction in missed days, and because both wings had similar demographics and differed only in the hand-washing protocol, the protocol is the most plausible explanation for that difference.</div>
+      </div>
+    </div>
+
+    <p>The reasoning here does not simply say "hand washing reduced sick days." It names the specific mechanism: how pathogens travel (contaminated surfaces to hands to face), how soap disrupts them, and why the protocol specifically targets two high-risk moments. That is the work reasoning is supposed to do.</p>
+  </div>
+
+  <!-- CONTEMPORARY RESEARCH CALLOUT -->
+  <div class="callout-gold">
+    <div class="callout-gold-title">&#128202; When Science Checks Itself</div>
+    <p style="font-size: 16px; color: #1a2340; margin-bottom: 10px;">In recent years, researchers have been studying what is called the <em>reproducibility crisis</em>: the discovery that a significant number of published scientific findings cannot be replicated when other laboratories attempt them. Some fields have found that more than half of certain kinds of studies failed to produce the same result when re-run under similar conditions.</p>
+    <p style="font-size: 16px; color: #1a2340; margin-bottom: 0;">This is not a sign that science is broken. It is science doing exactly what CER demands: requiring claims to be tested again, by different people, with fresh evidence. The scientific community is now developing new standards for evidence quality and stronger requirements for transparency in reasoning. The framework you are learning is at the center of that reform.</p>
+  </div>
+
+  <!-- CROSS-DISCIPLINE CONNECTION -->
+  <div class="callout-cross">
+    <div class="callout-cross-title">&#9889; Cross-Unit Connection: CER Travels the Whole Course</div>
+    <p style="font-size: 16px; color: #1a2340; margin-bottom: 10px;">The skill you are building here is not limited to Module 1. When you reach Unit 5 (Genetics), you will evaluate whether a particular mutation causes a disease. That is a CER argument: the claim is about causation, the evidence comes from genetic data and patient records, and the reasoning draws on knowledge of how genes code for proteins and how altered proteins affect cell function.</p>
+    <p style="font-size: 16px; color: #1a2340; margin-bottom: 0;">In Unit 6 (Evolution), you will examine whether fossil evidence supports common descent. Again: claim, evidence, reasoning. The claim is about ancestry, the evidence comes from the fossil record and comparative anatomy, and the reasoning explains the mechanism (natural selection acting on variation across time). Every scientific argument this year is built from the same three parts you are learning today.</p>
+  </div>
+
+  <!-- VR SESSION -->
+  <div class="callout-vr">
+    <div class="callout-vr-title">&#9654; Your VR Session This Lesson</div>
+    <p>In this lesson's VR session, you will enter ENGAGE VR and visit a virtual science laboratory where an experiment is already in progress. Your job is not to run the experiment. Your job is to read it like a scientist reviewing someone else's work.</p>
+    <p>While you observe the virtual lab, record the following in your notebook:</p>
+    <ul>
+      <li><strong style="color: #55C8E8;">Claim:</strong> What does this experiment appear to be testing? What claim is the experimenter trying to support or refute?</li>
+      <li><strong style="color: #55C8E8;">Evidence:</strong> What data or observations is the experiment generating? What is being measured, and how precisely?</li>
+      <li><strong style="color: #55C8E8;">Reasoning bridge:</strong> In 2&#8211;3 sentences, sketch out the reasoning that would connect this evidence to the claim. What scientific knowledge would you need to draw on to make that connection?</li>
+    </ul>
+    <p>You will bring your notebook sketch into the next class discussion. There is no single correct answer: the goal is to practice looking at scientific work through the CER lens.</p>
+  </div>
+
+  <!-- WRAP-UP -->
+  <div class="wrapup">
+    Science does not begin with answers. It begins with wonder: with a question sharp enough to test. The CER framework is not a writing formula. It is the structure of honest thinking: a specific claim, real evidence, and a clear explanation of why one leads to the other. Every scientific discovery you will study this year was built from these three parts. Bacon saw it in 1620. The scientists who discovered hand washing's role in preventing disease saw it in the nineteenth century. The researchers examining reproducibility today are using the same standard. You are learning to think the way scientists have always had to think.
+  </div>
+
+  <!-- WHAT YOU'LL DO NEXT -->
+  <div class="next-card">
+    <div class="next-card-title">&#128228; What You'll Do Next</div>
+    <p style="font-size: 16px; color: #1a2340; margin-bottom: 6px;"><strong>Assignment 1: CER Evidence Sorter</strong></p>
+    <p style="font-size: 15px; color: #6b7a99; margin-bottom: 0;">You will read a short student investigation scenario and sort eight statements into Claim, Evidence, or Reasoning. Then you will write your own complete CER response using the same scenario. 20 points total.</p>
+  </div>
+
+</div><!-- end .lesson-wrap -->
+
+<!-- FOOTER -->
+<div class="site-footer">
+  <div class="footer-main"><span class="accent">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Nature of Science</div>
+  <div class="footer-lesson">Lesson 5 &middot; The CER Framework: Claim, Evidence, Reasoning</div>
+  <div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
+
+</body>
+</html>

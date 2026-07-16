@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 3.3 — The Quantum Atom: From Orbits to Orbitals | Optima Academy Online Integrated Science</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+
+    /* Page-specific styles */
+    .lesson-body { padding: 28px 40px 36px 40px; }
+    @media (max-width: 680px) { .lesson-body { padding: 18px 16px 24px 16px; } }
+
+    .metadata-strip {
+        background: #F0F4FB;
+        border-bottom: 1px solid #D0D9E8;
+        padding: 9px 40px;
+        font-size: 12.5px;
+        color: #4A5878;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        align-items: center;
+    }
+    .metadata-strip span { white-space: nowrap; }
+    .metadata-sep { color: #BBC5D8; }
+
+    .title-strip {
+        background: linear-gradient(90deg, #0E1C42 0%, #1B3060 100%);
+        border-left: 6px solid #55C8E8;
+        padding: 18px 30px;
+        margin-bottom: 26px;
+        border-radius: 4px;
+    }
+    .title-strip h1 {
+        margin: 0 0 4px 0;
+        font-size: 24px;
+        color: #ffffff;
+        line-height: 1.25;
+        font-weight: 700;
+    }
+    .title-strip .subtitle { font-size: 13px; color: #55C8E8; letter-spacing: 0.5px; }
+
+    .focus-block {
+        background: #F8F9FF;
+        border: 1.5px solid #B8C8E8;
+        border-radius: 8px;
+        padding: 16px 22px;
+        margin-bottom: 24px;
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+    }
+    .focus-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+    .focus-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: #2196D0; font-weight: 700; margin-bottom: 5px; }
+    .focus-text { font-size: 17px; color: #0E1C42; line-height: 1.6; font-style: italic; font-weight: 500; }
+
+    .section-heading {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #2196D0;
+        font-weight: 700;
+        margin: 30px 0 14px 0;
+        padding-bottom: 6px;
+        border-bottom: 2px solid #E0EFF8;
+    }
+    .section-heading.part-heading {
+        font-size: 15px;
+        color: #0E1C42;
+        border-bottom-color: #0E1C42;
+    }
+
+    .objectives-list {
+        list-style: none;
+        margin: 0 0 18px 0;
+        padding: 0;
+    }
+    .objectives-list li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        padding: 11px 14px;
+        border-radius: 6px;
+        margin-bottom: 8px;
+        background: #F0F9FF;
+        border-left: 4px solid #2196D0;
+        font-size: 15px;
+        color: #0E1C42;
+        line-height: 1.55;
+    }
+    .obj-num {
+        background: #0E1C42;
+        color: #ffffff;
+        border-radius: 50%;
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        font-weight: 700;
+        flex-shrink: 0;
+    }
+
+    .materials-box {
+        background: #FAFBFF;
+        border: 1px solid #D0D9E8;
+        border-radius: 8px;
+        padding: 14px 20px;
+        margin-bottom: 22px;
+    }
+    .materials-box ul {
+        margin: 8px 0 0 0;
+        padding-left: 20px;
+        font-size: 14.5px;
+        color: #2A3560;
+        line-height: 1.7;
+    }
+
+    .content-prose {
+        font-size: 16px;
+        color: #1a2340;
+        line-height: 1.75;
+        margin-bottom: 18px;
+    }
+    .content-prose p { margin: 0 0 15px 0; }
+    .content-prose strong { color: #0E1C42; }
+
+    /* Callout variants */
+    .callout {
+        border-radius: 8px;
+        padding: 18px 22px;
+        margin: 22px 0;
+    }
+    .callout-history {
+        background: #F5F0FF;
+        border-left: 5px solid #6B4FBB;
+        border: 1px solid #D5C8F0;
+        border-left: 5px solid #6B4FBB;
+    }
+    .callout-history .callout-kicker { color: #6B4FBB; }
+    .callout-research {
+        background: #FFFBF0;
+        border: 1px solid #F0D89A;
+        border-left: 5px solid #C7922C;
+    }
+    .callout-research .callout-kicker { color: #9A6B1A; }
+    .callout-cross {
+        background: #F0FBF5;
+        border: 1px solid #A8DFC0;
+        border-left: 5px solid #2A9D5C;
+    }
+    .callout-cross .callout-kicker { color: #1A6B3D; }
+    .callout-vr {
+        background: #F0FFF5;
+        border: 1px solid #70CC94;
+        border-left: 5px solid #1B8048;
+    }
+    .callout-vr .callout-kicker { color: #1B8048; }
+    .callout-kicker {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        font-weight: 700;
+        margin-bottom: 7px;
+    }
+    .callout-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: #0E1C42;
+        margin-bottom: 10px;
+        line-height: 1.3;
+    }
+    .callout-body {
+        font-size: 15px;
+        color: #1a2340;
+        line-height: 1.7;
+    }
+    .callout-body p { margin: 0 0 10px 0; }
+    .callout-body p:last-child { margin-bottom: 0; }
+    blockquote.callout-quote {
+        margin: 12px 0 0 0;
+        padding: 10px 16px;
+        background: rgba(255,255,255,0.55);
+        border-left: 3px solid #6B4FBB;
+        font-style: italic;
+        font-size: 15px;
+        color: #3D2970;
+        border-radius: 4px;
+    }
+
+    /* Dark navy timeline visual */
+    .timeline-visual {
+        background: #0E1C42;
+        border-radius: 10px;
+        padding: 28px 28px 24px 28px;
+        margin: 22px 0;
+        overflow-x: auto;
+    }
+    .timeline-visual-title {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: #55C8E8;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .timeline-track {
+        display: flex;
+        gap: 0;
+        align-items: flex-start;
+        min-width: 560px;
+    }
+    .timeline-step {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+    .timeline-step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 20px;
+        left: calc(50% + 20px);
+        width: calc(100% - 40px);
+        height: 2px;
+        background: linear-gradient(90deg, #55C8E8, #2196D0);
+    }
+    .timeline-node {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #55C8E8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 700;
+        color: #0E1C42;
+        z-index: 1;
+        margin-bottom: 10px;
+        flex-shrink: 0;
+    }
+    .timeline-step-label {
+        font-size: 12px;
+        font-weight: 700;
+        color: #ffffff;
+        text-align: center;
+        margin-bottom: 4px;
+    }
+    .timeline-step-year {
+        font-size: 10px;
+        color: #55C8E8;
+        text-align: center;
+        margin-bottom: 6px;
+    }
+    .timeline-step-desc {
+        font-size: 11px;
+        color: rgba(255,255,255,0.72);
+        text-align: center;
+        line-height: 1.45;
+        padding: 0 4px;
+    }
+
+    /* Notebook activity */
+    .notebook-box {
+        background: #FFFEF0;
+        border: 1.5px dashed #C7A020;
+        border-radius: 8px;
+        padding: 18px 22px;
+        margin: 22px 0;
+    }
+    .notebook-kicker {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        font-weight: 700;
+        color: #9A6B1A;
+        margin-bottom: 7px;
+    }
+    .notebook-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: #0E1C42;
+        margin-bottom: 12px;
+    }
+    .notebook-body {
+        font-size: 15px;
+        color: #2A3020;
+        line-height: 1.7;
+    }
+    .notebook-body ol {
+        margin: 8px 0;
+        padding-left: 20px;
+    }
+    .notebook-body ol li { margin-bottom: 6px; }
+
+    /* Next up / long view */
+    .next-up-box {
+        background: #F0F4FB;
+        border: 1px solid #C5D0E8;
+        border-radius: 8px;
+        padding: 16px 22px;
+        margin: 22px 0;
+    }
+    .next-up-kicker {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        font-weight: 700;
+        color: #2196D0;
+        margin-bottom: 6px;
+    }
+    .next-up-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+    .next-up-body { font-size: 15px; color: #2A3560; line-height: 1.65; }
+
+    .virtue-box {
+        background: linear-gradient(135deg, #0E1C42 0%, #1B3060 100%);
+        border-radius: 10px;
+        padding: 22px 28px;
+        margin: 26px 0 0 0;
+    }
+    .virtue-kicker { font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: #55C8E8; margin-bottom: 6px; }
+    .virtue-title { font-size: 19px; font-weight: 700; color: #ffffff; margin-bottom: 10px; }
+    .virtue-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.7; }
+
+    .standard-tag {
+        display: inline-block;
+        background: rgba(255,255,255,0.12);
+        color: #55C8E8;
+        border: 1px solid #55C8E8;
+        border-radius: 4px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-family: "Courier New", monospace;
+        vertical-align: middle;
+        margin-left: 6px;
+    }
+</style>
+</head>
+<body>
+
+<!-- PREVIEW BANNER -->
+<div class="preview-banner">
+    <strong>Optima Academy Online</strong> &mdash; Integrated Science &mdash; Module 2: Atomic Theory &mdash; Week 3, Lesson 3.3 &mdash; Preview / Instructor View
+</div>
+
+<!-- CANVAS FRAME -->
+<div class="canvas-frame">
+
+    <!-- HEADER -->
+    <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+            <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+            </div>
+            <div>
+                <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+                <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+            </div>
+        </div>
+        <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+    </div>
+
+    <!-- METADATA STRIP -->
+    <div class="metadata-strip">
+        <span>Quarter 1</span>
+        <span class="metadata-sep">&middot;</span>
+        <span>Module 2: Atomic Theory</span>
+        <span class="metadata-sep">&middot;</span>
+        <span>Week 3 &mdash; Lesson 3.3</span>
+        <span class="metadata-sep">&middot;</span>
+        <span>Topic: From Orbits to Orbitals</span>
+        <span class="metadata-sep">&middot;</span>
+        <span>Virtue: <strong>Perseverance</strong></span>
+    </div>
+
+    <!-- LESSON BODY -->
+    <div class="lesson-body">
+
+        <!-- TITLE STRIP -->
+        <div class="title-strip">
+            <div class="subtitle">LESSON 3.3 &mdash; MODULE 2: ATOMIC THEORY</div>
+            <h1>The Quantum Atom: From Orbits to Orbitals</h1>
+        </div>
+
+        <!-- TODAY'S FOCUS -->
+        <div class="focus-block">
+            <div class="focus-icon">&#10067;</div>
+            <div>
+                <div class="focus-label">Today's Driving Question</div>
+                <div class="focus-text">What does it mean for an electron to be "somewhere" if you can never know exactly where it is?</div>
+            </div>
+        </div>
+
+        <!-- OBJECTIVES -->
+        <div class="section-heading">Learning Objectives</div>
+        <ul class="objectives-list">
+            <li>
+                <div class="obj-num">1</div>
+                <div>I will be able to explain how Bohr's model improved on Rutherford's by introducing quantized energy levels.</div>
+            </li>
+            <li>
+                <div class="obj-num">2</div>
+                <div>I will be able to describe what emission spectra reveal about electron energy transitions.</div>
+            </li>
+            <li>
+                <div class="obj-num">3</div>
+                <div>I will be able to contrast the Bohr model with the quantum mechanical model and explain why the quantum model replaced it.</div>
+            </li>
+        </ul>
+
+        <!-- MATERIALS -->
+        <div class="section-heading">Materials</div>
+        <div class="materials-box">
+            <ul>
+                <li>Student science notebook and pencil</li>
+                <li>Colored pencils or markers (for Bohr model diagram)</li>
+                <li>Ruler or straight-edge</li>
+                <li>This lesson page (on-screen or printed)</li>
+                <li>Optional: small prism or diffraction grating (if available — to observe visible light splitting into its spectrum)</li>
+            </ul>
+        </div>
+
+        <!-- PART 1 -->
+        <div class="section-heading part-heading">Part 1 &mdash; Bohr's Solution: Electrons on Staircases</div>
+
+        <div class="content-prose">
+            <p>When Ernest Rutherford described his nuclear model in 1911, he had solved one problem and immediately created another. His gold-foil experiment showed that the atom has a dense, positively charged nucleus surrounded by mostly empty space, with electrons somewhere in that space. Elegant — but according to the classical physics of the time, it was physically impossible. Classical electromagnetism predicts that a charged particle moving in a curved path must radiate energy continuously. An electron orbiting a nucleus should, therefore, spiral inward and crash into the nucleus in a fraction of a second, releasing a continuous burst of radiation as it falls. All atoms should be instantly unstable. You should not exist.</p>
+
+            <p>Rutherford's nuclear atom was experimentally confirmed and theoretically catastrophic. Something was wrong — not with the experiment, but with the theory being applied to explain it.</p>
+
+            <p>A young Danish physicist named <strong>Niels Bohr</strong> proposed a solution in 1913 that was simultaneously simple and radical: electrons are not allowed to orbit at just any distance from the nucleus. They can only exist at specific, discrete energy levels — what Bohr called <strong>quantized energy levels</strong>. Between these levels, there is nothing. An electron does not gradually drift inward; it either stays on its level or it jumps.</p>
+
+            <p>Think of it this way. On a ramp, you can stand at any height you choose — slide a little, stop, slide a little more. On a staircase, you can only stand on the steps. There is no position between the third step and the fourth. Bohr's insight was that electrons live on a staircase, not a ramp. And because they are confined to specific steps, they cannot slowly spiral down — they can only jump from one step to another.</p>
+
+            <p>When an electron sits in its lowest possible energy state, it is in the <strong>ground state</strong>. When it absorbs energy — from heat, electricity, or light — it can jump to a higher level, called an <strong>excited state</strong>. But excited states are unstable. The electron quickly falls back down toward the ground state, and when it does, it releases the energy it absorbed — but only in a precise amount corresponding to the exact difference between the two levels. That released energy takes the form of light at a specific wavelength.</p>
+
+            <p>This is what produces <strong>emission spectra</strong>: when the electrons of a given element drop back down from excited states, they emit light only at specific wavelengths, producing a unique pattern of colored lines. Hydrogen produces its own pattern. Sodium produces a different one. Every element's spectrum is a fingerprint. Before Bohr, this phenomenon was observed and catalogued but unexplained. After Bohr, it had a cause.</p>
+        </div>
+
+        <!-- REFLECTIVE WIDGET — OPENING -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">REFLECT &mdash; PART 1 OPENING</div>
+            <div class="widget-question">If you could only stand on certain steps of a staircase — never between steps — how is that different from standing anywhere on a ramp? Apply that analogy to electrons. Which idea best captures Bohr's insight?</div>
+            <div class="widget-options">
+                <button data-response="That's the key intuition. The staircase is the right analogy: electrons are restricted to fixed energy levels (the steps), and nothing exists in between. This is what 'quantized' means — not a smooth continuum of possible energies, but discrete, specific values. Bohr used this idea to explain why electrons don't spiral into the nucleus and why atoms emit light only at specific wavelengths. The staircase doesn't just describe the electron's position — it describes the electron's energy.">Electrons can only exist at specific energy levels, like steps — nothing between them.</button>
+                <button data-response="This is close, but it misses what quantization really means. A ramp allows any position, any height — and that's exactly what classical physics assumed for electrons. The problem with the ramp model is that it predicts electrons should continuously lose energy and spiral in. Bohr's breakthrough was to replace the ramp with a staircase: only certain energies are allowed. Try again.">Electrons can exist at any energy level, like standing anywhere on a ramp.</button>
+                <button data-response="Interesting thought — and there is something to it. Bohr's model did describe electrons as orbiting at fixed distances, which looks like orbits. But the deeper point of the staircase analogy isn't about the shape of the path — it's about the restriction on energy. The key is that only certain steps are allowed. The quantum model, which came later, would abandon the orbit picture entirely. The staircase (quantized energy levels) is closer to Bohr's core insight.">Electrons orbit in circles, like steps going around a spiral staircase.</button>
+                <button data-response="That's actually a good question to sit with. Bohr never fully explained *why* electrons had to stay on certain levels — that had to wait for quantum mechanics. But he showed that *if* you assume electrons can only occupy certain energies, the math works out: the predicted spectral lines of hydrogen match what was actually observed. The staircase is a model, not an explanation of why staircases exist. Science often works this way: the 'why' comes later, sometimes much later.">I'm not sure — why would electrons be limited to certain levels at all?</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- HISTORY OF SCIENCE CALLOUT -->
+        <div class="callout callout-history">
+            <div class="callout-kicker">History of Science</div>
+            <div class="callout-title">From Bohr to Heisenberg: When Physics Stopped Making Sense</div>
+            <div class="callout-body">
+                <p>Niels Bohr published his model of the hydrogen atom in 1913, and it was immediately celebrated — not because it was a complete theory, but because it actually worked. The predicted wavelengths of hydrogen's emission lines matched the observed values with extraordinary precision. For the first time, atomic structure and spectral lines were connected by a single idea: quantized energy.</p>
+                <p>But Bohr's model had limits. It worked beautifully for hydrogen — one electron — and failed for every other element. It also offered no explanation for <em>why</em> energy should be quantized. It was, in Bohr's own view, a temporary scaffold. Over the next decade, the scaffold was torn down and replaced with something stranger and more powerful.</p>
+                <p>In 1926, Erwin Schrödinger published a wave equation that described electrons not as particles in fixed orbits but as waves of probability spread through space. In 1927, Werner Heisenberg formulated his <strong>uncertainty principle</strong>: it is fundamentally impossible to know both the position and the momentum of an electron simultaneously. The more precisely you measure one, the less precisely you can know the other. This is not a limitation of measuring equipment — it is a feature of physical reality at the quantum scale.</p>
+                <p>Bohr's reaction to all of this was instructive. He had helped trigger the revolution; now he worked to understand it. He coined the term <em>complementarity</em> to describe how an electron could behave as a particle in one context and as a wave in another — not contradictions, but complementary descriptions of one strange reality. A remark attributed to him (though its exact wording is debated) captures the spirit of this era well:</p>
+                <blockquote class="callout-quote">"If quantum mechanics hasn't profoundly shocked you, you haven't understood it yet."</blockquote>
+                <p>The scientists who built quantum mechanics were not indifferent to how unsettling it was. They were unsettled by it too. What distinguished them was their commitment to following the evidence even when it led somewhere that defied common sense.</p>
+            </div>
+        </div>
+
+        <!-- DARK NAVY VISUAL: ATOMIC MODELS TIMELINE -->
+        <div class="timeline-visual">
+            <div class="timeline-visual-title">ATOMIC MODELS &mdash; THE PROGRESSION</div>
+            <div class="timeline-track">
+                <div class="timeline-step">
+                    <div class="timeline-node">D</div>
+                    <div class="timeline-step-label">Dalton</div>
+                    <div class="timeline-step-year">1803</div>
+                    <div class="timeline-step-desc">Atoms as solid, indivisible spheres; elements are pure substances of identical atoms</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-node">T</div>
+                    <div class="timeline-step-label">Thomson</div>
+                    <div class="timeline-step-year">1897</div>
+                    <div class="timeline-step-desc">Electrons discovered; "plum-pudding" model — negative electrons embedded in positive charge</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-node">R</div>
+                    <div class="timeline-step-label">Rutherford</div>
+                    <div class="timeline-step-year">1911</div>
+                    <div class="timeline-step-desc">Dense, positive nucleus at center; electrons orbit in mostly empty space</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-node">B</div>
+                    <div class="timeline-step-label">Bohr</div>
+                    <div class="timeline-step-year">1913</div>
+                    <div class="timeline-step-desc">Electrons orbit at fixed, quantized energy levels; explains hydrogen's emission spectrum</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-node">Q</div>
+                    <div class="timeline-step-label">Quantum</div>
+                    <div class="timeline-step-year">1926+</div>
+                    <div class="timeline-step-desc">Electrons as probability clouds (orbitals); position and momentum are inherently uncertain</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART 2 -->
+        <div class="section-heading part-heading">Part 2 &mdash; The Quantum Mechanical Model: Clouds, Not Orbits</div>
+
+        <div class="content-prose">
+            <p>Bohr's staircase model was a profound step forward. But it was a model of hydrogen. When chemists tried to apply it to helium — just one more electron — the math broke down entirely. The model that worked so precisely for the simplest atom failed for every other. Something deeper was needed.</p>
+
+            <p>That something came in 1926 from Erwin Schrödinger, who treated the electron not as a small ball moving in a circle but as a <strong>wave</strong>. His wave equation does not tell you where an electron is. It tells you where an electron is likely to be — a probability distribution spread through space. The region where an electron is most likely to be found is called an <strong>orbital</strong>. This is not a synonym for orbit. An orbit is a defined path, like a planet tracing an ellipse. An orbital is a three-dimensional region of probability — a cloud, thicker where the electron is more likely to appear, thinner where it is less likely.</p>
+
+            <p>This distinction matters enormously. In Bohr's model, you could draw the electron's path. In the quantum model, you cannot. There is no path. There is only a probability of finding the electron in a given region if you were to measure its position at a given moment — and the act of measuring it changes what you find.</p>
+
+            <p>This is the heart of <strong>Heisenberg's uncertainty principle</strong> (1927): you cannot simultaneously know both the exact position and the exact momentum (related to velocity) of an electron. The more precisely you pin down where it is, the less you can know about where it is going — and vice versa. This is not because our instruments are too crude; it is because position and momentum are not simultaneously definite at the quantum scale. Nature itself does not have both values settled at once.</p>
+
+            <p>Students sometimes find this troubling, and that is the appropriate response. Heisenberg and Bohr found it troubling too. What the quantum model asks of you is not to find it comfortable but to follow the evidence. The model's predictions match experimental results with extraordinary precision — more precisely than almost any other theory in the history of science. The strangeness is the point. The atom is stranger than classical intuition allows, and the evidence insists on it.</p>
+
+            <p>What, then, is an atom in the quantum picture? A nucleus of protons and neutrons, surrounded not by little balls in predictable paths, but by regions of probability — orbitals — each with a characteristic shape (designated s, p, d, f), each capable of holding a certain number of electrons. The electrons are real, but their location is not a determined fact until you look, and looking changes what you find.</p>
+        </div>
+
+        <!-- CONTEMPORARY RESEARCH CALLOUT -->
+        <div class="callout callout-research">
+            <div class="callout-kicker">Contemporary Research &mdash; Then / Now / Future</div>
+            <div class="callout-title">Quantum Computing: Engineering the Uncertainty</div>
+            <div class="callout-body">
+                <p><strong>Then:</strong> Heisenberg and Schrödinger formulated quantum mechanics in the 1920s as a way to explain atomic behavior. For decades it was a tool for understanding — not yet a technology for building.</p>
+                <p><strong>Now:</strong> Researchers at companies including IBM, Google, and academic laboratories around the world are engineering quantum effects — the very superposition and entanglement that troubled the founders of quantum mechanics — into computational devices. A classical computer bit is either 0 or 1. A quantum bit (qubit) can exist in a superposition of both simultaneously. This is not a trick; it is a direct consequence of quantum mechanics operating at the scale of individual electrons and atoms. Quantum computers are already solving certain problems — simulating molecular interactions, optimizing complex systems — that would take classical computers longer than the age of the universe.</p>
+                <p><strong>Future:</strong> Quantum computing is expected to transform cryptography, pharmaceutical design, and materials science. The same principles governing the electron cloud you are studying today are the principles being engineered into tomorrow's most powerful computational tools. The strangeness is not a bug; it is the feature that makes the technology possible.</p>
+            </div>
+        </div>
+
+        <!-- EVALUATIVE WIDGET -->
+        <div class="section-heading">Check for Understanding</div>
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">CHECK FOR UNDERSTANDING &mdash; SELECT THE BEST ANSWER</div>
+            <div class="widget-question">Answer each question by selecting the best response. Read carefully — more than one answer may be partially true.</div>
+
+            <div class="widget-row"
+                 data-correct="B"
+                 data-fb="Correct. An emission spectrum reveals the specific wavelengths of light emitted when electrons drop from excited states back to lower energy levels. Because each element has a unique set of energy levels, each element produces a unique emission spectrum — a fingerprint of its atomic structure."
+                 data-hint="Not quite. Emission spectra are produced when electrons release energy, not absorb it — and they reveal information about energy levels, not the nucleus. Consider what happens when electrons transition from higher energy levels to lower ones.">
+                <div class="widget-row-prompt">1. What does an element's emission spectrum reveal about its atomic structure?</div>
+                <div class="widget-options">
+                    <button data-choice="A">The number of protons and neutrons in the nucleus</button>
+                    <button data-choice="B">The specific energy differences between an element's electron energy levels</button>
+                    <button data-choice="C">The total number of electrons orbiting the nucleus</button>
+                    <button data-choice="D">The radius of the electron's circular orbit</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="C"
+                 data-fb="Correct. In the ground state, an electron occupies the lowest available energy level for that atom — it has released all the energy it can. In an excited state, the electron has absorbed energy and jumped to a higher level. Excited states are unstable; the electron will eventually release that energy (as light) and return to the ground state."
+                 data-hint="Close, but reconsider. The ground state is the lowest energy configuration — the electron hasn't lost its energy by being 'used up,' it simply hasn't absorbed any extra energy to move higher. And excited states are temporary, not permanent. Which answer captures that distinction?">
+                <div class="widget-row-prompt">2. What is the difference between an electron in the ground state and one in an excited state?</div>
+                <div class="widget-options">
+                    <button data-choice="A">A ground-state electron moves faster; an excited-state electron moves slower.</button>
+                    <button data-choice="B">A ground-state electron is outside the nucleus; an excited-state electron is inside it.</button>
+                    <button data-choice="C">A ground-state electron occupies the lowest available energy level; an excited-state electron has absorbed energy and jumped to a higher level.</button>
+                    <button data-choice="D">Ground-state electrons are found only in hydrogen; excited-state electrons occur in all other elements.</button>
+                </div>
+            </div>
+
+            <div class="widget-row"
+                 data-correct="D"
+                 data-fb="Correct. Bohr's model worked only for hydrogen. When applied to atoms with more than one electron, the predictions failed. The quantum mechanical model replaced it because it accounts for all atoms, treats electrons as probability distributions rather than particles in fixed orbits, and is consistent with Heisenberg's uncertainty principle. Its predictions match experimental data with extraordinary accuracy across all elements."
+                 data-hint="That's a reasonable thought, but Bohr's model didn't fail simply because it was old or because electrons seemed strange. Think about the specific scientific evidence: Bohr's model made accurate predictions for hydrogen, but what happened when scientists tried to apply it to helium or more complex atoms?">
+                <div class="widget-row-prompt">3. Why did the quantum mechanical model replace Bohr's model?</div>
+                <div class="widget-options">
+                    <button data-choice="A">Scientists decided electrons were too small to be studied accurately, so the Bohr model was abandoned.</button>
+                    <button data-choice="B">The Bohr model was replaced because it made no accurate predictions at all.</button>
+                    <button data-choice="C">Quantum mechanics was simpler to understand, which made it more useful in classrooms.</button>
+                    <button data-choice="D">Bohr's model worked only for hydrogen and failed for multi-electron atoms; the quantum model applies to all atoms and matches experimental data with far greater accuracy.</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- NOTEBOOK ACTIVITY -->
+        <div class="notebook-box">
+            <div class="notebook-kicker">Science Notebook Activity</div>
+            <div class="notebook-title">Drawing the Bohr Model &amp; Making a Comparison</div>
+            <div class="notebook-body">
+                <p>Open your science notebook to a fresh page and complete both parts below. Take your time with Part A — a labeled diagram is worth more than a hurried one.</p>
+                <ol>
+                    <li><strong>Part A — Bohr Model of Hydrogen:</strong> Draw the Bohr model of the hydrogen atom showing energy levels n=1, n=2, and n=3. Draw the nucleus at the center. Show the electron in the ground state (n=1). Then draw an arrow showing the electron jumping from n=1 to n=3 (absorbing energy) and another arrow showing it falling from n=3 back to n=1 (releasing energy as light). Label: nucleus, ground state (n=1), excited state (n=2 or n=3), and the direction of electron transitions. Use colored pencils if available to distinguish absorption (upward) from emission (downward).</li>
+                    <li><strong>Part B — Short Response:</strong> In two to three sentences, answer this question in your own words: <em>What is one thing the Bohr model can explain that Rutherford's model could not?</em> Be specific — name the phenomenon and explain the connection.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- CROSS-DISCIPLINE CALLOUT -->
+        <div class="callout callout-cross">
+            <div class="callout-kicker">Cross-Unit Connection &mdash; Module 2 to Module 3</div>
+            <div class="callout-title">From Energy Levels to Chemical Bonds</div>
+            <div class="callout-body">
+                <p>The electron energy levels you are studying today are not a standalone topic — they are the foundation for everything the course covers about chemistry and biology. When you move into <strong>Module 3 (Macromolecules and the Properties of Water)</strong>, you will encounter chemical bonds: the forces that hold atoms together into molecules. What determines whether and how atoms bond? Electrons — specifically, the electrons in the outermost energy level, called the <strong>valence shell</strong>.</p>
+                <p>Carbon, for example, has four electrons in its outer shell. Because of that arrangement, it forms four bonds — and those four bonds are the reason carbon is the backbone of every biological molecule: proteins, DNA, carbohydrates, lipids. The atom's geometry, as described by quantum mechanics, determines the molecule's geometry. The molecule's geometry determines its function in a cell. You cannot understand why DNA has a double helix, or why water is polar, without understanding what electrons are doing in the outermost shell.</p>
+                <p>This is the course's central argument in miniature: the atom studied in Module 2 becomes the molecule studied in Module 3, which becomes the living cell studied in Module 5, which becomes the organism studied in Module 7. The thread is continuous.</p>
+            </div>
+        </div>
+
+        <!-- VR SESSION -->
+        <div class="callout callout-vr">
+            <div class="callout-kicker">VR Laboratory Session</div>
+            <div class="callout-title">Explore an Atom at Quantum Scale</div>
+            <div class="callout-body">
+                <p><strong>Session:</strong> Inside a Hydrogen Atom — Electron Cloud Probability Density</p>
+                <p>In this VR session, you will enter the interior of a hydrogen atom and observe its electron cloud in three-dimensional space. Rather than a small sphere tracing a circle, you will see a probability density — a diffuse region of space where the electron is more likely to be found. The cloud is denser near the nucleus and fades gradually with distance; there is no sharp boundary, no defined path.</p>
+                <p><strong>What to observe:</strong></p>
+                <ul style="margin: 8px 0; padding-left: 20px; line-height: 1.7;">
+                    <li>The shape of the 1s orbital around the hydrogen nucleus (spherically symmetric)</li>
+                    <li>How the probability density changes as you move away from the nucleus</li>
+                    <li>The difference in appearance when the electron is shown in the 1s (ground state) versus the 2p orbital (excited state)</li>
+                    <li>The absence of a defined orbit or path — only a region of probability</li>
+                </ul>
+                <p><strong>After the session — written response (science notebook):</strong> In three to five sentences, describe the difference between what Bohr's model predicts you would see inside a hydrogen atom and what the quantum mechanical model actually shows. Be specific: what did you observe in the VR session that a Bohr diagram would not have shown?</p>
+            </div>
+        </div>
+
+        <!-- WHAT YOU'LL DO NEXT -->
+        <div class="next-up-box">
+            <div class="next-up-kicker">What You'll Do Next</div>
+            <div class="next-up-title">Assignment 3.3</div>
+            <div class="next-up-body">Your next step is <strong>Assignment 3.3</strong>, which will ask you to apply what you have learned today: explaining the Bohr model, interpreting an emission spectrum diagram, and comparing Bohr's model to the quantum mechanical model in writing. You will also write a short CER response connecting electron energy levels to chemical bonding — the bridge into Module 3. Bring your science notebook diagrams from today's activity; you will reference them.</div>
+        </div>
+
+        <!-- THE LONG VIEW — PERSEVERANCE -->
+        <div class="virtue-box">
+            <div class="virtue-kicker">The Long View &mdash; Virtue: Perseverance</div>
+            <div class="virtue-title">Following the Evidence Into Stranger Territory</div>
+            <div class="virtue-body">The quantum model did not win acceptance because it was intuitive or comfortable. It won because the evidence demanded it, and the scientists involved were willing to follow the evidence even when it meant abandoning what they thought they knew about how reality works.<br><br>
+            Niels Bohr began by patching Rutherford's model with a clever assumption he could not fully justify. Schrödinger built a wave equation that described electrons as smeared-out probabilities. Heisenberg demonstrated mathematically that certainty itself had physical limits. These men were not cavalier about what they were doing. Many of them found the implications genuinely disturbing. Einstein spent decades resisting the probabilistic picture of the universe that quantum mechanics implied — and the evidence eventually confirmed that he was wrong.<br><br>
+            Perseverance, in science, does not always mean holding on. Sometimes it means holding on to the method — careful observation, honest reasoning, willingness to be corrected by evidence — even when the results of that method are not what you hoped for. The scientists who built the quantum model persevered through the discomfort of their own conclusions. They followed the evidence into stranger territory than they expected to find, and they were honest about what they found there.<br><br>
+            That is the kind of perseverance the natural world seems to reward.</div>
+        </div>
+
+    </div><!-- end lesson-body -->
+
+    <!-- FOOTER -->
+    <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+        <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 2 &mdash; Atomic Theory</div>
+        <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </div>
+
+</div><!-- end canvas-frame -->
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

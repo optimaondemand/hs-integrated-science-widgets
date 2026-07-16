@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integrated Science — Lesson 6.3: Nucleic Acids</title>
+<style>
+body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+.preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+.preview-banner strong { color: #0e1c42; }
+.canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+.widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+.widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+.widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+.widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+.widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+.widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+.widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+.widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+.widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+.widget-feedback.show { display: block; }
+.row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+.row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+.row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+.widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+.widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+
+<div class="canvas-frame">
+
+  <!-- HEADER -->
+  <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+      <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+      </div>
+      <div>
+        <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+        <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+      </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+  </div>
+
+  <!-- METADATA STRIP -->
+  <div style="background: #EEF1F8; border-bottom: 1px solid #D0D9E8; padding: 10px 34px; font-size: 13px; color: #4A5568; display: flex; flex-wrap: wrap; gap: 18px;">
+    <span><strong style="color: #0E1C42;">Q1 &middot; Module 3</strong></span>
+    <span>Lesson 6.3</span>
+    <span>Topic: <strong style="color: #0E1C42;">Nucleic Acids: DNA and RNA Structure</strong></span>
+    <span>Module Theme: <strong style="color: #0E1C42;">Macromolecules</strong></span>
+  </div>
+
+  <!-- BODY -->
+  <div style="padding: 24px 34px;">
+
+    <!-- TITLE STRIP -->
+    <div style="background: #EEF1F8; border-left: 6px solid #0E1C42; border-radius: 4px; padding: 16px 22px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #1B6A94; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px;">Module 3 &mdash; Macromolecules &nbsp;|&nbsp; Week 6 &nbsp;|&nbsp; Lesson 3</div>
+      <div style="font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3;">Lesson 6.3 &mdash; Nucleic Acids: The Molecules That Carry the Instructions</div>
+      <div style="font-size: 13px; color: #6B7280; margin-top: 6px;">Virtue of the Module: <strong style="color: #C7922C;">Honesty</strong></div>
+    </div>
+
+    <!-- TODAY'S FOCUS -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700;">Today's Focus</div>
+      <div style="font-size: 17px; color: #0E1C42; line-height: 1.6; font-style: italic;">Every protein your body has ever built was built from instructions carried by nucleic acids. These molecules are the archive of biological memory and the mechanism of its expression. How are they structured, how do DNA and RNA differ, and how does the structure of DNA make it possible to copy and read a message billions of base pairs long?</div>
+    </div>
+
+    <!-- OBJECTIVES -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 14px; color: #0E1C42; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 14px;">Learning Objectives</div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">1</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to describe the structure of a nucleotide and explain how nucleotides are joined to form DNA and RNA.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">2</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to identify the structural differences between DNA and RNA and explain how those differences connect to their different functions.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+          <div style="width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">3</div>
+          <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">I will be able to describe Rosalind Franklin's contribution to the discovery of DNA's structure and analyze the ethical questions raised by how that contribution was used.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT YOU NEED -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You Need</div>
+      <ul style="margin: 0; padding-left: 20px; color: #1a2340; font-size: 15px; line-height: 1.8;">
+        <li>Reading 6.3 completed before this lesson</li>
+        <li>Science notebook open and ready</li>
+        <li>ENGAGE VR headset charged and available</li>
+      </ul>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 1 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 1</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">The Nucleotide: Building Block of Nucleic Acids</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Nucleic acids &mdash; DNA and RNA &mdash; are polymers built from monomers called <strong>nucleotides</strong>. Each nucleotide has three components joined covalently:</p>
+
+      <ul style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 18px 20px;">
+        <li>A <strong>five-carbon (pentose) sugar</strong> &mdash; either deoxyribose (DNA) or ribose (RNA). The difference is one oxygen atom: ribose has a hydroxyl (&mdash;OH) group on the 2&prime; carbon; deoxyribose has only a hydrogen (&mdash;H) there. This small difference has large consequences for stability and function.</li>
+        <li>A <strong>phosphate group</strong> attached to the 5&prime; carbon of the sugar. The phosphate is negatively charged at physiological pH, giving the DNA backbone its characteristic negative charge &mdash; important for how proteins bind DNA.</li>
+        <li>A <strong>nitrogenous base</strong> attached to the 1&prime; carbon of the sugar. There are five bases across DNA and RNA, divided into two structural categories: the <em>purines</em> (adenine and guanine, two-ring structures) and the <em>pyrimidines</em> (cytosine, thymine, and uracil, single-ring structures).</li>
+      </ul>
+
+      <!-- BASE COMPARISON VISUAL -->
+      <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin-bottom: 20px;">
+        <div style="font-size: 12px; color: #55C8E8; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; font-weight: 700;">Nitrogenous Bases: DNA vs. RNA</div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+          <div style="background: #1B3060; border: 2px solid #55C8E8; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #55C8E8; font-weight: 700; text-transform: uppercase; margin-bottom: 10px;">DNA</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <span style="background: #C7922C; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Adenine (A)</span>
+              <span style="background: #2A9D5C; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Guanine (G)</span>
+              <span style="background: #5B6EAA; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Cytosine (C)</span>
+              <span style="background: #9B59B6; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Thymine (T)</span>
+            </div>
+            <div style="font-size: 12px; color: #aac8e8; margin-top: 10px;">A pairs with T (2 H-bonds)<br>G pairs with C (3 H-bonds)</div>
+          </div>
+          <div style="background: #1B3060; border: 2px solid #90e0c0; border-radius: 8px; padding: 14px 16px;">
+            <div style="font-size: 13px; color: #90e0c0; font-weight: 700; text-transform: uppercase; margin-bottom: 10px;">RNA</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <span style="background: #C7922C; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Adenine (A)</span>
+              <span style="background: #2A9D5C; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Guanine (G)</span>
+              <span style="background: #5B6EAA; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Cytosine (C)</span>
+              <span style="background: #C0392B; color: #fff; border-radius: 6px; padding: 4px 10px; font-size: 13px;">Uracil (U)</span>
+            </div>
+            <div style="font-size: 12px; color: #aac8e8; margin-top: 10px;">A pairs with U during transcription<br>No thymine in RNA</div>
+          </div>
+        </div>
+        <div style="color: rgba(255,255,255,0.55); font-size: 13px; margin-top: 14px;">Adenine and guanine are purines (two-ring). Cytosine, thymine, and uracil are pyrimidines (one-ring). A purine always pairs with a pyrimidine — keeping the helix diameter constant.</div>
+      </div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0;">Nucleotides are linked into chains through <strong>phosphodiester bonds</strong>: the phosphate group on the 5&prime; carbon of one nucleotide bonds to the 3&prime; carbon of the previous nucleotide&rsquo;s sugar. The chain runs from a free 5&prime; phosphate at one end to a free 3&prime; hydroxyl at the other &mdash; giving nucleic acids a directionality, described as running 5&prime; to 3&prime;. This direction matters: all the enzymes that read, copy, and transcribe DNA move in specific directions along the 5&prime;-to-3&prime; axis.</p>
+    </div>
+
+    <!-- VIRTUE THREAD -->
+    <div style="background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 4px; padding: 14px 18px; margin-bottom: 24px;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Virtue Thread &mdash; Honesty</div>
+      <p style="font-size: 15px; color: #3d2c00; line-height: 1.6; margin: 0;">The discovery of DNA&rsquo;s structure is one of the most consequential achievements in the history of biology &mdash; and one of the most ethically complicated. By the end of this lesson, you will have the scientific background to understand both what Rosalind Franklin discovered and what happened to her contribution. Honesty in science means not just accurate data, but accurate credit.</p>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 2 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 2</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">DNA: The Double Helix and Its Logic</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">DNA is a <strong>double helix</strong>: two polynucleotide strands wound around each other in a right-handed coil. The two strands are held together by hydrogen bonds between their nitrogenous bases, which point inward toward the center of the molecule. The sugar-phosphate backbones run along the outside. Several structural features define the helix:</p>
+
+      <ul style="font-size: 16px; color: #1a2340; line-height: 1.8; margin: 0 0 18px 20px;">
+        <li><strong>Antiparallel orientation:</strong> The two strands run in opposite directions. One strand runs 5&prime;→3&prime;; the complementary strand runs 3&prime;→5&prime; alongside it. This antiparallel arrangement is essential for the base pairing to work geometrically &mdash; the bases can only hydrogen bond correctly when the strands are oriented in opposite directions.</li>
+        <li><strong>Complementary base pairing (Chargaff&rsquo;s Rules):</strong> Adenine pairs only with thymine (two hydrogen bonds), and guanine pairs only with cytosine (three hydrogen bonds). This rule &mdash; discovered empirically by Erwin Chargaff in the late 1940s, who found that [A] = [T] and [G] = [C] in any DNA sample &mdash; means that each strand specifies the other. Knowing the sequence of one strand, you know the sequence of both.</li>
+        <li><strong>Consistent width:</strong> Because a purine (two-ring) always pairs with a pyrimidine (one-ring), the diameter of the helix is constant throughout its length &mdash; a geometric necessity that contributed to Franklin&rsquo;s recognition that the structure was regular and helical.</li>
+      </ul>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">The double-helix structure directly explains how DNA can be copied: the two strands separate, and each serves as a template for the synthesis of a new complementary strand. The information in the sequence is not lost when the helix unzips &mdash; it is preserved in the base-pairing rules that specify which nucleotide goes where on each template strand. This mechanism &mdash; called <strong>semiconservative replication</strong> &mdash; means that each new DNA molecule contains one original strand and one newly synthesized strand.</p>
+
+      <!-- HISTORY CALLOUT -->
+      <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0;">
+        <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">History of Science &mdash; Photo 51 and the Question of Credit</div>
+        <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Rosalind Franklin, X-ray Crystallography, and a Discovery Not Credited</div>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">In the early 1950s, Rosalind Franklin was one of the leading X-ray crystallographers in Britain, working at King&rsquo;s College London. Her expertise was in producing and interpreting X-ray diffraction images &mdash; photographs created by directing X-ray beams at crystallized molecules and recording the patterns of scattered light. These patterns encode information about the molecule&rsquo;s three-dimensional structure.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">Franklin&rsquo;s Photo 51 &mdash; an X-ray diffraction image of DNA taken in 1952 &mdash; was the clearest evidence yet that DNA was helical, had two strands, and had its sugar-phosphate backbone on the outside. The image was quantitatively precise: the regular spacing of the diffraction spots gave the helix&rsquo;s pitch, diameter, and the distance between base pairs. Franklin understood its implications and was working carefully through her analysis, intending to publish a complete, rigorous account before making claims she could not yet fully support.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">Without her knowledge or consent, her colleague Maurice Wilkins showed Photo 51 to James Watson, who was working at Cambridge with Francis Crick on a model-building approach to the DNA problem. Watson later described seeing the photograph as a decisive moment: the dimensions Franklin had measured told him and Crick the critical parameters they had been missing. The double-helix model &mdash; published in 1953 &mdash; was built on those numbers.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">In 1962, Watson, Crick, and Wilkins shared the Nobel Prize in Physiology or Medicine. Rosalind Franklin had died of ovarian cancer in 1958 at age 37. The Nobel is not awarded posthumously. Her contribution was not acknowledged by Watson and Crick in their 1953 paper. Watson&rsquo;s 1968 memoir, <em>The Double Helix</em>, described her dismissively. The record of what happened has been reconstructed by historians in the decades since. The scientific community now recognizes her role more fully than her contemporaries did. Whether this constitutes justice is a question each student should sit with.</p>
+      </div>
+    </div>
+
+    <!-- REFLECT WIDGET -->
+    <div class="optima-widget ow-reflect">
+      <div class="widget-kicker">REFLECT &mdash; CREDIT AND HONESTY IN SCIENCE</div>
+      <div class="widget-question">Franklin's data was used without her knowledge, and the Nobel Prize was not awarded to her. Some argue this was simply how science worked at the time. Others argue that honesty requires giving credit regardless of the norms of the moment. What do you think? Choose the position closest to your view and explain why.</div>
+      <div class="widget-options">
+        <button data-response="This is a defensible position, but it requires you to be consistent: if norms justify behavior, then the norms themselves need to be evaluated. The norms of King's College London in the 1950s included significant structural disadvantages for women researchers — Franklin was initially barred from the common room where informal scientific discussions happened. If norms justify behavior, we need to ask whose norms were being enforced and whose interests they served. The stronger version of your argument might be: the individuals were operating within a system, and the system itself needs to be held accountable. But that is different from saying that what happened to Franklin was acceptable.">The norms of the time were different; we shouldn't judge people by standards they didn't have.</button>
+        <button data-response="Strong answer. The virtue of honesty does not shift with institutional conventions. If Franklin's measurements were critical to the model — and they were — then accurate attribution is not optional. Watson and Crick were capable of honesty: they acknowledged debt to Chargaff's rules (explicitly) and to Pauling's structural chemistry work. The decision not to acknowledge Franklin was not a norm; it was a choice. The question of whether the Nobel committee knew the full story, and what they did with what they knew, is a separate and harder question.">Honesty requires giving credit regardless of the norms. If her data was critical, the paper should have said so.</button>
+        <button data-response="Reasonable. The systems perspective is important — Franklin was disadvantaged not only by Watson's actions but by institutional structures that limited women's participation in scientific communities. But 'it was a systemic problem' does not make the specific choices of specific individuals irrelevant. Watson and Crick knew they had seen Photo 51. They made decisions about what to write in their paper. Systems create conditions; individuals make choices within them. Both matter.">It was a systemic problem more than an individual one — the whole environment disadvantaged her.</button>
+      </div>
+      <div class="widget-feedback"></div>
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <div style="height: 2px; background: linear-gradient(to right, #55C8E8, transparent); margin-bottom: 28px; border-radius: 2px;"></div>
+
+    <!-- PART 3 -->
+    <div style="margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 6px;">Part 3</div>
+      <div style="font-size: 22px; color: #0E1C42; font-weight: 700; margin-bottom: 16px;">RNA: Single-Stranded and Versatile</div>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">RNA differs from DNA in three structural ways: it uses ribose instead of deoxyribose, it uses uracil instead of thymine, and it is typically single-stranded rather than double-stranded. These differences are not accidental &mdash; they reflect the different jobs RNA performs.</p>
+
+      <p style="font-size: 16px; color: #1a2340; line-height: 1.7; margin: 0 0 14px 0;">Three types of RNA are central to gene expression:</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 18px;">
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">mRNA (messenger RNA)</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Carries the genetic message from DNA in the nucleus to the ribosome in the cytoplasm. Its sequence of codons (three-nucleotide units) specifies the amino acid sequence of a protein.</p>
+        </div>
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">tRNA (transfer RNA)</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Brings amino acids to the ribosome during translation. Each tRNA has an anticodon that base-pairs with a codon on mRNA, placing the correct amino acid in the growing chain.</p>
+        </div>
+        <div style="background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 4px; padding: 14px 16px;">
+          <div style="font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px;">rRNA (ribosomal RNA)</div>
+          <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">A structural and catalytic component of the ribosome itself. The peptidyl transferase activity that forms peptide bonds is carried out by rRNA, making the ribosome a ribozyme &mdash; an RNA enzyme.</p>
+        </div>
+      </div>
+
+      <!-- CONTEMPORARY CONNECTION -->
+      <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin-bottom: 18px;">
+        <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Contemporary Science &mdash; mRNA Vaccines</div>
+        <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">How the COVID-19 Vaccine Used RNA Structure</div>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">The mRNA vaccines developed for COVID-19 are a direct application of the molecular biology you are studying. Researchers synthesized an mRNA molecule encoding the spike protein of SARS-CoV-2 &mdash; the protein on the virus&rsquo;s surface. When injected, this mRNA is taken up by cells, translated by ribosomes into spike protein, which the immune system then recognizes and builds a response against. The mRNA itself degrades within days; it never enters the nucleus and cannot alter DNA.</p>
+        <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">The reason RNA could be used for this purpose is precisely the structural difference you studied: RNA is transient, not stable. DNA stores the long-term genetic record because its double-stranded, deoxyribose-based structure is highly stable. RNA is single-stranded and ribose-based, making it chemically less stable and shorter-lived &mdash; ideal for a temporary molecular message that delivers its payload and then disappears.</p>
+        <p style="font-size: 14px; color: #1B6A94; font-style: italic; margin: 0;">The researchers whose foundational work made mRNA vaccines possible &mdash; Katalin Karik&oacute; and Drew Weissman &mdash; received the Nobel Prize in Physiology or Medicine in 2023. Their decades of work on how to modify mRNA so it would not trigger an immune response before doing its job had been largely ignored by the mainstream scientific community for years.</p>
+      </div>
+    </div>
+
+    <!-- CHECK UNDERSTANDING -->
+    <div class="optima-widget ow-select">
+      <div class="widget-kicker">CHECK YOUR UNDERSTANDING &mdash; NUCLEIC ACIDS</div>
+      <div class="widget-question">Answer each question by selecting the best response.</div>
+
+      <div class="widget-row" data-correct="b" data-fb="Correct. The complementary strand of 5'-ATGC-3' follows the base pairing rules (A pairs with T, G pairs with C) and runs antiparallel: so the complement is 3'-TACG-5', which written 5' to 3' is 5'-GCAT-3'. Remember: the complementary strand runs antiparallel, so you reverse the sequence." data-hint="Apply Chargaff's rules: A pairs with T, G pairs with C. The complementary strand must also be antiparallel — running in the opposite direction.">
+        <div class="widget-row-prompt">1. The sequence of one DNA strand is 5'-ATGC-3'. What is the sequence of the complementary strand, written 5'→3'?</div>
+        <div class="widget-options">
+          <button data-choice="a">5'-TACG-3'</button>
+          <button data-choice="b">5'-GCAT-3'</button>
+          <button data-choice="c">5'-ATGC-3'</button>
+          <button data-choice="d">5'-CGTA-3'</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="c" data-fb="Correct. Ribose has a hydroxyl group (—OH) on its 2' carbon, while deoxyribose has only a hydrogen (—H) at the same position. This single chemical difference makes RNA less stable than DNA — the 2'-OH group can participate in reactions that break the RNA backbone — and contributes to why RNA is a short-lived messenger while DNA is a long-term archive." data-hint="The names say it: de-oxy-ribose. 'Deoxy' means 'without an oxygen.' Where specifically is that oxygen missing in deoxyribose compared to ribose?">
+        <div class="widget-row-prompt">2. What is the structural difference between ribose (in RNA) and deoxyribose (in DNA)?</div>
+        <div class="widget-options">
+          <button data-choice="a">Ribose has one more phosphate group than deoxyribose.</button>
+          <button data-choice="b">Deoxyribose is a six-carbon sugar; ribose is a five-carbon sugar.</button>
+          <button data-choice="c">Ribose has a hydroxyl (—OH) at the 2' carbon; deoxyribose has only a hydrogen (—H) there.</button>
+          <button data-choice="d">Ribose contains uracil; deoxyribose contains thymine.</button>
+        </div>
+      </div>
+
+      <div class="widget-row" data-correct="d" data-fb="Correct. The ribosome — specifically its rRNA component — is a ribozyme: an RNA molecule with catalytic activity. The peptidyl transferase reaction that forms peptide bonds during translation is catalyzed by rRNA, not by a protein enzyme. This is one of the strongest pieces of evidence for the RNA world hypothesis: if RNA can both carry information and catalyze reactions, it could have served as the original molecular machinery of early life." data-hint="Which type of RNA is part of the ribosome itself? What does it do there — structural support only, or something more?">
+        <div class="widget-row-prompt">3. Which type of RNA is both a structural component of the ribosome AND performs catalytic activity during translation?</div>
+        <div class="widget-options">
+          <button data-choice="a">mRNA</button>
+          <button data-choice="b">tRNA</button>
+          <button data-choice="c">snRNA</button>
+          <button data-choice="d">rRNA</button>
+        </div>
+      </div>
+
+      <button class="widget-reset">Reset</button>
+    </div>
+
+    <!-- CROSS-DISCIPLINE -->
+    <div style="background: #E8F6FB; border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1B6A94; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Cross-Discipline Connection</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Module 5 &mdash; Genetics: From Structure to Information</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">Everything you learned today is the molecular foundation of Module 5. In Module 5 you will study how DNA is replicated (the double-helix structure makes the mechanism clear: each strand is a template), how DNA is transcribed into mRNA (complementary base pairing again), and how mRNA is translated into protein by ribosomes (the codons you saw briefly here will be decoded in detail). The three-letter code that maps nucleotide sequences to amino acids &mdash; the genetic code &mdash; depends entirely on the base-pairing rules you already know.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;"><strong>Also connected:</strong> The CRISPR-Cas9 gene editing tool uses a guide RNA molecule that base-pairs with a target DNA sequence, directing the Cas9 enzyme (a protein) to cut at that precise location. Every element of CRISPR depends on the structural chemistry of this lesson: complementary base pairing, antiparallel strand orientation, and the distinction between DNA and RNA stability.</p>
+    </div>
+
+    <!-- NOTEBOOK ACTIVITY -->
+    <div style="background: #FDF3E3; border: 1px solid #E8C87A; border-left: 5px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">Notebook Activity &mdash; Comparison Table</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">DNA vs. RNA: Structure and Function</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 10px 0;">Create a comparison table in your notebook with at least five rows comparing DNA and RNA. Your table must include: sugar type, bases present, strand structure (single vs. double), stability, location in the cell, and primary function. For each difference, add a one-phrase note explaining why that structural difference connects to the functional difference.</p>
+      <p style="font-size: 14px; color: #6B4F1D; font-style: italic; margin: 0;">Example: &ldquo;RNA uses ribose (less stable) &rarr; RNA is meant to be temporary; DNA uses deoxyribose (more stable) &rarr; DNA is meant to last.&rdquo;</p>
+    </div>
+
+    <!-- VR SESSION -->
+    <div style="background: #E8F7EE; border: 1px solid #B2D8C0; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 18px 22px; margin: 28px 0;">
+      <div style="font-size: 11px; color: #1A6B3D; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">VR Session &mdash; ENGAGE Platform</div>
+      <div style="font-size: 16px; color: #0E1C42; font-weight: 700; margin-bottom: 10px;">Inside the DNA Double Helix</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">In this session you will navigate the interior of a full-scale DNA double helix, exploring base pair geometry, strand directionality, and the backbone structure from a vantage point impossible outside VR.</p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px;">
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Starting Point</div>
+          <p style="margin: 0; font-size: 14px; color: #1a2340; line-height: 1.7;">Enter a 3D model of a DNA double helix at molecular scale. The sugar-phosphate backbones are color-coded by strand direction. Base pairs are labeled by type.</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 12px 14px;">
+          <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 6px;">Your Task</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 14px; color: #1a2340; line-height: 1.7;">
+            <li>Identify and label: sugar-phosphate backbone, base pairs, major groove, minor groove</li>
+            <li>Trace one strand from 5&prime; to 3&prime;; confirm the other runs antiparallel</li>
+            <li>Count H-bonds in an A-T pair vs. a G-C pair; record both</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: #FFFFFF; border: 1px solid #B2D8C0; border-radius: 6px; padding: 10px 14px;">
+        <div style="font-size: 12px; color: #2A9D5C; font-weight: 700; text-transform: uppercase; margin-bottom: 4px;">Expected Outcome</div>
+        <p style="font-size: 14px; color: #1a2340; line-height: 1.6; margin: 0;">Produce a labeled diagram of the helix in your notebook from memory after the session. Include: both backbones with their 5&prime;-3&prime; directions, at least two labeled base pairs (one A-T and one G-C), and a note on why G-C is a stronger bond.</p>
+      </div>
+    </div>
+
+    <!-- WHAT'S NEXT -->
+    <div style="background: #F9F9FB; border: 1px solid #D0D9E8; border-radius: 6px; padding: 14px 20px; margin-bottom: 28px;">
+      <div style="font-size: 11px; color: #4A5568; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 8px;">What You'll Do Next</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.6; margin: 0 0 8px 0;">Complete <strong>Assignment 6.3</strong> in Canvas, which asks you to compare DNA and RNA structure, apply base-pairing rules, and respond in writing to the question of credit in the discovery of DNA&rsquo;s structure.</p>
+      <p style="font-size: 14px; color: #4A5568; margin: 0;">Then proceed to <strong>Lesson 6.4 &mdash; ATP</strong>, the final lesson of Week 6, where you will study the molecule that powers every biological process you have studied in Module 3.</p>
+    </div>
+
+    <!-- LONG VIEW -->
+    <div style="background: #FFFFFF; border-top: 4px solid #C7922C; border-radius: 4px; padding: 20px 24px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+      <div style="font-size: 11px; color: #C7922C; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; margin-bottom: 10px;">The Long View &mdash; Honesty</div>
+      <div style="font-size: 17px; color: #0E1C42; font-weight: 700; margin-bottom: 12px;">Accurate Memory</div>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0;">DNA itself is a kind of memory: a long, stable, precisely copied record of the information needed to build a living thing. Its structure is designed for accuracy &mdash; the double-stranded form provides a redundant backup (if one strand is damaged, the other is the template for repair), and the copying machinery has error-correction mechanisms that reduce the mistake rate to roughly one error per billion base pairs copied.</p>
+      <p style="font-size: 15px; color: #1a2340; line-height: 1.7; margin: 0;">The history of science has a weaker accuracy record. The contributions of Rosalind Franklin were not preserved with the care her work deserved. The Nobel committee worked with what was known; what was known was incomplete. Scientific history, unlike DNA, is not self-correcting. It requires historians, institutions, and individuals willing to revisit the record honestly and update it where it is wrong. This is one of the ways that the virtue of honesty extends beyond the laboratory: into how communities remember and tell the stories of how knowledge was made.</p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 3 &mdash; Macromolecules and Properties of Water</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected','correct','incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (row.dataset.fb || 'Correct.') : (row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 9 Lesson 2 — Light-Dependent Reactions | Integrated Science</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-tagline { font-size: 12px; color: #55c8e8; }
+  .course-title { font-size: 36px; color: #fff; margin-bottom: 6px; }
+  .meta-bar { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+  .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { color: #6B7A99; }
+  .meta-bold { font-weight: 700; }
+  .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  .lesson-hero { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; }
+  .lesson-hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 8px; }
+  .lesson-hero-title { font-size: 28px; font-weight: 700; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+  .lesson-hero-sub { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-history-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2196D0; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-history-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-history-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-vr-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-vr-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-vr-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .visual-card { background: #EEF1F8; border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+  .visual-card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #0E1C42; text-transform: uppercase; margin-bottom: 16px; }
+  .reflect-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .reflect-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #C7922C; text-transform: uppercase; margin-bottom: 10px; }
+  .reflect-prompt { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 18px; line-height: 1.4; }
+  .opt-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 13px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+  .reflect-response { display: none; margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 16px 20px; font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .reflect-response.visible { display: block; }
+  .widget-reset { margin-top: 12px; background: none; border: none; color: #6B7A99; font-size: 13px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+  .check-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .check-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #55C8E8; text-transform: uppercase; margin-bottom: 16px; }
+  .check-row { border-bottom: 1px solid #E2E6EF; padding-bottom: 14px; margin-bottom: 14px; }
+  .check-row:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+  .check-q { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .ans-btn { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 6px; padding: 7px 14px; font-size: 13px; color: #1A202C; cursor: pointer; margin-right: 8px; margin-bottom: 6px; font-family: inherit; transition: background 0.12s; }
+  .ans-btn:hover { background: #E8F6FB; }
+  .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A5C35; font-weight: 700; }
+  .ans-btn.incorrect { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+  .check-feedback { display: none; font-size: 13px; color: #2A9D5C; margin-top: 6px; font-weight: 600; }
+  .check-feedback.wrong { color: #DC2626; }
+  .check-feedback.show { display: block; }
+  .long-view { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 22px; }
+  .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 10px; }
+  .lv-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; }
+  .lv-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; }
+  .lv-body p { margin-bottom: 12px; }
+  .lv-body p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .footer-teal { color: #55c8e8; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">PREVIEW — Optima Academy Online &middot; Integrated Science &middot; Week 9 Lesson 2</div>
+
+<div class="site-header">
+  <div class="site-header-inner">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="site-name">Optima Academy Online</div>
+      <div class="site-tagline">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<div class="meta-bar">
+  <div class="meta-cell"><span class="meta-bold">Q1 &middot; Module 4</span> <span class="meta-label">/ Cells</span></div>
+  <div class="meta-cell"><span class="meta-bold">Week 9 &middot; Lesson 2</span></div>
+  <div class="meta-cell"><span class="meta-label">Topic:</span> <span class="meta-bold">Light-Dependent Reactions: Photosystems, Electron Transport, ATP and NADPH</span></div>
+  <div class="meta-cell"><span class="meta-label">Virtue:</span> <span class="meta-bold">Self-government</span></div>
+</div>
+
+<div class="main">
+
+  <div class="lesson-hero">
+    <div class="lesson-hero-label">Lesson 2 &nbsp;&middot;&nbsp; Week 9</div>
+    <div class="lesson-hero-title">The Z-Scheme: How a Photon Becomes ATP</div>
+    <div class="lesson-hero-sub">A single photon strikes a chlorophyll molecule, kicks an electron to a higher energy level, and sets off a chain of reactions across the thylakoid membrane that ends with ATP synthesized and NADPH loaded with high-energy electrons. This lesson traces that entire journey — from photon to chemistry — through the two photosystems, the electron transport chain, and ATP synthase. We begin with the scientist who first proved that isolated chloroplasts could produce oxygen from water using light alone, without any CO₂ or whole cells required.</div>
+  </div>
+
+  <!-- History callout -->
+  <div class="callout-history">
+    <div class="callout-history-label">Science History</div>
+    <div class="callout-history-title">Robin Hill and the Isolated Chloroplast (1939): Proving That Oxygen Comes from Water</div>
+    <div class="callout-history-body">
+      <p style="margin-bottom:10px;">For decades, chemists assumed that the oxygen released by photosynthesis came from CO₂ — after all, CO₂ was the carbon source, and it contains oxygen atoms. In 1939, the British biochemist Robin Hill challenged this assumption with an elegant experiment. He isolated chloroplasts from spinach leaves and suspended them in a solution containing a hydrogen acceptor (an artificial electron acceptor, not CO₂) and exposed them to light. The isolated chloroplasts produced oxygen — even though no CO₂ was present and no carbon fixation was occurring.</p>
+      <p style="margin-bottom:10px;">This result, now called the <strong>Hill reaction</strong>, was initially met with skepticism. It seemed impossible that a fragment of a cell, stripped of its cytoplasm and nucleus, could carry out photosynthesis at all. But Hill's data were clear: light + water + chloroplasts → oxygen, regardless of whether CO₂ was present. The oxygen had to come from water, not from CO₂.</p>
+      <p>Confirmation came in the 1940s when Samuel Ruben and Martin Kamen used radioactive oxygen isotopes (¹⁸O) to trace the fate of oxygen atoms. When plants were given water labeled with ¹⁸O, the released oxygen was labeled. When they were given labeled CO₂, the released oxygen was not. The isotope experiment was the definitive proof; Hill's functional experiment was the first to point the way. Between them, they dismantled an assumption that had been unchallenged for over a century.</p>
+    </div>
+  </div>
+
+  <!-- Visual card: Z-scheme -->
+  <div class="visual-card">
+    <div class="visual-card-label">Visual — The Z-Scheme: Electron Flow Through the Light Reactions</div>
+    <div style="background: #fff; border-radius: 8px; padding: 16px; overflow-x: auto;">
+      <svg viewBox="0 0 720 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;display:block;margin:0 auto;">
+
+        <!-- Y-axis label -->
+        <text x="18" y="160" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#555" transform="rotate(-90,18,160)">Electron energy level</text>
+        <line x1="30" y1="30" x2="30" y2="290" stroke="#ccc" stroke-width="1.5"/>
+        <text x="38" y="40" font-size="10" font-family="Segoe UI,Arial" fill="#888">High</text>
+        <text x="38" y="285" font-size="10" font-family="Segoe UI,Arial" fill="#888">Low</text>
+
+        <!-- Water / O2 -->
+        <text x="70" y="278" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#2196D0" font-weight="700">H₂O</text>
+        <text x="70" y="291" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#2196D0">→ O₂</text>
+
+        <!-- PSII box -->
+        <rect x="100" y="220" width="90" height="44" rx="6" fill="#1565C0" />
+        <text x="145" y="238" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">PSII</text>
+        <text x="145" y="253" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#cce">(P680)</text>
+
+        <!-- arrow up from water to PSII excited -->
+        <line x1="130" y1="218" x2="130" y2="95" stroke="#2196D0" stroke-width="2" marker-end="url(#aBlue2)"/>
+        <text x="100" y="155" font-size="10" font-family="Segoe UI,Arial" fill="#2196D0">photon</text>
+        <text x="100" y="167" font-size="10" font-family="Segoe UI,Arial" fill="#2196D0">↑ energy</text>
+
+        <!-- PSII excited electron dot -->
+        <circle cx="145" cy="88" r="7" fill="#2196D0"/>
+        <text x="157" y="85" font-size="10" font-family="Segoe UI,Arial" fill="#2196D0">e⁻ excited</text>
+
+        <!-- ETC arrow (electron flows down) -->
+        <path d="M152,88 Q240,88 260,185" stroke="#43A047" stroke-width="2.5" fill="none" marker-end="url(#aGreen)"/>
+        <text x="205" y="120" font-size="10" font-family="Segoe UI,Arial" fill="#2E7D32" font-weight="700">ETC</text>
+        <text x="200" y="133" font-size="10" font-family="Segoe UI,Arial" fill="#2E7D32">(PQ → Cyt b6f)</text>
+
+        <!-- Proton pump / ATP synthase -->
+        <rect x="248" y="185" width="90" height="40" rx="6" fill="#E65100"/>
+        <text x="293" y="201" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">ATP synthase</text>
+        <text x="293" y="216" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#ffe0b2">(chemiosmosis)</text>
+
+        <!-- ATP output -->
+        <line x1="338" y1="205" x2="390" y2="175" stroke="#E65100" stroke-width="2" marker-end="url(#aOrange)"/>
+        <text x="360" y="167" font-size="11" font-family="Segoe UI,Arial" fill="#E65100" font-weight="700">ATP</text>
+
+        <!-- PSI box -->
+        <rect x="420" y="185" width="90" height="44" rx="6" fill="#6A1B9A"/>
+        <text x="465" y="203" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">PSI</text>
+        <text x="465" y="218" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#e0c3fc">(P700)</text>
+
+        <!-- Electron arrives at PSI low energy -->
+        <line x1="338" y1="205" x2="418" y2="205" stroke="#43A047" stroke-width="2" marker-end="url(#aGreen2)"/>
+
+        <!-- Arrow up from PSI excited -->
+        <line x1="450" y1="183" x2="450" y2="68" stroke="#9C27B0" stroke-width="2" marker-end="url(#aPurple)"/>
+        <text x="455" y="130" font-size="10" font-family="Segoe UI,Arial" fill="#7B1FA2">photon</text>
+        <text x="455" y="142" font-size="10" font-family="Segoe UI,Arial" fill="#7B1FA2">↑ energy</text>
+
+        <!-- PSI excited electron dot -->
+        <circle cx="465" cy="60" r="7" fill="#9C27B0"/>
+        <text x="477" y="57" font-size="10" font-family="Segoe UI,Arial" fill="#7B1FA2">e⁻ re-excited</text>
+
+        <!-- Arrow to NADPH -->
+        <path d="M472,60 Q560,55 580,90" stroke="#9C27B0" stroke-width="2.5" fill="none" marker-end="url(#aPurple2)"/>
+        <text x="540" y="68" font-size="10" font-family="Segoe UI,Arial" fill="#7B1FA2">Fd → FNR</text>
+
+        <!-- NADPH box -->
+        <rect x="575" y="88" width="100" height="38" rx="6" fill="#9C27B0"/>
+        <text x="625" y="103" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">NADPH</text>
+        <text x="625" y="118" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#e1bee7">(to Calvin cycle)</text>
+
+        <!-- Defs -->
+        <defs>
+          <marker id="aBlue2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2196D0"/></marker>
+          <marker id="aGreen" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#43A047"/></marker>
+          <marker id="aGreen2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#43A047"/></marker>
+          <marker id="aOrange" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#E65100"/></marker>
+          <marker id="aPurple" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#9C27B0"/></marker>
+          <marker id="aPurple2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#9C27B0"/></marker>
+        </defs>
+
+        <!-- Z-shape dashed overlay for Z-scheme label -->
+        <text x="360" y="295" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#888" font-style="italic">The "Z-scheme" — named for the zigzag shape of electron energy across the two photosystems</text>
+
+      </svg>
+    </div>
+    <div style="font-size: 12px; color: #6B7A99; margin-top: 10px; line-height: 1.6;">
+      <strong>Reading the diagram:</strong> Electrons start at PSII (energized by a photon from P680), flow "downhill" through the electron transport chain (releasing energy that pumps H⁺ and drives ATP synthesis), arrive at PSI at low energy, are re-energized by a second photon (P700), and finally reduce NADP⁺ to NADPH. The energy input at each photosystem is indicated by the upward arrows. Water is split at PSII to replace electrons; O₂ is released.
+    </div>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="reflect-card ow-reflect">
+    <div class="reflect-label">Reflect</div>
+    <div class="reflect-prompt">The Z-scheme requires two separate photon inputs — one at PSII and one at PSI — to move a single electron from water all the way to NADPH. Why can't one photon do the whole job?</div>
+    <button class="opt-btn" data-idx="0">One photon would be enough if the electron transport chain were shorter — the two-photosystem design is evolutionary inefficiency.</button>
+    <button class="opt-btn" data-idx="1">Each photon can only raise an electron to a specific energy level; the total energy gap from water (low potential) to NADPH (high potential) is too large for a single photon at visible-light wavelengths to bridge in one step.</button>
+    <button class="opt-btn" data-idx="2">The two photosystems are needed to make two separate products — ATP at PSII and NADPH at PSI — so two photons are required simply because two products are made.</button>
+
+    <div class="reflect-response" data-for="0">
+      <strong>Reconsider.</strong> The two-photosystem design is not inefficiency — it is a thermodynamic necessity. The energy difference between the reduction potential of water (where electrons start) and NADP⁺ (where they end) is large. Visible-light photons carry enough energy to bridge roughly half that gap each. A single photosystem would require either a higher-energy (ultraviolet) photon — which would be damaging — or a smaller energy gap, which would mean a weaker final electron carrier. Two photosystems, each using one photon, is the elegant solution.
+    </div>
+    <div class="reflect-response" data-for="1">
+      <strong>Correct reasoning.</strong> The reduction potential of water is about +0.82 V; the reduction potential of NADP⁺ is about −0.32 V. Moving an electron from one to the other requires overcoming a potential difference of ~1.14 V. A single red photon (~700 nm) carries about 1.8 eV of energy — enough to bridge roughly half the gap. By splitting the journey into two photon-powered steps (PSII and PSI), the plant can use abundant visible light rather than high-energy UV radiation. This two-step architecture appears in cyanobacteria, algae, and all plants — it is one of the most conserved molecular machines in the history of life.
+    </div>
+    <div class="reflect-response" data-for="2">
+      <strong>Partially on track but incomplete.</strong> It's true that PSII-side products (the proton gradient → ATP) and PSI-side products (NADPH) are distinct. But the reason two photosystems exist isn't simply "two products need two inputs." The underlying constraint is thermodynamic: the energy gap is too large for one photon to bridge. The two-product outcome is a consequence of that architecture, not the cause of it.
+    </div>
+    <button class="widget-reset" style="display:none;">Reset</button>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="check-card ow-select">
+    <div class="check-label">Check Understanding</div>
+
+    <div class="check-row">
+      <div class="check-q">1. Which photosystem is responsible for splitting water and releasing O₂?</div>
+      <button class="ans-btn" data-correct="false">Photosystem I (PSI / P700), because it is the first in the electron flow sequence.</button>
+      <button class="ans-btn" data-correct="true">Photosystem II (PSII / P680), because it has the oxidizing power to extract electrons from water.</button>
+      <button class="ans-btn" data-correct="false">ATP synthase, because the proton gradient it generates drives water hydrolysis.</button>
+      <div class="check-feedback">Correct — PSII contains the oxygen-evolving complex that splits water (2H₂O → 4H⁺ + 4e⁻ + O₂). P680 has an extremely high oxidizing potential — the highest of any known biological molecule — precisely because it needs to pull electrons from the stable O–H bonds of water.</div>
+      <div class="check-feedback wrong">Not quite — PSI (P700) receives electrons from PSII via the ETC, but it does not split water. Water splitting is the job of PSII's oxygen-evolving complex.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">2. What drives ATP synthesis during the light reactions?</div>
+      <button class="ans-btn" data-correct="false">Direct absorption of a photon by ATP synthase, which uses light energy to phosphorylate ADP.</button>
+      <button class="ans-btn" data-correct="true">A proton (H⁺) gradient across the thylakoid membrane, built by the electron transport chain, which drives protons through ATP synthase by chemiosmosis.</button>
+      <button class="ans-btn" data-correct="false">The direct transfer of high-energy electrons from NADPH to ADP, converting it to ATP.</button>
+      <div class="check-feedback">Correct — ATP synthesis in the chloroplast uses the same chemiosmosis mechanism as in the mitochondrion: the ETC pumps H⁺ into the thylakoid lumen, building a gradient, and the flow of H⁺ back out through ATP synthase powers phosphorylation. This is called photophosphorylation.</div>
+      <div class="check-feedback wrong">Not quite — ATP synthase is not directly activated by photons. It is driven by the proton gradient built by the electron transport chain. This is the same chemiosmosis principle used in mitochondrial ATP synthesis.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">3. After passing through the electron transport chain and arriving at PSI, electrons have lost energy. Why must they be re-energized before reducing NADP⁺?</div>
+      <button class="ans-btn" data-correct="false">NADP⁺ is positively charged, so it repels electrons unless they are accelerated to high speed first.</button>
+      <button class="ans-btn" data-correct="true">Reducing NADP⁺ to NADPH requires electrons at a high energy level (high reduction potential); electrons arriving at PSI from the ETC are at low energy and cannot reduce NADP⁺ without re-energization.</button>
+      <button class="ans-btn" data-correct="false">The electrons need to re-energize so they can return to PSII and split another water molecule.</button>
+      <div class="check-feedback">Correct — electrons leaving the ETC have released much of their energy (used to pump H⁺). NADP⁺ reduction requires electrons with enough energy to push the reaction thermodynamically uphill. PSI re-energizes the electrons with a second photon, boosting them to the energy level required to reduce NADP⁺.</div>
+      <div class="check-feedback wrong">Not quite — the issue is thermodynamic, not electrostatic. Electrons can only reduce NADP⁺ if they arrive with enough energy to drive the reaction. After the ETC, their energy is too low; PSI re-energizes them with a second photon.</div>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr">
+    <div class="callout-vr-label">VR Experience &nbsp;&middot;&nbsp; ENGAGE VR</div>
+    <div class="callout-vr-title">Ride the Electron Through the Z-Scheme</div>
+    <div class="callout-vr-body">
+      <p style="margin-bottom:10px;">In this experience, you will observe the light-dependent reactions from the perspective of an electron — entering the system at PSII when water is split, traveling through the electron transport chain, arriving at PSI, and finally being delivered to NADP⁺.</p>
+      <p style="margin-bottom:10px;"><strong>Focus questions as you explore:</strong></p>
+      <ul style="padding-left:20px; font-size:14px; line-height:1.7; color:#1A202C;">
+        <li>At PSII, watch the moment a photon strikes the antenna complex and energy is funneled to the reaction center. What visual change occurs in P680 at the moment the electron is ejected?</li>
+        <li>As the electron moves through the ETC (from plastoquinone to the cytochrome b6f complex), watch for proton pumping into the lumen. How does the H⁺ concentration inside the thylakoid change over time?</li>
+        <li>Observe ATP synthase. How does it respond to the proton gradient? What does it look like when it is spinning versus when the gradient is low?</li>
+        <li>At PSI, a second photon arrives and re-energizes the electron. Where does the electron go after PSI? What molecule accepts it at the end?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">Long View</div>
+    <div class="lv-title">Light as the Original Energy Source</div>
+    <div class="lv-body">
+      <p>The light reactions accomplish something remarkable: they take a massless, chargeless packet of electromagnetic energy — a photon — and convert it into the chemical potential energy stored in ATP and NADPH. No other process in biology does this. Every other form of cellular energy work — muscle contraction, nerve impulses, active transport, protein synthesis — ultimately runs on ATP that was either made by photosynthesis or made by respiration consuming molecules that photosynthesis built.</p>
+      <p>The ATP synthase in the thylakoid membrane is essentially the same molecular turbine as the one in the mitochondrial inner membrane, which you studied in Week 7. Both use a proton gradient to spin a rotor that phosphorylates ADP. The chloroplast's version builds its gradient with sunlight; the mitochondrion's version builds it by oxidizing food. The same machine, the same principle, two energy sources. This is not coincidence — it is evidence of shared evolutionary origin, consistent with endosymbiotic theory.</p>
+      <p>There is a deeper point here. The energy in the ATP synthase proton gradient was, moments earlier, in a photon that traveled 150 million kilometers from the sun in about eight minutes. Before that it was in a hydrogen nucleus in the sun's core, released by nuclear fusion. The light reactions are the biological interface between nuclear physics and biochemistry — the point where stellar energy enters the living world.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="site-footer">
+  <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span class="footer-teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.getAttribute('data-idx');
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = widget.querySelector('.reflect-response[data-for="' + idx + '"]');
+    if (resp) resp.classList.add('visible');
+    const reset = widget.querySelector('.widget-reset');
+    if (reset) reset.style.display = 'inline';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    e.target.style.display = 'none';
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.closest('.check-row');
+    if (row.querySelector('.ans-btn.correct') || row.querySelector('.ans-btn.incorrect')) return;
+    const isCorrect = e.target.getAttribute('data-correct') === 'true';
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const feedbacks = row.querySelectorAll('.check-feedback');
+    if (isCorrect) { feedbacks[0].classList.add('show'); }
+    else { feedbacks[1].classList.add('show'); }
+  }
+});
+</script>
+</body>
+</html>

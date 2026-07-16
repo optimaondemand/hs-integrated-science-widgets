@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 10 Lesson 3 — Electron Transport Chain and ATP Synthesis | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; line-height: 1.6; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-circle { width: 56px; height: 56px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-circle img { width: 52px; height: 42px; object-fit: contain; }
+  .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+  .site-header .course-name { margin-left: auto; font-size: 22px; color: #fff; font-weight: 700; letter-spacing: 0.06em; }
+  .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+  .meta-bar .cell { flex: 1 1 auto; padding: 10px 20px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-bar .cell:last-child { border-right: none; }
+  .meta-bar .cell strong { font-weight: 700; }
+  .meta-bar .cell span { color: #6B7A99; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); padding: 48px 40px 40px; }
+  .lesson-hero .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 36px; color: #fff; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+  .lesson-hero .sub { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.65; }
+  .lesson-hero .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .lesson-hero .tag { background: rgba(85,200,232,0.18); border: 1px solid rgba(85,200,232,0.45); color: #55C8E8; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.06em; }
+  .main { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+  .section { background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(14,28,66,0.07); padding: 32px 36px; margin-bottom: 28px; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-history .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2196D0; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-history p { font-size: 14px; color: #1A3A5C; line-height: 1.7; margin-bottom: 10px; }
+  .callout-history p:last-child { margin-bottom: 0; }
+  .callout-research { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-research .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-research p { font-size: 14px; color: #1A3A2C; line-height: 1.7; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 24px; }
+  .callout-vr .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-vr p { font-size: 14px; color: #1A3A2C; line-height: 1.7; }
+  h2 { font-size: 22px; color: #0E1C42; font-weight: 800; margin-bottom: 16px; }
+  h3 { font-size: 17px; color: #0E1C42; font-weight: 700; margin: 20px 0 10px; }
+  p { font-size: 15px; color: #1A202C; line-height: 1.75; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  .visual-card { background: #EEF1F8; border-radius: 12px; padding: 28px; }
+  .visual-card .vc-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #6B7A99; text-transform: uppercase; margin-bottom: 14px; }
+  .ow-reflect { background: #fff; border: 2px solid #E2E6EF; border-radius: 12px; padding: 24px 28px; }
+  .ow-reflect .prompt { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 16px; }
+  .ow-reflect .opts { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn { background: #F7F9FC; border: 2px solid #C8D0E0; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; font-weight: 700; }
+  .reflect-response { margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; display: none; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .ans-btn { border: 2px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; background: #F7F9FC; font-family: inherit; transition: border-color .15s, background .15s; margin-right: 6px; }
+  .ow-select .ans-btn:hover { border-color: #55C8E8; }
+  .ow-select .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A3A2C; font-weight: 700; }
+  .ow-select .ans-btn.incorrect { background: #FEE; border-color: #C0392B; color: #7A1A1A; }
+  .ow-select .feedback { font-size: 12px; margin-top: 6px; display: none; font-weight: 600; }
+  .ow-select .feedback.visible { display: block; }
+  .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 5px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; font-family: inherit; margin-top: 14px; }
+  .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+  .long-view { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); border-radius: 12px; padding: 32px 36px; color: #fff; }
+  .long-view .lv-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .long-view h2 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+  .long-view p { color: rgba(255,255,255,0.85); font-size: 15px; line-height: 1.75; margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 5px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 3px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 10, Lesson 3 &mdash; Instructor / Preview View</div>
+
+<header class="site-header">
+  <div class="logo-circle">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="school-name">Optima Academy Online</div>
+    <div class="school-tag">An Education Experience Company</div>
+  </div>
+  <div class="course-name">INTEGRATED SCIENCE</div>
+</header>
+
+<div class="meta-bar">
+  <div class="cell"><strong>Q1 &middot; Module 4</strong> <span>/ Cells</span></div>
+  <div class="cell"><strong>Week 10 &middot; Lesson 3</strong></div>
+  <div class="cell"><span>Topic:</span> <strong>Electron Transport Chain and ATP Synthesis</strong></div>
+  <div class="cell"><span>Virtue:</span> <strong>Self-government</strong></div>
+</div>
+
+<div class="lesson-hero">
+  <div class="eyebrow">Week 10 &middot; Lesson 3</div>
+  <h1>The Proton Mill:<br>The ETC and Chemiosmosis</h1>
+  <p class="sub">Peter Mitchell's chemiosmotic hypothesis was so counterintuitive that the biochemistry community spent a decade arguing about it. He was right. The cell does not make ATP by direct chemistry — it makes ATP by building a waterfall of protons and running a molecular turbine through them.</p>
+  <div class="tags">
+    <span class="tag">Electron Transport Chain</span>
+    <span class="tag">Chemiosmosis</span>
+    <span class="tag">ATP Synthase</span>
+    <span class="tag">Proton Gradient</span>
+    <span class="tag">Peter Mitchell</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- History callout -->
+  <div class="section">
+    <div class="callout-history">
+      <div class="callout-label">History of Science</div>
+      <p><strong>Peter Mitchell and the Chemiosmotic Hypothesis (1961).</strong> By the early 1960s, biochemists knew that the mitochondria made ATP and that the ETC was somehow involved, but the mechanism was completely unknown. The prevailing assumption was that ATP synthesis must work by direct chemical coupling — that is, some high-energy intermediate would be produced in the ETC and would then donate its energy to ADP to make ATP, the way substrate-level phosphorylation works in glycolysis.</p>
+      <p>Peter Mitchell, working almost alone at his private research institute in Cornwall, England, proposed something entirely different: that the energy of the ETC was stored not as a chemical intermediate but as a gradient of protons across a membrane — and that this proton gradient was what drove ATP synthesis. He called the idea the "chemiosmotic hypothesis." The biochemistry community was largely hostile. The idea seemed to violate the principle that cells run on specific chemical reactions, not on gradients across membranes. For more than a decade, debates raged.</p>
+      <p>Then the evidence caught up. The proton gradient was measured directly. ATP synthase was shown to be powered by proton flow. The counterintuitive idea turned out to be the correct one. Mitchell received the Nobel Prize in Chemistry in 1978. His story is a reminder that correct ideas sometimes lose the early debate — because the evidence needed to settle the question does not yet exist.</p>
+    </div>
+
+    <h2>Electron Transport: The Energy Cascade</h2>
+    <p>The inner mitochondrial membrane holds four protein complexes (I–IV) plus two mobile carriers: ubiquinone (coenzyme Q) and cytochrome c. NADH delivers electrons at Complex I; FADH₂ delivers at Complex II. From there, electrons flow through the chain to their final destination: molecular oxygen at Complex IV, which combines the electrons with H⁺ to form water.</p>
+    <p>As electrons pass through Complexes I, III, and IV, the energy released drives the active pumping of H⁺ ions from the mitochondrial matrix to the intermembrane space. This is the origin of the proton gradient: protons accumulate in the intermembrane space, creating a higher concentration (and a slight positive charge) there relative to the matrix. The energy stored in this gradient is the proton-motive force.</p>
+    <p>Complex II does not pump protons — which is why FADH₂ (which enters at Complex II) yields fewer ATP than NADH (which enters at Complex I, pumping protons at three complexes instead of two).</p>
+  </div>
+
+  <!-- Visual card: ETC + ATP synthase SVG -->
+  <div class="section">
+    <div class="visual-card">
+      <div class="vc-label">Visual — Electron Transport Chain and Chemiosmosis</div>
+      <svg viewBox="0 0 780 340" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Roboto,Arial,sans-serif">
+        <rect width="780" height="340" fill="#EEF1F8" rx="10"/>
+
+        <!-- Membrane band -->
+        <rect x="0" y="130" width="780" height="80" fill="#0E1C42" opacity="0.12" rx="0"/>
+        <text x="12" y="148" font-size="10" font-weight="700" fill="#6B7A99" letter-spacing="1">INTERMEMBRANE SPACE (high H⁺)</text>
+        <text x="12" y="232" font-size="10" font-weight="700" fill="#6B7A99" letter-spacing="1">MITOCHONDRIAL MATRIX (low H⁺)</text>
+
+        <!-- Membrane label -->
+        <text x="12" y="176" font-size="10" font-weight="800" fill="#0E1C42" letter-spacing="1">INNER MITOCHONDRIAL MEMBRANE</text>
+
+        <!-- Complex I -->
+        <rect x="40" y="122" width="100" height="96" rx="8" fill="#0E1C42"/>
+        <text x="90" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Complex I</text>
+        <text x="90" y="175" text-anchor="middle" font-size="11" fill="#9DC8E8">NADH</text>
+        <text x="90" y="189" text-anchor="middle" font-size="11" fill="#9DC8E8">dehydrogenase</text>
+        <!-- NADH input -->
+        <text x="90" y="240" text-anchor="middle" font-size="11" fill="#2A9D5C" font-weight="700">NADH → NAD⁺</text>
+
+        <!-- H+ pump arrows Complex I -->
+        <text x="90" y="116" text-anchor="middle" font-size="18" fill="#55C8E8">↑</text>
+        <text x="90" y="105" text-anchor="middle" font-size="10" fill="#55C8E8" font-weight="700">H⁺</text>
+
+        <!-- Complex II (no pump) -->
+        <rect x="160" y="138" width="90" height="64" rx="8" fill="#1A3A6B"/>
+        <text x="205" y="162" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Complex II</text>
+        <text x="205" y="178" text-anchor="middle" font-size="11" fill="#9DC8E8">succinate DH</text>
+        <text x="205" y="240" text-anchor="middle" font-size="11" fill="#2A9D5C" font-weight="700">FADH₂ → FAD</text>
+        <text x="205" y="116" text-anchor="middle" font-size="11" fill="#6B7A99" font-style="italic">(no pump)</text>
+
+        <!-- Ubiquinone -->
+        <rect x="268" y="152" width="70" height="36" rx="7" fill="#55C8E8"/>
+        <text x="303" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Ubiquinone</text>
+        <text x="303" y="181" text-anchor="middle" font-size="10" fill="#0E1C42">(CoQ)</text>
+
+        <!-- Complex III -->
+        <rect x="356" y="122" width="100" height="96" rx="8" fill="#0E1C42"/>
+        <text x="406" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Complex III</text>
+        <text x="406" y="175" text-anchor="middle" font-size="11" fill="#9DC8E8">cytochrome</text>
+        <text x="406" y="189" text-anchor="middle" font-size="11" fill="#9DC8E8">b6c complex</text>
+        <text x="406" y="116" text-anchor="middle" font-size="18" fill="#55C8E8">↑</text>
+        <text x="406" y="105" text-anchor="middle" font-size="10" fill="#55C8E8" font-weight="700">H⁺</text>
+
+        <!-- Cytochrome c -->
+        <rect x="474" y="118" width="76" height="36" rx="7" fill="#55C8E8"/>
+        <text x="512" y="133" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Cytochrome c</text>
+        <text x="512" y="147" text-anchor="middle" font-size="10" fill="#0E1C42">(mobile)</text>
+
+        <!-- Complex IV -->
+        <rect x="568" y="122" width="100" height="96" rx="8" fill="#0E1C42"/>
+        <text x="618" y="155" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Complex IV</text>
+        <text x="618" y="172" text-anchor="middle" font-size="11" fill="#9DC8E8">cytochrome</text>
+        <text x="618" y="186" text-anchor="middle" font-size="11" fill="#9DC8E8">c oxidase</text>
+        <text x="618" y="116" text-anchor="middle" font-size="18" fill="#55C8E8">↑</text>
+        <text x="618" y="105" text-anchor="middle" font-size="10" fill="#55C8E8" font-weight="700">H⁺</text>
+        <!-- O2 + H+ → H2O -->
+        <text x="618" y="240" text-anchor="middle" font-size="11" fill="#C0392B" font-weight="700">O₂ + H⁺ → H₂O</text>
+
+        <!-- electron flow arrows -->
+        <defs>
+          <marker id="ea" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#C7922C"/></marker>
+        </defs>
+        <line x1="140" y1="167" x2="160" y2="167" stroke="#C7922C" stroke-width="2.5" marker-end="url(#ea)"/>
+        <line x1="250" y1="167" x2="268" y2="167" stroke="#C7922C" stroke-width="2.5" marker-end="url(#ea)"/>
+        <line x1="338" y1="167" x2="356" y2="167" stroke="#C7922C" stroke-width="2.5" marker-end="url(#ea)"/>
+        <line x1="456" y1="154" x2="474" y2="137" stroke="#C7922C" stroke-width="2.5" marker-end="url(#ea)"/>
+        <line x1="550" y1="135" x2="568" y2="148" stroke="#C7922C" stroke-width="2.5" marker-end="url(#ea)"/>
+
+        <!-- electron label -->
+        <text x="390" y="290" text-anchor="middle" font-size="12" fill="#C7922C" font-weight="700">→ electron flow →</text>
+
+        <!-- ATP Synthase -->
+        <rect x="692" y="118" width="72" height="104" rx="10" fill="#C7922C"/>
+        <text x="728" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">ATP</text>
+        <text x="728" y="165" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">Synthase</text>
+        <!-- H+ flow down arrow -->
+        <text x="728" y="116" text-anchor="middle" font-size="18" fill="#55C8E8">↓</text>
+        <text x="728" y="105" text-anchor="middle" font-size="10" fill="#55C8E8" font-weight="700">H⁺ in</text>
+        <!-- ATP output -->
+        <rect x="692" y="242" width="72" height="30" rx="7" fill="#C7922C"/>
+        <text x="728" y="261" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">ATP ✓</text>
+        <line x1="728" y1="222" x2="728" y2="242" stroke="#C7922C" stroke-width="2.5"/>
+
+        <!-- H+ flow label top -->
+        <text x="400" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#55C8E8">H⁺ accumulates in intermembrane space → proton-motive force</text>
+        <line x1="70" y1="95" x2="700" y2="95" stroke="#55C8E8" stroke-width="1.5" stroke-dasharray="6 4"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Core content continued -->
+  <div class="section">
+    <h2>ATP Synthase: A Molecular Turbine</h2>
+    <p>ATP synthase is one of the most remarkable molecular machines in biology. It consists of two main parts: a rotor embedded in the inner membrane, and a stator attached to the matrix side. As protons flow from the intermembrane space through ATP synthase (following their gradient back into the matrix), they cause the rotor to spin. This mechanical rotation drives conformational changes in the enzyme's active sites that catalyze the phosphorylation of ADP to ATP.</p>
+    <p>The rotation has been directly observed using fluorescent probes attached to the rotor — ATP synthase literally spins. It is the only known biological machine that directly converts rotation into chemical bond energy. Paul Boyer and John Walker received the Nobel Prize in Chemistry in 1997 for working out the rotary mechanism; Boyer for his biochemical models and Walker for the first crystal structure of ATP synthase that revealed the details.</p>
+
+    <div class="callout-research">
+      <div class="callout-label">Contemporary Research</div>
+      <p><strong>Engineering ATP Synthase for New Applications.</strong> Because ATP synthase is so efficient — converting gradient energy to chemical bond energy at efficiencies approaching 100% — researchers are studying whether it can be incorporated into artificial membranes and nanoscale devices. Some labs have embedded ATP synthase into synthetic lipid vesicles, creating small capsules that produce ATP when supplied with a proton gradient. These "synthetic organelles" are being explored for drug delivery, biosensing, and as components of cell-free biochemical systems. Understanding the detailed mechanism of ATP synthase — now possible through cryo-electron microscopy at near-atomic resolution — is also guiding the design of drugs that target the mitochondrial ATP synthase in cancer cells and pathogens, where disrupting ATP production can selectively kill the target cells.</p>
+    </div>
+
+    <h3>The Final ATP Count</h3>
+    <p>The complete aerobic oxidation of one glucose molecule yields approximately:</p>
+    <ul style="font-size:15px; color:#1A202C; line-height:1.8; padding-left:22px; margin-bottom:14px;">
+      <li><strong>Glycolysis:</strong> 2 net ATP (direct) + 2 NADH</li>
+      <li><strong>Pyruvate oxidation:</strong> 2 NADH</li>
+      <li><strong>Krebs cycle:</strong> 2 ATP + 6 NADH + 2 FADH₂</li>
+      <li><strong>ETC / oxidative phosphorylation:</strong> ~26–28 ATP (from 10 NADH × ~2.5 + 2 FADH₂ × ~1.5)</li>
+      <li><strong>Total: ~30–32 ATP per glucose</strong></li>
+    </ul>
+    <p>Note that these values are approximations. The actual yield depends on how the cytoplasmic NADH from glycolysis enters the mitochondrion (via shuttle systems that differ in efficiency), on the proton cost of importing ADP and exporting ATP across the membrane, and on the specific organism. The 36–38 ATP figure found in older textbooks was based on simplified assumptions; 30–32 is a more accurate modern estimate.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="section">
+    <h2>Reflect</h2>
+    <div class="ow-reflect" id="reflect-1">
+      <div class="prompt">Mitchell's chemiosmotic hypothesis said that ATP is made by a proton gradient flowing through a membrane-bound turbine, not by any direct chemical intermediate. Why was this idea so hard to accept at the time?</div>
+      <div class="opts">
+        <button class="opt-btn" data-idx="0">Because it implied that the membrane was impermeable to protons, which contradicted what was known about membrane chemistry.</button>
+        <button class="opt-btn" data-idx="1">Because biochemists were trained to think of metabolic reactions as discrete chemical events — bonds breaking and forming — not as physical gradients across membranes. A gradient driving a spinning rotor that makes ATP sounded more like a dam and a turbine than like chemistry.</button>
+        <button class="opt-btn" data-idx="2">Because Mitchell had not actually measured the proton gradient, so the hypothesis had no experimental basis at all when it was proposed.</button>
+      </div>
+      <div class="reflect-response" id="rr-1-0">Membrane permeability was part of the picture — the gradient only works if the membrane resists proton flow everywhere except through ATP synthase — but the deeper resistance was conceptual. The framework of biochemistry at the time was about specific chemical reactions and intermediates, and Mitchell was proposing something that looked more like physics than chemistry.</div>
+      <div class="reflect-response" id="rr-1-1">Exactly right. The mental model that biochemists held — that metabolism works by discrete chemical bonds and intermediates — made Mitchell's proposal seem categorically wrong, not just experimentally unverified. The idea that a physical gradient could store free energy and that a spinning protein could convert it to chemical bonds required a conceptual shift, not just new data. This is a common pattern in science: a correct idea that doesn't fit the prevailing framework gets rejected not because the evidence against it is strong, but because it violates expectations.</div>
+      <div class="reflect-response" id="rr-1-2">Mitchell did propose experimental tests and the proton gradient was measurable in principle from the start. The resistance was not primarily about lack of evidence — it was about the framework. Even when measurements supported the gradient, some biochemists remained skeptical because the conceptual model seemed wrong. Evidence alone was not sufficient; the framework had to change too.</div>
+    </div>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="section">
+    <h2>Check Understanding</h2>
+    <div class="ow-select" id="check-1">
+      <table>
+        <thead><tr><th>Statement</th><th>Answer</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Oxygen's role in aerobic respiration is to accept electrons at the end of the ETC, forming water.</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="0">True</button>
+              <button class="ans-btn" data-correct="false" data-row="0">False</button>
+            </td>
+            <td><div class="feedback" id="fb-0">True — O₂ is the final electron acceptor at Complex IV. Without oxygen, electrons back up and the entire chain stops.</div></td>
+          </tr>
+          <tr>
+            <td>FADH₂ produces more ATP than NADH because it enters the chain at a higher energy level.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="1">True</button>
+              <button class="ans-btn" data-correct="true" data-row="1">False</button>
+            </td>
+            <td><div class="feedback" id="fb-1">False — FADH₂ enters at Complex II, which does not pump protons. It bypasses Complex I, so fewer protons are pumped per electron pair, yielding ~1.5 ATP versus ~2.5 ATP for NADH.</div></td>
+          </tr>
+          <tr>
+            <td>ATP synthase is powered by the flow of protons down their gradient — from the intermembrane space back into the matrix.</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="2">True</button>
+              <button class="ans-btn" data-correct="false" data-row="2">False</button>
+            </td>
+            <td><div class="feedback" id="fb-2">True — protons flow from high concentration (intermembrane space) to low concentration (matrix) through ATP synthase, causing the rotor to spin and driving ATP synthesis.</div></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="widget-reset" data-target="check-1">Reset</button>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="section">
+    <div class="callout-vr">
+      <div class="callout-label">ENGAGE VR — Virtual Experience</div>
+      <p><strong>Ride the Proton Gradient.</strong> In this ENGAGE VR session, you will travel inside the inner mitochondrial membrane at molecular scale. Watch electrons arrive from NADH at Complex I and trace their path through ubiquinone, Complex III, cytochrome c, and Complex IV to their final combination with oxygen. See protons being pumped across the membrane with each electron transfer event, building the gradient in the intermembrane space. Then follow a proton as it is drawn back through ATP synthase — and watch the rotor spin, triggering ATP formation in the stator. Observe the scale of this process: thousands of ATP synthase molecules operating simultaneously across the cristae of a single mitochondrion.</p>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>The Price of Being Wrong About the Framework</h2>
+    <p>Peter Mitchell's story raises a question that applies well beyond biochemistry: how should a field respond when a correct idea does not fit the prevailing framework? The chemiosmosis debate was not a case of bad science on either side — the opponents of Mitchell's hypothesis were skilled, careful biochemists. They were wrong because their framework was wrong, not because they were careless with evidence.</p>
+    <p>This is a more uncomfortable kind of error than factual mistakes, because the framework shapes which experiments get designed, which results seem surprising, and which conclusions seem worth pursuing. When the framework is wrong, even good scientists can be systematically led away from correct ideas. The only reliable cure is a community that takes heterodox proposals seriously enough to test them — even when the proposals seem implausible — and that is willing to update its framework when the evidence demands it.</p>
+    <p>Mitchell won the Nobel after roughly seventeen years of controversy. The ATP synthase mechanism is now one of the best-understood molecular machines in biology. The proton gradient he described is not just a feature of mitochondria — it powers ATP synthesis in chloroplasts (as you saw in Week 9) and in virtually every living cell. The principle he identified is universal. It just took the community a while to recognize it.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Lesson Page</div>
+  <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.dataset.idx;
+    const wid = widget.id;
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById('rr-' + wid.split('-')[1] + '-' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.dataset.row;
+    const isCorrect = e.target.dataset.correct === 'true';
+    const table = e.target.closest('.ow-select');
+    table.querySelectorAll('[data-row="' + row + '"]').forEach(b => b.classList.remove('correct', 'incorrect'));
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const fb = document.getElementById('fb-' + row);
+    if (fb) fb.classList.add('visible');
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = document.getElementById(e.target.dataset.target);
+    if (!target) return;
+    target.querySelectorAll('.ans-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    target.querySelectorAll('.feedback').forEach(f => f.classList.remove('visible'));
+    target.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    target.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

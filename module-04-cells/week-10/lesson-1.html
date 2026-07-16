@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 10 Lesson 1 — Cellular Respiration Overview &amp; Glycolysis | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; line-height: 1.6; }
+
+  /* Preview banner */
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; }
+
+  /* Site header */
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-circle { width: 56px; height: 56px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-circle img { width: 52px; height: 42px; object-fit: contain; }
+  .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+  .site-header .course-name { margin-left: auto; font-size: 22px; color: #fff; font-weight: 700; letter-spacing: 0.06em; }
+
+  /* Meta bar */
+  .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+  .meta-bar .cell { flex: 1 1 auto; padding: 10px 20px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-bar .cell:last-child { border-right: none; }
+  .meta-bar .cell strong { font-weight: 700; }
+  .meta-bar .cell span { color: #6B7A99; }
+
+  /* Lesson hero */
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); padding: 48px 40px 40px; }
+  .lesson-hero .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 36px; color: #fff; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+  .lesson-hero .sub { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.65; }
+  .lesson-hero .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .lesson-hero .tag { background: rgba(85,200,232,0.18); border: 1px solid rgba(85,200,232,0.45); color: #55C8E8; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.06em; }
+
+  /* Main content */
+  .main { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+  .section { background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(14,28,66,0.07); padding: 32px 36px; margin-bottom: 28px; }
+
+  /* Callout: history */
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-history .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2196D0; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-history p { font-size: 14px; color: #1A3A5C; line-height: 1.7; }
+
+  /* Callout: VR */
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 0; }
+  .callout-vr .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-vr p { font-size: 14px; color: #1A3A2C; line-height: 1.7; }
+
+  /* Callout: notebook/virtue */
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 0; }
+  .callout-virtue .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #C7922C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-virtue p { font-size: 14px; color: #7A5C1E; line-height: 1.7; }
+
+  h2 { font-size: 22px; color: #0E1C42; font-weight: 800; margin-bottom: 16px; }
+  h3 { font-size: 17px; color: #0E1C42; font-weight: 700; margin: 20px 0 10px; }
+  p { font-size: 15px; color: #1A202C; line-height: 1.75; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  /* Visual card */
+  .visual-card { background: #EEF1F8; border-radius: 12px; padding: 28px; margin-bottom: 0; }
+  .visual-card .vc-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #6B7A99; text-transform: uppercase; margin-bottom: 14px; }
+  .visual-card svg { width: 100%; height: auto; display: block; }
+
+  /* Reflect widget */
+  .ow-reflect { background: #fff; border: 2px solid #E2E6EF; border-radius: 12px; padding: 24px 28px; }
+  .ow-reflect .prompt { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 16px; }
+  .ow-reflect .opts { display: flex; flex-direction: column; gap: 10px; margin-bottom: 0; }
+  .opt-btn { background: #F7F9FC; border: 2px solid #C8D0E0; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; font-weight: 700; }
+  .reflect-response { margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; display: none; }
+  .reflect-response.visible { display: block; }
+
+  /* Check understanding */
+  .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .ans-btn { border: 2px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; background: #F7F9FC; font-family: inherit; transition: border-color .15s, background .15s; margin-right: 6px; }
+  .ow-select .ans-btn:hover { border-color: #55C8E8; }
+  .ow-select .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A3A2C; font-weight: 700; }
+  .ow-select .ans-btn.incorrect { background: #FEE; border-color: #C0392B; color: #7A1A1A; }
+  .ow-select .feedback { font-size: 12px; margin-top: 6px; display: none; font-weight: 600; }
+  .ow-select .feedback.visible { display: block; }
+  .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 5px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; font-family: inherit; margin-top: 14px; }
+  .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+
+  /* Long view */
+  .long-view { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); border-radius: 12px; padding: 32px 36px; color: #fff; }
+  .long-view .lv-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .long-view h2 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+  .long-view p { color: rgba(255,255,255,0.85); font-size: 15px; line-height: 1.75; margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  /* Footer */
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 5px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 3px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 10, Lesson 1 &mdash; Instructor / Preview View</div>
+
+<header class="site-header">
+  <div class="logo-circle">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="school-name">Optima Academy Online</div>
+    <div class="school-tag">An Education Experience Company</div>
+  </div>
+  <div class="course-name">INTEGRATED SCIENCE</div>
+</header>
+
+<div class="meta-bar">
+  <div class="cell"><strong>Q1 &middot; Module 4</strong> <span>/ Cells</span></div>
+  <div class="cell"><strong>Week 10 &middot; Lesson 1</strong></div>
+  <div class="cell"><span>Topic:</span> <strong>Cellular Respiration Overview &amp; Glycolysis</strong></div>
+  <div class="cell"><span>Virtue:</span> <strong>Self-government</strong></div>
+</div>
+
+<div class="lesson-hero">
+  <div class="eyebrow">Week 10 &middot; Lesson 1</div>
+  <h1>Life as Controlled Burning:<br>Respiration and Glycolysis</h1>
+  <p class="sub">Lavoisier showed that breathing and combustion obey the same chemistry. But the cell does not simply burn — it extracts energy in precise, controlled steps. Glycolysis, the most ancient pathway in biology, is where that extraction begins.</p>
+  <div class="tags">
+    <span class="tag">Cellular Respiration</span>
+    <span class="tag">Glycolysis</span>
+    <span class="tag">Lavoisier</span>
+    <span class="tag">NAD⁺ / NADH</span>
+    <span class="tag">ATP Yield</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- History callout -->
+  <div class="section">
+    <div class="callout-history">
+      <div class="callout-label">History of Science</div>
+      <p><strong>Antoine Lavoisier and the Chemistry of Breath (1770s–1780s).</strong> Antoine-Laurent Lavoisier is best remembered for demolishing phlogiston theory and naming oxygen. But one of his most consequential experiments was simpler: he measured what goes into a breathing animal and what comes out. In a series of careful quantitative experiments with his collaborator Pierre-Simon Laplace — using sealed chambers and sensitive balances — Lavoisier showed that respiration consumes oxygen and produces carbon dioxide in the same proportions as the combustion of carbon-containing compounds. He concluded that "respiration is combustion" — that life runs on the same chemistry as fire, just more slowly and inside living tissue. The phrase he used was <em>la vie est une combustion lente</em>: life is a slow burning.</p>
+      <p style="margin-top:10px;">Lavoisier was executed during the French Revolution in 1794. The mathematician Lagrange said of his death: "It took only a moment to cut off that head, though a hundred years perhaps will not be enough to produce another like it." His insight — that living chemistry and physical chemistry are one — launched the field that became biochemistry. It also set the stage for the question his successors would spend the next century answering: <em>how</em> does the cell perform its slow burning, and where does the energy go?</p>
+    </div>
+
+    <h2>The Cell's Energy Problem</h2>
+    <p>Every cell continuously needs ATP — to power pumps, build molecules, move, divide, signal, and maintain order against entropy. The primary strategy for producing ATP is to oxidize organic molecules, extracting the electrons they contain and using those electrons' energy to make ATP. Cellular respiration is the name for that strategy.</p>
+    <p>The overall equation is deceptively simple: glucose + oxygen → carbon dioxide + water + ATP. But the process is not simple at all. The cell does not combust glucose in a single step — it would lose most of the energy as heat. Instead, it strips electrons from glucose in a carefully ordered series of reactions, capturing the released energy as NADH, FADH₂, and (eventually) ATP.</p>
+    <p>The three stages — glycolysis, the Krebs cycle, and the electron transport chain — are arranged so that the first two stages maximize electron extraction, and the third stage uses those electrons to generate the bulk of the ATP. Glycolysis is stage one.</p>
+  </div>
+
+  <!-- Visual card: glycolysis overview SVG -->
+  <div class="section">
+    <div class="visual-card">
+      <div class="vc-label">Visual — Glycolysis: Investment and Payoff</div>
+      <svg viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Roboto,Arial,sans-serif">
+        <!-- Background -->
+        <rect width="780" height="320" fill="#EEF1F8" rx="10"/>
+
+        <!-- Phase 1: Investment -->
+        <rect x="30" y="30" width="220" height="260" rx="10" fill="#0E1C42" opacity="0.08"/>
+        <text x="140" y="58" text-anchor="middle" font-size="13" font-weight="800" fill="#0E1C42" letter-spacing="1">ENERGY INVESTMENT</text>
+
+        <!-- Glucose box -->
+        <rect x="60" y="68" width="160" height="40" rx="8" fill="#0E1C42"/>
+        <text x="140" y="91" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Glucose (6C)</text>
+
+        <!-- Arrow down -->
+        <line x1="140" y1="108" x2="140" y2="128" stroke="#C7922C" stroke-width="2.5" marker-end="url(#arr)"/>
+        <text x="148" y="121" font-size="11" fill="#C7922C" font-weight="700">−2 ATP</text>
+
+        <!-- Phosphorylated intermediate -->
+        <rect x="60" y="128" width="160" height="40" rx="8" fill="#1A3A6B"/>
+        <text x="140" y="145" text-anchor="middle" font-size="12" fill="#fff">Fructose-1,6-bisphosphate</text>
+        <text x="140" y="160" text-anchor="middle" font-size="11" fill="#9DC8E8">(6C, activated)</text>
+
+        <!-- Arrow down -->
+        <line x1="140" y1="168" x2="140" y2="190" stroke="#6B7A99" stroke-width="2.5" marker-end="url(#arr)"/>
+        <text x="148" y="182" font-size="11" fill="#6B7A99">split</text>
+
+        <!-- G3P x2 -->
+        <rect x="60" y="190" width="160" height="40" rx="8" fill="#55C8E8"/>
+        <text x="140" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1C42">2 × G3P (3C)</text>
+        <text x="140" y="221" text-anchor="middle" font-size="11" fill="#0E1C42">(three-carbon)</text>
+
+        <!-- Phase label -->
+        <text x="140" y="276" text-anchor="middle" font-size="11" fill="#6B7A99">Cytosol · No O₂ required</text>
+
+        <!-- Arrow from phase 1 to phase 2 -->
+        <defs>
+          <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#6B7A99"/>
+          </marker>
+          <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#2A9D5C"/>
+          </marker>
+          <marker id="arrG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#0E1C42"/>
+          </marker>
+        </defs>
+
+        <line x1="250" y1="210" x2="290" y2="210" stroke="#6B7A99" stroke-width="2.5" marker-end="url(#arr)"/>
+
+        <!-- Phase 2: Payoff -->
+        <rect x="290" y="30" width="220" height="260" rx="10" fill="#2A9D5C" opacity="0.07"/>
+        <text x="400" y="58" text-anchor="middle" font-size="13" font-weight="800" fill="#2A9D5C" letter-spacing="1">ENERGY PAYOFF</text>
+
+        <!-- 2x G3P -->
+        <rect x="320" y="68" width="160" height="40" rx="8" fill="#55C8E8"/>
+        <text x="400" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1C42">2 × G3P (3C)</text>
+
+        <line x1="400" y1="108" x2="400" y2="128" stroke="#2A9D5C" stroke-width="2.5" marker-end="url(#arr2)"/>
+
+        <!-- NADH produced -->
+        <rect x="320" y="128" width="160" height="40" rx="8" fill="#2A9D5C"/>
+        <text x="400" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 NADH produced</text>
+        <text x="400" y="160" text-anchor="middle" font-size="11" fill="#c4f0d8">NAD⁺ → NADH</text>
+
+        <line x1="400" y1="168" x2="400" y2="190" stroke="#2A9D5C" stroke-width="2.5" marker-end="url(#arr2)"/>
+
+        <!-- ATP produced -->
+        <rect x="320" y="190" width="160" height="40" rx="8" fill="#C7922C"/>
+        <text x="400" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4 ATP produced</text>
+        <text x="400" y="221" text-anchor="middle" font-size="11" fill="#fde8c0">substrate-level</text>
+
+        <text x="400" y="276" text-anchor="middle" font-size="11" fill="#6B7A99">Net: 4 − 2 = 2 ATP</text>
+
+        <!-- Arrow to products -->
+        <line x1="510" y1="210" x2="548" y2="210" stroke="#6B7A99" stroke-width="2.5" marker-end="url(#arr)"/>
+
+        <!-- Net products box -->
+        <rect x="548" y="50" width="200" height="230" rx="10" fill="#fff" stroke="#E2E6EF" stroke-width="1.5"/>
+        <text x="648" y="78" text-anchor="middle" font-size="13" font-weight="800" fill="#0E1C42">NET PRODUCTS</text>
+        <text x="648" y="94" text-anchor="middle" font-size="11" fill="#6B7A99">per 1 glucose</text>
+
+        <rect x="568" y="104" width="160" height="34" rx="7" fill="#C7922C"/>
+        <text x="648" y="126" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">2 ATP (net)</text>
+
+        <rect x="568" y="148" width="160" height="34" rx="7" fill="#2A9D5C"/>
+        <text x="648" y="170" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">2 NADH</text>
+
+        <rect x="568" y="192" width="160" height="34" rx="7" fill="#1A3A6B"/>
+        <text x="648" y="210" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">2 Pyruvate (3C)</text>
+
+        <text x="648" y="252" text-anchor="middle" font-size="11" fill="#6B7A99" font-style="italic">→ to mitochondrion</text>
+        <text x="648" y="265" text-anchor="middle" font-size="11" fill="#6B7A99" font-style="italic">(aerobic conditions)</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Core content -->
+  <div class="section">
+    <h2>Glycolysis in Detail</h2>
+    <h3>The Energy Investment Phase</h3>
+    <p>Glycolysis begins in the cytosol by spending ATP to phosphorylate glucose and convert it into a more reactive intermediate — fructose-1,6-bisphosphate. This may seem counterproductive, but the added phosphate groups lower the activation energy barrier for the subsequent cleavage and oxidation steps. The phosphorylated intermediate is also less likely to leak out of the cell, since the cell membrane is not permeable to charged molecules. Two ATP are consumed in this investment phase.</p>
+    <h3>The Energy Payoff Phase</h3>
+    <p>The 6-carbon intermediate is split into two 3-carbon molecules (G3P — glyceraldehyde-3-phosphate), each of which passes through five more enzyme-catalyzed steps. In this payoff phase, each G3P is oxidized: electrons are transferred to NAD⁺ (producing NADH), and phosphate groups are transferred to ADP to make ATP by <strong>substrate-level phosphorylation</strong> — ATP made directly by an enzyme transferring a phosphate group to ADP, without requiring the ETC. Four ATP are produced, giving a net gain of 2 ATP after subtracting the 2 invested.</p>
+    <h3>Products and Where They Go</h3>
+    <p>Glycolysis ends with: 2 net ATP, 2 NADH, and 2 pyruvate. In aerobic conditions, pyruvate is imported into the mitochondrion for pyruvate oxidation and the Krebs cycle. The 2 NADH produced in glycolysis are in the cytosol; they deliver their electrons to the ETC via shuttle systems, ultimately contributing ~1.5 ATP each to the final total. In anaerobic conditions, pyruvate stays in the cytosol and is handled by fermentation.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="section">
+    <h2>Reflect</h2>
+    <div class="ow-reflect" id="reflect-1">
+      <div class="prompt">Glycolysis produces only 2 net ATP — roughly 6% of what aerobic respiration can extract from glucose. Why does the cell bother? Which of the following best captures the role of glycolysis in the larger energy system?</div>
+      <div class="opts">
+        <button class="opt-btn" data-idx="0">Glycolysis is an inefficient holdover — cells would do better to skip it and go straight to the mitochondrion.</button>
+        <button class="opt-btn" data-idx="1">Glycolysis is essential because it is the universal gateway: it splits glucose and generates pyruvate and NADH that the mitochondrion requires as inputs. Without glycolysis, there is nothing for the Krebs cycle to process.</button>
+        <button class="opt-btn" data-idx="2">Glycolysis is mainly important for anaerobic organisms; aerobic cells rely almost entirely on the ETC and don't depend much on glycolysis.</button>
+      </div>
+      <div class="reflect-response" id="rr-1-0">That framing misunderstands how the pathway works. The mitochondrion cannot directly process glucose — it can only accept pyruvate and acetyl-CoA. Glycolysis is not optional; it is the required first step that converts glucose into a form the mitochondrion can use. The low ATP yield is a consequence of glycolysis doing something other than direct ATP production: it prepares the substrate.</div>
+      <div class="reflect-response" id="rr-1-1">Exactly right. Glycolysis is not competing with the ETC for ATP production — it is feeding it. Its 2 net ATP are almost incidental; its real output is 2 pyruvate and 2 NADH, which are the inputs for everything that follows. That is also why glycolysis is universal — every organism that uses organic molecules for energy needs glycolysis to unlock them.</div>
+      <div class="reflect-response" id="rr-1-2">This gets it backwards. Aerobic cells depend on glycolysis just as much as anaerobic ones — possibly more, because they need the large flow of pyruvate into the mitochondrion. If glycolysis stopped, aerobic respiration would stop within seconds, because the mitochondrion would have no pyruvate to process.</div>
+    </div>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="section">
+    <h2>Check Understanding</h2>
+    <div class="ow-select" id="check-1">
+      <table>
+        <thead><tr><th>Statement</th><th>True or False?</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Glycolysis requires oxygen to proceed.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="0">True</button>
+              <button class="ans-btn" data-correct="true" data-row="0">False</button>
+            </td>
+            <td><div class="feedback" id="fb-0">False — glycolysis occurs in the cytosol and requires no oxygen. It is the foundation of both aerobic and anaerobic metabolism.</div></td>
+          </tr>
+          <tr>
+            <td>The net ATP yield of glycolysis from one glucose is 2 ATP (4 produced minus 2 invested).</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="1">True</button>
+              <button class="ans-btn" data-correct="false" data-row="1">False</button>
+            </td>
+            <td><div class="feedback" id="fb-1">True — 4 ATP are produced in the payoff phase, but 2 were spent in the investment phase, giving a net of 2.</div></td>
+          </tr>
+          <tr>
+            <td>Pyruvate produced by glycolysis is the direct input for the Krebs cycle.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="2">True</button>
+              <button class="ans-btn" data-correct="true" data-row="2">False</button>
+            </td>
+            <td><div class="feedback" id="fb-2">False — pyruvate must first be converted to acetyl-CoA in the bridge reaction (pyruvate oxidation) before it enters the Krebs cycle.</div></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="widget-reset" data-target="check-1">Reset</button>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="section">
+    <div class="callout-vr">
+      <div class="callout-label">ENGAGE VR — Virtual Experience</div>
+      <p><strong>Walk Through a Cell's Cytoplasm.</strong> In this ENGAGE VR session, you will explore the cytoplasm of a cell at molecular scale and observe glycolysis in action. Watch NAD⁺ molecules arrive at the enzyme active sites and leave as NADH. See pyruvate molecules form and track toward the mitochondrion. Compare the scale of a single ATP molecule to the cascade of reactions required to produce it. As you explore, notice the contrast between the crowded, dynamic cytosol and the structured interior of the mitochondrion you are approaching.</p>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>Life's Most Ancient Bargain</h2>
+    <p>Glycolysis is the most ancient metabolic pathway known. The same ten enzymes that run glycolysis in your cells run it in bacteria, archaea, yeast, and every other living organism on Earth. This universality is remarkable: the last universal common ancestor — whatever it was, wherever it lived, perhaps 3.5–4 billion years ago — could carry out glycolysis. Every organism alive today inherited this pathway from that ancestor.</p>
+    <p>This gives glycolysis a different status than most biochemical pathways. It is not just one solution to the energy problem — it is the foundational solution, the one on which all others were built. The mitochondrion and its elaborate ATP-manufacturing machinery came later, as a later innovation layered on top of glycolysis. Fermentation is a backup when that later system fails. But glycolysis itself has never been replaced, because nothing works better for the specific job it does: splitting a 6-carbon sugar into two 3-carbon units and stripping their electrons for downstream use.</p>
+    <p>Lavoisier was right that respiration is combustion — but it is combustion so precise and so regulated that billions of years of evolution have not been able to improve on its first step.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Lesson Page</div>
+  <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  // Reflect widget
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.dataset.idx;
+    const wid = widget.id;
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById('rr-' + wid.split('-')[1] + '-' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+
+  // Check understanding
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.dataset.row;
+    const isCorrect = e.target.dataset.correct === 'true';
+    const table = e.target.closest('.ow-select');
+    const rowBtns = table.querySelectorAll('[data-row="' + row + '"]');
+    rowBtns.forEach(b => { b.classList.remove('correct', 'incorrect'); });
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const fb = document.getElementById('fb-' + row);
+    if (fb) { fb.classList.add('visible'); }
+  }
+
+  // Reset
+  if (e.target.matches('.widget-reset')) {
+    const target = document.getElementById(e.target.dataset.target);
+    if (!target) return;
+    target.querySelectorAll('.ans-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    target.querySelectorAll('.feedback').forEach(f => f.classList.remove('visible'));
+    target.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    target.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

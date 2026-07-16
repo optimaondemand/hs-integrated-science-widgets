@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<!-- Lesson 1.3 — Scientific Theories and Laws -->
+<!-- Module 1: Nature of Science | Week 1 | Standards: SC.912.N.3.1, SC.912.N.3.3, SC.912.N.3.4 -->
+<!-- Virtue: Wonder | GitHub-deployed interactive lesson — NOT a Canvas RCE paste -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integrated Science &mdash; Lesson 1.3: Scientific Theories and Laws</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- HEADER -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+        </div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 12px; color: #666;">Nature of Science</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Lesson 1.3</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Scientific Theories and Laws</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Nature of Science</div>
+    </div>
+</div>
+
+<!-- BODY -->
+<div style="padding: 24px 34px;">
+
+    <!-- Title strip -->
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Lesson 1.3</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Scientific Theories and Laws</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+    </div>
+
+    <!-- Today's Focus -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">What does it mean to really know something in science?</div>
+        <div style="font-size: 18px; color: #1a2340; line-height: 1.65;">In everyday conversation, &ldquo;theory&rdquo; means a guess. In science, it means almost the opposite. This lesson explains the difference, untangles theories from laws, and asks a harder question: what makes a scientific claim worth trusting? The answers have consequences for how you read every scientific headline for the rest of your life.</div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain the difference between a scientific theory and a scientific law, and give an example of each.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> define falsifiability and explain why it is a requirement for a scientific claim.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> describe how scientific theories are built from evidence and why they are the strongest form of scientific explanation.</div>
+        </div>
+    </div>
+
+    <!-- Materials -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Science notebook or journal and a pen</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Reading 3 completed (Theories, Laws, and Scientific Knowledge)</div>
+        </div>
+    </div>
+
+    <!-- PART 1: The word problem -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 1 &middot; THE WORD THAT CONFUSES EVERYTHING</div>
+
+        <!-- Reflective check-in -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">&#9889; QUICK CHECK-IN</div>
+            <div class="widget-question">You hear someone say: "Global warming is just a theory, so we don't have to take it seriously." What is your immediate reaction?</div>
+            <div class="widget-options">
+                <button data-response="That's an understandable reaction, and it's partly right. By the end of this lesson, you'll have the specific vocabulary to explain exactly what's wrong with that statement.">I think they're wrong, but I'm not sure exactly why</button>
+                <button data-response="Good instinct. The word 'theory' is being used in two different ways, one everyday and one scientific, and the confusion between them does real damage to public understanding of science.">They're using 'theory' the wrong way</button>
+                <button data-response="That's worth exploring. By the end of this lesson, you should be able to assess whether that skepticism is well-founded or based on a word confusion.">I'm not sure; maybe they have a point?</button>
+                <button data-response="That's a fair frustration. Precision in language matters, especially in science. This lesson gives you the tools to correct the confusion clearly.">It bothers me that people misuse scientific words</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">Two Different Words, Same Spelling</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">In ordinary conversation, &ldquo;theory&rdquo; usually means an untested idea or a guess. &ldquo;I have a theory about why the bus is late.&rdquo; In science, the word means nearly the opposite: a scientific theory is the strongest, most rigorously tested and widely accepted explanation for a broad range of phenomena. These two uses of the same word generate enormous confusion, and that confusion has consequences for how people think about climate, disease, evolution, and much else.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">When a scientist says &ldquo;the germ theory of disease,&rdquo; she is not saying &ldquo;we think germs might cause disease, but we&rsquo;re not sure.&rdquo; She is saying: &ldquo;through decades of investigation by thousands of researchers, we have built an explanation for infectious disease that has survived every challenge and successfully predicted countless outcomes. This is our best explanation.&rdquo; Calling it a theory is a mark of scientific maturity, not uncertainty.</p>
+
+        <!-- History callout: Karl Popper -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128161; HISTORY OF SCIENCE &mdash; POPPER AND THE TEST OF FALSIFIABILITY</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Karl Popper (1902&ndash;1994) was an Austrian-British philosopher of science who asked a question that turned out to be crucial: what separates a scientific claim from a non-scientific one? His answer: falsifiability. A claim is scientific if and only if it is possible, in principle, to gather evidence that would prove it wrong. This seems obvious but has important consequences. Astrology, for example, makes predictions general enough that almost any outcome can be interpreted as confirmation; because it is structured to accommodate any result, it is not falsifiable. A claim in physics that predicts a specific measurement at a specific energy level is falsifiable: if the measurement comes out differently, the claim is in trouble. Popper&rsquo;s insight did not mean that scientific claims are probably wrong. It meant that their power comes from the fact that they stick their neck out, make a specific prediction, and survive the attempt to cut it off. The courage to be falsifiable is what makes science credible.</div>
+        </div>
+    </div>
+
+    <!-- PART 2: Theory vs. Law -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 2 &middot; THEORIES EXPLAIN. LAWS DESCRIBE.</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">The Distinction That Matters</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Scientific theories and scientific laws are not two points on the same ladder. They are two different kinds of statements about the world.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">A <em>scientific law</em> describes a reliable pattern in nature. Newton&rsquo;s law of universal gravitation states that every mass attracts every other mass with a force proportional to the product of their masses and inversely proportional to the square of the distance between them. This describes what gravity does, in a precise mathematical form that has been confirmed millions of times. It does not explain what gravity is.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">A <em>scientific theory</em> explains the pattern. Einstein&rsquo;s general theory of relativity explains gravity as the curvature of spacetime caused by the presence of mass. Both Newton&rsquo;s law and Einstein&rsquo;s theory describe gravitational behavior, but the theory goes further: it explains the mechanism. Neither is superior as a kind of statement. They do different jobs.</p>
+
+        <!-- Key distinction visual -->
+        <div style="background: #EEF1F8; border-radius: 10px; padding: 18px 22px; margin: 16px 0;">
+            <div style="font-size: 13px; color: #0e1c42; margin-bottom: 14px; font-weight: bold; letter-spacing: 0.3px;">THE CRITICAL DISTINCTION</div>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 200px;">
+                    <div style="font-size: 15px; color: #C7922C; font-weight: bold; margin-bottom: 6px;">Scientific Law</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6; margin-bottom: 6px;">Describes a pattern. Answers the question: <em>what happens?</em></div>
+                    <div style="font-size: 14px; color: #666; font-style: italic;">Example: The law of conservation of energy states that energy is neither created nor destroyed, only transformed.</div>
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <div style="font-size: 15px; color: #2196D0; font-weight: bold; margin-bottom: 6px;">Scientific Theory</div>
+                    <div style="font-size: 15px; color: #1a2340; line-height: 1.6; margin-bottom: 6px;">Explains a pattern. Answers the question: <em>why does it happen?</em></div>
+                    <div style="font-size: 14px; color: #666; font-style: italic;">Example: Atomic theory explains why energy transformations occur in terms of the behavior of atoms and their electrons.</div>
+                </div>
+            </div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 10px 0 0 0;">A common misconception: hypotheses become theories, and theories eventually graduate to laws. This is wrong. Hypotheses can become theories (through extensive evidence and acceptance). But a well-supported theory does not become a law. Laws and theories are different in kind, not different in confidence. The theory of evolution will never &ldquo;become&rdquo; a law; it explains too much for a single pattern-statement to capture. Laws describe what; theories explain why.</p>
+
+        <!-- Cross-discipline -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128279; CONNECTION ACROSS THE COURSE</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Every major unit in this course involves a theory. Atomic theory (Module 2), cell theory (Module 4), the theory of evolution (Module 6), and plate tectonic theory (Module 8) are each the strongest available explanation for a major class of phenomena. In each case, you will ask: what evidence built this theory? What would falsify it? How has it survived challenge? These are the questions that separate a scientific thinker from a passive receiver of information.</div>
+        </div>
+    </div>
+
+    <!-- PART 3: Evaluative widget + narration -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 3 &middot; CLASSIFYING SCIENTIFIC STATEMENTS</div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 16px 0;">Apply what you have learned. For each statement below, identify what type of scientific statement it is: a hypothesis, a scientific law, or a scientific theory.</p>
+
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">&#9889; TRY IT &mdash; CLASSIFY THE STATEMENT</div>
+            <div class="widget-question">Identify whether each statement is a hypothesis, a scientific law, or a scientific theory.</div>
+
+            <div class="widget-row" data-correct="2" data-fb="Correct. Germ theory is a scientific theory: it explains the mechanism by which infectious diseases develop, built from extensive evidence across many investigations and many disease types." data-hint="This statement explains why disease occurs, not just that it does. It's built from a broad body of evidence. Is that a single testable prediction, a pattern description, or a comprehensive explanation?">
+                <div class="widget-row-prompt">1. Infectious diseases are caused by microorganisms such as bacteria and viruses that enter the body, reproduce, and interfere with normal function.</div>
+                <div class="widget-options">
+                    <button data-choice="0">Hypothesis</button>
+                    <button data-choice="1">Scientific law</button>
+                    <button data-choice="2">Scientific theory</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="1" data-fb="Correct. This is a scientific law: it states a reliable mathematical relationship (pattern) between force, mass, and acceleration. It describes what happens, not why." data-hint="This statement describes a precise, mathematical relationship that holds consistently. Does it explain why force and acceleration are related, or just state how they are related?">
+                <div class="widget-row-prompt">2. The net force acting on an object equals the object's mass multiplied by its acceleration (F = ma).</div>
+                <div class="widget-options">
+                    <button data-choice="0">Hypothesis</button>
+                    <button data-choice="1">Scientific law</button>
+                    <button data-choice="2">Scientific theory</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="0" data-fb="Correct. This is a hypothesis: a specific, testable prediction that has not yet been investigated. It makes a falsifiable claim that an experiment could confirm or refute." data-hint="This statement is a specific prediction that has not yet been tested. It could be confirmed or contradicted by a single well-designed experiment. What kind of scientific statement is that?">
+                <div class="widget-row-prompt">3. Bean seedlings watered with filtered water will grow taller over 14 days than seedlings watered with tap water under identical conditions.</div>
+                <div class="widget-options">
+                    <button data-choice="0">Hypothesis</button>
+                    <button data-choice="1">Scientific law</button>
+                    <button data-choice="2">Scientific theory</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- Narration activity -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin: 18px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 10px;">&#9997;&#65039; IN YOUR NOTEBOOK &middot; 6 min</div>
+            <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 10px;">Someone tells you: &ldquo;I don&rsquo;t believe in evolution because it&rsquo;s just a theory.&rdquo; In your notebook, write 4&ndash;5 sentences responding to this statement. Your response should: (1) explain what &ldquo;theory&rdquo; means in science, (2) explain how a scientific theory is different from a guess, and (3) distinguish theory from law.</div>
+            <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin-top: 10px;">
+                <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #C7922C;">&#9654;</span>&nbsp; Check your thinking after you have written your answer</summary>
+                <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">A strong response would note that in science, a theory is not a guess but the strongest available explanation for a broad class of phenomena, built from extensive evidence. The theory of evolution is supported by fossil records, genetics, comparative anatomy, and direct observation of natural selection in real time. A scientific law, by contrast, describes a pattern; a theory explains one. Saying &ldquo;it&rsquo;s just a theory&rdquo; confuses the scientific and everyday uses of the word and misrepresents the strength of the evidence behind it.</div>
+            </details>
+        </div>
+    </div>
+
+    <!-- VR Session -->
+    <div style="background: #E8F7EE; border-left: 5px solid #2A9D5C; border-top: 3px solid #48C78E; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #1A6B3D; margin-bottom: 12px;">&#127381; YOUR VR SESSION THIS LESSON</div>
+        <div style="font-size: 20px; color: #0e1c42; margin-bottom: 10px; font-weight: bold;">Theory and Law Gallery Walk</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 12px;">In ENGAGE VR, you will visit a gallery Location containing IFX placards summarizing five famous scientific explanations. Your task is to classify each one and record your reasoning.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 8px;"><strong>What you will do:</strong></div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">1. Join the Session at the Session ID your teacher provides in the Gallery Location.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">2. Walk through the gallery and read the five Web URL Image IFX placards. Each describes a famous scientific statement (examples: Newton&rsquo;s law of gravity, germ theory, the law of conservation of mass, cell theory, the hypothesis that vitamin C prevents colds).</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">3. Place a Sticky Note IFX next to each placard. On each note, write: the classification (hypothesis, law, or theory) and one sentence explaining your reasoning.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">4. Take a spatial recording of your walk past all five Sticky Note IFX. Save it for Assignment 1.3.</div>
+        <div style="font-size: 15px; color: #1A6B3D; margin-top: 10px; font-style: italic;">Estimated time in VR: 20&ndash;25 minutes. This session builds toward your Module 1 VR snapshot.</div>
+    </div>
+
+    <!-- What You'll Do Next -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Assignment 1.3: Theory vs. Law Analysis</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Write a short analysis (150&ndash;200 words) explaining the difference between a scientific theory and a scientific law. Use one example of each from this lesson or from science you already know. Include your VR spatial recording. Submit in Canvas.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; THE LONG VIEW</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">Karl Popper argued that what makes science distinctive is its willingness to be wrong. A scientific claim that cannot be falsified is not a weakness dressed up as strength. The strength is in the specificity of the prediction, the clarity of the test, and the honesty with which results are reported. Every unit of this course puts that honesty on display. When you encounter a theory, do not ask whether it might be wrong. Ask: what would it take to show it was wrong, and has anyone tried? That question will carry you further than any textbook answer.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson 1.3 &middot; Scientific Theories and Laws</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

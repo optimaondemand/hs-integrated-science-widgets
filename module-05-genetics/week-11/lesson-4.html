@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 11 Lesson 4 — Translation | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.05em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+        .site-header-logo { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header-logo img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header-text { flex: 1; }
+        .site-header-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header-tagline { font-size: 12px; color: #55C8E8; }
+        .site-header-course { font-size: 36px; color: #fff; margin-top: 6px; }
+        .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+        .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-cell:last-child { border-right: none; }
+        .meta-cell strong { font-weight: 700; }
+        .meta-cell .label { color: #6B7A99; }
+        .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3A6B 100%); padding: 48px 40px 40px; border-bottom: 4px solid #55C8E8; }
+        .lesson-hero-eyebrow { font-size: 12px; color: #55C8E8; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+        .lesson-hero-title { font-size: 38px; color: #fff; line-height: 1.15; margin-bottom: 14px; font-weight: 700; }
+        .lesson-hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.6; max-width: 680px; }
+        .content-wrap { max-width: 860px; margin: 0 auto; padding: 40px 24px 60px; }
+        .section-title { font-size: 22px; color: #0E1C42; font-weight: 700; margin: 36px 0 14px; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; }
+        p { font-size: 15px; line-height: 1.8; margin-bottom: 16px; color: #1A202C; }
+        .contemporary-callout { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .contemporary-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 10px; }
+        .contemporary-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .contemporary-callout p:last-child { margin-bottom: 0; }
+        .virtue-callout { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .virtue-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #92580A; margin-bottom: 10px; }
+        .virtue-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .virtue-callout p:last-child { margin-bottom: 0; }
+        .vr-callout { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .vr-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 10px; }
+        .vr-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .vr-callout p:last-child { margin-bottom: 0; }
+        .visual-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .visual-card-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+        .widget-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .widget-title { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 6px; }
+        .widget-prompt { font-size: 14px; color: #4A5568; line-height: 1.65; margin-bottom: 16px; }
+        .ow-reflect .option-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s, background 0.15s; }
+        .ow-reflect .option-btn:hover { border-color: #55C8E8; background: #EBF8FD; }
+        .ow-reflect .option-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #1A202C; margin-top: 4px; }
+        .ow-reflect .response-box.visible { display: block; }
+        .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; }
+        .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select .check-btn { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; margin-right: 6px; transition: all 0.15s; }
+        .ow-select .check-btn:hover { border-color: #55C8E8; }
+        .ow-select .check-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1B6B3A; font-weight: 700; }
+        .ow-select .check-btn.incorrect { background: #FEE8E8; border-color: #C53030; color: #9B2C2C; }
+        .ow-select .row-feedback { font-size: 13px; color: #6B7A99; margin-top: 4px; }
+        .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; margin-top: 14px; }
+        .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+        .long-view { background: #0E1C42; color: #fff; border-radius: 12px; padding: 32px 36px; margin: 40px 0 0; }
+        .long-view-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 10px; }
+        .long-view-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: rgba(255,255,255,0.82); line-height: 1.8; margin-bottom: 12px; }
+        .long-view p:last-child { margin-bottom: 0; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; margin-top: 60px; }
+        .site-footer-main { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer-sub { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+        .site-footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+        .teal { color: #55C8E8; }
+    </style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 11 &middot; Lesson 4 &middot; Module 5: Genetics and Heredity</div>
+
+<header class="site-header">
+    <div class="site-header-logo">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div class="site-header-text">
+        <div class="site-header-name">Optima Academy Online</div>
+        <div class="site-header-tagline">An Education Experience Company</div>
+        <div class="site-header-course">INTEGRATED SCIENCE</div>
+    </div>
+</header>
+
+<div class="meta-bar">
+    <div class="meta-cell"><strong>Q1 &middot; Module 5</strong> <span class="label">/ Genetics and Heredity</span></div>
+    <div class="meta-cell"><strong>Week 11 &middot; Lesson 4</strong></div>
+    <div class="meta-cell"><span class="label">Topic:</span> <strong>Translation: From mRNA to Protein</strong></div>
+    <div class="meta-cell"><span class="label">Virtue:</span> <strong>Responsibility</strong></div>
+</div>
+
+<div class="lesson-hero">
+    <div class="lesson-hero-eyebrow">Module 5 &mdash; Genetics and Heredity</div>
+    <div class="lesson-hero-title">Building the Machine from the Blueprint</div>
+    <div class="lesson-hero-subtitle">The genetic code is the same in every living organism on Earth. Understanding how ribosomes decode it — and what it means to read your own genetic sequence — brings us to the question of what we owe to the information we carry.</div>
+</div>
+
+<div class="content-wrap">
+
+    <div class="section-title">The Universal Language</div>
+
+    <p>Of all the discoveries in molecular biology, one of the most philosophically striking is the universality of the genetic code. UAA means stop in a bacterium. It means stop in a yeast cell. It means stop in a neuron in your brain. AUG codes for methionine in every organism that has ever been tested with only negligible exceptions in a few mitochondrial genomes. The same codon table, the same adaptor molecules (tRNA), the same basic ribosomal machinery — everywhere, in every domain of life.</p>
+
+    <p>This universality is powerful evidence for universal common ancestry. The genetic code had to have been established very early in the history of life — before the last universal common ancestor of all living organisms. Once established, it could not easily change, because any change to a codon assignment would simultaneously alter every protein in the organism that contained that amino acid. The code is effectively frozen. Every organism on Earth, from the archaea living in hydrothermal vents to the oak tree and the human reading this sentence, uses the same molecular language to build its proteins.</p>
+
+    <div class="section-title">The Ribosome: A Molecular Machine at the Center</div>
+
+    <p>Translation takes place on the ribosome, a two-subunit complex of ribosomal RNA and proteins. In eukaryotes, the small subunit (40S) binds the mRNA and scans for the start codon (AUG); the large subunit (60S) carries the catalytic center where peptide bonds form. Together they create three sites — the A site (incoming tRNA), the P site (growing chain), and the E site (exiting empty tRNA) — that coordinate the stepwise addition of each amino acid.</p>
+
+    <p>One of the landmark discoveries in the structural study of the ribosome was the realization that the peptide bond is formed not by a protein enzyme but by the ribosomal RNA itself. The ribosome is a <strong>ribozyme</strong> — an RNA enzyme. The discovery of ribozymes in the early 1980s (Thomas Cech and Sidney Altman won the Nobel Prize in Chemistry in 1989 for this) transformed our understanding of early evolution. If RNA can both carry information and catalyze reactions, then the earliest life may have been RNA-based — an "RNA world" that predates the division of labor between DNA (information storage) and protein (catalysis) that characterizes life today.</p>
+
+    <div class="visual-card">
+        <div class="visual-card-title">Visual: Translation — The Ribosome and Elongation Cycle</div>
+        <svg viewBox="0 0 780 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:780px;display:block;margin:0 auto;">
+            <rect width="780" height="370" fill="#F7F9FC" rx="8"/>
+
+            <!-- mRNA strand -->
+            <rect x="30" y="195" width="720" height="18" rx="4" fill="#E53E3E" opacity="0.15" stroke="#E53E3E" stroke-width="1.5"/>
+            <!-- mRNA codons labeled -->
+            <text x="65" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">AUG</text>
+            <text x="115" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">UUC</text>
+            <text x="165" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">GAA</text>
+            <text x="265" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">CCG</text>
+            <text x="315" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">UGG</text>
+            <text x="365" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">AAU</text>
+            <text x="680" y="207" text-anchor="middle" font-size="10" fill="#9B2C2C" font-weight="700">UAA</text>
+            <!-- stop codon box -->
+            <rect x="655" y="193" width="50" height="22" rx="3" fill="#C53030" opacity="0.25" stroke="#C53030"/>
+            <text x="680" y="216" text-anchor="middle" font-size="9" fill="#C53030">STOP</text>
+
+            <!-- 5' and 3' labels -->
+            <text x="30" y="190" font-size="11" fill="#E53E3E" font-weight="700">5'</text>
+            <text x="748" y="190" font-size="11" fill="#E53E3E" font-weight="700">3'</text>
+
+            <!-- RIBOSOME body -->
+            <!-- Small subunit (top) -->
+            <ellipse cx="315" cy="155" rx="125" ry="35" fill="#55C8E8" opacity="0.25" stroke="#55C8E8" stroke-width="2"/>
+            <text x="315" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Small subunit (40S)</text>
+            <text x="315" y="165" text-anchor="middle" font-size="10" fill="#1A4A6B">reads mRNA</text>
+
+            <!-- Large subunit (bottom) -->
+            <ellipse cx="315" cy="265" rx="125" ry="40" fill="#0E1C42" opacity="0.18" stroke="#0E1C42" stroke-width="2"/>
+            <text x="315" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Large subunit (60S)</text>
+            <text x="315" y="282" text-anchor="middle" font-size="10" fill="#4A5568">catalyzes peptide bonds (rRNA)</text>
+
+            <!-- A site label -->
+            <rect x="348" y="170" width="50" height="52" rx="4" fill="#C7922C" opacity="0.15" stroke="#C7922C" stroke-width="1.5"/>
+            <text x="373" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#C7922C">A site</text>
+            <!-- tRNA in A site -->
+            <polygon points="373,172 358,215 388,215" fill="#C7922C" opacity="0.5"/>
+            <text x="373" y="200" text-anchor="middle" font-size="9" fill="#7A5010">tRNA</text>
+            <text x="373" y="212" text-anchor="middle" font-size="8" fill="#7A5010">incoming</text>
+
+            <!-- P site label -->
+            <rect x="288" y="170" width="54" height="52" rx="4" fill="#2A9D5C" opacity="0.15" stroke="#2A9D5C" stroke-width="1.5"/>
+            <text x="315" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#2A9D5C">P site</text>
+            <!-- tRNA in P site with chain -->
+            <polygon points="315,172 300,215 330,215" fill="#2A9D5C" opacity="0.5"/>
+            <text x="315" y="200" text-anchor="middle" font-size="9" fill="#1B6B3A">tRNA</text>
+            <text x="315" y="212" text-anchor="middle" font-size="8" fill="#1B6B3A">+ chain</text>
+
+            <!-- E site label -->
+            <rect x="228" y="170" width="54" height="52" rx="4" fill="#6B7A99" opacity="0.15" stroke="#6B7A99" stroke-width="1.5"/>
+            <text x="255" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#6B7A99">E site</text>
+            <!-- empty tRNA in E site -->
+            <polygon points="255,172 240,215 270,215" fill="#6B7A99" opacity="0.3"/>
+            <text x="255" y="200" text-anchor="middle" font-size="9" fill="#4A5568">empty</text>
+            <text x="255" y="212" text-anchor="middle" font-size="8" fill="#4A5568">tRNA exits</text>
+
+            <!-- Growing polypeptide chain hanging from P site -->
+            <path d="M 315 215 Q 310 230, 305 245 Q 300 258, 295 270" stroke="#2A9D5C" stroke-width="3" fill="none"/>
+            <circle cx="315" cy="220" r="5" fill="#2A9D5C" opacity="0.8"/>
+            <circle cx="310" cy="233" r="5" fill="#2A9D5C" opacity="0.7"/>
+            <circle cx="305" cy="246" r="5" fill="#2A9D5C" opacity="0.6"/>
+            <text x="270" y="260" font-size="11" fill="#2A9D5C">Growing</text>
+            <text x="270" y="273" font-size="11" fill="#2A9D5C">polypeptide</text>
+
+            <!-- Elongation cycle arrow (translocation) -->
+            <path d="M 430 210 Q 465 190, 500 210" stroke="#0E1C42" stroke-width="2" fill="none"/>
+            <polygon points="500,210 490,203 492,214" fill="#0E1C42"/>
+            <text x="465" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Translocation</text>
+            <text x="465" y="198" text-anchor="middle" font-size="10" fill="#4A5568">(ribosome moves 3 nt)</text>
+
+            <!-- Right panel: Elongation cycle steps -->
+            <rect x="530" y="90" width="220" height="200" rx="8" fill="#fff" stroke="#E2E6EF"/>
+            <text x="640" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0E1C42">Elongation Cycle</text>
+            <circle cx="560" cy="135" r="12" fill="#C7922C" opacity="0.8"/>
+            <text x="560" y="139" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">1</text>
+            <text x="580" y="133" font-size="11" fill="#1A202C">tRNA enters A site</text>
+            <text x="580" y="146" font-size="10" fill="#6B7A99">anticodon pairs with codon</text>
+            <circle cx="560" cy="170" r="12" fill="#2A9D5C" opacity="0.8"/>
+            <text x="560" y="174" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">2</text>
+            <text x="580" y="168" font-size="11" fill="#1A202C">Peptide bond forms</text>
+            <text x="580" y="181" font-size="10" fill="#6B7A99">rRNA catalyzes transfer</text>
+            <circle cx="560" cy="205" r="12" fill="#0E1C42" opacity="0.8"/>
+            <text x="560" y="209" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">3</text>
+            <text x="580" y="203" font-size="11" fill="#1A202C">Translocation</text>
+            <text x="580" y="216" font-size="10" fill="#6B7A99">ribosome advances 1 codon</text>
+            <circle cx="560" cy="240" r="12" fill="#6B7A99" opacity="0.8"/>
+            <text x="560" y="244" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4</text>
+            <text x="580" y="238" font-size="11" fill="#1A202C">Empty tRNA exits E</text>
+            <text x="580" y="251" font-size="10" fill="#6B7A99">cycle repeats</text>
+
+            <!-- Termination callout -->
+            <rect x="530" y="300" width="220" height="52" rx="6" fill="#FEE8E8" stroke="#C53030" stroke-width="1.5"/>
+            <text x="640" y="318" text-anchor="middle" font-size="11" font-weight="700" fill="#C53030">Termination</text>
+            <text x="640" y="333" text-anchor="middle" font-size="10" fill="#1A202C">Stop codon → release factor</text>
+            <text x="640" y="346" text-anchor="middle" font-size="10" fill="#1A202C">→ polypeptide released</text>
+        </svg>
+    </div>
+
+    <div class="section-title">From Sequence to Shape to Function</div>
+
+    <p>Translation produces a polypeptide — a chain of amino acids joined by peptide bonds. But a chain is not a protein. The chain must fold into a specific three-dimensional shape, and only then does it become a functional protein. The sequence of amino acids dictates the folding: hydrophobic amino acids cluster in the interior, away from water; charged amino acids on the surface interact with the aqueous environment; specific amino acids form disulfide bonds, salt bridges, and hydrogen bonds that stabilize particular shapes. The shape determines the function.</p>
+
+    <p>This is why a single nucleotide change in DNA — a point mutation that changes one codon and thus one amino acid — can have consequences ranging from silent (the protein folds normally) to catastrophic (the protein misfolds and cannot function). Sickle cell disease, for example, results from a single nucleotide change in the hemoglobin gene: glutamic acid (a charged, hydrophilic amino acid) is replaced by valine (a hydrophobic amino acid) at position 6 of the beta-globin chain. That single substitution causes hemoglobin to aggregate under low-oxygen conditions, deforming red blood cells into the characteristic sickle shape. One base pair. One amino acid. One disease affecting millions of people worldwide.</p>
+
+    <div class="contemporary-callout">
+        <div class="callout-label">Contemporary Research: Personal Genomics and Direct-to-Consumer DNA Testing</div>
+        <p>The human genome project, completed in 2003 after 13 years and approximately $3 billion, produced the first complete human genome sequence. Today, partial genome analysis — covering the most medically and genealogically informative positions — costs under $100 and can be ordered directly by consumers without a physician. Companies sequence millions of single nucleotide polymorphisms (SNPs) — positions in the genome where people commonly differ by one base pair — and compare your sequence to large databases of individuals with known traits, disease outcomes, and ancestries.</p>
+        <p>What direct-to-consumer genetic testing can tell you is limited but real. Ancestry analysis is reasonably reliable: SNP patterns differ systematically among populations that have been geographically separated for thousands of years, so your SNP profile can identify the likely regions your ancestors came from. Carrier status for certain recessive diseases (cystic fibrosis, phenylketonuria) can be determined with high accuracy. Some drug metabolism variants (pharmacogenomics) — whether you metabolize certain medications quickly or slowly — are well established and clinically useful.</p>
+        <p>What it cannot reliably do is predict complex traits or most common diseases. Height, intelligence, personality, risk of heart disease, risk of Alzheimer's — these are influenced by hundreds or thousands of genetic variants, each contributing a tiny effect, plus environmental, developmental, and lifestyle factors that are not captured in a SNP array. A result saying you have "elevated risk" for a disease may mean your odds are 12% instead of 10% — a statistically detectable but practically modest difference. Misreading a probabilistic risk as a deterministic fate is one of the most common errors people make when interpreting their genetic results.</p>
+        <p>There are also serious questions of privacy and consent. Your DNA contains information not just about you but about your biological relatives — siblings, parents, children — who did not consent to having their genetic information inferred from yours. When you submit your DNA to a testing company, you are making a decision whose consequences extend beyond yourself. Several cases have now used direct-to-consumer genetic databases to identify relatives of criminal suspects (genetic genealogy), raising questions about consent, privacy, and the use of data submitted for one purpose being applied to another.</p>
+    </div>
+
+    <div class="virtue-callout">
+        <div class="callout-label">Virtue: Responsibility — What Your DNA Tells Others About Them</div>
+        <p>The responsibility dimension of personal genomics is unusual because it is inherently relational. When you share your genome with a testing company, you are not only making a decision about your own information — you are making a decision about your family members' information. Your DNA is partly theirs. Your cousin did not consent to having their ancestry or disease risk inferred from your submission. Your children did not consent to having their likely genomic profile made partially knowable before they were born.</p>
+        <p>This is a new version of an old problem: the choices you make with what you carry have consequences for people who had no say in your decision. The genetic code transmits information across generations without asking permission. As we develop ever-more-powerful tools to read that code, the ethical responsibilities that come with reading it — and sharing the reading — must keep pace with the technology. Responsibility here is not simply about not doing harm. It is about recognizing the full scope of whose interests are implicated by a decision that looks, on the surface, like it affects only you.</p>
+    </div>
+
+    <div class="widget-card ow-reflect" id="reflect4">
+        <div class="widget-title">Reflect: The Genetic Code Is Universal — What Does That Mean?</div>
+        <div class="widget-prompt">The genetic code is nearly identical in every organism on Earth: bacteria, yeast, plants, animals, and humans all use the same codon assignments. What is the most scientifically significant implication of this universality?</div>
+        <button class="option-btn" data-idx="0">The universality shows that God designed all life to use the same code, which is evidence for a single creation event.</button>
+        <button class="option-btn" data-idx="1">The universality is evidence for universal common ancestry: the genetic code was established very early in the history of life, before the divergence of all modern lineages, and has been too fundamental to change since. Every organism alive shares it because every organism alive descended from ancestors that used it.</button>
+        <button class="option-btn" data-idx="2">The universality shows that the genetic code is the only chemically possible way to encode amino acids, so all life independently evolved the same solution.</button>
+        <div class="response-box" data-idx="0">This is a metaphysical claim, not a scientific inference — it cannot be tested against evidence. Science addresses the natural mechanism by which the code came to be universal, not the ultimate question of whether a designer was involved. The scientific explanation — common ancestry — is directly supported by evidence from molecular phylogenetics, fossil records, and comparative genomics.</div>
+        <div class="response-box" data-idx="1">Correct. The universality of the genetic code is one of the strongest pieces of molecular evidence for universal common ancestry. If life had originated independently multiple times, different lineages could have evolved different code assignments — and there is no chemical reason one set of codon assignments is inherently better than another (the code is partly arbitrary). The fact that every tested organism uses virtually the same code is most parsimoniously explained by descent from a single ancestral population in which the code was established, before the divergence of all modern domains of life.</div>
+        <div class="response-box" data-idx="2">This is incorrect. The genetic code is not chemically determined — there is no physical reason why AUG must code for methionine rather than, say, tryptophan. The codon assignments are partly arbitrary (within constraints of the overall architecture), which is why independent origins of life could theoretically have produced different codes. The universality we observe is not the result of chemical necessity but of common descent.</div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div class="widget-card">
+        <div class="widget-title">Check Your Understanding</div>
+        <div class="widget-prompt">For each statement, select whether it is true or false.</div>
+        <div class="ow-select" id="check4">
+            <table>
+                <thead><tr><th>Statement</th><th>True</th><th>False</th><th></th></tr></thead>
+                <tbody>
+                    <tr data-row="0" data-correct="true">
+                        <td>The ribosome's catalytic activity — forming peptide bonds — is carried out by its ribosomal RNA, not by its proteins, making the ribosome a ribozyme.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="1" data-correct="false">
+                        <td>The genetic code is degenerate, meaning each codon encodes multiple amino acids — for example, AUG codes for both methionine and leucine depending on context.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="2" data-correct="true">
+                        <td>Sickle cell disease results from a single nucleotide change in the beta-globin gene that substitutes valine for glutamic acid, causing hemoglobin to aggregate under low-oxygen conditions.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button class="widget-reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="vr-callout">
+        <div class="callout-label">ENGAGE VR — Translate a Protein at the Ribosome</div>
+        <p>In ENGAGE VR this week, you will translate a short mRNA sequence at an assembled ribosome. Load the mRNA into the small subunit, find the AUG start codon, and seat the initiator Met-tRNA in the P site. Then run three elongation cycles: for each cycle, bring in the correct aminoacyl-tRNA to the A site (using the genetic code table), transfer the growing polypeptide, and translocate. Finally, encounter the stop codon and release the polypeptide. Your VR snapshot should show: (1) the ribosome with A, P, and E sites labeled; (2) the mRNA threaded through the small subunit with at least one codon-anticodon pair highlighted; and (3) the growing polypeptide chain with at least three amino acids labeled by name.</p>
+    </div>
+
+    <div class="long-view">
+        <div class="long-view-label">Long View</div>
+        <div class="long-view-title">The Code, the Self, and What We Owe</div>
+        <p>Module 5 has traced the central dogma from DNA structure through replication, transcription, and now translation. The thread connecting all four lessons is the same: information flows from the genome, but its expression, use, and consequences are not neutral. They involve choices — choices made by scientists about credit and acknowledgment, choices made by engineers about what genomes to edit, choices made by consumers about what data to share and with whom.</p>
+        <p>The universality of the genetic code is the molecular record of shared ancestry. Every codon table, every ribosome, every aminoacyl-tRNA synthetase in every cell on this planet is a version of the same ancient machinery — maintained and transmitted faithfully across billions of years and trillions of generations. That continuity required responsibility at every step: accurate copying, faithful translation, honest transmission of the information that makes life possible.</p>
+        <p>Personal genomics puts a version of that responsibility in the hands of individuals who can now read part of their own instruction set. The question of what to do with that reading — what to share, what to act on, what to hold carefully — is not a question science can answer alone. It is a question about what you owe to the people whose genomes are partially yours, and what they owe to you. The central dogma ends at a protein. But the responsibilities it creates extend into every relationship you carry.</p>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer-main"><span class="teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div class="site-footer-sub">Module 5 &mdash; Genetics and Heredity &mdash; Week 11 Lesson 4</div>
+    <div class="site-footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+    const btn = e.target.closest('.ow-reflect .option-btn');
+    if (btn) {
+        const widget = btn.closest('.ow-reflect');
+        widget.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        btn.classList.add('selected');
+        const idx = btn.dataset.idx;
+        const resp = widget.querySelector(`.response-box[data-idx="${idx}"]`);
+        if (resp) resp.classList.add('visible');
+        return;
+    }
+    const checkBtn = e.target.closest('.ow-select .check-btn');
+    if (checkBtn) {
+        const row = checkBtn.closest('tr');
+        if (row.dataset.answered) return;
+        const correct = row.dataset.correct;
+        const val = checkBtn.dataset.val;
+        const isCorrect = val === correct;
+        checkBtn.classList.add(isCorrect ? 'correct' : 'incorrect');
+        const otherVal = val === 'true' ? 'false' : 'true';
+        const otherBtn = row.querySelector(`.check-btn[data-val="${otherVal}"]`);
+        if (!isCorrect && otherBtn) otherBtn.classList.add('correct');
+        const feedback = row.querySelector('.row-feedback');
+        if (feedback) feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect';
+        row.dataset.answered = 'true';
+        return;
+    }
+    const resetBtn = e.target.closest('.widget-reset');
+    if (resetBtn) {
+        const card = resetBtn.closest('.widget-card');
+        if (!card) return;
+        card.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        card.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        card.querySelectorAll('.check-btn').forEach(b => b.classList.remove('correct','incorrect'));
+        card.querySelectorAll('.row-feedback').forEach(f => f.textContent = '');
+        card.querySelectorAll('tr[data-answered]').forEach(r => delete r.dataset.answered);
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 14 · Lesson 2 — Punnett Squares | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-connection { background: #F0EBF8; border-left: 5px solid #7B52A6; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-connection .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A2280; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 14 · Lesson 2</div>
+  <div><span class="label">Topic:</span> Punnett Squares: Monohybrid and Dihybrid Crosses</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 14 · Lesson 2</div>
+  <h1>Mapping Probability: How a Simple Grid Reveals the Rules of Heredity</h1>
+  <p class="subtitle">The Punnett square does not tell you what will happen. It tells you what is likely to happen — and why. Learning to read it is learning to reason probabilistically about life.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Learning Objectives</h2>
+    <ul>
+      <li>I will be able to construct and interpret a Punnett square for a monohybrid cross, identifying genotypic and phenotypic ratios.</li>
+      <li>I will be able to use a test cross to determine the unknown genotype of an organism with a dominant phenotype.</li>
+      <li>I will be able to construct and interpret a Punnett square for a dihybrid cross and explain the 9:3:3:1 phenotypic ratio.</li>
+      <li>I will be able to explain why Punnett square ratios represent probabilities rather than guaranteed outcomes.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Organizing Probability: The Punnett Square</h2>
+    <p>A Punnett square is a tool for tracking the possible outcomes of a genetic cross. It does not add any new biology — it simply organizes the mathematical consequences of segregation and independent assortment in a way that makes them easy to count. The gametes one parent can produce are listed along the top; the gametes the other parent can produce are listed down the left side. Each cell is filled by combining the allele from the column header with the allele from the row header. The resulting genotype in each cell is one possible offspring, with equal probability.</p>
+    <p>The Punnett square works because fertilization is a random process: any sperm can fertilize any egg, with each combination equally likely. The grid makes all those combinations visible at once.</p>
+
+    <h3>How to Build One — Step by Step</h3>
+    <ol>
+      <li>Write the genotype of each parent and determine what gametes each can produce.</li>
+      <li>List one parent's gametes across the top of the grid (one per column).</li>
+      <li>List the other parent's gametes down the left side (one per row).</li>
+      <li>Fill each cell by combining the column allele and the row allele.</li>
+      <li>Count the genotypes and determine the genotypic ratio and phenotypic ratio.</li>
+    </ol>
+  </div>
+
+  <!-- SVG: dihybrid cross -->
+  <div class="visual-card">
+    <div class="visual-title">Dihybrid Cross: RrYy × RrYy — The 9:3:3:1 Ratio</div>
+    <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">
+      <rect width="700" height="420" fill="#F7F9FC" rx="8"/>
+
+      <!-- Title row / column headers -->
+      <rect x="140" y="10" width="130" height="30" fill="#0E1C42"/>
+      <text x="205" y="30" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">RY</text>
+      <rect x="270" y="10" width="130" height="30" fill="#0E1C42"/>
+      <text x="335" y="30" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">Ry</text>
+      <rect x="400" y="10" width="130" height="30" fill="#0E1C42"/>
+      <text x="465" y="30" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">rY</text>
+      <rect x="530" y="10" width="130" height="30" fill="#0E1C42"/>
+      <text x="595" y="30" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">ry</text>
+
+      <rect x="10" y="40" width="130" height="90" fill="#0E1C42"/>
+      <text x="75" y="90" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">RY</text>
+      <rect x="10" y="130" width="130" height="90" fill="#0E1C42"/>
+      <text x="75" y="180" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">Ry</text>
+      <rect x="10" y="220" width="130" height="90" fill="#0E1C42"/>
+      <text x="75" y="270" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">rY</text>
+      <rect x="10" y="310" width="130" height="90" fill="#0E1C42"/>
+      <text x="75" y="360" text-anchor="middle" fill="#55C8E8" font-weight="700" font-size="12">ry</text>
+
+      <!-- 16 cells: row 1 -->
+      <rect x="140" y="40" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="205" y="78" text-anchor="middle" fill="#1B6B3A" font-weight="700">RRYY</text>
+      <text x="205" y="96" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="270" y="40" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="335" y="78" text-anchor="middle" fill="#1B6B3A" font-weight="700">RRYy</text>
+      <text x="335" y="96" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="400" y="40" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="465" y="78" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYY</text>
+      <text x="465" y="96" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="530" y="40" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="595" y="78" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYy</text>
+      <text x="595" y="96" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <!-- row 2 -->
+      <rect x="140" y="130" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="205" y="168" text-anchor="middle" fill="#1B6B3A" font-weight="700">RRYy</text>
+      <text x="205" y="186" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="270" y="130" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="335" y="168" text-anchor="middle" fill="#1B6B3A" font-weight="700">RRyy</text>
+      <text x="335" y="186" text-anchor="middle" fill="#2196D0">round green</text>
+
+      <rect x="400" y="130" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="465" y="168" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYy</text>
+      <text x="465" y="186" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="530" y="130" width="130" height="90" fill="#E8F6FB" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="595" y="168" text-anchor="middle" fill="#2196D0" font-weight="700">Rryy</text>
+      <text x="595" y="186" text-anchor="middle" fill="#2196D0">round green</text>
+
+      <!-- row 3 -->
+      <rect x="140" y="220" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="205" y="258" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYY</text>
+      <text x="205" y="276" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="270" y="220" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="335" y="258" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYy</text>
+      <text x="335" y="276" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="400" y="220" width="130" height="90" fill="#FDF3E3" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="465" y="258" text-anchor="middle" fill="#7D4E0F" font-weight="700">rrYY</text>
+      <text x="465" y="276" text-anchor="middle" fill="#7D4E0F">wrinkled yellow</text>
+
+      <rect x="530" y="220" width="130" height="90" fill="#FDF3E3" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="595" y="258" text-anchor="middle" fill="#7D4E0F" font-weight="700">rrYy</text>
+      <text x="595" y="276" text-anchor="middle" fill="#7D4E0F">wrinkled yellow</text>
+
+      <!-- row 4 -->
+      <rect x="140" y="310" width="130" height="90" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="205" y="348" text-anchor="middle" fill="#1B6B3A" font-weight="700">RrYy</text>
+      <text x="205" y="366" text-anchor="middle" fill="#1B6B3A">round yellow</text>
+
+      <rect x="270" y="310" width="130" height="90" fill="#E8F6FB" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="335" y="348" text-anchor="middle" fill="#2196D0" font-weight="700">Rryy</text>
+      <text x="335" y="366" text-anchor="middle" fill="#2196D0">round green</text>
+
+      <rect x="400" y="310" width="130" height="90" fill="#FDF3E3" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="465" y="348" text-anchor="middle" fill="#7D4E0F" font-weight="700">rrYy</text>
+      <text x="465" y="366" text-anchor="middle" fill="#7D4E0F">wrinkled yellow</text>
+
+      <rect x="530" y="310" width="130" height="90" fill="#FDECEA" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="595" y="348" text-anchor="middle" fill="#7B241C" font-weight="700">rryy</text>
+      <text x="595" y="366" text-anchor="middle" fill="#7B241C">wrinkled green</text>
+    </svg>
+    <p style="font-size: 12px; color: #6B7A99; margin-top: 12px;">Green = round yellow (9); Blue = round green (3); Orange = wrinkled yellow (3); Red = wrinkled green (1). Ratio: 9:3:3:1.</p>
+  </div>
+
+  <div class="card">
+    <h2>The Test Cross: Revealing Hidden Genotypes</h2>
+    <p>When an organism shows the dominant phenotype, you cannot tell from appearance alone whether it is homozygous dominant (AA) or heterozygous (Aa) — both look the same. A <strong>test cross</strong> resolves this ambiguity. Cross the unknown organism with a homozygous recessive individual (aa).</p>
+    <ul>
+      <li><strong>If all offspring show the dominant phenotype:</strong> the unknown parent is very likely AA. Every offspring received an A allele from the dominant parent, masking the a from the homozygous recessive parent.</li>
+      <li><strong>If approximately half the offspring show the recessive phenotype:</strong> the unknown parent must be Aa. Half the gametes from the Aa parent carry a, and those gametes combine with the aa parent's a to produce aa offspring that show the recessive phenotype.</li>
+    </ul>
+    <p>Test crosses are used routinely in genetics and plant and animal breeding to establish the genotype of individuals before making breeding decisions. The logic is elegant: the homozygous recessive parent is genetically "transparent" — it contributes only recessive alleles and therefore cannot hide anything from the unknown parent.</p>
+
+    <h3>Why 9:3:3:1 in a Dihybrid Cross?</h3>
+    <p>The 9:3:3:1 ratio in a dihybrid cross is the direct mathematical consequence of independent assortment. Each gene sorts independently, so the probability calculations for each gene multiply. The probability of an offspring being round (R_) is 3/4; the probability of being yellow (Y_) is 3/4. The probability of being round AND yellow is 3/4 &times; 3/4 = 9/16. The probability of being round and green (R_yy) is 3/4 &times; 1/4 = 3/16. And so on. The 9:3:3:1 ratio is what independent assortment looks like from the outside.</p>
+  </div>
+
+  <div class="callout-connection callout">
+    <div class="callout-label">Cross-Discipline Connection: Genetics to Nature of Science (Unit 1)</div>
+    <p>Punnett squares are a model — a simplified representation of a real biological process. Like all models, they are useful because they reveal patterns, and limited because they make assumptions (random fertilization, equal viability of all genotypes, no selection). The discipline of knowing when a model applies and when it breaks down is one of the core habits of scientific thinking introduced in Unit 1. The Punnett square is an excellent model for simple Mendelian crosses; it becomes less accurate for polygenic traits, linked genes, or traits subject to strong selection. Knowing the model's assumptions is part of knowing the model.</p>
+  </div>
+
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A black Labrador retriever (Bb) is crossed with a yellow Labrador retriever (bb). In Labrador coat color, black (B) is dominant over yellow (b). Which Punnett square correctly predicts the offspring of this cross, and what phenotypic ratio do you expect?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">All four offspring will be black. Dominant alleles always outnumber recessive ones in any cross involving a heterozygote.</button>
+      <button data-idx="1">Half the offspring will be black (Bb) and half will be yellow (bb). The black parent contributes either B or b to each offspring; the yellow parent always contributes b. So half the offspring are Bb (black) and half are bb (yellow).</button>
+      <button data-idx="2">Three-quarters of the offspring will be black and one-quarter will be yellow, in the classic 3:1 Mendelian ratio.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. "Dominant" does not mean "more common in offspring." The gametes of the Bb parent are equally likely to carry B or b. Since the bb parent always contributes b, the offspring genotypes are Bb and bb in equal proportions. Dominance describes which phenotype is expressed in heterozygotes, not which genotype is more common.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. This is a testcross: a Bb individual crossed with bb. The Bb parent produces B and b gametes in equal proportions; the bb parent produces only b gametes. The offspring are therefore Bb (50%, black) and bb (50%, yellow). This is precisely the result that reveals the Bb parent is heterozygous rather than BB.</div>
+    <div class="reflect-response" id="reflect1-r2">The 3:1 ratio results from crossing two heterozygotes (Bb x Bb). In that cross, both parents produce B and b gametes equally, generating TT, Tb, Tb, and bb offspring (three black to one yellow). But this cross is Bb x bb, which is a testcross. Only the Bb parent produces both B and b gametes; the bb parent produces only b. The result is 1:1, not 3:1.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>A test cross involves crossing an organism of unknown genotype with a homozygous recessive individual.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>In a dihybrid cross between RrYy and RrYy, offspring with the genotype rrYY would show the round yellow phenotype.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>The 9:3:3:1 phenotypic ratio in a dihybrid cross is a direct mathematical consequence of the two genes sorting independently into gametes.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="widget-reset" data-target="check1">Reset</button>
+  </div>
+
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Dihybrid Cross Construction</div>
+    <p>In this VR session, you will construct the dihybrid cross RrYy x RrYy in three dimensions. Begin by placing four gamete IFX for each parent (RY, Ry, rY, ry) and labeling each with a sticky note. Then build the 4x4 Punnett grid using Whiteboard IFX, filling in each of the 16 cells with the correct genotype. Color-code the cells on the whiteboard: green for round yellow, blue for round green, orange for wrinkled yellow, and red for wrinkled green. When complete, use the Whiteboard's draw function to add the 9:3:3:1 tally at the bottom. Capture a spatial recording of your completed grid and narrate the ratio, explaining what "independent assortment" means in terms of what the gametes actually show.</p>
+  </div>
+
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>Probability and Life</h2>
+    <p>Punnett squares are, fundamentally, a tool for thinking probabilistically about inheritance. And probability is one of the most counterintuitive — and one of the most important — forms of reasoning in science. We are wired to expect predictable outcomes from identifiable causes. When two Tt plants cross, we want to know which offspring will be tall and which will be short. The honest answer is: you cannot know in advance. You can know the probabilities. In a large enough sample, those probabilities become reliable predictions. In any individual case, chance is real.</p>
+    <p>Human genetics uses exactly this reasoning in genetic counseling. When two carriers of a recessive condition (Aa) have children, each child has a 1/4 probability of being affected. That is not a guarantee. It is a probability — honest about what biology actually determines and what it does not. Understanding the difference between a probability and a certainty is part of what it means to reason well about the biological world.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 14 &middot; Lesson 2</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? 'Correct' : 'Not quite. See reading.';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected', 'correct', 'wrong'));
+    container.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    container.querySelectorAll('tr[data-answered]').forEach(r => {
+      delete r.dataset.answered;
+      r.querySelectorAll('.row-feedback').forEach(f => { f.textContent = ''; f.classList.remove('visible'); });
+    });
+  }
+});
+</script>
+</body>
+</html>

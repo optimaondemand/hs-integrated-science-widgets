@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!-- Lesson 1.4 — Scientific Models and Evidence -->
+<!-- Module 1: Nature of Science | Week 1 | Standards: SC.912.N.1.4, SC.912.N.1.7, SC.912.N.3.5 -->
+<!-- Virtue: Wonder | GitHub-deployed interactive lesson — NOT a Canvas RCE paste -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integrated Science &mdash; Lesson 1.4: Scientific Models and Evidence</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+    .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; margin-bottom: 10px; }
+    .ow-flip .ow-flip-back { display: none; color: #1a2340; }
+    .ow-flip.flipped .ow-flip-front { display: none; }
+    .ow-flip.flipped .ow-flip-back { display: block; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- HEADER -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" />
+        </div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- METADATA STRIP -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 12px; color: #666;">Nature of Science</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Lesson 1.4</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Scientific Models and Evidence</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Nature of Science</div>
+    </div>
+</div>
+
+<!-- BODY -->
+<div style="padding: 24px 34px;">
+
+    <!-- Title strip -->
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Lesson 1.4</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Scientific Models and Evidence</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+    </div>
+
+    <!-- Today's Focus -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">A map is not the territory. So why do we use maps?</div>
+        <div style="font-size: 18px; color: #1a2340; line-height: 1.65;">Models are everywhere in science: diagrams, equations, simulations, physical replicas. None of them is the thing itself. All of them are useful precisely because they are not the thing itself. In this final lesson of Module 1, you will learn what makes a model good, what makes it limited, and how to evaluate whether the evidence behind a scientific claim is worth trusting. These are the skills that will serve you in every remaining module of this course.</div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> describe four types of scientific models and give a real-world example of each.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> identify at least one limitation of a given scientific model.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> apply four criteria to evaluate the reliability of a scientific claim.</div>
+        </div>
+    </div>
+
+    <!-- Materials -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Science notebook or journal and a pen</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Reading 4 completed (Scientific Models and Evidence)</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">ENGAGE VR headset or desktop client (for the VR session)</div>
+        </div>
+    </div>
+
+    <!-- PART 1: What Models Are For -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 1 &middot; WHAT MODELS ARE FOR</div>
+
+        <!-- Reflective check-in: flip cards -->
+        <div class="optima-widget">
+            <div class="widget-kicker">&#9889; TAP TO REVEAL &mdash; Four types of scientific models. Tap each card to see the definition.</div>
+            <div class="ow-flip" tabindex="0">
+                <div class="ow-flip-front" style="font-size: 18px; color: #0E1C42; font-weight: bold;">Physical Model</div>
+                <div class="ow-flip-back"><strong style="color: #0E1C42;">Physical Model:</strong> A three-dimensional representation of a system or object. Example: a plastic model of a DNA double helix, or a scale model of the solar system.</div>
+            </div>
+            <div class="ow-flip" tabindex="0">
+                <div class="ow-flip-front" style="font-size: 18px; color: #0E1C42; font-weight: bold;">Conceptual Model</div>
+                <div class="ow-flip-back"><strong style="color: #0E1C42;">Conceptual Model:</strong> A description or diagram showing how parts of a system relate to each other. Example: a diagram of the water cycle showing evaporation, condensation, and precipitation.</div>
+            </div>
+            <div class="ow-flip" tabindex="0">
+                <div class="ow-flip-front" style="font-size: 18px; color: #0E1C42; font-weight: bold;">Mathematical Model</div>
+                <div class="ow-flip-back"><strong style="color: #0E1C42;">Mathematical Model:</strong> An equation or set of equations expressing quantitative relationships in a system. Example: F = ma, expressing the relationship between force, mass, and acceleration.</div>
+            </div>
+            <div class="ow-flip" tabindex="0">
+                <div class="ow-flip-front" style="font-size: 18px; color: #0E1C42; font-weight: bold;">Computer Model</div>
+                <div class="ow-flip-back"><strong style="color: #0E1C42;">Computer Model (Simulation):</strong> A digital model that runs scenarios quickly and repeatedly. Example: climate simulations that model how atmospheric CO2 concentration affects global temperatures over decades.</div>
+            </div>
+            <button class="widget-reset">Reset all cards</button>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">Why Every Model Falls Short</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Every model simplifies reality, which means every model has blind spots. A plastic DNA model shows the double-helix shape beautifully but is millions of times too large; the actual molecule is invisible to the naked eye. A climate simulation cannot model every water molecule in every cloud. A diagram of the water cycle cannot explain why water evaporates at the molecular level.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Understanding what a model cannot show is as important as understanding what it can show. A scientist who mistakes the model for the real thing is in danger of drawing conclusions the model does not actually support. This is one of the most common errors in both science and public discussion of science.</p>
+
+        <!-- History callout: evolving atomic models -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128161; HISTORY OF SCIENCE &mdash; THE ATOM AS A MOVING TARGET</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">The history of atomic theory is a history of models: each one replaced not because it was useless, but because a better one became available. John Dalton imagined the atom as a solid, indivisible sphere (a billiard ball model) in the early 1800s. J.J. Thomson discovered the electron in 1897 and proposed a &ldquo;plum pudding&rdquo; model: a positively charged mass with electrons embedded throughout. Ernest Rutherford&rsquo;s gold foil experiment in 1909 showed that positive charge was concentrated in a tiny nucleus; his planetary model replaced Thomson&rsquo;s. Niels Bohr refined the model further in 1913 to show electrons in defined energy levels. The modern quantum mechanical model, developed through the 1920s, replaced the planetary orbits with probability clouds. Each model was an improvement on the last, and each revealed something the previous one could not. The atoms you will study in Module 2 are not Dalton&rsquo;s billiard balls, but you will understand the quantum model better for knowing why the billiard balls had to be abandoned.</div>
+        </div>
+    </div>
+
+    <!-- PART 2: Creativity and Evidence Evaluation -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 2 &middot; CREATIVITY IN SCIENCE AND EVALUATING EVIDENCE</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">Science Is Not a Machine</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">There is a persistent myth that science is a purely mechanical procedure: follow the steps, get the answer. The steps (the methods) are real and important. But what goes in before the steps is imagination. To propose a model of the atom before you can see one, to hypothesize that tiny invisible creatures cause disease before any germ-detection instrument exists, to suggest that the continents were once joined before any GPS could measure plate motion: these required creative leaps. The discipline of science then subjects those leaps to evidence. But the leap itself is not algorithmic.</p>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">This is why wonder matters. A scientist who is not genuinely curious about what might be true will not generate the creative hypotheses that evidence can then test. The poet Keats wrote about &ldquo;negative capability&rdquo;: the capacity to remain in uncertainty, mystery, and doubt without irritably reaching after certainty. Keats was describing a quality in poets. But it also describes the best scientists: they can sit with a question long enough to ask it the right way before demanding an answer.</p>
+
+        <!-- Contemporary research callout -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 8px;">&#128161; SCIENCE TODAY &mdash; OPEN SCIENCE AND SHARED DATA</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">Scientists are currently developing new norms around how research data is shared. The open science movement advocates for making raw data, methods, and results publicly available so that other researchers can verify findings, build on them, and catch errors. Major journals and funding agencies increasingly require data-sharing as a condition of publication. Researchers are also exploring preregistration: publicly posting the design of a study before collecting data, so that the analysis cannot be changed retroactively to fit a preferred result. These are not admissions that science is broken. They are illustrations of science actively correcting itself, which is exactly what science is supposed to do.</div>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">Evaluating Scientific Claims: Four Questions</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Not all information labeled &ldquo;scientific&rdquo; deserves equal confidence. Before accepting a scientific claim, ask four questions.</p>
+
+        <!-- Four-question visual -->
+        <div style="border: 1px solid #D0D9E8; border-radius: 10px; overflow: hidden; margin: 14px 0;">
+            <div style="background: #0E1C42; padding: 10px 18px;"><div style="font-size: 13px; color: #55C8E8; letter-spacing: 0.5px;">FOUR QUESTIONS FOR ANY SCIENTIFIC CLAIM</div></div>
+            <div style="padding: 0;">
+                <div style="padding: 14px 18px; border-bottom: 1px solid #D0D9E8; display: flex; gap: 14px; align-items: flex-start;">
+                    <div style="min-width: 28px; height: 28px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 14px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+                    <div><strong style="color: #0e1c42;">Peer review:</strong> <span style="font-size: 16px; color: #1a2340; line-height: 1.6;">Has this been reviewed by other experts and published in a reputable scientific journal?</span></div>
+                </div>
+                <div style="padding: 14px 18px; border-bottom: 1px solid #D0D9E8; display: flex; gap: 14px; align-items: flex-start; background: #F4F6FA;">
+                    <div style="min-width: 28px; height: 28px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 14px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+                    <div><strong style="color: #0e1c42;">Source reliability:</strong> <span style="font-size: 16px; color: #1a2340; line-height: 1.6;">Is the claim coming from a research institution, a government scientific agency, or a recognized scientific body?</span></div>
+                </div>
+                <div style="padding: 14px 18px; border-bottom: 1px solid #D0D9E8; display: flex; gap: 14px; align-items: flex-start;">
+                    <div style="min-width: 28px; height: 28px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 14px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+                    <div><strong style="color: #0e1c42;">Sample size and replication:</strong> <span style="font-size: 16px; color: #1a2340; line-height: 1.6;">Does the study involve enough subjects? Have independent researchers replicated the results?</span></div>
+                </div>
+                <div style="padding: 14px 18px; display: flex; gap: 14px; align-items: flex-start; background: #F4F6FA;">
+                    <div style="min-width: 28px; height: 28px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 14px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">4</div>
+                    <div><strong style="color: #0e1c42;">Conflict of interest:</strong> <span style="font-size: 16px; color: #1a2340; line-height: 1.6;">Does the researcher or funder have a financial stake in the outcome?</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cross-discipline callout -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 14px 20px; margin: 14px 0;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 8px;">&#128279; CONNECTION ACROSS THE COURSE</div>
+            <div style="font-size: 17px; color: #0E1C42; line-height: 1.6;">You will encounter models throughout this course. In Module 2, the Bohr model of the atom is a conceptual model with real limitations. In Module 4, diagrams of the cell cycle are conceptual models. In Module 7, food web diagrams are conceptual models of ecosystem energy flow. In Module 10, cosmological maps of the universe are our best models of something we cannot directly observe. Every time you encounter a model, your first question should be: what does this show? Your second question should always be: what does this leave out?</div>
+        </div>
+    </div>
+
+    <!-- PART 3: Evaluative widget -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 3 &middot; EVALUATE THE CLAIM</div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 16px 0;">Apply the four-question framework to evaluate these scientific claims. For each one, identify the strongest reason to be cautious about the claim.</p>
+
+        <div class="optima-widget ow-select">
+            <div class="widget-kicker">&#9889; TRY IT &mdash; EVALUATE THE EVIDENCE</div>
+            <div class="widget-question">What is the most important concern about each claim?</div>
+
+            <div class="widget-row" data-correct="2" data-fb="Correct. A study with only 12 participants is far too small to support a claim this broad. 'People' implies a general population; 12 individuals cannot represent it." data-hint="Look at the number of participants. Is 12 a large enough sample to draw conclusions about people in general?">
+                <div class="widget-row-prompt">1. A company publishes a study claiming its supplement boosts memory. The study included 12 participants and was not peer-reviewed.</div>
+                <div class="widget-options">
+                    <button data-choice="0">The supplement may be dangerous</button>
+                    <button data-choice="1">Peer review is not required for nutrition research</button>
+                    <button data-choice="2">The sample size is too small and it was not peer-reviewed</button>
+                    <button data-choice="3">The company's data is probably accurate</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="3" data-fb="Correct. The company that sells the product has a financial stake in a positive outcome. This conflict of interest does not prove the data is wrong, but it is the most important reason to look for independent replication before accepting the claim." data-hint="Who conducted the study, and what do they gain from a positive result?">
+                <div class="widget-row-prompt">2. A pharmaceutical company funds a large, peer-reviewed study showing its new drug is effective. The study was conducted entirely by the company's own researchers.</div>
+                <div class="widget-options">
+                    <button data-choice="0">Peer review makes the study trustworthy regardless of who funded it</button>
+                    <button data-choice="1">Large sample size compensates for any other concerns</button>
+                    <button data-choice="2">The study should have been published in an open-access journal</button>
+                    <button data-choice="3">The funder has a financial conflict of interest; independent replication is needed</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <!-- Evidence evaluation activity -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin: 18px 0;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 10px;">&#9997;&#65039; IN YOUR NOTEBOOK &middot; 7 min</div>
+            <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 10px;">Think of a scientific claim you have heard in the past year (from any source: news, social media, a teacher, a family member). Write 3&ndash;4 sentences applying the four-question framework to that claim. What do you know about its peer review status, source reliability, sample size, and potential conflicts of interest? What would you need to know before fully trusting it?</div>
+        </div>
+    </div>
+
+    <!-- VR Session -->
+    <div style="background: #E8F7EE; border-left: 5px solid #2A9D5C; border-top: 3px solid #48C78E; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #1A6B3D; margin-bottom: 12px;">&#127381; YOUR VR SESSION THIS LESSON</div>
+        <div style="font-size: 20px; color: #0e1c42; margin-bottom: 10px; font-weight: bold;">Model Exploration and Critique</div>
+        <div style="font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 12px;">In ENGAGE VR, you will examine a 3D scientific model, then record both what it shows and what it cannot show. This is the final VR session of Module 1 and will contribute directly to your Module 1 VR snapshot submission.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 8px;"><strong>What you will do:</strong></div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">1. Join the Session at the Session ID your teacher provides in the Molecular Science Location (or a Location containing 3D scientific model IFX).</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">2. Locate the atomic or molecular model IFX placed in the Location. Examine it from multiple angles. Use the 3D Pen IFX to circle or highlight two features the model makes visible.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">3. Place two Sticky Note IFX next to the model: one labeled &ldquo;WHAT THIS SHOWS&rdquo; and one labeled &ldquo;WHAT THIS CANNOT SHOW.&rdquo; Write at least one item under each label.</div>
+        <div style="font-size: 16px; color: #1a2340; line-height: 1.65; margin-bottom: 6px; padding-left: 14px;">4. Also retrieve your Sticky Note IFX from Lesson 1.1 (your observation and inference notes). Take a final snapshot that includes all four Sticky Note IFX from the module. This is the raw material for your Module 1 VR snapshot.</div>
+        <div style="font-size: 15px; color: #1A6B3D; margin-top: 10px; font-style: italic;">Estimated time in VR: 25&ndash;30 minutes. This session completes your Module 1 VR exploration.</div>
+    </div>
+
+    <!-- What You'll Do Next -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Assignment 1.4: Model Evaluation</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Identify and describe two scientific models from this lesson or from your own experience. For each: name the model type, describe what it shows, and describe one significant limitation. Include your VR snapshot from the module. Submit in Canvas.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; CLOSING MODULE 1</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">You have completed the first module of Integrated Science, and you have done something harder than memorizing facts: you have learned how science works. You know how to tell a scientific question from a non-scientific one, how to structure an investigation to answer it, how to distinguish a theory from a law, and how to look at a model with clear eyes about what it can and cannot show. These are not skills you will use only in science class. They are skills you will need every time you read a headline, evaluate a claim, or try to understand something about the world that no one has fully explained to you yet. The rest of this course is built on this foundation. Wonder is where it starts. Follow where it leads.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson 1.4 &middot; Scientific Models and Evidence</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
+
+</body>
+</html>

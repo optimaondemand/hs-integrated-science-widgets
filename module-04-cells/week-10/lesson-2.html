@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 10 Lesson 2 — Pyruvate Oxidation and the Krebs Cycle | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; line-height: 1.6; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-circle { width: 56px; height: 56px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-circle img { width: 52px; height: 42px; object-fit: contain; }
+  .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+  .site-header .course-name { margin-left: auto; font-size: 22px; color: #fff; font-weight: 700; letter-spacing: 0.06em; }
+  .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+  .meta-bar .cell { flex: 1 1 auto; padding: 10px 20px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-bar .cell:last-child { border-right: none; }
+  .meta-bar .cell strong { font-weight: 700; }
+  .meta-bar .cell span { color: #6B7A99; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); padding: 48px 40px 40px; }
+  .lesson-hero .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 36px; color: #fff; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+  .lesson-hero .sub { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.65; }
+  .lesson-hero .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .lesson-hero .tag { background: rgba(85,200,232,0.18); border: 1px solid rgba(85,200,232,0.45); color: #55C8E8; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.06em; }
+  .main { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+  .section { background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(14,28,66,0.07); padding: 32px 36px; margin-bottom: 28px; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-history .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2196D0; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-history p { font-size: 14px; color: #1A3A5C; line-height: 1.7; margin-bottom: 10px; }
+  .callout-history p:last-child { margin-bottom: 0; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 24px; }
+  .callout-vr .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-vr p { font-size: 14px; color: #1A3A2C; line-height: 1.7; }
+  h2 { font-size: 22px; color: #0E1C42; font-weight: 800; margin-bottom: 16px; }
+  h3 { font-size: 17px; color: #0E1C42; font-weight: 700; margin: 20px 0 10px; }
+  p { font-size: 15px; color: #1A202C; line-height: 1.75; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  .visual-card { background: #EEF1F8; border-radius: 12px; padding: 28px; }
+  .visual-card .vc-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #6B7A99; text-transform: uppercase; margin-bottom: 14px; }
+  .ow-reflect { background: #fff; border: 2px solid #E2E6EF; border-radius: 12px; padding: 24px 28px; }
+  .ow-reflect .prompt { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 16px; }
+  .ow-reflect .opts { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn { background: #F7F9FC; border: 2px solid #C8D0E0; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; font-weight: 700; }
+  .reflect-response { margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; display: none; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .ans-btn { border: 2px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; background: #F7F9FC; font-family: inherit; transition: border-color .15s, background .15s; margin-right: 6px; }
+  .ow-select .ans-btn:hover { border-color: #55C8E8; }
+  .ow-select .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A3A2C; font-weight: 700; }
+  .ow-select .ans-btn.incorrect { background: #FEE; border-color: #C0392B; color: #7A1A1A; }
+  .ow-select .feedback { font-size: 12px; margin-top: 6px; display: none; font-weight: 600; }
+  .ow-select .feedback.visible { display: block; }
+  .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 5px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; font-family: inherit; margin-top: 14px; }
+  .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+  .long-view { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); border-radius: 12px; padding: 32px 36px; color: #fff; }
+  .long-view .lv-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .long-view h2 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+  .long-view p { color: rgba(255,255,255,0.85); font-size: 15px; line-height: 1.75; margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 5px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 3px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 10, Lesson 2 &mdash; Instructor / Preview View</div>
+
+<header class="site-header">
+  <div class="logo-circle">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="school-name">Optima Academy Online</div>
+    <div class="school-tag">An Education Experience Company</div>
+  </div>
+  <div class="course-name">INTEGRATED SCIENCE</div>
+</header>
+
+<div class="meta-bar">
+  <div class="cell"><strong>Q1 &middot; Module 4</strong> <span>/ Cells</span></div>
+  <div class="cell"><strong>Week 10 &middot; Lesson 2</strong></div>
+  <div class="cell"><span>Topic:</span> <strong>Pyruvate Oxidation and the Krebs Cycle</strong></div>
+  <div class="cell"><span>Virtue:</span> <strong>Self-government</strong></div>
+</div>
+
+<div class="lesson-hero">
+  <div class="eyebrow">Week 10 &middot; Lesson 2</div>
+  <h1>The Cycle That Powers the World:<br>Pyruvate Oxidation and the Krebs Cycle</h1>
+  <p class="sub">Hans Krebs mapped the cycle in 1937 — and had his paper rejected by <em>Nature</em>. Within two decades it was recognized as one of the central discoveries of biochemistry. The cycle he found is not just an energy pathway; it is a molecular accounting system that strips electrons from carbon and ships them to the cell's main ATP factory.</p>
+  <div class="tags">
+    <span class="tag">Pyruvate Oxidation</span>
+    <span class="tag">Krebs Cycle</span>
+    <span class="tag">Acetyl-CoA</span>
+    <span class="tag">NADH / FADH₂</span>
+    <span class="tag">Hans Krebs</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- History callout -->
+  <div class="section">
+    <div class="callout-history">
+      <div class="callout-label">History of Science</div>
+      <p><strong>Hans Krebs and the Rejected Paper (1937).</strong> In 1937, Hans Krebs — then a refugee biochemist who had fled Nazi Germany for England — submitted his discovery of the citric acid cycle to the journal <em>Nature</em>. The editors rejected it within a week, saying they had more material than they could publish. Krebs resubmitted to the smaller journal <em>Enzymologia</em>, where it was accepted and published. The rejection did not diminish the discovery: within a few years the citric acid cycle was recognized as a central hub of metabolism, the pathway through which the carbon from virtually every organic molecule — not just glucose, but fats and amino acids too — is ultimately oxidized. Krebs received the Nobel Prize in Physiology or Medicine in 1953.</p>
+      <p>The Krebs cycle story is frequently cited as evidence that peer review is imperfect and that editorial gatekeeping can miss transformative work. But it is also a story about persistence: Krebs had already been forced out of his country and his first academic position. He continued working. A rejection from the leading journal in the world did not stop him. The cycle that bears his name now appears in every biology textbook on Earth.</p>
+    </div>
+
+    <h2>From Pyruvate to Acetyl-CoA: The Bridge</h2>
+    <p>Pyruvate, the product of glycolysis, cannot enter the Krebs cycle directly. It must first be converted to <strong>acetyl-CoA</strong> in the mitochondrial matrix through a multi-step process called pyruvate oxidation (the pyruvate dehydrogenase reaction). In this reaction, one carbon is removed as CO₂, electrons are transferred to NAD⁺ (making NADH), and the remaining 2-carbon acetyl group is attached to coenzyme A to form acetyl-CoA.</p>
+    <p>This bridge reaction is irreversible: once pyruvate is committed to acetyl-CoA, the cell cannot reverse the reaction to recover pyruvate. This is a regulatory checkpoint — the cell is committing to aerobic energy extraction. Per glucose: 2 pyruvate → 2 acetyl-CoA + 2 CO₂ + 2 NADH.</p>
+
+    <h2>The Krebs Cycle</h2>
+    <p>Each acetyl-CoA (2C) enters the Krebs cycle by combining with oxaloacetate (4C) to form citrate (6C). Through eight enzyme-catalyzed steps, the 6-carbon citrate is progressively oxidized: two carbons are released as CO₂, electrons are stripped and packaged into NADH and FADH₂, a small amount of ATP is produced directly, and the 4-carbon oxaloacetate is regenerated — ready to accept the next acetyl-CoA.</p>
+    <p>Per turn of the cycle: 3 NADH, 1 FADH₂, 1 ATP, 2 CO₂. Because each glucose produces 2 acetyl-CoA, the cycle turns twice per glucose, yielding: 6 NADH, 2 FADH₂, 2 ATP, 4 CO₂. After glycolysis (2 NADH, 2 ATP) and pyruvate oxidation (2 NADH), the running total from these three stages is 10 NADH, 2 FADH₂, 4 ATP — with all 6 carbons of glucose now fully released as CO₂.</p>
+  </div>
+
+  <!-- Visual card: Krebs cycle diagram SVG -->
+  <div class="section">
+    <div class="visual-card">
+      <div class="vc-label">Visual — The Krebs Cycle (per turn)</div>
+      <svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Roboto,Arial,sans-serif">
+        <rect width="760" height="360" fill="#EEF1F8" rx="10"/>
+
+        <!-- Central cycle circle -->
+        <circle cx="380" cy="185" r="100" fill="none" stroke="#0E1C42" stroke-width="3" stroke-dasharray="8 4" opacity="0.3"/>
+        <text x="380" y="180" text-anchor="middle" font-size="14" font-weight="800" fill="#0E1C42">KREBS</text>
+        <text x="380" y="197" text-anchor="middle" font-size="14" font-weight="800" fill="#0E1C42">CYCLE</text>
+        <text x="380" y="213" text-anchor="middle" font-size="11" fill="#6B7A99">2× per glucose</text>
+
+        <!-- Acetyl-CoA input (left) -->
+        <rect x="30" y="160" width="130" height="42" rx="8" fill="#0E1C42"/>
+        <text x="95" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Acetyl-CoA (2C)</text>
+        <text x="95" y="193" text-anchor="middle" font-size="11" fill="#9DC8E8">from pyruvate oxidation</text>
+        <defs>
+          <marker id="a1" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#0E1C42"/></marker>
+          <marker id="a2" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#C7922C"/></marker>
+          <marker id="a3" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#2A9D5C"/></marker>
+          <marker id="a4" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B7A99"/></marker>
+        </defs>
+        <line x1="160" y1="181" x2="275" y2="181" stroke="#0E1C42" stroke-width="2.5" marker-end="url(#a1)"/>
+
+        <!-- OAA entry point (left of cycle) -->
+        <rect x="250" y="158" width="60" height="46" rx="8" fill="#1A3A6B"/>
+        <text x="280" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">OAA</text>
+        <text x="280" y="191" text-anchor="middle" font-size="10" fill="#9DC8E8">(4C)</text>
+
+        <!-- Citrate (top) -->
+        <rect x="330" y="50" width="100" height="38" rx="8" fill="#55C8E8"/>
+        <text x="380" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0E1C42">Citrate (6C)</text>
+        <text x="380" y="82" text-anchor="middle" font-size="10" fill="#0E1C42">entry point</text>
+        <line x1="310" y1="168" x2="360" y2="92" stroke="#0E1C42" stroke-width="2" marker-end="url(#a1)"/>
+
+        <!-- CO₂ output 1 (top right) -->
+        <text x="500" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#C0392B">CO₂</text>
+        <line x1="430" y1="88" x2="486" y2="95" stroke="#C0392B" stroke-width="2" stroke-dasharray="5 3"/>
+
+        <!-- NADH top right -->
+        <rect x="510" y="80" width="90" height="32" rx="7" fill="#2A9D5C"/>
+        <text x="555" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NADH ×1</text>
+        <line x1="500" y1="103" x2="512" y2="103" stroke="#2A9D5C" stroke-width="2" marker-end="url(#a3)"/>
+
+        <!-- Right side: isocitrate → α-ketoglutarate -->
+        <rect x="520" y="148" width="110" height="38" rx="8" fill="#1A3A6B"/>
+        <text x="575" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">α-ketoglutarate</text>
+        <text x="575" y="177" text-anchor="middle" font-size="10" fill="#9DC8E8">(5C)</text>
+        <line x1="430" y1="88" x2="523" y2="150" stroke="#6B7A99" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+        <!-- CO₂ output 2 (right) -->
+        <text x="660" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#C0392B">CO₂</text>
+        <line x1="630" y1="167" x2="645" y2="167" stroke="#C0392B" stroke-width="2" stroke-dasharray="5 3"/>
+
+        <!-- NADH right -->
+        <rect x="630" y="148" width="90" height="32" rx="7" fill="#2A9D5C"/>
+        <text x="675" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NADH ×1</text>
+
+        <!-- Succinyl-CoA (bottom right) -->
+        <rect x="510" y="238" width="120" height="38" rx="8" fill="#1A3A6B"/>
+        <text x="570" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Succinyl-CoA (4C)</text>
+        <text x="570" y="268" text-anchor="middle" font-size="10" fill="#9DC8E8"></text>
+        <line x1="575" y1="186" x2="575" y2="238" stroke="#6B7A99" stroke-width="2" marker-end="url(#a4)"/>
+
+        <!-- ATP bottom right -->
+        <rect x="630" y="238" width="80" height="32" rx="7" fill="#C7922C"/>
+        <text x="670" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ATP ×1</text>
+        <line x1="630" y1="254" x2="632" y2="254" stroke="#C7922C" stroke-width="2" marker-end="url(#a2)"/>
+
+        <!-- Succinate (bottom) -->
+        <rect x="330" y="292" width="100" height="38" rx="8" fill="#1A3A6B"/>
+        <text x="380" y="310" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Succinate (4C)</text>
+        <line x1="510" y1="257" x2="435" y2="295" stroke="#6B7A99" stroke-width="2" marker-end="url(#a4)"/>
+
+        <!-- FADH₂ bottom -->
+        <rect x="240" y="292" width="86" height="32" rx="7" fill="#2A9D5C"/>
+        <text x="283" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">FADH₂ ×1</text>
+        <line x1="330" y1="308" x2="330" y2="308" stroke="#2A9D5C" stroke-width="2" marker-end="url(#a3)"/>
+
+        <!-- Fumarate/Malate back to OAA -->
+        <line x1="330" y1="295" x2="290" y2="210" stroke="#6B7A99" stroke-width="2" marker-end="url(#a4)"/>
+
+        <!-- NADH bottom left -->
+        <rect x="115" y="268" width="90" height="32" rx="7" fill="#2A9D5C"/>
+        <text x="160" y="288" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NADH ×1</text>
+        <line x1="280" y1="278" x2="208" y2="280" stroke="#2A9D5C" stroke-width="2" stroke-dasharray="4 3"/>
+
+        <!-- Per-turn summary box -->
+        <rect x="30" y="268" width="80" height="72" rx="8" fill="#fff" stroke="#E2E6EF" stroke-width="1.5"/>
+        <text x="70" y="285" text-anchor="middle" font-size="10" font-weight="800" fill="#0E1C42">PER TURN</text>
+        <text x="70" y="300" text-anchor="middle" font-size="11" fill="#2A9D5C">3 NADH</text>
+        <text x="70" y="315" text-anchor="middle" font-size="11" fill="#2A9D5C">1 FADH₂</text>
+        <text x="70" y="329" text-anchor="middle" font-size="11" fill="#C7922C">1 ATP</text>
+        <text x="70" y="343" text-anchor="middle" font-size="11" fill="#C0392B">2 CO₂</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Core content -->
+  <div class="section">
+    <h2>Why the Krebs Cycle Matters</h2>
+    <p>The Krebs cycle's primary function is not to make ATP — it makes only 2 ATP per glucose directly. Its real function is to strip electrons from the carbons of acetyl-CoA and load them onto electron carriers (NADH and FADH₂) that can deliver them to the ETC. In this sense, the Krebs cycle is a preparation stage: it converts the chemical energy stored in carbon-carbon bonds into the form (high-energy electrons on carrier molecules) that the ETC is designed to harvest.</p>
+    <p>The cycle is also a metabolic crossroads. Intermediates of the Krebs cycle serve as starting materials for amino acid synthesis, fatty acid synthesis, and other biosynthetic pathways. The cycle is not only for energy extraction; it is also a source of carbon skeletons for building molecules the cell needs. This dual role — energy harvest and biosynthetic supply — is one reason the Krebs cycle is so central to metabolism.</p>
+    <h3>Why the Cycle Must Keep Running</h3>
+    <p>The Krebs cycle is self-regenerating: oxaloacetate is consumed at the start and regenerated at the end. This means the cycle can run continuously as long as acetyl-CoA is supplied. However, if intermediates are diverted to biosynthesis, the cycle could become depleted. Cells maintain the cycle by using <strong>anaplerotic reactions</strong> — reactions that replenish cycle intermediates — so the cycle continues running even when its components are being drawn off for other purposes.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="section">
+    <h2>Reflect</h2>
+    <div class="ow-reflect" id="reflect-1">
+      <div class="prompt">The Krebs cycle produces only 2 ATP per glucose directly, yet it is called the "central hub" of aerobic metabolism. What best explains this apparent mismatch?</div>
+      <div class="opts">
+        <button class="opt-btn" data-idx="0">The Krebs cycle's ATP yield is understated because it also counts the ATP from glycolysis, making the total higher than it appears.</button>
+        <button class="opt-btn" data-idx="1">The Krebs cycle's value is not its direct ATP output but the 8 electron carriers (6 NADH + 2 FADH₂) it produces per glucose — these are the fuel that drives the ETC, which produces the large majority of ATP.</button>
+        <button class="opt-btn" data-idx="2">The Krebs cycle is called central because it is the longest pathway — it has more steps than glycolysis — so it must produce more energy overall.</button>
+      </div>
+      <div class="reflect-response" id="rr-1-0">This conflates separate stages. The 2 ATP from the Krebs cycle and the 2 from glycolysis are indeed both counted in the total, but that's not the explanation for why the Krebs cycle is called central. Its importance comes from what it produces beyond those 2 ATP — the electron carriers that power the ETC.</div>
+      <div class="reflect-response" id="rr-1-1">Exactly. The ATP from the Krebs cycle is almost incidental. The cycle's real job is electron extraction: stripping hydrogen atoms from carbon molecules and loading them onto NAD⁺ and FAD. Those 10 electron carriers (8 from Krebs + 2 from pyruvate oxidation) then deliver their electrons to the ETC, where each NADH generates ~2.5 ATP and each FADH₂ generates ~1.5 ATP. The Krebs cycle's modest 2 ATP unlock about 26 more from the ETC.</div>
+      <div class="reflect-response" id="rr-1-2">Number of steps is not related to energy yield — many long pathways produce very little ATP. The Krebs cycle's central status comes from what its products do downstream, not from its length or its direct ATP output.</div>
+    </div>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="section">
+    <h2>Check Understanding</h2>
+    <div class="ow-select" id="check-1">
+      <table>
+        <thead><tr><th>Question</th><th>Answer</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Pyruvate oxidation converts pyruvate into acetyl-CoA and releases CO₂.</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="0">True</button>
+              <button class="ans-btn" data-correct="false" data-row="0">False</button>
+            </td>
+            <td><div class="feedback" id="fb-0">True — one carbon is removed as CO₂ per pyruvate, and the 2-carbon acetyl group binds coenzyme A to form acetyl-CoA.</div></td>
+          </tr>
+          <tr>
+            <td>The Krebs cycle turns once per glucose molecule.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="1">True</button>
+              <button class="ans-btn" data-correct="true" data-row="1">False</button>
+            </td>
+            <td><div class="feedback" id="fb-1">False — it turns twice per glucose because each glucose produces 2 pyruvates → 2 acetyl-CoA, each requiring one turn of the cycle.</div></td>
+          </tr>
+          <tr>
+            <td>By the end of the Krebs cycle, all 6 carbons of the original glucose have been released as CO₂.</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="2">True</button>
+              <button class="ans-btn" data-correct="false" data-row="2">False</button>
+            </td>
+            <td><div class="feedback" id="fb-2">True — 2 CO₂ from pyruvate oxidation + 4 CO₂ from 2 turns of the Krebs cycle = 6 CO₂ total, matching the 6 carbons of glucose.</div></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="widget-reset" data-target="check-1">Reset</button>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="section">
+    <div class="callout-vr">
+      <div class="callout-label">ENGAGE VR — Virtual Experience</div>
+      <p><strong>Enter the Mitochondrial Matrix.</strong> In this ENGAGE VR session, you will travel inside the mitochondrial matrix and watch the Krebs cycle turn in real time. Observe acetyl-CoA arriving and joining oxaloacetate to form citrate. Watch CO₂ molecules break away from carbon intermediates. See NAD⁺ and FAD molecules arrive at enzyme active sites, pick up electrons, and leave as NADH and FADH₂. Track an oxaloacetate molecule through one full cycle turn and see it regenerated. Notice that the cycle never stops — new acetyl-CoA arrives before the previous turn is finished.</p>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>Rejected, Then Recognized</h2>
+    <p>Hans Krebs was 34 years old when he discovered the citric acid cycle. He had left Germany two years earlier — forced out by the Nuremberg Laws. He had rebuilt his research program in a new country, in a new lab, with limited resources. He submitted his most important discovery to the world's leading scientific journal. They sent it back within a week.</p>
+    <p>It would be tempting to read this as a failure. It was not. Within a few years, Krebs's cycle had been confirmed, extended, and recognized as fundamental. Within a decade, it appeared in every biochemistry textbook. By 1953, the Nobel committee could not ignore it.</p>
+    <p>The story is worth holding onto: the value of a discovery is not established by the first journal that reads it. It is established by what the discovery actually does — by whether the cycle it describes runs in every cell of every organism on Earth, releasing the energy that makes life possible. The editorial board of <em>Nature</em> in 1937 did not get to decide that. The Krebs cycle did.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Lesson Page</div>
+  <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.dataset.idx;
+    const wid = widget.id;
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById('rr-' + wid.split('-')[1] + '-' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.dataset.row;
+    const isCorrect = e.target.dataset.correct === 'true';
+    const table = e.target.closest('.ow-select');
+    table.querySelectorAll('[data-row="' + row + '"]').forEach(b => b.classList.remove('correct', 'incorrect'));
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const fb = document.getElementById('fb-' + row);
+    if (fb) fb.classList.add('visible');
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = document.getElementById(e.target.dataset.target);
+    if (!target) return;
+    target.querySelectorAll('.ans-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    target.querySelectorAll('.feedback').forEach(f => f.classList.remove('visible'));
+    target.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    target.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

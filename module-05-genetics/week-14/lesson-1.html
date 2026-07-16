@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 14 · Lesson 1 — Mendel and the Laws of Inheritance | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-connection { background: #F0EBF8; border-left: 5px solid #7B52A6; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-connection .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A2280; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .visual-card svg { max-width: 100%; height: auto; }
+
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 14 · Lesson 1</div>
+  <div><span class="label">Topic:</span> Mendel and the Laws of Inheritance</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 14 · Lesson 1</div>
+  <h1>Eight Years of Peas — and the Rules That Govern All Life</h1>
+  <p class="subtitle">Gregor Mendel did not discover the gene. He discovered something deeper: that inheritance obeys mathematical laws. Understanding those laws is the first step toward understanding why you are who you are.</p>
+</div>
+
+<div class="page-body">
+
+  <div class="card">
+    <h2>Learning Objectives</h2>
+    <ul>
+      <li>I will be able to explain Mendel's Law of Segregation and describe what it predicts about gamete formation.</li>
+      <li>I will be able to explain Mendel's Law of Independent Assortment and connect it to what happens during meiosis.</li>
+      <li>I will be able to distinguish between dominant and recessive alleles, and between genotype and phenotype.</li>
+      <li>I will be able to predict the outcomes of monohybrid crosses using Mendel's laws.</li>
+    </ul>
+  </div>
+
+  <div class="callout-history callout">
+    <div class="callout-label">History of Science: The Friar Who Failed His Exams</div>
+    <p>Gregor Mendel was an Augustinian friar in Brno (in what is now the Czech Republic) who, by any conventional measure, should not have made it into the history of science. He twice failed the examination to become a certified secondary school teacher. His scientific work was done in a monastery garden. When he presented his results to the Natural History Society of Brno in 1865, the audience was polite and uncomprehending. His paper sat unread for 35 years.</p>
+    <p>And yet what he found in eight years of careful crossing and counting was, when it was finally understood, the foundation of all genetics. He selected the right organism (peas, which self-fertilize reliably and have clearly distinguishable traits), the right traits (seven pairs, each showing clean dominant-recessive patterns), and the right method (tracking large numbers of offspring across multiple generations and counting them carefully). Science often rewards not the loudest voice but the most disciplined attention to what is actually in front of you. Mendel's work was rediscovered simultaneously by three biologists in 1900 — all of whom found, searching the literature, that Mendel had already done it. The ideas that would build genetics into one of the most powerful scientific fields of the twentieth century had been sitting in a journal no one was reading for a generation.</p>
+  </div>
+
+  <div class="card">
+    <h2>The Logic of Segregation</h2>
+    <p>Mendel's core observation was a ratio: in the second generation (F2) of a cross between two contrasting true-breeding varieties, approximately three plants showed the dominant trait for every one that showed the recessive trait. The short trait that had vanished in the F1 generation reappeared in F2 at exactly one quarter of offspring. This could not be coincidence. It required an explanation.</p>
+    <p>The explanation Mendel proposed — in terms of discrete "factors," not yet called genes — is what we now call the <strong>Law of Segregation</strong>:</p>
+    <ol>
+      <li>Every organism carries <strong>two alleles</strong> for each trait — one inherited from each parent.</li>
+      <li>The two alleles <strong>separate</strong> (segregate) during the formation of gametes, so each gamete carries only one allele.</li>
+      <li>Fertilization reunites two alleles — one from each parent — in the offspring.</li>
+    </ol>
+    <p>We now know exactly why this works: it reflects what happens during meiosis. When homologous chromosomes separate in meiosis I, the two alleles at any locus go to different daughter cells. Each gamete gets one allele. When egg meets sperm, the two alleles come together in the new organism. Mendel inferred the mechanism from ratios alone — before chromosomes were understood.</p>
+
+    <h3>The Vocabulary of Genotype and Phenotype</h3>
+    <p>The two alleles an organism carries at a locus constitute its <strong>genotype</strong> for that gene. The observable trait — what the organism actually looks like or does — is its <strong>phenotype</strong>. An organism that is homozygous dominant (TT) and one that is heterozygous (Tt) have different genotypes but the same phenotype (both are tall). Only an organism that is homozygous recessive (tt) shows the recessive phenotype (short). The recessive allele is present in the Tt plant — but hidden, masked by the dominant T allele. It passes to offspring unchanged, waiting for a generation where two carriers happen to mate.</p>
+  </div>
+
+  <!-- SVG: Monohybrid cross diagram -->
+  <div class="visual-card">
+    <div class="visual-title">The Monohybrid Cross: Tt × Tt</div>
+    <svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="340" fill="#F7F9FC" rx="8"/>
+
+      <!-- Parents -->
+      <rect x="120" y="20" width="120" height="50" rx="8" fill="#0E1C42"/>
+      <text x="180" y="42" text-anchor="middle" fill="#55C8E8" font-size="13" font-weight="700">Parent 1</text>
+      <text x="180" y="60" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">Tt (tall)</text>
+
+      <rect x="520" y="20" width="120" height="50" rx="8" fill="#0E1C42"/>
+      <text x="580" y="42" text-anchor="middle" fill="#55C8E8" font-size="13" font-weight="700">Parent 2</text>
+      <text x="580" y="60" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">Tt (tall)</text>
+
+      <!-- Cross symbol -->
+      <text x="380" y="55" text-anchor="middle" fill="#C7922C" font-size="28" font-weight="700">×</text>
+
+      <!-- Gametes -->
+      <text x="180" y="105" text-anchor="middle" fill="#2196D0" font-size="12" font-weight="700">Gametes: T and t</text>
+      <text x="580" y="105" text-anchor="middle" fill="#2196D0" font-size="12" font-weight="700">Gametes: T and t</text>
+
+      <!-- Punnett grid -->
+      <!-- Headers -->
+      <rect x="260" y="120" width="100" height="40" rx="0" fill="#0E1C42"/>
+      <text x="310" y="146" text-anchor="middle" fill="#55C8E8" font-size="16" font-weight="700">T</text>
+      <rect x="360" y="120" width="100" height="40" rx="0" fill="#0E1C42"/>
+      <text x="410" y="146" text-anchor="middle" fill="#55C8E8" font-size="16" font-weight="700">t</text>
+
+      <rect x="160" y="160" width="100" height="60" rx="0" fill="#0E1C42"/>
+      <text x="210" y="196" text-anchor="middle" fill="#55C8E8" font-size="16" font-weight="700">T</text>
+      <rect x="160" y="220" width="100" height="60" rx="0" fill="#0E1C42"/>
+      <text x="210" y="256" text-anchor="middle" fill="#55C8E8" font-size="16" font-weight="700">t</text>
+
+      <!-- Cells -->
+      <rect x="260" y="160" width="100" height="60" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="310" y="196" text-anchor="middle" fill="#1B6B3A" font-size="16" font-weight="700">TT</text>
+
+      <rect x="360" y="160" width="100" height="60" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="410" y="196" text-anchor="middle" fill="#1B6B3A" font-size="16" font-weight="700">Tt</text>
+
+      <rect x="260" y="220" width="100" height="60" fill="#E8F7EE" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="310" y="256" text-anchor="middle" fill="#1B6B3A" font-size="16" font-weight="700">Tt</text>
+
+      <rect x="360" y="220" width="100" height="60" fill="#FDECEA" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="410" y="256" text-anchor="middle" fill="#7B241C" font-size="16" font-weight="700">tt</text>
+
+      <!-- Results -->
+      <rect x="510" y="150" width="230" height="140" rx="8" fill="#fff" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="625" y="175" text-anchor="middle" fill="#0E1C42" font-size="13" font-weight="700">RESULTS</text>
+      <text x="625" y="200" text-anchor="middle" fill="#1B6B3A" font-size="12">Genotypic ratio: 1 TT : 2 Tt : 1 tt</text>
+      <text x="625" y="220" text-anchor="middle" fill="#1B6B3A" font-size="12">Phenotypic ratio: 3 tall : 1 short</text>
+      <line x1="530" y1="235" x2="720" y2="235" stroke="#E2E6EF" stroke-width="1"/>
+      <text x="625" y="258" text-anchor="middle" fill="#0E1C42" font-size="11">TT and Tt = tall (T dominant)</text>
+      <text x="625" y="276" text-anchor="middle" fill="#7B241C" font-size="11">tt = short (recessive, only when</text>
+      <text x="625" y="292" text-anchor="middle" fill="#7B241C" font-size="11">no dominant allele present)</text>
+
+      <!-- Labels -->
+      <text x="310" y="310" text-anchor="middle" fill="#2196D0" font-size="11">1/4 tall homozygous</text>
+      <text x="410" y="310" text-anchor="middle" fill="#2196D0" font-size="11">1/2 tall heterozygous</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h2>The Law of Independent Assortment</h2>
+    <p>When Mendel tracked two traits simultaneously — seed shape and seed color — he found that the traits sorted into gametes independently of each other. A gamete that carried the allele for round seeds was equally likely to carry either the yellow or the green allele. The two traits did not stay linked. New combinations appeared in the offspring that had not existed in either parental line.</p>
+    <p>This is the <strong>Law of Independent Assortment</strong>: genes for different traits on different chromosomes are distributed into gametes independently of each other. A dihybrid cross (RrYy x RrYy) produces offspring in a 9:3:3:1 phenotypic ratio precisely because each gene is sorting independently — the outcome for one gene does not influence the other.</p>
+    <p>We now understand the physical basis: genes on different chromosomes are carried on different homologous pairs. During meiosis I, when homologous chromosomes line up at the metaphase plate and then separate, the orientation of one pair is completely independent of the orientation of any other pair. This is why a gamete can contain virtually any combination of alleles from different chromosomes. Independent assortment is one of the primary engines of genetic variation.</p>
+
+    <div class="callout-connection callout">
+      <div class="callout-label">Cross-Discipline Connection: Genetics to Evolution (Unit 6)</div>
+      <p>The alleles Mendel discovered — and the variation that segregation and independent assortment shuffle into new combinations each generation — are the raw material that natural selection acts on. Evolution requires variation. The laws of inheritance explain where that variation comes from: not from new mutations alone, but from the constant reshuffling of existing alleles into new combinations each time gametes form. A student who understands Mendel's laws understands why sexually reproducing populations are so genetically diverse, and why that diversity is what makes natural selection possible.</p>
+    </div>
+  </div>
+
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — What We Carry and Pass On</div>
+    <p>Every human being is a carrier. Not of disease, necessarily — but of alleles. Every person carries alleles they did not choose, inherited from parents who also did not choose them, extending back through ancestors they will never know. Some of those alleles are entirely neutral. Some are protective. Some increase risk for conditions that may never manifest, or may. Mendel's discovery makes explicit something that was always true: what we carry is not simply our own. It is a transmission — from those before us to those after us. The virtue of responsibility, in this context, is not primarily about what we do to ourselves. It is about what we steward on behalf of others.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">Two heterozygous tall pea plants (Tt) are crossed. A student expects that exactly 3 out of every 4 offspring will be tall. After growing 12 plants, the student finds that 10 are tall and 2 are short — not the expected 9 and 3. The student concludes that Mendel's law must be wrong. What is the problem with this reasoning?</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Mendel's law predicts exact outcomes for every cross. If the ratio is not exactly 3:1, the law has been violated and the cross must have been set up incorrectly.</button>
+      <button data-idx="1">Mendel's law predicts probabilities across large samples, not exact counts in small ones. A sample of 12 plants is far too small to reliably observe a 3:1 ratio. As sample size increases, the ratio converges toward the predicted value.</button>
+      <button data-idx="2">Mendel's law only applies to pea plants. Human traits follow different patterns, so this test was not a valid way to evaluate the law.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">Not quite. Mendel's law does not predict exact numbers in a given cross. It predicts probabilities: each offspring has a 3/4 chance of being tall and a 1/4 chance of being short. With only 12 plants, variation from the theoretical ratio is expected. Mendel's confidence in his ratios came from counting tens of thousands of plants across many generations.</div>
+    <div class="reflect-response" id="reflect1-r1">Exactly right. Probability laws describe what happens on average across many trials, not what must happen in any specific small set. A fair coin will occasionally produce 8 heads in 10 flips without violating the laws of probability. The 3:1 ratio is the expected outcome of very large samples. In small samples, chance variation is common and expected. Mendel demonstrated the law with roughly 7,000 pea plants, not 12.</div>
+    <div class="reflect-response" id="reflect1-r2">This misunderstands the scope of the law. Mendel's laws describe how alleles segregate and assort during gamete formation. This mechanism applies to all sexually reproducing organisms, not just peas. The problem is sample size, not species.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>A heterozygous (Tt) organism is tall in phenotype, but carries a recessive allele that can be passed to offspring.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>According to the Law of Independent Assortment, genes on the same chromosome always sort into gametes together.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>The 3:1 phenotypic ratio in an F2 monohybrid cross results because both TT and Tt genotypes produce the dominant phenotype.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="widget-reset" data-target="check1">Reset</button>
+  </div>
+
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Building the Monohybrid Cross in 3D</div>
+    <p>In this VR session, you will use IFX from the ENGAGE library to construct a three-dimensional model of the Tt x Tt monohybrid cross. Place parental plants and label their genotypes with sticky notes. Then place gamete IFX showing the T and t alleles separating (Law of Segregation). Finally, assemble the four F2 offspring and label each with genotype, phenotype, and a color code: green for tall, red for short. At the end of your session, capture a spatial recording of your completed model, narrating the 3:1 ratio and explaining why the recessive phenotype disappears in F1 but reappears in F2.</p>
+  </div>
+
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>What Mendel Could Not Have Known</h2>
+    <p>Mendel described the behavior of heritable factors without knowing what they were made of, where they were located, or how they were duplicated and transmitted. The chromosomal theory of inheritance — the understanding that genes are carried on chromosomes — was not developed until the early twentieth century, more than a decade after Mendel's work was rediscovered. The molecule DNA was not identified as the carrier of genetic information until 1953, nearly a century after Mendel's experiments.</p>
+    <p>What makes Mendel's work extraordinary is that his reasoning was correct at a deeper level than his vocabulary. He inferred, from ratios alone, that heritable information exists as discrete particles that segregate cleanly during reproduction. That inference was right. The rules he described govern the movement of alleles on chromosomes in organisms as different from peas as yeast, flies, mice, and humans. Science does not always require a full understanding of mechanism to establish a reliable law. Mendel had the law right. The mechanism came later.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 14 &middot; Lesson 1</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? 'Correct' : 'Not quite. See reading.';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => {
+      b.classList.remove('selected', 'correct', 'wrong');
+    });
+    container.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+    container.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    container.querySelectorAll('tr[data-answered]').forEach(r => {
+      delete r.dataset.answered;
+      r.querySelectorAll('.row-feedback').forEach(f => { f.textContent = ''; f.classList.remove('visible'); });
+    });
+  }
+});
+</script>
+</body>
+</html>

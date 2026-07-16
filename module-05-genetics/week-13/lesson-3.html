@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 13 · Lesson 3 — Sources of Genetic Variation | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F2F7; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 18px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-ring { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-ring img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header .brand-name { font-size: 26px; color: #fff; line-height: 1.2; }
+  .site-header .brand-sub { font-size: 12px; color: #55C8E8; }
+  .site-header .course-label { margin-left: auto; font-size: 15px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .meta-bar { background: #F7F9FC; border-bottom: 2px solid #E2E6EF; display: flex; flex-wrap: wrap; }
+  .meta-bar div { padding: 10px 22px; font-size: 12px; color: #0E1C42; border-right: 1px solid #E2E6EF; }
+  .meta-bar div:last-child { border-right: none; }
+  .meta-bar span.label { color: #6B7A99; margin-right: 4px; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3068 100%); color: #fff; padding: 48px 40px 40px; border-bottom: 5px solid #55C8E8; }
+  .lesson-hero .week-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 32px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+  .lesson-hero .subtitle { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.6; }
+  .page-body { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; margin-bottom: 18px; }
+  .card h3 { font-size: 16px; color: #0E1C42; margin: 18px 0 8px; }
+  .card p { font-size: 15px; line-height: 1.8; color: #1A202C; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { padding-left: 22px; font-size: 15px; line-height: 1.8; color: #1A202C; }
+  .card li { margin-bottom: 8px; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-virtue .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7D4E0F; margin-bottom: 8px; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 16px 22px; margin: 22px 0; }
+  .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 8px; }
+  .callout p { font-size: 14px; line-height: 1.7; color: #1A202C; margin-bottom: 10px; }
+  .callout p:last-child { margin-bottom: 0; }
+  .visual-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 28px 36px; margin-bottom: 28px; text-align: center; }
+  .visual-card .visual-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .widget-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(14,28,66,0.08); padding: 32px 36px; margin-bottom: 28px; }
+  .widget-card h2 { font-size: 20px; color: #0E1C42; border-bottom: 3px solid #C7922C; padding-bottom: 8px; margin-bottom: 18px; }
+  .widget-card .prompt { font-size: 15px; line-height: 1.7; color: #1A202C; margin-bottom: 18px; }
+  .ow-reflect { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .ow-reflect button { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; text-align: left; font-size: 14px; color: #0E1C42; cursor: pointer; transition: border-color .2s, background .2s; line-height: 1.5; }
+  .ow-reflect button:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .ow-reflect button.selected { border-color: #C7922C; background: #FDF3E3; }
+  .reflect-response { background: #FDF3E3; border-left: 4px solid #C7922C; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #3D2B00; display: none; margin-top: 4px; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: top; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .btn-true, .ow-select .btn-false { border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; margin: 2px; background: #F7F9FC; color: #0E1C42; transition: background .15s, border-color .15s; }
+  .ow-select .btn-true:hover { border-color: #2A9D5C; background: #E8F7EE; }
+  .ow-select .btn-false:hover { border-color: #C0392B; background: #FDECEA; }
+  .ow-select .btn-true.correct { background: #2A9D5C; border-color: #2A9D5C; color: #fff; }
+  .ow-select .btn-false.correct { background: #C0392B; border-color: #C0392B; color: #fff; }
+  .ow-select .btn-true.wrong, .ow-select .btn-false.wrong { background: #E2E6EF; border-color: #aaa; color: #888; text-decoration: line-through; }
+  .ow-select .row-feedback { font-size: 13px; color: #555; padding: 4px 0 0 4px; display: none; }
+  .ow-select .row-feedback.visible { display: block; }
+  .widget-reset { background: #0E1C42; color: #fff; border: none; border-radius: 6px; padding: 8px 20px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+  .widget-reset:hover { background: #1A3068; }
+  .long-view { background: linear-gradient(135deg, #0E1C42, #1A3068); border-radius: 10px; padding: 36px 40px; margin-bottom: 28px; color: #fff; }
+  .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 12px; }
+  .long-view h2 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+  .long-view p { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 6px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+  /* stat boxes */
+  .stat-row { display: flex; flex-wrap: wrap; gap: 16px; margin: 18px 0; }
+  .stat-box { flex: 1 1 160px; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat-box .stat-num { font-size: 26px; font-weight: 700; color: #0E1C42; line-height: 1.1; }
+  .stat-box .stat-label { font-size: 12px; color: #6B7A99; margin-top: 6px; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">Optima Academy Online — Instructor Preview</div>
+
+<header class="site-header">
+  <div class="logo-ring">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="brand-name">Optima Academy Online</div>
+    <div class="brand-sub">An Education Experience Company</div>
+  </div>
+  <div class="course-label">Integrated Science</div>
+</header>
+
+<div class="meta-bar">
+  <div><span class="label">Quarter:</span> Q1</div>
+  <div><span class="label">Module:</span> 5 — Genetics and Heredity</div>
+  <div><span class="label">Week:</span> 13 · Lesson 3</div>
+  <div><span class="label">Topic:</span> Sources of Genetic Variation</div>
+  <div><span class="label">Virtue:</span> Responsibility</div>
+</div>
+
+<div class="lesson-hero">
+  <div class="week-tag">Week 13 · Lesson 3</div>
+  <h1>Why Every Gamete Is Unique: Crossing Over, Independent Assortment, and Random Fertilization</h1>
+  <p class="subtitle">No two people who have ever lived have been genetically identical — with the sole exception of identical twins. This is not an accident. Three mechanisms built into meiosis and fertilization systematically generate genetic variation at a scale that makes every human being a genetic original.</p>
+</div>
+
+<div class="page-body">
+
+  <!-- Opening card -->
+  <div class="card">
+    <h2>The Scale of the Problem</h2>
+    <p>There have been approximately 108 billion humans who have ever lived. And yet — assuming any two of those humans were not identical twins — no two had the same genome. The probability that two randomly drawn humans share every allele on every chromosome is so close to zero that it is, for practical purposes, impossible. This is extraordinary. It means that the variation-generating machinery of meiosis is not merely producing a modest range of diversity — it is producing something closer to a combinatorial explosion.</p>
+    <p>Three mechanisms are responsible for this explosion, and they operate at different stages of the reproductive cycle. Understanding them is also the key to understanding Mendel's laws (coming in Week 14): Mendel discovered the statistical patterns of inheritance empirically, through counting pea plants, but the mechanistic explanation for why those patterns hold lies in what happens in meiosis.</p>
+  </div>
+
+  <!-- SVG: Three sources diagram -->
+  <div class="visual-card">
+    <div class="visual-title">Three Sources of Genetic Variation in Sexual Reproduction</div>
+    <svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect width="760" height="310" fill="#F7F9FC" rx="8"/>
+
+      <!-- Source 1: Crossing Over -->
+      <rect x="20" y="20" width="220" height="270" rx="8" fill="#fff" stroke="#2196D0" stroke-width="2"/>
+      <rect x="20" y="20" width="220" height="38" rx="8" fill="#2196D0"/>
+      <rect x="20" y="46" width="220" height="12" rx="0" fill="#2196D0"/>
+      <text x="130" y="43" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Source 1</text>
+      <text x="130" y="59" text-anchor="middle" fill="#fff" font-size="11">Crossing Over</text>
+
+      <!-- Chromosome diagram: before/after crossing over -->
+      <text x="130" y="84" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">Before</text>
+      <rect x="80" y="90" width="16" height="50" rx="4" fill="#C7922C"/>
+      <rect x="96" y="90" width="16" height="50" rx="4" fill="#C7922C" opacity=".55"/>
+      <rect x="118" y="90" width="16" height="50" rx="4" fill="#0E1C42"/>
+      <rect x="134" y="90" width="16" height="50" rx="4" fill="#0E1C42" opacity=".55"/>
+
+      <text x="130" y="160" text-anchor="middle" fill="#1565A0" font-size="10">Prophase I crossing over</text>
+      <line x1="88" y1="152" x2="88" y2="170" stroke="#2196D0" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="126" y1="152" x2="126" y2="170" stroke="#2196D0" stroke-width="1.5"/>
+
+      <text x="130" y="184" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">After</text>
+      <rect x="80" y="190" width="16" height="26" rx="4" fill="#C7922C"/>
+      <rect x="80" y="216" width="16" height="24" rx="4" fill="#0E1C42" opacity=".7"/>
+      <rect x="96" y="190" width="16" height="50" rx="4" fill="#C7922C" opacity=".55"/>
+      <rect x="118" y="190" width="16" height="26" rx="4" fill="#0E1C42"/>
+      <rect x="118" y="216" width="16" height="24" rx="4" fill="#C7922C" opacity=".7"/>
+      <rect x="134" y="190" width="16" height="50" rx="4" fill="#0E1C42" opacity=".55"/>
+
+      <text x="130" y="256" text-anchor="middle" fill="#C7922C" font-size="11" font-weight="700">Recombinant</text>
+      <text x="130" y="268" text-anchor="middle" fill="#C7922C" font-size="11" font-weight="700">chromosomes</text>
+      <text x="130" y="282" text-anchor="middle" fill="#6B7A99" font-size="10">Morgan &amp; Sturtevant, 1913</text>
+
+      <!-- Source 2: Independent Assortment -->
+      <rect x="270" y="20" width="220" height="270" rx="8" fill="#fff" stroke="#2A9D5C" stroke-width="2"/>
+      <rect x="270" y="20" width="220" height="38" rx="8" fill="#2A9D5C"/>
+      <rect x="270" y="46" width="220" height="12" rx="0" fill="#2A9D5C"/>
+      <text x="380" y="43" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Source 2</text>
+      <text x="380" y="59" text-anchor="middle" fill="#fff" font-size="11">Independent Assortment</text>
+
+      <!-- Bivalents with two orientations -->
+      <text x="380" y="82" text-anchor="middle" fill="#0E1C42" font-size="10" font-weight="700">Random orientation of bivalents at Metaphase I</text>
+
+      <text x="314" y="102" text-anchor="middle" fill="#6B7A99" font-size="9">Orientation A</text>
+      <rect x="296" y="108" width="14" height="30" rx="3" fill="#C7922C"/>
+      <rect x="310" y="108" width="14" height="30" rx="3" fill="#0E1C42" opacity=".55"/>
+      <rect x="322" y="108" width="14" height="30" rx="3" fill="#C7922C" opacity=".7"/>
+      <rect x="336" y="108" width="14" height="30" rx="3" fill="#0E1C42" opacity=".45"/>
+      <line x1="314" y1="95" x2="314" y2="106" stroke="#C0392B" stroke-dasharray="2,2" stroke-width="1"/>
+
+      <text x="446" y="102" text-anchor="middle" fill="#6B7A99" font-size="9">Orientation B</text>
+      <rect x="428" y="108" width="14" height="30" rx="3" fill="#0E1C42" opacity=".55"/>
+      <rect x="442" y="108" width="14" height="30" rx="3" fill="#C7922C"/>
+      <rect x="454" y="108" width="14" height="30" rx="3" fill="#0E1C42" opacity=".45"/>
+      <rect x="468" y="108" width="14" height="30" rx="3" fill="#C7922C" opacity=".7"/>
+      <line x1="446" y1="95" x2="446" y2="106" stroke="#C0392B" stroke-dasharray="2,2" stroke-width="1"/>
+
+      <text x="380" y="160" text-anchor="middle" fill="#1B6B3A" font-size="13" font-weight="700">2²³ = 8,388,608</text>
+      <text x="380" y="176" text-anchor="middle" fill="#6B7A99" font-size="10">possible gamete combinations</text>
+      <text x="380" y="190" text-anchor="middle" fill="#6B7A99" font-size="10">from independent assortment alone</text>
+
+      <rect x="290" y="206" width="180" height="52" rx="6" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="1.5"/>
+      <text x="380" y="222" text-anchor="middle" fill="#1B6B3A" font-size="10" font-weight="700">Why it works:</text>
+      <text x="380" y="237" text-anchor="middle" fill="#1A202C" font-size="10">Each of 23 chromosome pairs</text>
+      <text x="380" y="250" text-anchor="middle" fill="#1A202C" font-size="10">orients randomly, independently</text>
+
+      <text x="380" y="274" text-anchor="middle" fill="#1B6B3A" font-size="11" font-weight="700">Mendel's Law of</text>
+      <text x="380" y="287" text-anchor="middle" fill="#1B6B3A" font-size="11" font-weight="700">Independent Assortment</text>
+
+      <!-- Source 3: Random Fertilization -->
+      <rect x="520" y="20" width="220" height="270" rx="8" fill="#fff" stroke="#C7922C" stroke-width="2"/>
+      <rect x="520" y="20" width="220" height="38" rx="8" fill="#C7922C"/>
+      <rect x="520" y="46" width="220" height="12" rx="0" fill="#C7922C"/>
+      <text x="630" y="43" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Source 3</text>
+      <text x="630" y="59" text-anchor="middle" fill="#fff" font-size="11">Random Fertilization</text>
+
+      <!-- Fertilization math -->
+      <text x="630" y="88" text-anchor="middle" fill="#0E1C42" font-size="12" font-weight="700">Any sperm × any egg</text>
+
+      <ellipse cx="590" cy="130" rx="26" ry="22" fill="#E8F6FB" stroke="#2196D0" stroke-width="2"/>
+      <text x="590" y="126" text-anchor="middle" fill="#0E1C42" font-size="10">~8 million</text>
+      <text x="590" y="140" text-anchor="middle" fill="#0E1C42" font-size="10">gametes</text>
+
+      <text x="630" y="134" text-anchor="middle" fill="#C7922C" font-size="20" font-weight="700">×</text>
+
+      <ellipse cx="670" cy="130" rx="26" ry="22" fill="#E8F7EE" stroke="#2A9D5C" stroke-width="2"/>
+      <text x="670" y="126" text-anchor="middle" fill="#0E1C42" font-size="10">~8 million</text>
+      <text x="670" y="140" text-anchor="middle" fill="#0E1C42" font-size="10">gametes</text>
+
+      <line x1="630" y1="155" x2="630" y2="170" stroke="#C7922C" stroke-width="2" marker-end="url(#arr2)"/>
+
+      <text x="630" y="188" text-anchor="middle" fill="#C7922C" font-size="14" font-weight="700">~64 trillion</text>
+      <text x="630" y="204" text-anchor="middle" fill="#6B7A99" font-size="10">possible diploid combinations</text>
+      <text x="630" y="218" text-anchor="middle" fill="#6B7A99" font-size="10">(from independent assortment alone,</text>
+      <text x="630" y="231" text-anchor="middle" fill="#6B7A99" font-size="10">before crossing over)</text>
+
+      <rect x="540" y="244" width="180" height="36" rx="6" fill="#FDF3E3" stroke="#C7922C" stroke-width="1.5"/>
+      <text x="630" y="260" text-anchor="middle" fill="#7D4E0F" font-size="10" font-weight="700">Combined effect of all three:</text>
+      <text x="630" y="273" text-anchor="middle" fill="#7D4E0F" font-size="10">Every offspring is a genetic original</text>
+
+      <defs>
+        <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+          <path d="M0,0 L6,3 L0,6 Z" fill="#2196D0"/>
+        </marker>
+        <marker id="arr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+          <path d="M0,0 L6,3 L0,6 Z" fill="#C7922C"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- Source 1 card -->
+  <div class="card">
+    <h2>Source 1: Crossing Over</h2>
+    <p>Crossing over exchanges segments of DNA between non-sister chromatids of homologous chromosomes during Prophase I. Before crossing over, any given chromatid carries either purely maternal or purely paternal alleles along its entire length. After crossing over, a chromatid carries maternal alleles for some genes and paternal alleles for others — it is a <strong>recombinant chromosome</strong>.</p>
+    <p>The probability of crossing over between two genes depends on how far apart they are on the chromosome: genes that are farther apart have more chances for a crossover event to occur between them. This relationship was worked out by Thomas Hunt Morgan and his graduate student Alfred Sturtevant in 1913, working with fruit flies (<em>Drosophila melanogaster</em>). Sturtevant — then still an undergraduate — realized that the frequency of recombinant offspring in a cross directly measured the relative distances between genes. He stayed up one night drawing the first genetic linkage map, assigning relative positions to five <em>Drosophila</em> genes based entirely on how often they were inherited together. It was the first time genes had been assigned positions on chromosomes, and it was done by a student who was not yet twenty years old.</p>
+    <p>The genetic map distance between two genes is measured in <strong>centimorgans (cM)</strong>, where 1 cM = 1% recombination frequency. Genes on different chromosomes assort independently (effectively 50% recombination); genes very close together on the same chromosome almost never separate (close to 0% recombination). This is why genes on the same chromosome tend to be <strong>linked</strong> — they travel together unless crossing over breaks them apart.</p>
+
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="stat-num">~1–2</div>
+        <div class="stat-label">crossover events per human chromosome per meiosis, on average</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">~46</div>
+        <div class="stat-label">crossover events per complete human meiosis (2 chromatids × 23 pairs)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">2<sup style="font-size:14px">46</sup></div>
+        <div class="stat-label">possible combinations from crossing over on just one pair of chromosomes with many loci</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Source 2 card -->
+  <div class="card">
+    <h2>Source 2: Independent Assortment</h2>
+    <p>When the 23 bivalents align at the metaphase plate during Metaphase I, the orientation of each bivalent — which homolog faces which pole — is determined randomly. The orientation of chromosome 1 has no effect on the orientation of chromosome 2, chromosome 3, or any other chromosome pair. This randomness is called <strong>independent assortment</strong>.</p>
+    <p>With 23 pairs of chromosomes, each capable of two orientations, the number of possible combinations of maternal and paternal chromosomes in a single gamete is:</p>
+    <p style="text-align: center; font-size: 18px; font-weight: 700; color: #0E1C42; margin: 14px 0;">2²³ = 8,388,608</p>
+    <p>More than eight million possible gametes from a single individual, just from independent assortment — before accounting for any crossing over. Because every person produces gametes that are drawn from this pool of over eight million possibilities, two full siblings who inherit the same alleles from each parent are statistically extremely unlikely to inherit the same random combination of chromosomes.</p>
+    <p>This is the mechanistic basis for <strong>Mendel's Law of Independent Assortment</strong>: genes on different chromosomes are inherited independently because their chromosomes orient independently at Metaphase I. When you study Mendel in Week 14, the ratios he observed in pea-plant crosses are a direct consequence of independent assortment operating on genes located on different chromosomes.</p>
+  </div>
+
+  <!-- Source 3 card -->
+  <div class="card">
+    <h2>Source 3: Random Fertilization</h2>
+    <p>Each parent produces gametes drawn from a pool of more than 8 million chromosomal combinations (from independent assortment), further diversified by crossing over. At fertilization, any sperm may fuse with any egg — the union is random. This means:</p>
+    <p style="text-align: center; font-size: 16px; font-weight: 700; color: #0E1C42; margin: 14px 0;">~8,388,608 × ~8,388,608 ≈ 70 trillion possible combinations</p>
+    <p>Seventy trillion possible diploid combinations from independent assortment alone — before factoring in the additional diversity from crossing over, which multiplies the possibilities further. The combined effect of all three sources is that every fertilization event is almost certainly producing a new genetic combination that has never existed before and will never exist again.</p>
+    <p>This is not a curiosity. It is the mechanism by which sexual reproduction generates the variation on which natural selection acts. Without this combinatorial diversity, populations could not adapt to environmental changes over generations.</p>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="callout-virtue callout">
+    <div class="callout-label">Virtue Focus: Responsibility — Stewarding Inherited Variation</div>
+    <p>You did not choose the genetic variation you inherited. It arrived through the random shuffling of meiosis and fertilization — one specific draw from trillions of possible combinations. The particular combination of alleles you carry, shaped further by the environment you grew up in, is what you have been given to work with.</p>
+    <p>Responsibility begins with what is given, not what is chosen. The science of meiosis does not tell us what to do with the variation we inherit — but it does clarify that we inherit a specific, contingent combination, and that the choices we make about what to do with that combination are genuinely ours. The mechanisms that produced our genome were random; the choices we make about how to develop, use, and steward what we have been given are not.</p>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="widget-card">
+    <h2>Pause and Reflect</h2>
+    <p class="prompt">A student says: "My brother and I both got our genes from the same two parents, so we should have very similar genomes." Is this reasoning correct? Choose the best response.</p>
+    <div class="ow-reflect" id="reflect1">
+      <button data-idx="0">Yes — because siblings share the same two parents, they inherit the same alleles for every gene and their genomes should be nearly identical.</button>
+      <button data-idx="1">Partly — siblings share on average 50% of their variable alleles, but independent assortment means each sibling received a different random combination of maternal and paternal chromosomes, and crossing over further shuffled the alleles within chromosomes. The same parents can produce enormous genetic diversity across siblings.</button>
+      <button data-idx="2">No — siblings actually have completely unrelated genomes, as different as two strangers, because meiosis is entirely random.</button>
+    </div>
+    <div class="reflect-response" id="reflect1-r0">This misunderstands variation. Sharing the same parents means inheriting alleles from the same pool — but which specific alleles each sibling receives depends on which gametes were produced and which fused. Independent assortment and crossing over ensure that siblings are highly unlikely to receive the same random combination. "Same parents" does not mean "same genome."</div>
+    <div class="reflect-response" id="reflect1-r1">Well reasoned. Siblings do share genes — on average, they share about 50% of variable alleles — but they don't share the same randomly drawn combination. Independent assortment alone means each sibling is one draw from over 8 million possible chromosomal combinations per parent. Crossing over adds further diversity. The same parents can produce children who are strikingly different from each other.</div>
+    <div class="reflect-response" id="reflect1-r2">This goes too far in the other direction. Siblings do share genes — they inherit alleles from the same two parents, so on average they share about 50% of variable alleles. The point is not that siblings are genetically unrelated, but that the specific combination each sibling receives is very unlikely to be the same. They are related but not genetically identical.</div>
+    <button class="widget-reset" data-target="reflect1">Reset</button>
+  </div>
+
+  <!-- Check widget -->
+  <div class="widget-card">
+    <h2>Check Your Understanding</h2>
+    <p class="prompt">Mark each statement True or False, then check your answers.</p>
+    <div class="ow-select" id="check1">
+      <table>
+        <thead><tr><th style="width:55%">Statement</th><th style="width:25%">Your Answer</th><th style="width:20%">Result</th></tr></thead>
+        <tbody>
+          <tr data-correct="true">
+            <td>Independent assortment is the mechanistic explanation for Mendel's Law of Independent Assortment: genes on different chromosomes assort independently because their chromosomes orient independently at Metaphase I.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="false">
+            <td>Genes that are physically close together on the same chromosome assort independently because they are on the same chromosome.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+          <tr data-correct="true">
+            <td>The ~64 trillion possible combinations from random fertilization is a minimum estimate — crossing over multiplies the actual possibilities far beyond this number.</td>
+            <td><button class="btn-true">True</button><button class="btn-false">False</button></td>
+            <td><div class="row-feedback"></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr callout">
+    <div class="callout-label">ENGAGE VR — Visualizing Variation at Scale</div>
+    <p>In this VR session you will watch meiosis from the perspective of a chromosome — experiencing Prophase I crossing over as segment exchange between chromatids, then Metaphase I as a random orientation event. After your gamete is produced, you'll enter a fertilization chamber and observe random sperm–egg fusion. A statistics overlay will show you how many possible combinations could have been produced at each step. Pay close attention to crossing over: at the moment of crossover you will be able to see which alleles stay together and which ones separate, and follow a recombinant chromosome all the way into the final gamete.</p>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">The Long View</div>
+    <h2>Variation as Investment in the Future</h2>
+    <p>The three sources of genetic variation are not accidents of meiosis — they are the mechanistic product of a division process specifically organized to produce diversity. The synaptonemal complex that enables crossing over, the random orientation machinery of Metaphase I, the encounter of any sperm with any egg — each is a feature, not a flaw.</p>
+    <p>From an evolutionary perspective, genetic variation is the raw material for adaptation. A population of genetically identical individuals faces every environmental challenge with the same genotype: what kills one kills all. A population of genetically diverse individuals contains individuals who may survive challenges that others cannot. Natural selection can act only on variation that already exists; meiosis is the mechanism that ensures variation is continuously replenished, generation after generation.</p>
+    <p>Alfred Sturtevant's insight — that crossing-over frequency could be used to map the physical positions of genes on chromosomes — came from staring at a table of numbers and asking a question no one had thought to ask: what if these frequencies are measuring distance? That is the classical natural-philosophy move applied to genetics: not "what formula do I use?" but "what is this number telling me about the physical structure of the chromosome?" The first genetic map was drawn not in a genome sequencing center but in a teenager's notebook, using the same habit of mind that Galileo applied to falling objects and Eratosthenes applied to shadows. Variation in science, as in genomes, is where the interesting possibilities live.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="f2">Module 5 &mdash; Genetics and Heredity &middot; Week 13 &middot; Lesson 3</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect button')) {
+    const container = e.target.closest('.ow-reflect');
+    const id = container.id;
+    const idx = e.target.dataset.idx;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    document.querySelectorAll('[id^="' + id + '-r"]').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById(id + '-r' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.btn-true, .btn-false')) {
+    const row = e.target.closest('tr');
+    if (!row || row.dataset.answered) return;
+    const correct = row.dataset.correct === 'true';
+    const choseTrue = e.target.classList.contains('btn-true');
+    const isCorrect = choseTrue === correct;
+    const trueBtn = row.querySelector('.btn-true');
+    const falseBtn = row.querySelector('.btn-false');
+    const feedback = row.querySelector('.row-feedback');
+    trueBtn.classList.add(correct ? 'correct' : 'wrong');
+    falseBtn.classList.add(!correct ? 'correct' : 'wrong');
+    if (!isCorrect) e.target.classList.add('wrong');
+    feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect — see reading';
+    feedback.classList.add('visible');
+    row.dataset.answered = '1';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = e.target.dataset.target;
+    const container = document.getElementById(target);
+    if (!container) return;
+    container.querySelectorAll('button').forEach(b => b.classList.remove('selected'));
+    document.querySelectorAll('[id^="' + target + '-r"]').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

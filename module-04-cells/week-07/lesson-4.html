@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 7 Lesson 4 — Mitochondria, Chloroplasts &amp; Plant vs. Animal Cells | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+        .body-wrap { padding: 28px 34px; }
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .vc-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .vc-panel { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.25); border-radius: 8px; padding: 18px 20px; }
+        .vc-panel .panel-title { font-size: 14px; font-weight: 700; color: #55C8E8; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .vc-panel ul { list-style: none; margin: 0; padding: 0; }
+        .vc-panel ul li { font-size: 13px; color: rgba(255,255,255,0.82); line-height: 1.55; margin-bottom: 8px; padding-left: 14px; position: relative; }
+        .vc-panel ul li::before { content: "→"; position: absolute; left: 0; color: #55C8E8; }
+        .vc-panel .struct-label { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.07em; margin: 12px 0 5px 0; }
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+        .callout-contemporary { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-contemporary .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-contemporary p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-contemporary p:last-child { margin-bottom: 0; }
+        .callout-notebook { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-notebook .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #C7922C; margin-bottom: 10px; }
+        .callout-notebook p { font-size: 14px; color: #7A5C1E; line-height: 1.7; margin-bottom: 8px; }
+        .callout-notebook p:last-child { margin-bottom: 0; }
+        .callout-notebook ol { font-size: 14px; color: #7A5C1E; line-height: 1.8; margin: 8px 0 0 18px; }
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 7, Lesson 4</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 7 · Lesson 4</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Mitochondria, Chloroplasts &amp; Plant vs. Animal Cells</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>The Energy Organelles — and What Separates a Plant Cell from an Animal Cell</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">Plant Cell vs. Animal Cell: Structural Comparison</div>
+        <div class="visual-card">
+            <h2>Two Eukaryotic Designs</h2>
+            <div class="vc-two">
+                <div class="vc-panel">
+                    <div class="panel-title">Plant Cell — Unique Features</div>
+                    <ul>
+                        <li><strong>Cell wall</strong> — rigid cellulose layer outside plasma membrane; provides structural support and limits cell size</li>
+                        <li><strong>Chloroplasts</strong> — site of photosynthesis; converts light + CO₂ + H₂O → glucose + O₂; makes plant an autotroph</li>
+                        <li><strong>Central vacuole</strong> — up to 90% of cell volume; stores water (turgor pressure), pigments, and waste products</li>
+                        <li><strong>Plasmodesmata</strong> — channels through cell walls connecting adjacent plant cells</li>
+                    </ul>
+                    <div class="struct-label">Shared with animal cells</div>
+                    <ul>
+                        <li>Nucleus, mitochondria, ER, Golgi, ribosomes, cytoskeleton, plasma membrane</li>
+                    </ul>
+                </div>
+                <div class="vc-panel">
+                    <div class="panel-title">Animal Cell — Unique Features</div>
+                    <ul>
+                        <li><strong>Centrioles</strong> — organize the mitotic spindle during cell division; absent in most plant cells</li>
+                        <li><strong>Lysosomes</strong> — prominent; digest engulfed material, perform autophagy</li>
+                        <li><strong>No cell wall</strong> — shape maintained by cytoskeleton and extracellular matrix; allows flexible movement</li>
+                        <li><strong>No chloroplasts</strong> — must obtain organic molecules by consuming other organisms (heterotroph)</li>
+                        <li><strong>Small vacuoles</strong> — temporary storage only; no large central vacuole</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">The Mitochondrion: Structure Built for Function</h3>
+        <p class="prose">
+            If you had to identify one organelle that made complex animal life possible, it would be the mitochondrion. The aerobic respiration pathway that mitochondria carry out produces approximately 30–32 molecules of ATP per molecule of glucose — compared to the 2 ATP produced by glycolysis alone. This roughly 15-fold increase in energy yield is what allows animal cells to sustain the metabolic activity of complex tissues: the sustained contraction of cardiac muscle, the continuous firing of neurons, the rapid replacement of intestinal lining cells. Without mitochondria, none of this is possible.
+        </p>
+        <p class="prose">
+            The mitochondrion's structure is precisely matched to its function. The inner membrane's <strong>cristae</strong> — its extensive inward folds — dramatically increase the surface area available for the electron transport chain and ATP synthase complexes that drive ATP production. The two compartments — the intermembrane space and the matrix — maintain different proton (H⁺) concentrations, creating the electrochemical gradient that drives ATP synthase, the molecular turbine that produces ATP. The more cristae, the more ATP synthase, the more ATP. Cardiac muscle cells, which must contract continuously throughout life, have mitochondria so packed with cristae that the inner membrane occupies most of the organelle's volume.
+        </p>
+
+        <h3 class="section-head">The Chloroplast: Capturing the Sun</h3>
+        <p class="prose">
+            The chloroplast performs the inverse of the mitochondrion's job. Mitochondria take organic molecules (glucose) and extract energy from them by breaking bonds, using that energy to synthesize ATP. Chloroplasts take light energy and use it to build organic molecules (glucose) from CO₂ and water. Both processes use the same chemiosmotic principle — a proton gradient across a membrane driving ATP synthase — but in different membranes and in opposite metabolic directions.
+        </p>
+        <p class="prose">
+            The chloroplast's inner membrane system is structurally distinct from the mitochondrion's. Instead of cristae, it contains a network of flattened, interconnected membrane sacs called <strong>thylakoids</strong>, stacked into columns called <strong>grana</strong>. The thylakoid membrane is where the light-dependent reactions of photosynthesis occur: chlorophyll and other pigments in Photosystem II absorb light, excite electrons, and use that energy to pump protons into the thylakoid lumen, creating the gradient that drives ATP synthesis. Photosystem I uses additional light energy to ultimately reduce NADP⁺ to NADPH. The ATP and NADPH produced in the light reactions then power the Calvin cycle in the stroma — the set of reactions that uses carbon dioxide to build glucose. Photosynthesis will be covered in depth in Week 9; the essential point here is that the chloroplast's structure — the stacked thylakoid grana embedded in the stroma — exactly separates the two stages of the process.
+        </p>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">Both mitochondria and chloroplasts use a proton gradient across a membrane to drive ATP synthesis. A student suggests this means the two organelles are "doing the same thing." Is this accurate? What is genuinely the same, and what is fundamentally different?</div>
+            <div class="ow-reflect" data-widget="reflect-4">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. Yes, they are doing the same thing — both produce ATP using a proton gradient. The biochemical mechanism is identical.</button>
+                    <button class="opt-btn" data-idx="1">B. The mechanism is shared, but the inputs and outputs are opposite. Mitochondria break down organic molecules to generate a gradient; chloroplasts use light energy to generate a gradient to build organic molecules. Same tool, opposite jobs.</button>
+                    <button class="opt-btn" data-idx="2">C. They are doing completely different things — photosynthesis and cellular respiration have nothing in common at the biochemical level.</button>
+                </div>
+                <div class="response-box" data-for="0">This is partly right — the core mechanism (proton gradient → ATP synthase → ATP) is genuinely shared, and this shared mechanism is one of the most striking pieces of evidence for the deep evolutionary relationship between chloroplasts and mitochondria. But calling them "the same thing" misses what makes each organelle distinctive. The mitochondrion consumes organic molecules; the chloroplast produces them. One is catabolic; the other is anabolic. The shared mechanism is a platform; what each organelle does with that platform is very different.</div>
+                <div class="response-box" data-for="1">This is the most accurate characterization. The chemiosmotic mechanism — protons pumped across a membrane, gradient drives ATP synthase — is genuinely shared. Lynn Margulis's endosymbiotic theory, combined with what we know about bacterial ancestors, explains why: both organelles evolved from bacteria that used the same fundamental mechanism. But the energy inputs are different (chemical vs. light), the direction of carbon flow is opposite (breakdown vs. synthesis), and the cellular function is opposite (energy release vs. energy storage). Same tool, opposite jobs is exactly right.</div>
+                <div class="response-box" data-for="2">This overstates the difference. The chemiosmotic principle — proton gradient driving ATP synthesis — is genuinely shared between the two organelles, and this shared biochemistry is a real and important connection. The two processes use different electron carriers and different membranes, but the core principle that links them was recognized as early as the 1960s by Peter Mitchell, who received the Nobel Prize in Chemistry in 1978 for his work on the chemiosmotic hypothesis.</div>
+                <button class="widget-reset" data-target="reflect-4">Reset</button>
+            </div>
+        </div>
+
+        <h3 class="section-head">Why the Three Differences Between Plant and Animal Cells Matter</h3>
+        <p class="prose">
+            The three major structural differences between plant and animal cells — cell wall, chloroplasts, and central vacuole — are not arbitrary. Each one reflects a fundamentally different way of living.
+        </p>
+        <p class="prose">
+            The cell wall gives plant cells mechanical rigidity. Without it, a plant cell filled with water would burst under the osmotic pressure. With it, the cell expands against a rigid wall, building turgor pressure — the force that keeps non-woody plants upright. This is why a well-watered plant stands straight and a wilting plant droops: the turgor pressure in its cells has dropped. The cell wall is the structural basis of a way of life defined by being stationary and mechanically supported by water pressure.
+        </p>
+        <p class="prose">
+            The chloroplast makes the plant an autotroph: it can produce all its own organic molecules from sunlight, water, and CO₂. This is the most consequential difference between plant and animal cells at the ecological level. Plants are at the base of most food webs precisely because they can capture energy from a source — sunlight — that animals cannot use directly. Every calorie in every animal's diet originates in a chloroplast.
+        </p>
+        <p class="prose">
+            The central vacuole allows the plant cell to achieve enormous size relative to the amount of metabolically active cytoplasm it maintains. A large vacuole filled with water takes up space and provides turgor pressure at low metabolic cost. Animal cells, which lack this trick, cannot grow as large as individual cells — the largest plant cells are easily visible to the naked eye, while most animal cells are microscopic.
+        </p>
+
+        <!-- CONTEMPORARY CONNECTION -->
+        <div class="callout-contemporary">
+            <div class="callout-label">Contemporary Connection — Stem Cell Therapy: Programming the Cell's Future</div>
+            <p>One of the most medically promising applications of cell biology is <strong>stem cell therapy</strong>: the use of undifferentiated cells to repair or replace damaged tissues. Clinical applications already in use include bone marrow transplantation (used for decades to treat blood cancers and immune disorders) and skin grafts grown from stem cells for burn patients. Active clinical trials are underway for conditions including Parkinson's disease, macular degeneration, spinal cord injury, Type 1 diabetes, and heart failure.</p>
+            <p>A major advance came in 2006 when Shinya Yamanaka and Kazutoshi Takahashi showed that adult differentiated cells could be reprogrammed back into a pluripotent (capable of becoming many cell types) state by introducing just four transcription factors. These <strong>induced pluripotent stem cells (iPSCs)</strong> can then be guided to differentiate into almost any desired cell type. Yamanaka received the Nobel Prize in Physiology or Medicine in 2012 for this discovery. The significance is enormous: rather than using embryonic stem cells (which raises ethical concerns about the embryo), a patient's own skin or blood cells can be reprogrammed into iPSCs and then differentiated into the needed cell type — cardiac muscle cells, dopamine-producing neurons, pancreatic beta cells — and transplanted back into the patient with minimal risk of immune rejection.</p>
+            <p>The connection to Module 4 is direct: stem cell therapy works because eukaryotic cells retain the genetic potential to become any cell type in the organism. The differentiated state of an adult cell is not a permanent genetic change but a regulatory state — the same DNA is present, but different genes are expressed. Understanding how organelles, the cytoskeleton, and gene regulatory systems work together to maintain cell identity is prerequisite knowledge for understanding how that identity can be deliberately altered.</p>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row. Feedback will appear after you choose.</p>
+            <table class="ow-select" data-widget="select-4">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>The cristae of the inner mitochondrial membrane increase the mitochondrion's efficiency by:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Increasing the volume of the mitochondrial matrix</button>
+                                <button class="ans-btn" data-val="B">Increasing the surface area available for ATP synthase and the electron transport chain</button>
+                                <button class="ans-btn" data-val="C">Allowing the mitochondrion to replicate its DNA more quickly</button>
+                            </div>
+                            <div class="feedback">The cristae are inward folds of the inner membrane. More folds = more membrane surface area = more ATP synthase complexes = more ATP production capacity (B). They do not change matrix volume (A) or affect DNA replication (C).</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Which of the following is a structural feature found in plant cells but NOT in animal cells?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Mitochondria</button>
+                                <button class="ans-btn" data-val="B">Ribosomes</button>
+                                <button class="ans-btn" data-val="C">Central vacuole</button>
+                            </div>
+                            <div class="feedback">Both plant and animal cells have mitochondria (A) and ribosomes (B). The central vacuole (C) is a plant-specific structure — it can occupy up to 90% of the cell's volume and maintains turgor pressure. Animal cells have small vacuoles but nothing comparable in size or function.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>In the context of Yamanaka's iPSC discovery, what does "differentiated state" mean?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">A cell's specialized identity, maintained by regulatory gene expression patterns rather than by changes to the DNA sequence</button>
+                                <button class="ans-btn" data-val="B">A permanent genetic mutation that fixes the cell's type</button>
+                                <button class="ans-btn" data-val="C">The organelle composition that determines which cells make ATP</button>
+                            </div>
+                            <div class="feedback">Yamanaka's key insight was that differentiation is a regulatory state, not a genetic one (A). Skin cells and neurons have the same DNA; what differs is which genes are expressed, and which are silenced by histone modification and transcription factor patterns. Because it is regulatory rather than genetic (B), it can be reversed — which is what reprogramming to iPSCs achieves. Organelle composition (C) is a consequence of differentiation, not its definition.</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: Compare Plant and Animal Cells in 3D</strong></p>
+            <p>In this session you will examine a plant cell and an animal cell at molecular scale, identifying their structural differences and exploring the energy organelles in detail.</p>
+            <ul>
+                <li>In the plant cell: locate and label the cell wall, central vacuole, and one chloroplast. Inside the chloroplast, identify the thylakoid grana and the stroma.</li>
+                <li>In the animal cell: locate the centrioles and a prominent lysosome. Note the absence of a cell wall and chloroplasts.</li>
+                <li>Compare: identify 3 plant-only structures and 2 animal-only structures. Record your list.</li>
+                <li>Zoom into the mitochondrion in each cell type. Note the cristae and observe that the inner membrane DNA is circular — not linear like the nuclear chromosomes.</li>
+                <li>Final task: in the plant cell, trace the connection between the chloroplast (where glucose is made) and the mitochondrion (where glucose is broken down to ATP). Why does a plant cell need both?</li>
+            </ul>
+            <p>After the session: Write one sentence explaining what would happen to a plant cell if it were exposed to a drug that destroyed all its mitochondria, even though it still had functional chloroplasts.</p>
+        </div>
+
+        <!-- NOTEBOOK -->
+        <div class="callout-notebook">
+            <div class="callout-label">Science Notebook — Week 7 Synthesis</div>
+            <p>Use your science notebook to create a synthesis map connecting the four lessons of Week 7. Your map should show how the concepts flow and depend on each other.</p>
+            <ol>
+                <li>Start with <strong>Cell Theory</strong> (Lesson 1) at the center. Draw four branches representing the four lessons.</li>
+                <li>For each lesson, write one sentence summarizing the central idea.</li>
+                <li>Draw at least three connecting arrows between lessons that show a conceptual relationship. Label each arrow with the connection it represents (e.g., "Endosymbiosis explains why prokaryotes became eukaryotes" connecting Lessons 2 and 4).</li>
+                <li>Add the virtue thread: where does <strong>self-government</strong> appear in each lesson? Write a brief note beside each lesson branch.</li>
+                <li>Write one sentence at the bottom: What is the single most important thing you learned this week, and why?</li>
+            </ol>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>The Cell That Governs Itself</h3>
+            <p>
+                Module 4 has been, in its entirety, a study of self-regulation. The cell theory tells us that life is cellular — that the minimum unit of life is a system capable of maintaining itself, reproducing, and passing that capacity to its descendants. The prokaryote/eukaryote distinction tells us that complexity arises when regulatory capacity increases: when the cell compartmentalizes its functions, controls access to its genome, and integrates former free-living bacteria into a unified system. The organelles tell us that each compartment maintains its own conditions, serves its own function, and coordinates with the whole. And the energy organelles — mitochondria and chloroplasts — tell us that the cell's fundamental activity is the management of energy: capturing it, storing it, converting it, spending it precisely where it is needed.
+            </p>
+            <p>
+                The virtue of <strong>self-government</strong> has appeared at every level. In Lesson 1, Virchow's cell theory implied that disease is cellular — that the self-governance of individual cells is what produces the health of the organism. In Lesson 2, Lynn Margulis demonstrated intellectual self-government: following evidence against institutional pressure, revising arguments in response to legitimate criticism, and persisting not from stubbornness but from the discipline of following what the data actually showed. In Lesson 3, the eukaryotic cell's compartmentalized interior showed us what self-governance looks like structurally — not centralized command, but distributed, responsive regulation at every level. And in Lesson 4, the stem cell showed us that self-governance includes the capacity to redefine oneself in response to new conditions — not arbitrarily, but within the constraints of the organism's own developmental program.
+            </p>
+            <p>
+                What does it mean to govern yourself? The cell offers one answer: it means maintaining internal conditions against external pressure, regulating access to your own resources, responding to information rather than to force, and directing your own energy toward function rather than disorder. A cell that cannot do these things is not alive. Whether these criteria apply to persons and communities is for you to determine — but the cell has given you a concrete model worth examining.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

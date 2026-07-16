@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 3: The History of Science: Paradigm Shifts and Scientific Revolutions</title>
+  <style>
+    /* ── Base ── */
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 17px; color: #1a2340; line-height: 1.65;
+      background: #FFFFFF;
+    }
+
+    /* ── Layout shell ── */
+    .page-shell {
+      max-width: 900px; margin: 0 auto;
+      padding: 0 18px 60px 18px;
+    }
+
+    /* ── Header banner ── */
+    .lesson-header {
+      background: linear-gradient(135deg, #0E1C42 0%, #1B3270 100%);
+      color: #FFFFFF; padding: 36px 32px 28px 32px;
+      margin: 0 -18px 36px -18px;
+    }
+    .lesson-header .eyebrow {
+      font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase;
+      color: #55C8E8; margin-bottom: 10px;
+    }
+    .lesson-header h1 {
+      font-size: 26px; font-weight: 800; line-height: 1.2;
+      margin: 0 0 14px 0; color: #FFFFFF;
+    }
+    .lesson-header .lesson-meta {
+      font-size: 14px; color: #b8c8e8; display: flex; flex-wrap: wrap; gap: 18px;
+    }
+
+    /* ── Section headings ── */
+    h2 {
+      font-size: 21px; font-weight: 700; color: #0e1c42;
+      border-bottom: 2px solid #D0D9E8; padding-bottom: 7px;
+      margin: 38px 0 14px 0;
+    }
+    h3 {
+      font-size: 17px; font-weight: 700; color: #0e1c42;
+      margin: 22px 0 8px 0;
+    }
+
+    /* ── Body prose ── */
+    p { margin: 0 0 18px 0; }
+    ul, ol { margin: 0 0 18px 0; padding-left: 26px; }
+    li { margin-bottom: 8px; }
+    strong { color: #0e1c42; }
+
+    /* ── Objectives box ── */
+    .objectives-box {
+      background: #EEF1F8; border-left: 5px solid #0E1C42;
+      border-radius: 7px; padding: 18px 22px; margin-bottom: 28px;
+    }
+    .objectives-box .obj-kicker {
+      font-size: 12px; font-weight: 700; color: #6b7a99;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 12px;
+    }
+    .objectives-box ol { margin: 0; padding-left: 22px; }
+    .objectives-box li { font-size: 16px; color: #1a2340; margin-bottom: 8px; }
+
+    /* ── Materials box ── */
+    .materials-box {
+      background: #F4F6FA; border: 1px solid #D0D9E8;
+      border-radius: 7px; padding: 14px 20px; margin-bottom: 28px;
+      font-size: 15px; color: #6b7a99;
+    }
+    .materials-box strong { color: #0e1c42; }
+
+    /* ── Part label ── */
+    .part-label {
+      display: inline-block;
+      background: #0E1C42; color: #FFFFFF;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.6px;
+      text-transform: uppercase; border-radius: 4px;
+      padding: 3px 10px; margin-bottom: 10px;
+    }
+
+    /* ── Callout: blue/teal (history) ── */
+    .callout-blue {
+      background: #E8F6FB; border-left: 5px solid #2196D0;
+      border-top: 3px solid #55C8E8; border-radius: 6px;
+      padding: 18px 22px; margin: 28px 0;
+    }
+    .callout-blue .callout-title {
+      font-size: 14px; font-weight: 700; color: #1B6A94;
+      text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px;
+    }
+    .callout-blue p { font-size: 16px; color: #1a2340; margin-bottom: 12px; }
+    .callout-blue p:last-child { margin-bottom: 0; }
+
+    /* ── Callout: gold (contemporary research) ── */
+    .callout-gold {
+      background: #FDF3E3; border-left: 5px solid #C7922C;
+      border-top: 3px solid #C7922C; border-radius: 6px;
+      padding: 18px 22px; margin: 28px 0;
+    }
+    .callout-gold .callout-title {
+      font-size: 14px; font-weight: 700; color: #8B6010;
+      text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px;
+    }
+    .callout-gold p { font-size: 16px; color: #1a2340; margin-bottom: 12px; }
+    .callout-gold p:last-child { margin-bottom: 0; }
+
+    /* ── Callout: cross-discipline (lavender) ── */
+    .callout-cross {
+      background: #EEF1F8; border-left: 5px solid #6b7a99;
+      border-radius: 6px; padding: 16px 20px; margin: 28px 0;
+      font-size: 15px; color: #1a2340;
+    }
+    .callout-cross .callout-title {
+      font-size: 12px; font-weight: 700; color: #6b7a99;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px;
+    }
+
+    /* ── VR callout (green-tinted) ── */
+    .callout-vr {
+      background: #EAF6ED; border-left: 5px solid #2A9D5C;
+      border-radius: 6px; padding: 18px 22px; margin: 28px 0;
+    }
+    .callout-vr .callout-title {
+      font-size: 14px; font-weight: 700; color: #1A6B3D;
+      text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px;
+    }
+    .callout-vr p { font-size: 16px; color: #1a2340; margin-bottom: 10px; }
+    .callout-vr p:last-child { margin-bottom: 0; }
+    .callout-vr ul { font-size: 16px; margin-bottom: 0; }
+
+    /* ── "What's Next" box ── */
+    .next-box {
+      background: #0E1C42; color: #FFFFFF;
+      border-radius: 8px; padding: 20px 24px; margin: 36px 0 0 0;
+    }
+    .next-box .next-kicker {
+      font-size: 12px; color: #55C8E8; text-transform: uppercase;
+      letter-spacing: 0.8px; margin-bottom: 8px; font-weight: 700;
+    }
+    .next-box p { color: #d0daf0; margin: 0; font-size: 16px; line-height: 1.55; }
+
+    /* ── Wrap-up / closing prose ── */
+    .wrap-up {
+      border-top: 2px solid #D0D9E8; margin-top: 40px; padding-top: 24px;
+      font-size: 17px; color: #1a2340; line-height: 1.7; font-style: italic;
+    }
+
+    /* ── Divider ── */
+    hr { border: none; border-top: 1px solid #D0D9E8; margin: 36px 0; }
+
+    /* ── Paradigm shift narrative cards ── */
+    .shift-card {
+      border: 1px solid #D0D9E8; border-top: 4px solid #0E1C42;
+      border-radius: 8px; padding: 20px 22px; margin-bottom: 22px;
+    }
+    .shift-card .shift-num {
+      font-size: 12px; font-weight: 700; color: #55C8E8;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 6px;
+    }
+    .shift-card h3 { margin: 0 0 12px 0; font-size: 18px; }
+    .shift-card p { font-size: 16px; margin-bottom: 12px; }
+    .shift-card p:last-child { margin-bottom: 0; }
+    .shift-label {
+      display: inline-block; font-size: 12px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.4px;
+      border-radius: 4px; padding: 2px 8px; margin-bottom: 4px;
+    }
+    .shift-label.problem { background: #FDECEC; color: #8A1F16; }
+    .shift-label.solution { background: #D8F0DD; color: #1A6B3D; }
+
+    /* ── Widget CSS ── */
+    .optima-widget {
+      background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%);
+      border: 1px solid #C5DCE5; border-left: 5px solid #2196D0;
+      border-radius: 8px; padding: 18px 22px; margin: 18px 0;
+    }
+    .widget-kicker {
+      font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;
+      text-transform: uppercase; font-weight: 700;
+    }
+    .widget-question {
+      font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55;
+    }
+    .widget-row {
+      background: #FFFFFF; border: 1px solid #D0D9E8;
+      border-radius: 6px; padding: 12px 14px; margin-bottom: 10px;
+    }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button {
+      background: #FFFFFF; border: 1.5px solid #D0D9E8;
+      border-radius: 8px; padding: 8px 14px;
+      font-size: 14px; color: #0E1C42; cursor: pointer;
+      transition: all 0.15s; font-family: inherit;
+    }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-feedback {
+      background: #FFFFFF; border-left: 3px solid #C7922C;
+      padding: 10px 14px; font-size: 15px; color: #1a2340;
+      line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px;
+    }
+    .widget-feedback.show { display: block; }
+    .widget-reset {
+      background: transparent; border: 1px solid #C7922C;
+      color: #C7922C; border-radius: 6px; padding: 6px 12px;
+      font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px;
+    }
+    .widget-reset:hover { background: #FDF3E3; }
+    .ow-flip {
+      background: #FFFFFF; border: 1px solid #D0D9E8;
+      border-radius: 8px; padding: 18px 20px; cursor: pointer;
+      text-align: center; margin-bottom: 10px;
+    }
+    .ow-flip .ow-flip-front { color: #0E1C42; font-weight: 600; font-size: 16px; line-height: 1.5; }
+    .ow-flip .ow-flip-hint { font-size: 12px; color: #6b7a99; margin-top: 8px; }
+    .ow-flip .ow-flip-back { display: none; color: #1a2340; font-size: 15px; line-height: 1.55; }
+    .ow-flip.flipped { border-color: #55C8E8; background: #EEF1F8; }
+    .ow-flip.flipped .ow-flip-front { display: none; }
+    .ow-flip.flipped .ow-flip-back { display: block; }
+    .ow-flip.flipped .ow-flip-hint { display: none; }
+    .flip-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    @media (max-width: 600px) { .flip-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="page-shell">
+
+  <!-- Header -->
+  <div class="lesson-header">
+    <div class="eyebrow">Module 1 &middot; Nature of Science &middot; Week 2 &middot; Lesson 3</div>
+    <h1>The History of Science: Paradigm Shifts and Scientific Revolutions</h1>
+    <div class="lesson-meta">
+      <span>&#127919; Lesson 7 of Module 1</span>
+      <span>&#128214; Complete Reading 3 before starting</span>
+      <span>&#128221; Science notebook needed</span>
+    </div>
+  </div>
+
+  <!-- Learning Objectives -->
+  <div class="objectives-box">
+    <div class="obj-kicker">&#127919; Learning Objectives</div>
+    <ol>
+      <li>I will be able to explain what a scientific paradigm is and describe how it shapes scientific investigation.</li>
+      <li>I will be able to trace the key evidence that drove one major paradigm shift in science.</li>
+      <li>I will be able to explain why paradigm shifts strengthen, rather than undermine, trust in science.</li>
+      <li>I will be able to connect the history of science to the scientific method and the CER framework established in the earlier lessons of this module.</li>
+    </ol>
+  </div>
+
+  <!-- Materials -->
+  <div class="materials-box">
+    <strong>&#128203; Materials:</strong> Completed Reading 3 (How Science Changes: Paradigm Shifts in History) &nbsp;&middot;&nbsp; Science notebook &nbsp;&middot;&nbsp; Pen or pencil
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PART 1 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div class="part-label">Part 1</div>
+  <h2>What Is a Paradigm?</h2>
+
+  <p>
+    Before we ask how science changes, it helps to be precise about what it is that changes. A <strong>paradigm</strong> is not a single theory or a single fact. It is the accepted framework, the working model, the shared set of assumptions that scientists use to interpret data and ask new questions. It is the background against which individual experiments make sense.
+  </p>
+  <p>
+    Consider two examples you encountered in the reading. The <strong>geocentric model</strong> did not just say "Earth is at the center." It organized an entire system: how the planets were thought to move, why the stars appeared fixed, how the heavens related to the Earth below. Every astronomer working within that paradigm interpreted their observations through it. The <strong>static continent model</strong> similarly organized everything geologists understood about mountains, ocean basins, and the distribution of rock types. Neither paradigm was a guess. Both were the best-supported models of their moment, backed by real evidence and serious mathematics.
+  </p>
+  <p>
+    This matters for understanding how science works. A paradigm is not abandoned lightly, and it should not be. The fact that a model needs adjustment in the face of new data is normal. The adjustment becomes a crisis only when the patches multiply and the adjustments become more complicated than the original model can sustain.
+  </p>
+
+  <!-- Widget 1: Reflective -->
+  <div class="optima-widget ow-reflect">
+    <div class="widget-kicker">&#128161; Reflect Before We Continue</div>
+    <div class="widget-question">Think about a time you were wrong about something and found out. How did it feel?</div>
+    <div class="widget-options">
+      <button data-response="That discomfort is real, and scientists feel it too. When a paradigm is overturned, careers and worldviews are implicated, not just theories. But science has a rule: evidence wins. The discomfort of being wrong is not a reason to ignore data. It is the friction that makes getting it right meaningful.">Embarrassing &mdash; I don&rsquo;t like being wrong</button>
+      <button data-response="That relief is the right scientific instinct. Science treats a corrected mistake as progress, not failure. When a paradigm is replaced by a more accurate one, it is not a sign that the previous generation wasted their time. It is a sign the process worked exactly as it should.">Like a relief &mdash; now I had the right answer</button>
+      <button data-response="That curiosity is the spirit of science. The question &ldquo;why was I wrong?&rdquo; is more valuable than the original right answer. When a paradigm shifts, the most important question is not &ldquo;why did we believe the wrong thing?&rdquo; but &ldquo;what does the evidence actually show?&rdquo; That is where the next understanding comes from.">Interesting &mdash; I wanted to understand why I was wrong</button>
+      <button data-response="That update-and-move-on quality is efficient, and scientists use it constantly at the scale of individual experiments. At the scale of paradigm shifts, though, the community often resists rather than neutrally updating. Understanding why resistance happens is itself part of understanding how science works.">Neutral &mdash; I just updated and moved on</button>
+    </div>
+    <div class="widget-feedback"></div>
+    <button class="widget-reset">Reset</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PART 2 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <hr />
+  <div class="part-label">Part 2</div>
+  <h2>When Evidence Doesn&rsquo;t Fit</h2>
+
+  <p>
+    Every paradigm is eventually confronted with observations it cannot cleanly explain. These are <strong>anomalies</strong>: data points or phenomena that sit outside what the current model predicts. A single anomaly is not a crisis. Scientists are creative, and they are willing to add complexity to a model to accommodate a new finding. That is good scientific practice. But anomalies accumulate.
+  </p>
+  <p>
+    Consider what happened to the geocentric model as astronomical observations improved. The model explained the general motion of the planets, but the details were stubborn. Planets appeared at the wrong positions. Their speeds varied in ways the model did not expect. The fix was to add epicycles: smaller circles along which the planet moved while also tracing a larger circle around Earth. When that did not fit, more epicycles were added. Then more. By the time Copernicus began his work in the early sixteenth century, the geocentric model had become a complicated layering of circles within circles. It still worked, in the sense that it could be adjusted after the fact to match observations. But it had lost the clean elegance of a model that naturally predicts what it is supposed to explain.
+  </p>
+  <p>
+    This is the signal that a paradigm is in trouble: not that it fails outright, but that maintaining it requires ever-increasing complexity. The model becomes more about patching anomalies than about illuminating the underlying reality.
+  </p>
+  <p>
+    Anomalies are not frustrations to be avoided. They are the engine of scientific progress. Every major advance in science began with someone noticing that something did not fit, and taking that seriously rather than explaining it away.
+  </p>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PART 3 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <hr />
+  <div class="part-label">Part 3</div>
+  <h2>Three Paradigm Shifts</h2>
+
+  <p>
+    Each of the following cases follows the same pattern: an accepted model, accumulating anomalies, a new proposal, resistance, and eventual acceptance driven by evidence. As you read each one, keep the CER framework in mind. The scientists involved were making claims, gathering evidence, and offering reasoning. The paradigm shift happened when the reasoning of the new model proved more powerful than the reasoning of the old one.
+  </p>
+
+  <!-- Shift 1 -->
+  <div class="shift-card">
+    <div class="shift-num">Paradigm Shift 1 &middot; Astronomy</div>
+    <h3>Geocentric to Heliocentric</h3>
+    <p><span class="shift-label problem">The Problem</span></p>
+    <p>
+      Ptolemy's geocentric model, placing Earth at the center of the universe with the sun and planets revolving around it, was the reigning paradigm for well over a thousand years. It had genuine predictive power for most astronomical purposes. But planetary motion was persistently messy. Planets appeared to slow, reverse, and continue, a phenomenon called retrograde motion. The model explained this with epicycles, but the number of epicycles required kept growing. The system worked, but it had lost its elegance.
+    </p>
+    <p><span class="shift-label solution">The Shift</span></p>
+    <p>
+      Nicolaus Copernicus proposed the heliocentric model in 1543, placing the sun at the center with Earth and the other planets orbiting around it. The heliocentric model explained retrograde motion without epicycles: it is simply what we observe when Earth, moving in its own orbit, overtakes a slower outer planet. In the early 1600s, Galileo Galilei turned a telescope toward the sky and gathered key supporting evidence. He observed four moons orbiting Jupiter, demonstrating that not all celestial bodies orbit Earth. He observed the phases of Venus, which showed that Venus travels around the sun and passes between Earth and the sun, behavior impossible under the geocentric model. The resistance to heliocentrism was not only scientific. It was social, institutional, and theological. Galileo's conflict with Church authorities illustrates that paradigm shifts face resistance from well beyond the laboratory.
+    </p>
+  </div>
+
+  <!-- History callout: Galileo -->
+  <div class="callout-blue">
+    <div class="callout-title">&#128214; History of Science &mdash; The Night the Universe Changed</div>
+    <p>
+      In the winter of 1609 to 1610, Galileo Galilei aimed a newly constructed telescope at Jupiter and observed four points of light positioned in a line with the planet. Over successive nights, those points moved. They were not background stars. They were orbiting Jupiter.
+    </p>
+    <p>
+      This was the observation that most directly challenged the geocentric model. The standard argument for geocentrism held that all celestial bodies orbit Earth. But here were four objects visibly orbiting something else. If the cosmos was organized around Earth, these moons had not received the instruction. Galileo recorded the observations in detail, named the four moons the Medicean Stars, and published his findings.
+    </p>
+    <p>
+      Galileo also observed the phases of Venus, which showed that Venus must orbit the sun and pass between Earth and the sun at certain points. This was geometrically impossible under the geocentric model.
+    </p>
+    <p>
+      His subsequent conflict with the Roman Inquisition and with university authorities illustrates something important about paradigm shifts: the resistance is rarely only about the data. Careers, institutions, and worldviews are invested in the prevailing model. The courage required to press a well-evidenced claim against those pressures is part of what science, at its best, demands. Galileo was willing to look through the telescope knowing that what he saw might overturn the established order. Wonder, in his case, required that kind of courage.
+    </p>
+  </div>
+
+  <!-- Shift 2 -->
+  <div class="shift-card">
+    <div class="shift-num">Paradigm Shift 2 &middot; Geology</div>
+    <h3>A Young, Static Earth to Deep Geological Time</h3>
+    <p><span class="shift-label problem">The Problem</span></p>
+    <p>
+      Before the late eighteenth century, the prevailing assumption in European intellectual life was that Earth was relatively young, perhaps a few thousand years old, and that its landscape had been shaped primarily by rare, dramatic events. Slow, observable processes like erosion and sediment deposition were not thought capable of producing mountains or deep canyons. The scale of geological change seemed to require catastrophe rather than time.
+    </p>
+    <p><span class="shift-label solution">The Shift</span></p>
+    <p>
+      James Hutton, a Scottish physician and farmer with a keen interest in rocks, argued in the late 1700s that the geological processes visible today, erosion wearing down hillsides, rivers depositing sediment, rock layers lifting and folding, were the same processes that had always operated. No special catastrophes were required. Only time. Enormous amounts of time. Hutton looked at tilted and eroded rock layers exposed at the coast and saw not a violent past but a patient accumulation stretching back incomprehensibly far. His principle, later refined and championed by Charles Lyell in the early 1800s, became known as uniformitarianism. Its implication was that Earth was not thousands of years old. It was millions, perhaps hundreds of millions, of years old.
+    </p>
+    <p>
+      This shift had consequences far beyond geology. When Charles Darwin worked out his theory of natural selection, he needed enormous stretches of time for the gradual accumulation of small changes to produce the diversity of life. Hutton and Lyell gave him that time. Deep geological time is not a footnote to the history of science. It made evolutionary biology possible.
+    </p>
+  </div>
+
+  <!-- Shift 3 -->
+  <div class="shift-card">
+    <div class="shift-num">Paradigm Shift 3 &middot; Geology and Geophysics</div>
+    <h3>Static Continents to Plate Tectonics</h3>
+    <p><span class="shift-label problem">The Problem</span></p>
+    <p>
+      Well into the twentieth century, the standard geological view held that the continents were fixed in place. Their positions were explained by the static processes of uplift and erosion. The idea that continents could move was, to most geologists of the early 1900s, not a serious hypothesis.
+    </p>
+    <p><span class="shift-label solution">The Shift</span></p>
+    <p>
+      Alfred Wegener, a German meteorologist and geophysicist, noticed that the coastlines of South America and Africa fit together with striking precision, as if they had once been joined and had since been pulled apart. He also noted that identical fossil species appeared on continents now separated by thousands of miles of ocean, and that matching rock formations were found on different continental coastlines. He proposed, in the early twentieth century, that the continents had once been joined in a single landmass he called Pangaea, and that they had since drifted to their current positions.
+    </p>
+    <p>
+      The evidence was compelling, but Wegener lacked a mechanism. How could enormous continents move through solid oceanic rock? Without an answer, most geologists rejected the hypothesis as geophysically impossible, regardless of the fossil and coastline evidence. Wegener died in 1930 without seeing his idea vindicated.
+    </p>
+    <p>
+      In the 1950s and 1960s, oceanographic surveys revealed that the ocean floor is not static. Molten rock pushes up through ridges at the center of ocean basins, spreads outward, and eventually sinks back into the Earth at trenches along continental margins. This seafloor spreading provided the mechanism Wegener lacked. The theory of plate tectonics replaced the fixed-continent model and unified geology, geophysics, and the distribution of earthquakes and volcanoes in a single coherent framework. Wegener had been right. The evidence had compelled acceptance.
+    </p>
+  </div>
+
+  <!-- Widget 2: Flip cards -->
+  <div class="optima-widget ow-flip-widget">
+    <div class="widget-kicker">&#9654; Evaluative Activity &mdash; Evidence and the Paradigm It Challenged</div>
+    <div class="widget-question">Each card below shows a historical observation. Click the card to reveal the paradigm it challenged and why.</div>
+    <div class="flip-grid">
+      <div class="ow-flip">
+        <div class="ow-flip-front">Jupiter has four moons that orbit it, not Earth.</div>
+        <div class="ow-flip-hint">Tap to reveal</div>
+        <div class="ow-flip-back">This challenged the <strong>geocentric model</strong>. If objects orbit Jupiter, then not everything in the cosmos orbits Earth, which the geocentric model required.</div>
+      </div>
+      <div class="ow-flip">
+        <div class="ow-flip-front">The coastlines of South America and Africa fit together like puzzle pieces.</div>
+        <div class="ow-flip-hint">Tap to reveal</div>
+        <div class="ow-flip-back">This was one of Wegener&rsquo;s key pieces of evidence for <strong>continental drift</strong>, challenging the paradigm of fixed, permanent continents.</div>
+      </div>
+      <div class="ow-flip">
+        <div class="ow-flip-front">Rock layers in a canyon show millions of years of sediment deposition at observable rates.</div>
+        <div class="ow-flip-hint">Tap to reveal</div>
+        <div class="ow-flip-back">This supported Hutton and Lyell&rsquo;s argument for <strong>deep geological time</strong>, challenging the assumption that Earth was only thousands of years old.</div>
+      </div>
+      <div class="ow-flip">
+        <div class="ow-flip-front">The phases of Venus, observed through a telescope, show Venus is sometimes between Earth and the Sun.</div>
+        <div class="ow-flip-hint">Tap to reveal</div>
+        <div class="ow-flip-back">This is geometrically impossible under the <strong>geocentric model</strong>. It provided direct evidence that Venus orbits the Sun, supporting the heliocentric model.</div>
+      </div>
+    </div>
+    <button class="widget-reset">Reset all cards</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- PART 4 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <hr />
+  <div class="part-label">Part 4</div>
+  <h2>Why This Matters: Science Corrects Itself</h2>
+
+  <p>
+    A student encountering these three stories for the first time might reasonably ask: if the geocentric model was accepted for over a thousand years, and fixed continents were standard geology well into the twentieth century, how can we trust what scientists tell us today?
+  </p>
+  <p>
+    The answer requires understanding what a paradigm shift actually demonstrates. The geocentric model was not abandoned because scientists grew bored with it, or because someone in authority decided on a new answer. It was abandoned because the evidence against it became impossible to reconcile with the model, and the heliocentric model made better, simpler predictions. The same is true for geological time and plate tectonics. In each case, the new paradigm was accepted because it explained more, required fewer complicated adjustments, and made predictions that proved accurate.
+  </p>
+  <p>
+    Notice, too, that each of these theories is still valid today. Heliocentrism was not subsequently overturned. Plate tectonics has only grown stronger as GPS measurement has confirmed that the plates are moving at rates consistent with what the theory predicts. Science did not get "more wrong" through these shifts. It got closer to accurate.
+  </p>
+  <p>
+    The same rigorous standard that toppled the geocentric model, demanding that a model actually predict what it claims to explain and abandoning it when the evidence consistently says otherwise, is the standard that protects against pseudoscience today. Understanding that science revises itself is not a reason for skepticism about science. It is the reason for confidence in it.
+  </p>
+  <p>
+    There is one more thing to notice. The pattern of paradigm shifts connects directly to the CER framework you studied earlier in this module. Every paradigm shift is, at its core, a CER argument that finally won: a claim (the heliocentric model is correct), evidence (the phases of Venus, the moons of Jupiter, the simplicity of the new system), and reasoning (the evidence is incompatible with the geocentric model and consistent with the heliocentric one). Science builds and revises knowledge the same way at every scale: from a single lab experiment to a revolution that changes how humanity understands its place in the universe.
+  </p>
+
+  <!-- Gold callout: Dark matter -->
+  <div class="callout-gold">
+    <div class="callout-title">&#128202; Contemporary Research &mdash; The Next Paradigm Shift?</div>
+    <p>
+      The three paradigm shifts in this lesson are history. But the pattern they follow may be playing out right now, in cosmology.
+    </p>
+    <p>
+      Scientists currently observe that the visible matter in the universe, everything we can detect with telescopes, accounts for only about five percent of the total energy-mass content of the cosmos. The remaining ninety-five percent is divided between what scientists call dark matter and dark energy. Dark matter appears to be responsible for the gravitational behavior of galaxies, which rotate in ways that ordinary matter alone cannot explain. Dark energy appears to be driving an accelerating expansion of the universe that the current model did not initially predict.
+    </p>
+    <p>
+      Neither dark matter nor dark energy has been directly detected. Both are inferred from anomalies: observations that do not fit the current model of the cosmos. Whether these anomalies eventually require a paradigm shift in our understanding of matter, gravity, and the universe, or whether they will be explained within the current framework, is not yet known. This is active science. The anomalies are accumulating.
+    </p>
+  </div>
+
+  <!-- Cross-discipline callout -->
+  <div class="callout-cross">
+    <div class="callout-title">&#128202; Cross-Discipline Connection</div>
+    The three paradigm shifts covered in this lesson are not confined to science history. You will encounter each of them again in the units where they belong. The heliocentric model returns in Unit 10 (Universe), where you will examine the evidence for the expanding cosmos. Deep geological time returns in Unit 8 (Geology), where Hutton and Lyell&rsquo;s uniformitarianism underlies everything from rock cycle analysis to climate records preserved in ice cores. Continental drift and plate tectonics also return in Unit 8, where the mechanics of plate boundaries, seafloor spreading, and subduction become central topics. When you arrive at those units, you will already know the story of how these ideas were established, and you will be in a stronger position to evaluate the evidence on its own terms.
+  </div>
+
+  <!-- VR Session -->
+  <div class="callout-vr">
+    <div class="callout-title">&#9654; Your VR Session This Lesson</div>
+    <p><strong>Environment:</strong> A virtual orrery (a mechanical model of the solar system) in ENGAGE VR.</p>
+    <p><strong>Your task:</strong></p>
+    <ul>
+      <li>Observe how the heliocentric model explains the motion of the planets as you watch them orbit the sun.</li>
+      <li>In your science notebook, sketch the key difference between a geocentric and a heliocentric explanation for why Venus shows phases like the moon. Use a diagram with labels showing Earth, Venus, and the Sun in both models.</li>
+      <li>Identify and record in your notebook one anomaly the geocentric model could not easily explain, and describe how the heliocentric model resolves it.</li>
+    </ul>
+    <p>You will use your notebook sketch and written anomaly as part of your VR snapshot for this module.</p>
+  </div>
+
+  <!-- What's Next -->
+  <div class="next-box">
+    <div class="next-kicker">&#128228; What You&rsquo;ll Do Next</div>
+    <p>
+      <strong style="color:#FFFFFF;">Assignment 3: Paradigm Shift Analysis.</strong> You will select one of the three paradigm shifts from this lesson, trace the evidence that drove it, and write a structured analysis using the CER framework to explain what the shift reveals about how science builds and revises knowledge.
+    </p>
+  </div>
+
+  <!-- Wrap-up -->
+  <div class="wrap-up">
+    <p>
+      Every great scientist in this lesson began by wondering: not just accepting what was handed down. Bacon wondered whether authority was a substitute for evidence. Galileo wondered what he would see through a new kind of lens. Hutton wondered how long it took to make a rock. That wonder, combined with the discipline of the scientific method, is what produces the revolutions that change everything we thought we knew.
+    </p>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+
+    // Reset button
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) {
+        b.classList.remove('selected', 'correct', 'incorrect');
+      });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) {
+        f.classList.remove('show'); f.textContent = '';
+      });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) {
+        c.classList.remove('flipped');
+      });
+      return;
+    }
+
+    // Reflect widget
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) {
+        b.classList.remove('selected');
+      });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+
+    // Flip card
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
+</body>
+</html>

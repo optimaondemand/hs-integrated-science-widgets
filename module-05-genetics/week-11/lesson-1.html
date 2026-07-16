@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 11 Lesson 1 — DNA Structure | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.05em; }
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+        .site-header-logo { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header-logo img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header-text { flex: 1; }
+        .site-header-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header-tagline { font-size: 12px; color: #55C8E8; }
+        .site-header-course { font-size: 36px; color: #fff; margin-top: 6px; }
+        .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+        .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-cell:last-child { border-right: none; }
+        .meta-cell strong { font-weight: 700; }
+        .meta-cell .label { color: #6B7A99; }
+        .lesson-hero { background: linear-gradient(135deg, #0E1C42 0%, #1A3A6B 100%); padding: 48px 40px 40px; border-bottom: 4px solid #55C8E8; }
+        .lesson-hero-eyebrow { font-size: 12px; color: #55C8E8; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+        .lesson-hero-title { font-size: 38px; color: #fff; line-height: 1.15; margin-bottom: 14px; font-weight: 700; }
+        .lesson-hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.6; max-width: 680px; }
+        .content-wrap { max-width: 860px; margin: 0 auto; padding: 40px 24px 60px; }
+        .section-title { font-size: 22px; color: #0E1C42; font-weight: 700; margin: 36px 0 14px; border-bottom: 3px solid #55C8E8; padding-bottom: 8px; }
+        p { font-size: 15px; line-height: 1.8; margin-bottom: 16px; color: #1A202C; }
+        .history-callout { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .history-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1565A0; margin-bottom: 10px; }
+        .history-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .history-callout p:last-child { margin-bottom: 0; }
+        .virtue-callout { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .virtue-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #92580A; margin-bottom: 10px; }
+        .virtue-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .virtue-callout p:last-child { margin-bottom: 0; }
+        .vr-callout { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 26px; margin: 28px 0; }
+        .vr-callout .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1B6B3A; margin-bottom: 10px; }
+        .vr-callout p { margin-bottom: 10px; font-size: 14px; line-height: 1.75; color: #1A202C; }
+        .vr-callout p:last-child { margin-bottom: 0; }
+        .visual-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .visual-card-title { font-size: 13px; font-weight: 700; color: #0E1C42; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+        .widget-card { background: #fff; border: 1px solid #E2E6EF; border-radius: 12px; padding: 24px; margin: 28px 0; box-shadow: 0 2px 8px rgba(14,28,66,0.07); }
+        .widget-title { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 6px; }
+        .widget-prompt { font-size: 14px; color: #4A5568; line-height: 1.65; margin-bottom: 16px; }
+        .ow-reflect .option-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s, background 0.15s; }
+        .ow-reflect .option-btn:hover { border-color: #55C8E8; background: #EBF8FD; }
+        .ow-reflect .option-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #1A202C; margin-top: 4px; }
+        .ow-reflect .response-box.visible { display: block; }
+        .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; }
+        .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select .check-btn { background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; margin-right: 6px; transition: all 0.15s; }
+        .ow-select .check-btn:hover { border-color: #55C8E8; }
+        .ow-select .check-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1B6B3A; font-weight: 700; }
+        .ow-select .check-btn.incorrect { background: #FEE8E8; border-color: #C53030; color: #9B2C2C; }
+        .ow-select .row-feedback { font-size: 13px; color: #6B7A99; margin-top: 4px; }
+        .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; margin-top: 14px; }
+        .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+        .long-view { background: #0E1C42; color: #fff; border-radius: 12px; padding: 32px 36px; margin: 40px 0 0; }
+        .long-view-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #55C8E8; margin-bottom: 10px; }
+        .long-view-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: rgba(255,255,255,0.82); line-height: 1.8; margin-bottom: 12px; }
+        .long-view p:last-child { margin-bottom: 0; }
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; margin-top: 60px; }
+        .site-footer-main { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer-sub { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+        .site-footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+        .teal { color: #55C8E8; }
+    </style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 11 &middot; Lesson 1 &middot; Module 5: Genetics and Heredity</div>
+
+<header class="site-header">
+    <div class="site-header-logo">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div class="site-header-text">
+        <div class="site-header-name">Optima Academy Online</div>
+        <div class="site-header-tagline">An Education Experience Company</div>
+        <div class="site-header-course">INTEGRATED SCIENCE</div>
+    </div>
+</header>
+
+<div class="meta-bar">
+    <div class="meta-cell"><strong>Q1 &middot; Module 5</strong> <span class="label">/ Genetics and Heredity</span></div>
+    <div class="meta-cell"><strong>Week 11 &middot; Lesson 1</strong></div>
+    <div class="meta-cell"><span class="label">Topic:</span> <strong>DNA Structure: The Double Helix</strong></div>
+    <div class="meta-cell"><span class="label">Virtue:</span> <strong>Responsibility</strong></div>
+</div>
+
+<div class="lesson-hero">
+    <div class="lesson-hero-eyebrow">Module 5 &mdash; Genetics and Heredity</div>
+    <div class="lesson-hero-title">The Molecule That Carries the Past</div>
+    <div class="lesson-hero-subtitle">In April 1953, a two-page paper changed biology forever. But the story of how the structure was discovered is as much about responsibility — and its absence — as it is about science.</div>
+</div>
+
+<div class="content-wrap">
+
+    <div class="section-title">A Question That Had Haunted Biology for Decades</div>
+
+    <p>By the early 1950s, scientists knew that DNA was the molecule of heredity — not protein, as many had assumed. The famous Hershey-Chase experiment of 1952 had put that debate to rest. But knowing that DNA carried genetic information told you nothing about <em>how</em> it did so. The answer had to be in the structure: somewhere in the physical arrangement of atoms, there had to be a mechanism that explained how DNA could store information, copy itself faithfully, and be expressed. The race to discover that structure was one of the most intense in the history of science.</p>
+
+    <p>Four groups were working on it simultaneously: Linus Pauling at Caltech (who had just solved the structure of the alpha helix in proteins), Rosalind Franklin and Maurice Wilkins at King's College London, and James Watson and Francis Crick at the Cavendish Laboratory in Cambridge. Pauling published a model in early 1953 — but it was wrong. The race was down to two.</p>
+
+    <div class="history-callout">
+        <div class="callout-label">The Discovery and Its Shadow</div>
+        <p>On April 25, 1953, Watson and Crick published a 900-word paper in <em>Nature</em> describing the structure of DNA as a right-handed double helix. The paper is one of the most celebrated in the history of science. Its closing line — "It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material" — is one of the great understatements in scientific literature. In those two sentences, they had not only solved the structure; they had pointed toward the mechanism of heredity itself.</p>
+        <p>But the paper had a shadow. Rosalind Franklin (1920–1958) was a physical chemist at King's College who had produced extraordinarily precise X-ray diffraction images of DNA — including the famous Photo 51, taken in May 1952. This image, more than any other piece of data, showed that DNA was a helix, with its phosphate backbone on the outside. Franklin had not yet published this image. Maurice Wilkins, her colleague (with whom she had a strained working relationship), showed it to Watson without her knowledge or permission. Watson later wrote that when he saw Photo 51, his "mouth fell open and my pulse began to race." The dimensions in the image, combined with access to an unpublished Medical Research Council report containing Franklin's precise measurements, allowed Watson and Crick to build the correct model.</p>
+        <p>Franklin's contributions were not acknowledged in their paper. She published her own X-ray crystallography work in companion papers in the same issue of <em>Nature</em>, but the central discovery was attributed to Watson and Crick. Franklin died of ovarian cancer in 1958, at age 37 — almost certainly caused, at least in part, by X-ray exposure in her laboratory work. In 1962, Watson, Crick, and Wilkins received the Nobel Prize in Physiology or Medicine. Nobel prizes are not awarded posthumously. Franklin's name was not mentioned in Watson's Nobel lecture.</p>
+    </div>
+
+    <div class="virtue-callout">
+        <div class="callout-label">Virtue: Responsibility</div>
+        <p>Module 5's virtue is responsibility — the recognition that we carry and transmit what we did not choose, and that we owe something to those whose work we inherit or use. The discovery of the double helix is one of the most important scientific achievements of the twentieth century. It is also a case study in what responsibility looks like when it is not exercised.</p>
+        <p>Franklin did not choose to have her unpublished data shown to Watson. She did not choose to be excluded from the model-building conversations. She did not choose to die before the Nobel committee met. None of those things were in her control. What was in Watson's and Wilkins's control was what they did with the data she had generated, and whether they acknowledged it. A responsible person, using another person's work, acknowledges it. That is not a complicated principle. The complicating factor is that careers and prizes were at stake — and when they are, the pull toward self-interest can overwhelm the pull toward honesty about what you actually owe.</p>
+        <p>The lesson is not that Watson and Crick's discovery was invalid. It was real, it was correct, and it changed the world. The lesson is that responsibility is most easily abandoned precisely when the stakes are highest — and that the person whose work is used without acknowledgment pays a price they did not choose to pay.</p>
+    </div>
+
+    <div class="section-title">The Architecture of the Double Helix</div>
+
+    <p>The structure Watson and Crick described — and that Franklin's data had revealed — is elegant and precise. Two polynucleotide chains wrap around a central axis, running antiparallel to each other: one chain runs 5'→3' up, the other 5'→3' down. The sugar-phosphate backbones are on the outside; the nitrogenous bases point inward, where they pair with their complements on the opposite strand via hydrogen bonds.</p>
+
+    <p>The base pairs stack on top of each other, held together both by hydrogen bonds (A-T: 2 bonds; G-C: 3 bonds) and by hydrophobic base-stacking forces between adjacent pairs. The helix makes one complete turn every 10 base pairs (3.4 nm per turn), and the entire molecule is about 2 nm wide. These were the exact dimensions Franklin's X-ray patterns had revealed — the "B form" of DNA that cells use under physiological conditions.</p>
+
+    <div class="visual-card">
+        <div class="visual-card-title">Visual: The Double Helix — Structure and Base Pairing</div>
+        <svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;display:block;margin:0 auto;">
+            <!-- Background -->
+            <rect width="760" height="340" fill="#F7F9FC" rx="8"/>
+
+            <!-- Left panel: Double helix schematic -->
+            <!-- Backbone left strand (navy ribbon) -->
+            <path d="M 80 30 C 60 70, 40 110, 60 150 C 80 190, 100 210, 80 250 C 60 290, 50 310, 70 330" stroke="#0E1C42" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <!-- Backbone right strand (teal ribbon) -->
+            <path d="M 200 30 C 220 70, 240 110, 220 150 C 200 190, 180 210, 200 250 C 220 290, 230 310, 210 330" stroke="#55C8E8" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+            <!-- Rungs / base pairs (horizontal) at ~6 positions -->
+            <!-- A-T pair rung at y=60 -->
+            <line x1="82" y1="56" x2="198" y2="56" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="110" y="48" width="28" height="16" rx="4" fill="#C7922C" opacity="0.85"/>
+            <text x="124" y="60" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text>
+            <rect x="142" y="48" width="28" height="16" rx="4" fill="#C7922C" opacity="0.5"/>
+            <text x="156" y="60" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5010">T</text>
+            <text x="140" y="58" text-anchor="middle" font-size="9" fill="#6B7A99">··</text>
+
+            <!-- G-C rung at y=100 -->
+            <line x1="64" y1="100" x2="216" y2="100" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="90" y="92" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.85"/>
+            <text x="104" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">G</text>
+            <rect x="162" y="92" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.5"/>
+            <text x="176" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#1B5C38">C</text>
+            <text x="140" y="102" text-anchor="middle" font-size="9" fill="#6B7A99">···</text>
+
+            <!-- T-A rung at y=145 -->
+            <line x1="75" y1="145" x2="225" y2="145" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="100" y="137" width="28" height="16" rx="4" fill="#C7922C" opacity="0.5"/>
+            <text x="114" y="149" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5010">T</text>
+            <rect x="152" y="137" width="28" height="16" rx="4" fill="#C7922C" opacity="0.85"/>
+            <text x="166" y="149" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text>
+            <text x="140" y="147" text-anchor="middle" font-size="9" fill="#6B7A99">··</text>
+
+            <!-- C-G rung at y=190 -->
+            <line x1="80" y1="190" x2="220" y2="190" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="106" y="182" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.5"/>
+            <text x="120" y="194" text-anchor="middle" font-size="10" font-weight="700" fill="#1B5C38">C</text>
+            <rect x="148" y="182" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.85"/>
+            <text x="162" y="194" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">G</text>
+            <text x="140" y="192" text-anchor="middle" font-size="9" fill="#6B7A99">···</text>
+
+            <!-- A-T rung at y=235 -->
+            <line x1="75" y1="235" x2="225" y2="235" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="100" y="227" width="28" height="16" rx="4" fill="#C7922C" opacity="0.85"/>
+            <text x="114" y="239" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text>
+            <rect x="152" y="227" width="28" height="16" rx="4" fill="#C7922C" opacity="0.5"/>
+            <text x="166" y="239" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5010">T</text>
+            <text x="140" y="237" text-anchor="middle" font-size="9" fill="#6B7A99">··</text>
+
+            <!-- G-C rung at y=278 -->
+            <line x1="68" y1="278" x2="212" y2="278" stroke="#E2E6EF" stroke-width="1.5"/>
+            <rect x="93" y="270" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.85"/>
+            <text x="107" y="282" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">G</text>
+            <rect x="159" y="270" width="28" height="16" rx="4" fill="#2A9D5C" opacity="0.5"/>
+            <text x="173" y="282" text-anchor="middle" font-size="10" font-weight="700" fill="#1B5C38">C</text>
+            <text x="140" y="280" text-anchor="middle" font-size="9" fill="#6B7A99">···</text>
+
+            <!-- Direction arrows -->
+            <text x="58" y="20" font-size="11" fill="#0E1C42" font-weight="700" text-anchor="middle">5'</text>
+            <text x="58" y="335" font-size="11" fill="#0E1C42" font-weight="700" text-anchor="middle">3'</text>
+            <text x="214" y="20" font-size="11" fill="#55C8E8" font-weight="700" text-anchor="middle">3'</text>
+            <text x="214" y="335" font-size="11" fill="#55C8E8" font-weight="700" text-anchor="middle">5'</text>
+
+            <!-- ANTIPARALLEL label -->
+            <text x="140" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#6B7A99" letter-spacing="1">ANTIPARALLEL STRANDS</text>
+
+            <!-- Backbone labels -->
+            <text x="32" y="180" font-size="11" fill="#0E1C42" font-weight="700" transform="rotate(-90,32,180)">Sugar-phosphate backbone</text>
+
+            <!-- Right panel: Key facts -->
+            <rect x="290" y="20" width="440" height="300" rx="10" fill="#fff" stroke="#E2E6EF"/>
+            <text x="510" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#0E1C42">DNA Double Helix: Key Dimensions</text>
+
+            <!-- Width indicator -->
+            <line x1="330" y1="80" x2="430" y2="80" stroke="#55C8E8" stroke-width="2"/>
+            <line x1="330" y1="73" x2="330" y2="87" stroke="#55C8E8" stroke-width="2"/>
+            <line x1="430" y1="73" x2="430" y2="87" stroke="#55C8E8" stroke-width="2"/>
+            <text x="380" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#0E1C42">~2 nm wide</text>
+
+            <!-- Pitch indicator -->
+            <line x1="540" y1="65" x2="540" y2="175" stroke="#C7922C" stroke-width="2"/>
+            <line x1="533" y1="65" x2="547" y2="65" stroke="#C7922C" stroke-width="2"/>
+            <line x1="533" y1="175" x2="547" y2="175" stroke="#C7922C" stroke-width="2"/>
+            <text x="570" y="125" font-size="12" font-weight="700" fill="#C7922C">3.4 nm</text>
+            <text x="570" y="140" font-size="11" fill="#6B7A99">per full turn</text>
+            <text x="570" y="155" font-size="11" fill="#6B7A99">(10 bp)</text>
+
+            <!-- Base pair legend -->
+            <rect x="310" y="110" width="210" height="170" rx="8" fill="#F7F9FC" stroke="#E2E6EF"/>
+            <text x="415" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#0E1C42">Base Pairing Rules</text>
+
+            <rect x="330" y="145" width="22" height="14" rx="3" fill="#C7922C" opacity="0.85"/>
+            <text x="341" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">A</text>
+            <text x="362" y="156" font-size="12" fill="#6B7A99">pairs with</text>
+            <rect x="408" y="145" width="22" height="14" rx="3" fill="#C7922C" opacity="0.5"/>
+            <text x="419" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5010">T</text>
+            <text x="436" y="156" font-size="11" fill="#6B7A99">2 H-bonds</text>
+
+            <rect x="330" y="172" width="22" height="14" rx="3" fill="#2A9D5C" opacity="0.85"/>
+            <text x="341" y="183" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">G</text>
+            <text x="362" y="183" font-size="12" fill="#6B7A99">pairs with</text>
+            <rect x="408" y="172" width="22" height="14" rx="3" fill="#2A9D5C" opacity="0.5"/>
+            <text x="419" y="183" text-anchor="middle" font-size="10" font-weight="700" fill="#1B5C38">C</text>
+            <text x="436" y="183" font-size="11" fill="#6B7A99">3 H-bonds</text>
+
+            <line x1="325" y1="198" x2="505" y2="198" stroke="#E2E6EF"/>
+            <text x="415" y="216" text-anchor="middle" font-size="11" fill="#4A5568">Purine (2 rings) + Pyrimidine (1 ring)</text>
+            <text x="415" y="232" text-anchor="middle" font-size="11" fill="#4A5568">always = correct width</text>
+            <text x="415" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#0E1C42">Chargaff's Rules:</text>
+            <text x="415" y="268" text-anchor="middle" font-size="11" fill="#4A5568">%A = %T and %G = %C</text>
+        </svg>
+    </div>
+
+    <div class="section-title">Complementarity: Why the Structure Matters</div>
+
+    <p>What made Watson and Crick's model so immediately powerful was not just that it described the structure — it was that the structure <em>explained the mechanism</em>. If A always pairs with T and G always pairs with C, then each strand is the exact complement of the other. Separate the two strands, and each one carries all the information needed to rebuild its partner. The structure of DNA is literally a copying mechanism built into the molecule itself.</p>
+
+    <p>This is why Chargaff's rules — published three years earlier, noticed but unexplained — immediately made sense. The reason %A = %T in any DNA sample is that every A on one strand is base-paired with a T on the other. The mathematical pattern Chargaff had measured was the shadow of a physical structure that nobody had yet described.</p>
+
+    <div class="widget-card ow-reflect" id="reflect1">
+        <div class="widget-title">Reflect: Credit and Responsibility</div>
+        <div class="widget-prompt">Rosalind Franklin's Photo 51 was shown to Watson without her knowledge. Watson and Crick used it to build the correct model. Their paper did not acknowledge it. Which of the following best describes what this episode reveals about responsibility in science?</div>
+        <button class="option-btn" data-idx="0">Discoveries belong to whoever publishes them first — precedence is the only rule that matters in competitive science.</button>
+        <button class="option-btn" data-idx="1">Responsibility requires acknowledging what you actually used, even when the competitive stakes are high — because what you owe is independent of what you stand to gain by not paying it.</button>
+        <button class="option-btn" data-idx="2">Franklin's contributions were recognized in the long run, so the episode turned out fine — history eventually corrects these errors.</button>
+        <div class="response-box" data-idx="0">Priority and publication conventions are real, but they describe what is <em>common</em>, not what is <em>right</em>. Precedence rules govern who is credited; they do not govern whether credit is earned. The question of responsibility is separate from — and prior to — the question of who publishes first.</div>
+        <div class="response-box" data-idx="1">Exactly. Responsibility is not conditioned on whether acknowledgment costs you something. Franklin generated the data that made the model possible. Acknowledging that was something Watson and Crick owed her regardless of competitive dynamics. The fact that careers and prizes were at stake is precisely why the responsibility was hardest to meet — and why the failure to meet it is instructive rather than minor.</div>
+        <div class="response-box" data-idx="2">Franklin died at 37. She never knew her work had been decisive. History's retrospective correction did nothing for her. The idea that harm is acceptable if it is eventually acknowledged is not a principle of responsibility — it is a rationalization for inaction. Responsibility operates in the moment, not in retrospect.</div>
+        <button class="widget-reset">Reset</button>
+    </div>
+
+    <div class="widget-card">
+        <div class="widget-title">Check Your Understanding</div>
+        <div class="widget-prompt">For each statement, select whether it is true or false.</div>
+        <div class="ow-select" id="check1">
+            <table>
+                <thead><tr><th>Statement</th><th>True</th><th>False</th><th></th></tr></thead>
+                <tbody>
+                    <tr data-row="0" data-correct="false">
+                        <td>In the double helix, the nitrogenous bases are on the outside of the molecule and the sugar-phosphate backbone is on the inside.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="1" data-correct="true">
+                        <td>Chargaff's rules state that in any DNA sample, the percentage of adenine equals the percentage of thymine, and the percentage of guanine equals the percentage of cytosine.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                    <tr data-row="2" data-correct="false">
+                        <td>G–C base pairs are weaker than A–T base pairs because guanine and cytosine are pyrimidines with only one ring.</td>
+                        <td><button class="check-btn" data-val="true">True</button></td>
+                        <td><button class="check-btn" data-val="false">False</button></td>
+                        <td><div class="row-feedback"></div></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button class="widget-reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="vr-callout">
+        <div class="callout-label">ENGAGE VR — Build the Double Helix</div>
+        <p>In ENGAGE VR this week, you will build a segment of the DNA double helix from individual nucleotides. Starting with a template strand, add complementary nucleotides one by one — selecting the correct base (A, T, G, or C) to pair with each position on the template. As you build, the helix will twist into shape around you. Pay attention to the antiparallel orientation of the two strands and the positions of the major and minor grooves. Your VR snapshot should show: (1) a completed 10-base-pair segment with correct base pairing throughout; (2) both strand directions labeled (5'→3'); and (3) at least one base pair highlighted showing its hydrogen bonds.</p>
+    </div>
+
+    <div class="long-view">
+        <div class="long-view-label">Long View</div>
+        <div class="long-view-title">What You Carry and What You Owe</div>
+        <p>DNA is the molecule of inheritance — it carries forward what came before. Every organism alive today carries a genome that is a modified copy of ancestral genomes stretching back billions of years. You did not choose your genome. You carry it. And the choices you make — about how you live, what you eat, what mutagens you expose yourself to, and whether you pass on what you have learned — determine what the next generation inherits from you. This is the biological meaning of responsibility: stewardship of what you did not choose but must carry.</p>
+        <p>The Watson-Crick-Franklin episode is the same principle in the human register. Rosalind Franklin's data was something Watson and Crick inherited — without her knowledge, without her consent. What they chose to do with that inheritance defined their responsibility. Science depends on trust: trust that data will be reported honestly, that credit will be given accurately, that the work of each person in the enterprise is acknowledged. When that trust breaks down, it does not merely harm the individual who is wronged. It damages the whole structure of the scientific community — because that community depends on the willingness of its members to share data, knowing it will be used responsibly.</p>
+        <p>The double helix itself is a model of responsibility in the biological sense: two strands, each carrying the information needed to rebuild the other, each depending on the integrity of the base pairs to preserve that information across generations. Remove a base, corrupt a pair, and the error propagates. The molecule is a lesson in what it costs when stewardship fails — and what it makes possible when it does not.</p>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer-main"><span class="teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+    <div class="site-footer-sub">Module 5 &mdash; Genetics and Heredity &mdash; Week 11 Lesson 1</div>
+    <div class="site-footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+    // Reflect widget
+    const btn = e.target.closest('.ow-reflect .option-btn');
+    if (btn) {
+        const widget = btn.closest('.ow-reflect');
+        widget.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        btn.classList.add('selected');
+        const idx = btn.dataset.idx;
+        const resp = widget.querySelector(`.response-box[data-idx="${idx}"]`);
+        if (resp) resp.classList.add('visible');
+        return;
+    }
+
+    // Check widget
+    const checkBtn = e.target.closest('.ow-select .check-btn');
+    if (checkBtn) {
+        const row = checkBtn.closest('tr');
+        if (row.dataset.answered) return;
+        const correct = row.dataset.correct;
+        const val = checkBtn.dataset.val;
+        const isCorrect = val === correct;
+        checkBtn.classList.add(isCorrect ? 'correct' : 'incorrect');
+        const otherVal = val === 'true' ? 'false' : 'true';
+        const otherBtn = row.querySelector(`.check-btn[data-val="${otherVal}"]`);
+        if (!isCorrect && otherBtn) otherBtn.classList.add('correct');
+        const feedback = row.querySelector('.row-feedback');
+        if (feedback) feedback.textContent = isCorrect ? '✓ Correct' : '✗ Incorrect';
+        row.dataset.answered = 'true';
+        return;
+    }
+
+    // Reset
+    const resetBtn = e.target.closest('.widget-reset');
+    if (resetBtn) {
+        const card = resetBtn.closest('.widget-card');
+        if (!card) return;
+        card.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+        card.querySelectorAll('.response-box').forEach(b => b.classList.remove('visible'));
+        card.querySelectorAll('.check-btn').forEach(b => b.classList.remove('correct','incorrect'));
+        card.querySelectorAll('.row-feedback').forEach(f => f.textContent = '');
+        card.querySelectorAll('tr[data-answered]').forEach(r => delete r.dataset.answered);
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 10 Lesson 4 — Fermentation, Carbon Cycle, and Module 4 Capstone | Integrated Science</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; line-height: 1.6; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 10px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 40px; display: flex; align-items: center; gap: 16px; }
+  .site-header .logo-circle { width: 56px; height: 56px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header .logo-circle img { width: 52px; height: 42px; object-fit: contain; }
+  .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+  .site-header .course-name { margin-left: auto; font-size: 22px; color: #fff; font-weight: 700; letter-spacing: 0.06em; }
+  .meta-bar { display: flex; flex-wrap: wrap; background: #F7F9FC; border-bottom: 2px solid #E2E6EF; }
+  .meta-bar .cell { flex: 1 1 auto; padding: 10px 20px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-bar .cell:last-child { border-right: none; }
+  .meta-bar .cell strong { font-weight: 700; }
+  .meta-bar .cell span { color: #6B7A99; }
+  .lesson-hero { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); padding: 48px 40px 40px; }
+  .lesson-hero .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .lesson-hero h1 { font-size: 36px; color: #fff; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+  .lesson-hero .sub { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 680px; line-height: 1.65; }
+  .lesson-hero .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .lesson-hero .tag { background: rgba(85,200,232,0.18); border: 1px solid rgba(85,200,232,0.45); color: #55C8E8; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.06em; }
+  .main { max-width: 860px; margin: 0 auto; padding: 36px 24px 60px; }
+  .section { background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(14,28,66,0.07); padding: 32px 36px; margin-bottom: 28px; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-history .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2196D0; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-history p { font-size: 14px; color: #1A3A5C; line-height: 1.7; margin-bottom: 10px; }
+  .callout-history p:last-child { margin-bottom: 0; }
+  .callout-virtue { background: #FDF3E3; border-left: 5px solid #C7922C; border-radius: 0 10px 10px 0; padding: 20px 24px; margin-bottom: 24px; }
+  .callout-virtue .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #C7922C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-virtue p { font-size: 14px; color: #7A5C1E; line-height: 1.7; margin-bottom: 10px; }
+  .callout-virtue p:last-child { margin-bottom: 0; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 10px 10px 0; padding: 20px 24px; }
+  .callout-vr .callout-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 8px; }
+  .callout-vr p { font-size: 14px; color: #1A3A2C; line-height: 1.7; }
+  h2 { font-size: 22px; color: #0E1C42; font-weight: 800; margin-bottom: 16px; }
+  h3 { font-size: 17px; color: #0E1C42; font-weight: 700; margin: 20px 0 10px; }
+  p { font-size: 15px; color: #1A202C; line-height: 1.75; margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  .visual-card { background: #EEF1F8; border-radius: 12px; padding: 28px; }
+  .visual-card .vc-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #6B7A99; text-transform: uppercase; margin-bottom: 14px; }
+  .ow-reflect { background: #fff; border: 2px solid #E2E6EF; border-radius: 12px; padding: 24px 28px; }
+  .ow-reflect .prompt { font-size: 15px; font-weight: 700; color: #0E1C42; margin-bottom: 16px; }
+  .ow-reflect .opts { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn { background: #F7F9FC; border: 2px solid #C8D0E0; border-radius: 8px; padding: 12px 16px; font-size: 14px; color: #1A202C; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; font-weight: 700; }
+  .reflect-response { margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; display: none; }
+  .reflect-response.visible { display: block; }
+  .ow-select table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; }
+  .ow-select td { padding: 10px 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+  .ow-select tr:last-child td { border-bottom: none; }
+  .ow-select .ans-btn { border: 2px solid #C8D0E0; border-radius: 6px; padding: 6px 14px; font-size: 13px; cursor: pointer; background: #F7F9FC; font-family: inherit; transition: border-color .15s, background .15s; margin-right: 6px; }
+  .ow-select .ans-btn:hover { border-color: #55C8E8; }
+  .ow-select .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A3A2C; font-weight: 700; }
+  .ow-select .ans-btn.incorrect { background: #FEE; border-color: #C0392B; color: #7A1A1A; }
+  .ow-select .feedback { font-size: 12px; margin-top: 6px; display: none; font-weight: 600; }
+  .ow-select .feedback.visible { display: block; }
+  .widget-reset { background: none; border: 1px solid #C8D0E0; border-radius: 6px; padding: 5px 14px; font-size: 12px; color: #6B7A99; cursor: pointer; font-family: inherit; margin-top: 14px; }
+  .widget-reset:hover { border-color: #0E1C42; color: #0E1C42; }
+  .long-view { background: linear-gradient(135deg, #0E1C42 60%, #1A3A6B); border-radius: 12px; padding: 32px 36px; color: #fff; }
+  .long-view .lv-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 12px; }
+  .long-view h2 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+  .long-view p { color: rgba(255,255,255,0.85); font-size: 15px; line-height: 1.75; margin-bottom: 12px; }
+  .long-view p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 20px 40px; text-align: center; }
+  .site-footer .f1 { font-size: 16px; color: #fff; margin-bottom: 5px; }
+  .site-footer .f1 span { color: #55C8E8; }
+  .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 3px; }
+  .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.35); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">LESSON PAGE &mdash; Week 10, Lesson 4 &mdash; Instructor / Preview View &mdash; Module 4 Capstone</div>
+
+<header class="site-header">
+  <div class="logo-circle">
+    <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+  </div>
+  <div>
+    <div class="school-name">Optima Academy Online</div>
+    <div class="school-tag">An Education Experience Company</div>
+  </div>
+  <div class="course-name">INTEGRATED SCIENCE</div>
+</header>
+
+<div class="meta-bar">
+  <div class="cell"><strong>Q1 &middot; Module 4</strong> <span>/ Cells</span></div>
+  <div class="cell"><strong>Week 10 &middot; Lesson 4</strong> <span style="color:#C7922C; font-weight:700;">&middot; Module Capstone</span></div>
+  <div class="cell"><span>Topic:</span> <strong>Fermentation, Carbon Cycle &amp; Integration</strong></div>
+  <div class="cell"><span>Virtue:</span> <strong>Self-government</strong></div>
+</div>
+
+<div class="lesson-hero">
+  <div class="eyebrow">Week 10 &middot; Lesson 4 &middot; Module 4 Capstone</div>
+  <h1>The Closed Loop:<br>Fermentation, Carbon, and the Unity of Life's Chemistry</h1>
+  <p class="sub">Louis Pasteur showed that fermentation is not spontaneous chemistry but the work of living organisms. That discovery links to a larger truth: photosynthesis and respiration are not two separate processes but the two opposing halves of a single planetary cycle — and every living thing on Earth is running part of it, right now.</p>
+  <div class="tags">
+    <span class="tag">Fermentation</span>
+    <span class="tag">Carbon Cycle</span>
+    <span class="tag">Pasteur</span>
+    <span class="tag">Photosynthesis–Respiration</span>
+    <span class="tag">Module 4 Capstone</span>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- History callout -->
+  <div class="section">
+    <div class="callout-history">
+      <div class="callout-label">History of Science</div>
+      <p><strong>Louis Pasteur and the Life of Fermentation (1850s–1860s).</strong> Before Pasteur, fermentation was widely believed to be a purely chemical process — the spontaneous decomposition of sugar in the presence of air or water. Justus von Liebig, the most prominent chemist of his day, was certain that no living organism was required. Pasteur, initially a crystallographer who had been asked to investigate a spoiled fermentation batch at a sugar beet factory, took a different approach: he looked through a microscope. What he saw were microorganisms. Different organisms, he discovered, produced different fermentation products — yeast produced alcohol; bacteria produced lactic acid.</p>
+      <p>Pasteur's experiments established that fermentation is a biological process, carried out by living cells under conditions where oxygen is absent or limited. He coined the phrase <em>la vie sans l'air</em> — "life without air" — to describe anaerobic life. This work directly preceded his refutation of spontaneous generation (the swan-neck flask experiments) and eventually led to germ theory. What began as a problem at a beet-sugar factory ended as one of the conceptual foundations of microbiology.</p>
+      <p>The lesson for science: careful observation of the right phenomenon at the right scale can overturn the consensus of the most distinguished scientists in the field. Liebig was brilliant. He was looking at the wrong level of organization.</p>
+    </div>
+
+    <h2>Fermentation: Keeping Glycolysis Alive</h2>
+    <p>When oxygen is unavailable, the ETC cannot run. Without the ETC, NADH produced by glycolysis and the Krebs cycle cannot be re-oxidized to NAD⁺. Glycolysis requires NAD⁺ to accept electrons from G3P — if NAD⁺ runs out, glycolysis stops and ATP production falls to zero.</p>
+    <p>Fermentation bypasses this problem by using organic molecules — specifically pyruvate or its derivatives — to accept the electrons from NADH, regenerating NAD⁺ and keeping glycolysis running. No additional ATP is produced; the net yield remains 2 ATP per glucose. But 2 ATP is far better than 0.</p>
+    <h3>Lactic Acid Fermentation</h3>
+    <p>Pyruvate is directly reduced to lactate by the enzyme lactate dehydrogenase, oxidizing NADH back to NAD⁺. This occurs in animal muscle during intense exercise and in many bacteria (including those that make yogurt and cheese). The lactate that accumulates in muscle is not simply "waste" — it is transported to the liver, where it is converted back to pyruvate or glucose when oxygen becomes available (the Cori cycle). The burning sensation in muscles during intense exercise reflects the metabolic state associated with high lactate production, though lactic acid itself is quickly buffered in the blood.</p>
+    <h3>Alcoholic Fermentation</h3>
+    <p>Pyruvate is first decarboxylated to acetaldehyde (releasing CO₂), then reduced to ethanol by alcohol dehydrogenase, regenerating NAD⁺. Used by yeast and some bacteria. The CO₂ released is what leavens bread; the ethanol is the product of brewing. Neither product can be further metabolized by the yeast for energy — they are waste products of the NAD⁺ regeneration reaction, not the energy-releasing reaction itself. At high enough concentrations, ethanol becomes toxic to the yeast that produce it.</p>
+  </div>
+
+  <!-- Visual card: photosynthesis-respiration carbon cycle SVG -->
+  <div class="section">
+    <div class="visual-card">
+      <div class="vc-label">Visual — Photosynthesis and Respiration: The Carbon Cycle</div>
+      <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI,Roboto,Arial,sans-serif">
+        <rect width="760" height="320" fill="#EEF1F8" rx="10"/>
+
+        <!-- Atmosphere CO2 box at top -->
+        <rect x="280" y="18" width="200" height="44" rx="10" fill="#55C8E8"/>
+        <text x="380" y="37" text-anchor="middle" font-size="14" font-weight="800" fill="#0E1C42">Atmospheric CO₂</text>
+        <text x="380" y="54" text-anchor="middle" font-size="11" fill="#0E1C42">carbon reservoir</text>
+
+        <!-- Plant / Photosynthesis box left -->
+        <rect x="50" y="120" width="190" height="80" rx="10" fill="#2A9D5C"/>
+        <text x="145" y="148" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">Photosynthesis</text>
+        <text x="145" y="165" text-anchor="middle" font-size="12" fill="#c4f0d8">6CO₂ + 6H₂O + light</text>
+        <text x="145" y="181" text-anchor="middle" font-size="12" fill="#c4f0d8">→ C₆H₁₂O₆ + 6O₂</text>
+
+        <!-- Organic molecules box center -->
+        <rect x="280" y="140" width="200" height="50" rx="10" fill="#0E1C42"/>
+        <text x="380" y="161" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Organic Molecules</text>
+        <text x="380" y="177" text-anchor="middle" font-size="11" fill="#9DC8E8">(glucose, fats, proteins)</text>
+
+        <!-- Respiration box right -->
+        <rect x="520" y="120" width="190" height="80" rx="10" fill="#C7922C"/>
+        <text x="615" y="148" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">Respiration</text>
+        <text x="615" y="165" text-anchor="middle" font-size="12" fill="#fde8c0">C₆H₁₂O₆ + 6O₂</text>
+        <text x="615" y="181" text-anchor="middle" font-size="12" fill="#fde8c0">→ 6CO₂ + 6H₂O + ATP</text>
+
+        <!-- Food web / consumers box bottom center -->
+        <rect x="270" y="240" width="220" height="50" rx="10" fill="#1A3A6B"/>
+        <text x="380" y="261" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Food Web</text>
+        <text x="380" y="278" text-anchor="middle" font-size="11" fill="#9DC8E8">herbivores → carnivores → decomposers</text>
+
+        <!-- Arrows -->
+        <defs>
+          <marker id="g" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#2A9D5C"/></marker>
+          <marker id="o" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#C7922C"/></marker>
+          <marker id="b" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#0E1C42"/></marker>
+          <marker id="s" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#55C8E8"/></marker>
+        </defs>
+
+        <!-- CO2 → photosynthesis (down-left) -->
+        <line x1="310" y1="62" x2="190" y2="120" stroke="#2A9D5C" stroke-width="2.5" marker-end="url(#g)"/>
+        <text x="228" y="90" font-size="10" fill="#2A9D5C" font-weight="700">CO₂ fixed</text>
+
+        <!-- photosynthesis → organic molecules -->
+        <line x1="240" y1="160" x2="280" y2="163" stroke="#2A9D5C" stroke-width="2.5" marker-end="url(#g)"/>
+        <text x="244" y="152" font-size="10" fill="#2A9D5C" font-weight="700">glucose</text>
+
+        <!-- organic molecules → respiration -->
+        <line x1="480" y1="163" x2="520" y2="163" stroke="#C7922C" stroke-width="2.5" marker-end="url(#o)"/>
+        <text x="490" y="152" font-size="10" fill="#C7922C" font-weight="700">oxidized</text>
+
+        <!-- respiration → CO2 (up-right) -->
+        <line x1="570" y1="120" x2="450" y2="62" stroke="#C7922C" stroke-width="2.5" marker-end="url(#o)"/>
+        <text x="530" y="88" font-size="10" fill="#C7922C" font-weight="700">CO₂ released</text>
+
+        <!-- organic → food web -->
+        <line x1="380" y1="190" x2="380" y2="240" stroke="#0E1C42" stroke-width="2.5" marker-end="url(#b)"/>
+        <text x="388" y="220" font-size="10" fill="#0E1C42" font-weight="700">eaten</text>
+
+        <!-- food web → respiration -->
+        <line x1="490" y1="265" x2="605" y2="200" stroke="#C7922C" stroke-width="2.5" marker-end="url(#o)"/>
+        <text x="562" y="244" font-size="10" fill="#C7922C" font-weight="700">respired</text>
+
+        <!-- Fermentation label at bottom left -->
+        <rect x="30" y="240" width="140" height="44" rx="8" fill="#1A3A6B" opacity="0.75"/>
+        <text x="100" y="258" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">Fermentation</text>
+        <text x="100" y="273" text-anchor="middle" font-size="10" fill="#9DC8E8">anaerobic → 2 ATP</text>
+        <line x1="170" y1="263" x2="270" y2="263" stroke="#9DC8E8" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#s)"/>
+
+        <!-- Fossil fuels note bottom right -->
+        <rect x="590" y="255" width="152" height="44" rx="8" fill="#C0392B" opacity="0.18"/>
+        <text x="666" y="273" text-anchor="middle" font-size="11" fill="#7A1A1A" font-weight="700">Fossil fuel combustion</text>
+        <text x="666" y="288" text-anchor="middle" font-size="10" fill="#7A1A1A">adds ancient CO₂</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Core content -->
+  <div class="section">
+    <h2>Photosynthesis and Respiration: One Cycle</h2>
+    <p>Photosynthesis and cellular respiration are complementary reactions that together drive the biotic (living) component of the global carbon cycle. Photosynthesis removes CO₂ from the atmosphere and stores its carbon in organic molecules; respiration breaks those molecules down and releases CO₂ back to the atmosphere. The two equations are approximate mirror images, but the mechanisms and locations are entirely different — they are not the same process running in reverse.</p>
+    <p>Plants perform both: they photosynthesize when light is available and respire continuously (including in the dark). Their net effect depends on light intensity and other conditions. At the ecosystem level, a forest's "net primary productivity" is the difference between total photosynthesis and total respiration — the organic carbon that is actually added to the ecosystem per unit time.</p>
+    <h3>Decomposers: Closing the Loop</h3>
+    <p>Without decomposers — bacteria and fungi that break down dead organic matter — the carbon cycle would not close. Organic carbon would accumulate as undecomposed biomass; the atmospheric CO₂ used by photosynthesis would be progressively depleted; and the cycle would stop. Decomposers perform aerobic and anaerobic respiration on organic material, returning carbon to the atmosphere and nutrients to the soil. They are invisible but indispensable.</p>
+    <h3>Fossil Fuels: Unlocking Ancient Carbon</h3>
+    <p>Coal, oil, and natural gas are the remains of ancient organic matter — mostly photosynthetic organisms — that were buried before they could be decomposed. Their carbon was removed from the active cycle millions of years ago. Burning fossil fuels releases that ancient carbon as CO₂, adding it to the atmosphere faster than the current biosphere can remove it. The result is a shift in the equilibrium of the carbon cycle, with atmospheric CO₂ concentrations rising at rates without precedent in the geological record of the past several hundred thousand years.</p>
+  </div>
+
+  <!-- Virtue callout -->
+  <div class="section">
+    <div class="callout-virtue">
+      <div class="callout-label">Module 4 Virtue Connection — Self-Government</div>
+      <p><strong>The Energy of Self-Government.</strong> Module 4 has traced the cell's energy story from the membrane to the carbon cycle. At every stage, a theme of self-government has appeared in biochemical form. The membrane practices selective governance: what enters defines what the cell can become. Active transport maintains order through continuous expenditure — not a single act, but an ongoing commitment. Photosynthesis converts an external resource (sunlight) into an internal one (ATP, G3P) that the cell then spends on its own goals. Cellular respiration extracts maximum value from every molecule it processes, wasting little and completing the cycle cleanly.</p>
+      <p>Fermentation is the cell's response to constraint: when the preferred pathway is unavailable, it uses what it has. It does not produce as much ATP. But it keeps the cell alive. There is a virtue analogy in this: the person who exercises genuine self-government is not one who performs perfectly under ideal conditions. It is one who continues functioning under constraint — who finds a way to maintain the minimum viable operations when the preferred conditions are absent, and who returns to full capacity when conditions improve.</p>
+    </div>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="section">
+    <h2>Reflect</h2>
+    <div class="ow-reflect" id="reflect-1">
+      <div class="prompt">Pasteur showed that fermentation requires living organisms — that Liebig was looking at the wrong level of organization. What does this suggest about how to approach a scientific puzzle you cannot solve at the level you are currently examining?</div>
+      <div class="opts">
+        <button class="opt-btn" data-idx="0">It suggests you should gather more data at the same level until the answer becomes clear — more observations of the same type will eventually reveal the pattern.</button>
+        <button class="opt-btn" data-idx="1">It suggests that when a puzzle resists solution at one level of analysis, the answer may lie at a different level — smaller (molecular, cellular) or larger (ecological, systemic). Changing the level of organization you examine can reveal causal structures invisible at the original level.</button>
+        <button class="opt-btn" data-idx="2">It suggests that the scientific community's consensus should be trusted — if Liebig and other prominent chemists believed fermentation was purely chemical, Pasteur should have deferred to them rather than pursuing an alternative explanation.</button>
+      </div>
+      <div class="reflect-response" id="rr-1-0">More data at the same level produces more information within the same framework — and if the framework is wrong, more data won't help. Liebig had abundant chemical data supporting his view. What he lacked was data from a different level of organization: the biological level that Pasteur accessed with a microscope. The lesson is not persistence within a framework but willingness to change levels.</div>
+      <div class="reflect-response" id="rr-1-1">Exactly right. Pasteur did not find the answer by doing more chemistry. He found it by looking at a different scale: the microscopic level at which individual organisms were visible. This pattern — that the answer to a puzzle at one level of organization is often found at a different level — recurs throughout the history of science. It is part of what makes Integrated Science valuable: seeing that the same carbon atom, the same chemical bond, the same proton gradient is simultaneously a biochemical event, a cellular process, and a global biogeochemical cycle.</div>
+      <div class="reflect-response" id="rr-1-2">This misreads how science actually works. Consensus reflects the best available interpretation of the evidence within a given framework — but it cannot tell you when the framework itself is wrong. Liebig was not careless or unintelligent; he was working within a chemical framework that had no room for microbial agents. Pasteur changed the framework. Deference to consensus would have preserved the wrong answer.</div>
+    </div>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="section">
+    <h2>Check Understanding</h2>
+    <div class="ow-select" id="check-1">
+      <table>
+        <thead><tr><th>Statement</th><th>Answer</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td>The purpose of fermentation is to regenerate NAD⁺ so glycolysis can continue producing ATP.</td>
+            <td>
+              <button class="ans-btn" data-correct="true" data-row="0">True</button>
+              <button class="ans-btn" data-correct="false" data-row="0">False</button>
+            </td>
+            <td><div class="feedback" id="fb-0">True — fermentation is not an energy-extraction pathway; it is a NAD⁺ regeneration strategy. The ATP yield remains 2 net (from glycolysis alone).</div></td>
+          </tr>
+          <tr>
+            <td>Decomposers are optional in the carbon cycle — the cycle would work fine without them, just more slowly.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="1">True</button>
+              <button class="ans-btn" data-correct="true" data-row="1">False</button>
+            </td>
+            <td><div class="feedback" id="fb-1">False — without decomposers, organic carbon would accumulate indefinitely, atmospheric CO₂ would be depleted by photosynthesis and not replenished, and the cycle would break down rather than merely slow.</div></td>
+          </tr>
+          <tr>
+            <td>Burning fossil fuels releases carbon that was part of the active carbon cycle within the last century.</td>
+            <td>
+              <button class="ans-btn" data-correct="false" data-row="2">True</button>
+              <button class="ans-btn" data-correct="true" data-row="2">False</button>
+            </td>
+            <td><div class="feedback" id="fb-2">False — fossil fuels contain carbon that was removed from the active cycle millions of years ago and stored underground. Burning them adds ancient carbon that was not part of the recent cycle.</div></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="widget-reset" data-target="check-1">Reset</button>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="section">
+    <div class="callout-vr">
+      <div class="callout-label">ENGAGE VR — Virtual Experience</div>
+      <p><strong>Follow a Carbon Atom Through the Biosphere.</strong> In this ENGAGE VR session, you will track a single carbon atom as it moves through the carbon cycle — from atmospheric CO₂ fixed by photosynthesis in a leaf, through the Calvin cycle to G3P, into a glucose molecule, through glycolysis and the Krebs cycle in a consumer cell, and back out as CO₂ into the atmosphere. Along the way, you will observe the molecular context at each stage: the chloroplast stroma, the mitochondrial matrix, the bloodstream of a consumer organism. The session ends with a view of the global carbon cycle — the same atom moving at the scale of ecosystems and atmosphere.</p>
+    </div>
+  </div>
+
+  <!-- Long view / Module capstone -->
+  <div class="long-view">
+    <div class="lv-label">The Long View &mdash; Module 4 Capstone</div>
+    <h2>From the Membrane to the Atmosphere: What Module 4 Taught</h2>
+    <p>Module 4 began with the cell membrane — a selectively permeable boundary that governs what a cell is by controlling what it admits. It ended here, with the carbon cycle — the planetary process by which every atom of carbon in every living thing is returned to the atmosphere and made available for the next generation of living things.</p>
+    <p>Between those two endpoints, you traced an energy story that runs from the thylakoid membranes of chloroplasts (where sunlight becomes electron excitation) through the Calvin cycle (where excited electrons power carbon fixation) and cellular respiration (where those carbon bonds are broken open to release ATP). The membrane, the chloroplast, the mitochondrion, the carbon cycle — these are not separate topics. They are successive scales of the same story.</p>
+    <p>The virtue of self-government has appeared at each scale. The membrane governs what enters. Active transport maintains order at continuous cost. Photosynthesis converts external resources into internal ones. Respiration extracts maximum value from every molecule. Fermentation keeps the system running under constraint. At the planetary scale, the carbon cycle itself is a form of governance — a closed loop in which nothing is permanently lost, only transformed and recirculated.</p>
+    <p>You are part of that loop. Every CO₂ you exhale was once fixed by a photosynthetic organism. Every ATP your cells produce was powered by electrons whose energy traces back — through food chains, through ecosystems, through the carbon cycle — to a photon that left the sun eight minutes ago, or eight hundred years ago, or three billion years ago when the first cyanobacterium split water in a shallow sea. The cell's chemistry and the planet's chemistry are the same chemistry. That is the claim of Module 4, and it is true.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Lesson Page</div>
+  <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy &mdash; Capstone Lesson</div>
+  <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</footer>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.dataset.idx;
+    const wid = widget.id;
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = document.getElementById('rr-' + wid.split('-')[1] + '-' + idx);
+    if (resp) resp.classList.add('visible');
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.dataset.row;
+    const isCorrect = e.target.dataset.correct === 'true';
+    const table = e.target.closest('.ow-select');
+    table.querySelectorAll('[data-row="' + row + '"]').forEach(b => b.classList.remove('correct', 'incorrect'));
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const fb = document.getElementById('fb-' + row);
+    if (fb) fb.classList.add('visible');
+  }
+  if (e.target.matches('.widget-reset')) {
+    const target = document.getElementById(e.target.dataset.target);
+    if (!target) return;
+    target.querySelectorAll('.ans-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    target.querySelectorAll('.feedback').forEach(f => f.classList.remove('visible'));
+    target.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    target.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+  }
+});
+</script>
+</body>
+</html>

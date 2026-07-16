@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 9 Lesson 1 — Photosynthesis Overview | Integrated Science</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-tagline { font-size: 12px; color: #55c8e8; }
+  .course-title { font-size: 36px; color: #fff; margin-bottom: 6px; }
+
+  .meta-bar { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+  .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { color: #6B7A99; }
+  .meta-bold { font-weight: 700; }
+
+  .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  .lesson-hero { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; }
+  .lesson-hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 8px; }
+  .lesson-hero-title { font-size: 28px; font-weight: 700; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+  .lesson-hero-sub { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-history-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2196D0; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-history-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-history-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-vr-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-vr-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-vr-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+
+  .visual-card { background: #EEF1F8; border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+  .visual-card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #0E1C42; text-transform: uppercase; margin-bottom: 16px; }
+
+  /* Chloroplast anatomy diagram */
+  .chloroplast-wrap { background: #fff; border-radius: 8px; padding: 16px; overflow-x: auto; }
+
+  /* Reflect widget */
+  .reflect-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .reflect-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #C7922C; text-transform: uppercase; margin-bottom: 10px; }
+  .reflect-prompt { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 18px; line-height: 1.4; }
+  .opt-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 13px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+  .reflect-response { display: none; margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 16px 20px; font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .reflect-response.visible { display: block; }
+  .widget-reset { margin-top: 12px; background: none; border: none; color: #6B7A99; font-size: 13px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+
+  /* Check understanding */
+  .check-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .check-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #55C8E8; text-transform: uppercase; margin-bottom: 16px; }
+  .check-row { border-bottom: 1px solid #E2E6EF; padding-bottom: 14px; margin-bottom: 14px; }
+  .check-row:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+  .check-q { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .ans-btn { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 6px; padding: 7px 14px; font-size: 13px; color: #1A202C; cursor: pointer; margin-right: 8px; margin-bottom: 6px; font-family: inherit; transition: background 0.12s; }
+  .ans-btn:hover { background: #E8F6FB; }
+  .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A5C35; font-weight: 700; }
+  .ans-btn.incorrect { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+  .check-feedback { display: none; font-size: 13px; color: #2A9D5C; margin-top: 6px; font-weight: 600; }
+  .check-feedback.wrong { color: #DC2626; }
+  .check-feedback.show { display: block; }
+
+  .long-view { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 22px; }
+  .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 10px; }
+  .lv-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; }
+  .lv-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; }
+  .lv-body p { margin-bottom: 12px; }
+  .lv-body p:last-child { margin-bottom: 0; }
+
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .footer-line1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+  .footer-teal { color: #55c8e8; }
+  .footer-line2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+  .footer-copy { font-size: 12px; color: rgba(255,255,255,0.4); }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">PREVIEW — Optima Academy Online &middot; Integrated Science &middot; Week 9 Lesson 1</div>
+
+<div class="site-header">
+  <div class="site-header-inner">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="site-name">Optima Academy Online</div>
+      <div class="site-tagline">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<div class="meta-bar">
+  <div class="meta-cell"><span class="meta-bold">Q1 &middot; Module 4</span> <span class="meta-label">/ Cells</span></div>
+  <div class="meta-cell"><span class="meta-bold">Week 9 &middot; Lesson 1</span></div>
+  <div class="meta-cell"><span class="meta-label">Topic:</span> <span class="meta-bold">Photosynthesis Overview: Inputs, Outputs, and the Chloroplast</span></div>
+  <div class="meta-cell"><span class="meta-label">Virtue:</span> <span class="meta-bold">Self-government</span></div>
+</div>
+
+<div class="main">
+
+  <!-- Hero -->
+  <div class="lesson-hero">
+    <div class="lesson-hero-label">Lesson 1 &nbsp;&middot;&nbsp; Week 9</div>
+    <div class="lesson-hero-title">Photosynthesis: The Machine That Runs the Biosphere</div>
+    <div class="lesson-hero-sub">Every oxygen molecule you breathe, every calorie in every plant and animal you will ever eat, traces back to a photon captured by a chlorophyll molecule inside a chloroplast. This lesson introduces photosynthesis as a whole: what it does, where it happens, and how its two stages connect. We begin with the scientists who first proved that plants need light — and showed that careful observation can overturn two thousand years of confident error.</div>
+  </div>
+
+  <!-- History callout -->
+  <div class="callout-history">
+    <div class="callout-history-label">Science History</div>
+    <div class="callout-history-title">From van Helmont's Willow to Ingenhousz's Candle: Two Hundred Years to Understand a Leaf</div>
+    <div class="callout-history-body">
+      <p style="margin-bottom:10px;">In 1648, the Flemish chemist Jan Baptist van Helmont described an experiment he had conducted years earlier: he had planted a five-pound willow sapling in a pot of exactly 200 pounds of soil, watered it only with rain and distilled water for five years, and then weighed both again. The willow had gained 164 pounds. The soil had lost less than two ounces. Van Helmont's conclusion: the wood came from the water. He was right that it did not come from soil — but wrong about the source. He had no way to know that the other major ingredient was invisible: carbon dioxide from the air. His method was impeccable; his conclusion was incomplete. The experiment remains a masterpiece of early quantitative biology.</p>
+      <p style="margin-bottom:10px;">The missing piece came over a century later. In 1779, the Dutch physician Jan Ingenhousz performed a series of careful experiments in London. He submerged aquatic plants in glass jars of water and exposed some to sunlight and others to shade. Plants in sunlight released streams of tiny bubbles from their leaves; plants in the dark did not. He recognized the bubbles as a gas — later identified as oxygen. More precisely, he showed that the gas was only released in the presence of light, and that it came from the green parts of the plant, not from roots or flowers.</p>
+      <p>Ingenhousz published his findings in 1779 in <em>Experiments upon Vegetables</em>. He was the first person to demonstrate clearly that light is a <em>requirement</em> for the process we now call photosynthesis — not merely a circumstantial companion. It took two more experimental generations (including Joseph Priestley's discovery of oxygen and Jean Senebier's identification of CO₂ as the input) to assemble the full equation. van Helmont provided the method. Ingenhousz provided the crucial missing variable. Neither could have seen the whole picture without the other's work.</p>
+    </div>
+  </div>
+
+  <!-- Visual card: chloroplast anatomy -->
+  <div class="visual-card">
+    <div class="visual-card-label">Visual — Chloroplast Anatomy</div>
+    <div class="chloroplast-wrap">
+      <svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;display:block;margin:0 auto;">
+
+        <!-- Outer membrane -->
+        <ellipse cx="360" cy="170" rx="300" ry="145" fill="#C8E6C9" stroke="#388E3C" stroke-width="3"/>
+        <!-- Inner membrane -->
+        <ellipse cx="360" cy="170" rx="280" ry="128" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/>
+
+        <!-- Stroma label zone -->
+        <text x="590" y="90" font-size="13" font-family="Segoe UI,Arial" fill="#2E7D32" font-weight="700">Stroma</text>
+        <text x="590" y="106" font-size="11" font-family="Segoe UI,Arial" fill="#2E7D32">(Calvin cycle)</text>
+
+        <!-- Grana stacks — 3 stacks -->
+        <!-- Stack 1 -->
+        <g>
+          <rect x="145" y="115" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="145" y="132" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="145" y="149" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="145" y="166" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="145" y="183" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <text x="181" y="213" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#1B5E20" font-weight="700">Granum</text>
+          <text x="181" y="226" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#1B5E20">(thylakoid stack)</text>
+        </g>
+
+        <!-- Stack 2 (middle, taller) -->
+        <g>
+          <rect x="324" y="100" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="324" y="117" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="324" y="134" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="324" y="151" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="324" y="168" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="324" y="185" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <text x="360" y="215" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#1B5E20" font-weight="700">Granum</text>
+        </g>
+
+        <!-- Stack 3 -->
+        <g>
+          <rect x="498" y="120" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="498" y="137" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="498" y="154" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <rect x="498" y="171" width="72" height="14" rx="3" fill="#4CAF50" stroke="#2E7D32" stroke-width="1.2"/>
+          <text x="534" y="200" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#1B5E20" font-weight="700">Granum</text>
+        </g>
+
+        <!-- Lamellae (connecting thylakoids between stacks) -->
+        <line x1="217" y1="160" x2="324" y2="158" stroke="#66BB6A" stroke-width="2" stroke-dasharray="5,3"/>
+        <line x1="396" y1="162" x2="498" y2="155" stroke="#66BB6A" stroke-width="2" stroke-dasharray="5,3"/>
+        <text x="270" y="155" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#2E7D32" font-style="italic">lamella</text>
+        <text x="447" y="148" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#2E7D32" font-style="italic">lamella</text>
+
+        <!-- Thylakoid lumen label -->
+        <line x1="212" y1="132" x2="240" y2="105" stroke="#1565C0" stroke-width="1.2"/>
+        <text x="242" y="100" font-size="11" font-family="Segoe UI,Arial" fill="#1565C0" font-weight="700">Thylakoid lumen</text>
+        <text x="242" y="113" font-size="10" font-family="Segoe UI,Arial" fill="#1565C0">(inside thylakoid)</text>
+
+        <!-- Light reaction label -->
+        <text x="181" y="255" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#C7922C" font-weight="700">Light reactions</text>
+        <text x="181" y="267" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#C7922C">occur here</text>
+
+        <!-- Outer/inner membrane labels -->
+        <line x1="96" y1="100" x2="128" y2="78" stroke="#388E3C" stroke-width="1.2"/>
+        <text x="60" y="74" font-size="11" font-family="Segoe UI,Arial" fill="#388E3C" font-weight="700">Outer membrane</text>
+        <line x1="108" y1="118" x2="128" y2="95" stroke="#43A047" stroke-width="1.2"/>
+        <text x="60" y="92" font-size="11" font-family="Segoe UI,Arial" fill="#43A047" font-weight="700">Inner membrane</text>
+
+        <!-- Calvin cycle arrow in stroma -->
+        <path d="M 430 255 Q 490 240 500 270 Q 510 295 460 300 Q 410 305 400 280 Q 390 260 430 255 Z" fill="none" stroke="#C7922C" stroke-width="2" stroke-dasharray="6,3"/>
+        <text x="453" y="278" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#C7922C" font-weight="700">Calvin cycle</text>
+        <text x="453" y="291" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#C7922C">(in stroma)</text>
+
+        <!-- ATP/NADPH transfer arrow -->
+        <line x1="360" y1="200" x2="420" y2="245" stroke="#0E1C42" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowDark)"/>
+        <text x="385" y="230" font-size="10" font-family="Segoe UI,Arial" fill="#0E1C42">ATP, NADPH</text>
+        <defs>
+          <marker id="arrowDark" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#0E1C42"/>
+          </marker>
+        </defs>
+
+        <!-- O2 exit arrow -->
+        <line x1="181" y1="106" x2="181" y2="58" stroke="#2196D0" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+        <text x="190" y="52" font-size="11" font-family="Segoe UI,Arial" fill="#2196D0" font-weight="700">O&#8322; released</text>
+        <defs>
+          <marker id="arrowBlue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#2196D0"/>
+          </marker>
+        </defs>
+
+        <!-- CO2 enters stroma -->
+        <line x1="540" y1="40" x2="510" y2="88" stroke="#888" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+        <text x="545" y="36" font-size="11" font-family="Segoe UI,Arial" fill="#555" font-weight="700">CO&#8322; enters</text>
+        <defs>
+          <marker id="arrowGray" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#888"/>
+          </marker>
+        </defs>
+
+      </svg>
+    </div>
+    <div style="font-size: 12px; color: #6B7A99; margin-top: 10px; line-height: 1.5;">
+      The chloroplast has three distinct compartments. The <strong>thylakoid membrane</strong> (stacked into grana) is the site of the light-dependent reactions: photons drive electron transport, producing ATP and NADPH, and water is split, releasing O₂. The <strong>stroma</strong> surrounding the thylakoids is where the Calvin cycle runs, using the ATP and NADPH from the light reactions to fix CO₂ into G3P.
+    </div>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="reflect-card ow-reflect">
+    <div class="reflect-label">Reflect</div>
+    <div class="reflect-prompt">Jan van Helmont performed a rigorous, quantitative experiment in 1648 and reached a conclusion that was partially right and partially wrong — he correctly ruled out soil as the source of the wood but incorrectly identified water as the only other source, missing CO₂ entirely. What does this episode tell you about the reliability of scientific conclusions?</div>
+    <button class="opt-btn" data-idx="0">It shows that science cannot be trusted — even careful experiments lead to wrong conclusions.</button>
+    <button class="opt-btn" data-idx="1">It shows that a correct method can produce an incomplete conclusion when an investigator lacks the tools or concepts to detect all relevant variables.</button>
+    <button class="opt-btn" data-idx="2">It shows that science always progresses by individual genius — the real credit should go to Ingenhousz, not van Helmont, since van Helmont was wrong.</button>
+
+    <div class="reflect-response" data-for="0">
+      <strong>Reconsider.</strong> Van Helmont's method was genuinely innovative — he used quantitative mass measurement to rule out soil, which was the dominant theory of his era. His conclusion was incomplete, not fabricated. Science being correctable and incomplete is precisely what distinguishes it from dogma. The fact that later scientists could extend and correct his work is a feature of science working correctly, not evidence of its failure.
+    </div>
+    <div class="reflect-response" data-for="1">
+      <strong>Well reasoned.</strong> Van Helmont could not detect CO₂ because the concept of gases as distinct chemical substances barely existed in 1648 — the word "gas" had only just been coined by Jan Baptist van Helmont himself. His measurement of soil and water was precise; the variable he couldn't measure (atmospheric carbon) was invisible to the conceptual toolkit of his time. This is a recurring pattern in the history of science: a correct method, applied to the variables available, yields an incomplete but genuinely useful result. Ingenhousz did not refute van Helmont — he built on him.
+    </div>
+    <div class="reflect-response" data-for="2">
+      <strong>Reconsider the framing.</strong> Van Helmont's quantitative method — weigh everything, control for one variable, measure the change — was the methodological breakthrough. Ingenhousz found the missing variable (light) precisely because he was asking the kind of question van Helmont had made possible. Scientific credit doesn't flow to a single genius; it accumulates across a chain of investigators who each add one more controlled observation. Removing van Helmont from the story doesn't elevate Ingenhousz — it leaves Ingenhousz's work without its foundation.
+    </div>
+    <button class="widget-reset" style="display:none;">Reset</button>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="check-card ow-select">
+    <div class="check-label">Check Understanding</div>
+
+    <div class="check-row">
+      <div class="check-q">1. Where in the chloroplast do the light-dependent reactions occur?</div>
+      <button class="ans-btn" data-correct="false">In the stroma, where enzymes are densely packed.</button>
+      <button class="ans-btn" data-correct="true">In and across the thylakoid membrane.</button>
+      <button class="ans-btn" data-correct="false">In the intermembrane space between the outer and inner membrane.</button>
+      <div class="check-feedback">Correct — the thylakoid membrane contains the photosystems, electron transport chain, and ATP synthase that carry out the light reactions.</div>
+      <div class="check-feedback wrong">Not quite — the stroma is the site of the Calvin cycle. The light reactions happen on and across the thylakoid membrane, where the photosystems and electron transport complexes are embedded.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">2. Oxygen released during photosynthesis comes from which molecule?</div>
+      <button class="ans-btn" data-correct="false">Carbon dioxide (CO₂), which is broken apart during the Calvin cycle.</button>
+      <button class="ans-btn" data-correct="true">Water (H₂O), which is split during the light-dependent reactions at PSII.</button>
+      <button class="ans-btn" data-correct="false">Glucose (C₆H₁₂O₆), which releases oxygen when it is oxidized.</button>
+      <div class="check-feedback">Correct — photolysis (water splitting) at Photosystem II produces O₂ as a byproduct. The oxygen atoms in CO₂ end up in glucose, not in the released O₂.</div>
+      <div class="check-feedback wrong">Not quite — the oxygen released during photosynthesis comes from water, not CO₂ or glucose. This was confirmed by isotope-labeling experiments in the 1940s.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">3. The Calvin cycle is called "light-independent" but requires ATP and NADPH. Where do those come from?</div>
+      <button class="ans-btn" data-correct="false">They are imported from the cytoplasm via membrane transport proteins.</button>
+      <button class="ans-btn" data-correct="false">They are produced by the Calvin cycle itself during RuBP regeneration.</button>
+      <button class="ans-btn" data-correct="true">They are produced by the light-dependent reactions in the thylakoid membrane.</button>
+      <div class="check-feedback">Correct — the Calvin cycle is "light-independent" in the sense that it doesn't use photons directly, but it is entirely dependent on the ATP and NADPH supply from the light reactions. If the light reactions stop, the Calvin cycle halts quickly as its energy currency runs out.</div>
+      <div class="check-feedback wrong">Not quite — ATP and NADPH used by the Calvin cycle come from the light-dependent reactions occurring in the thylakoid membrane of the same chloroplast. They are not imported from outside the chloroplast.</div>
+    </div>
+
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr">
+    <div class="callout-vr-label">VR Experience &nbsp;&middot;&nbsp; ENGAGE VR</div>
+    <div class="callout-vr-title">Explore the Interior of a Chloroplast</div>
+    <div class="callout-vr-body">
+      <p style="margin-bottom:10px;">In this immersive environment you will shrink to near-molecular scale and explore the interior of a plant chloroplast, moving through the outer and inner membranes and into the stroma.</p>
+      <p style="margin-bottom:10px;"><strong>Focus questions as you explore:</strong></p>
+      <ul style="padding-left:20px; font-size:14px; line-height:1.7; color:#1A202C;">
+        <li>Locate the grana — the stacked thylakoid discs. Count the approximate number of thylakoid layers in one granum. How does stacking increase the surface area available for light capture?</li>
+        <li>Find the lamellae connecting two different grana. What do you think is the functional reason for the stacks being connected rather than isolated?</li>
+        <li>Observe the stroma around the grana. You will see numerous protein complexes floating in this gel. Based on what you know, what process is happening in the stroma right now?</li>
+        <li>Look for the double membrane at the edge of the chloroplast. How does it compare in structure to the double membrane of the mitochondrion you explored in Week 7? What evolutionary explanation connects these two observations?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">Long View</div>
+    <div class="lv-title">The Molecule That Made the Atmosphere</div>
+    <div class="lv-body">
+      <p>For the first two billion years of Earth's existence, there was no free oxygen in the atmosphere. The early atmosphere was a reducing environment — rich in methane, nitrogen, carbon dioxide, and water vapor, but essentially devoid of O₂. Life existed, but it was anaerobic: organisms that could not survive in the presence of oxygen.</p>
+      <p>Then, roughly 2.4 billion years ago, something changed. Cyanobacteria — the photosynthetic ancestors of today's chloroplasts — evolved the ability to split water using light energy, releasing oxygen as a waste product. At first, the oxygen was absorbed by dissolved iron in the oceans, forming banded iron formations still visible in rocks today. Then the iron was exhausted. Oxygen began accumulating in the atmosphere. For the anaerobic organisms that dominated early Earth, this was catastrophic — the Great Oxidation Event killed vast swaths of life. For the organisms that could tolerate or use oxygen, it was the opening of a new energy frontier: aerobic respiration, which extracts far more energy from organic molecules than anaerobic pathways can.</p>
+      <p>Every molecule of O₂ in the air you breathe was produced by photosynthesis — either by cyanobacteria billions of years ago or by plants and algae today. The chloroplast did not merely help plants grow. It changed the chemistry of an entire planet, making aerobic life — including you — possible. Photosynthesis is not a leaf-level biochemical detail. It is one of the pivotal events in the history of Earth.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="site-footer">
+  <div class="footer-line1"><span class="footer-teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div class="footer-line2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.getAttribute('data-idx');
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = widget.querySelector('.reflect-response[data-for="' + idx + '"]');
+    if (resp) resp.classList.add('visible');
+    const reset = widget.querySelector('.widget-reset');
+    if (reset) reset.style.display = 'inline';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    e.target.style.display = 'none';
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.closest('.check-row');
+    if (row.querySelector('.ans-btn.correct') || row.querySelector('.ans-btn.incorrect')) return;
+    const isCorrect = e.target.getAttribute('data-correct') === 'true';
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const feedbacks = row.querySelectorAll('.check-feedback');
+    if (isCorrect) { feedbacks[0].classList.add('show'); }
+    else { feedbacks[1].classList.add('show'); }
+  }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 9 Lesson 3 — The Calvin Cycle | Integrated Science</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-tagline { font-size: 12px; color: #55c8e8; }
+  .course-title { font-size: 36px; color: #fff; margin-bottom: 6px; }
+  .meta-bar { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+  .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { color: #6B7A99; }
+  .meta-bold { font-weight: 700; }
+  .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  .lesson-hero { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; }
+  .lesson-hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 8px; }
+  .lesson-hero-title { font-size: 28px; font-weight: 700; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+  .lesson-hero-sub { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+  .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-history-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2196D0; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-history-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-history-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-vr-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-vr-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-vr-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .visual-card { background: #EEF1F8; border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+  .visual-card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #0E1C42; text-transform: uppercase; margin-bottom: 16px; }
+  .reflect-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .reflect-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #C7922C; text-transform: uppercase; margin-bottom: 10px; }
+  .reflect-prompt { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 18px; line-height: 1.4; }
+  .opt-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 13px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+  .reflect-response { display: none; margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 16px 20px; font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .reflect-response.visible { display: block; }
+  .widget-reset { margin-top: 12px; background: none; border: none; color: #6B7A99; font-size: 13px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+  .check-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .check-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #55C8E8; text-transform: uppercase; margin-bottom: 16px; }
+  .check-row { border-bottom: 1px solid #E2E6EF; padding-bottom: 14px; margin-bottom: 14px; }
+  .check-row:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+  .check-q { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .ans-btn { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 6px; padding: 7px 14px; font-size: 13px; color: #1A202C; cursor: pointer; margin-right: 8px; margin-bottom: 6px; font-family: inherit; transition: background 0.12s; }
+  .ans-btn:hover { background: #E8F6FB; }
+  .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A5C35; font-weight: 700; }
+  .ans-btn.incorrect { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+  .check-feedback { display: none; font-size: 13px; color: #2A9D5C; margin-top: 6px; font-weight: 600; }
+  .check-feedback.wrong { color: #DC2626; }
+  .check-feedback.show { display: block; }
+  .long-view { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 22px; }
+  .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 10px; }
+  .lv-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; }
+  .lv-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; }
+  .lv-body p { margin-bottom: 12px; }
+  .lv-body p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .footer-teal { color: #55c8e8; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">PREVIEW — Optima Academy Online &middot; Integrated Science &middot; Week 9 Lesson 3</div>
+
+<div class="site-header">
+  <div class="site-header-inner">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="site-name">Optima Academy Online</div>
+      <div class="site-tagline">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<div class="meta-bar">
+  <div class="meta-cell"><span class="meta-bold">Q1 &middot; Module 4</span> <span class="meta-label">/ Cells</span></div>
+  <div class="meta-cell"><span class="meta-bold">Week 9 &middot; Lesson 3</span></div>
+  <div class="meta-cell"><span class="meta-label">Topic:</span> <span class="meta-bold">The Calvin Cycle: Carbon Fixation, G3P, and RuBP Regeneration</span></div>
+  <div class="meta-cell"><span class="meta-label">Virtue:</span> <span class="meta-bold">Self-government</span></div>
+</div>
+
+<div class="main">
+
+  <div class="lesson-hero">
+    <div class="lesson-hero-label">Lesson 3 &nbsp;&middot;&nbsp; Week 9</div>
+    <div class="lesson-hero-title">The Calvin Cycle: Building Sugar from Thin Air</div>
+    <div class="lesson-hero-sub">Carbon dioxide is an inorganic gas with no useful chemical-bond energy. The Calvin cycle transforms it into G3P — a three-carbon sugar that is the universal organic building block of plant life. The cycle runs in the stroma, spending ATP and NADPH from the light reactions at every turn. This lesson traces all three stages: carbon fixation by RuBisCO, reduction to G3P, and regeneration of RuBP so the cycle can run again.</div>
+  </div>
+
+  <!-- History callout -->
+  <div class="callout-history">
+    <div class="callout-history-label">Science History</div>
+    <div class="callout-history-title">Melvin Calvin and the Radioactive Tracer (1950s): Mapping the Cycle Atom by Atom</div>
+    <div class="callout-history-body">
+      <p style="margin-bottom:10px;">In the early 1950s, Melvin Calvin and his colleagues at the Lawrence Berkeley Laboratory faced a question that had stumped biologists for decades: where exactly does carbon go after a plant absorbs CO₂? The molecule enters the leaf invisibly and the products — sugar, starch, cellulose — appear hours or days later. Without a way to tag the carbon and follow it, the pathway was a black box.</p>
+      <p style="margin-bottom:10px;">Calvin's solution was to feed the green alga <em>Chlorella</em> CO₂ labeled with radioactive carbon-14 (¹⁴C) — a new isotope recently made available in quantity by the Manhattan Project's reactor program. He exposed the algae to labeled CO₂ for very brief intervals — as short as five seconds — then killed them instantly by dropping them into hot ethanol. He then separated the cell contents using two-dimensional paper chromatography and identified which compounds had become radioactive, and in what order.</p>
+      <p>At five seconds, only one compound was heavily labeled: 3-phosphoglycerate (3-PGA). This meant 3-PGA was the first stable product of CO₂ fixation. By extending the exposure time and watching the label move through the chemical network — from 3-PGA to G3P to RuBP and back — Calvin reconstructed the entire cycle. The complete pathway was published in 1954 and named the Calvin cycle. He received the Nobel Prize in Chemistry in 1961. The experiment is a model of elegant experimental design: control the timing precisely, isolate the products, and let the isotope reveal the sequence.</p>
+    </div>
+  </div>
+
+  <!-- Visual card: Calvin cycle 3-stage diagram -->
+  <div class="visual-card">
+    <div class="visual-card-label">Visual — The Calvin Cycle: Three Stages</div>
+    <div style="background: #fff; border-radius: 8px; padding: 16px; overflow-x: auto;">
+      <svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;display:block;margin:0 auto;">
+
+        <!-- Central cycle arrow (circular) -->
+        <path d="M350,190 m-120,0 a120,120 0 1,1 240,0 a120,120 0 1,1 -240,0" fill="none" stroke="#E2E6EF" stroke-width="28" stroke-dasharray="none"/>
+        <path d="M350,190 m-120,0 a120,120 0 1,1 240,0" fill="none" stroke="#55C8E8" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#cycleArrow)"/>
+
+        <!-- Stage 1: Carbon Fixation (top) -->
+        <rect x="270" y="28" width="160" height="56" rx="8" fill="#0E1C42"/>
+        <text x="350" y="50" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#55C8E8" font-weight="700">STAGE 1</text>
+        <text x="350" y="65" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#fff">Carbon Fixation</text>
+        <text x="350" y="78" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="rgba(255,255,255,0.7)">RuBisCO + CO₂ → 3-PGA</text>
+
+        <!-- CO2 input arrow -->
+        <line x1="350" y1="22" x2="350" y2="8" stroke="#888" stroke-width="1.5" marker-start="url(#inputArrow)"/>
+        <text x="350" y="6" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#555" font-weight="700">3 CO₂</text>
+        <!-- RuBP label near top -->
+        <text x="210" y="108" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#0E1C42" font-style="italic">3 RuBP (5C)</text>
+        <text x="490" y="108" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#C7922C" font-style="italic">6 3-PGA (3C)</text>
+
+        <!-- Stage 2: Reduction (right) -->
+        <rect x="510" y="160" width="160" height="64" rx="8" fill="#C7922C"/>
+        <text x="590" y="183" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">STAGE 2</text>
+        <text x="590" y="198" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#fff">Reduction</text>
+        <text x="590" y="213" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="rgba(255,255,255,0.85)">3-PGA → G3P</text>
+
+        <!-- ATP/NADPH input for Stage 2 -->
+        <line x1="672" y1="192" x2="692" y2="192" stroke="#E65100" stroke-width="1.5" marker-start="url(#inputOrange)"/>
+        <text x="696" y="188" font-size="10" font-family="Segoe UI,Arial" fill="#E65100" font-weight="700">6 ATP</text>
+        <text x="696" y="200" font-size="10" font-family="Segoe UI,Arial" fill="#9C27B0" font-weight="700">6 NADPH</text>
+
+        <!-- G3P output arrow -->
+        <line x1="590" y1="225" x2="590" y2="255" stroke="#2A9D5C" stroke-width="2" marker-end="url(#outputGreen)"/>
+        <rect x="520" y="256" width="140" height="36" rx="6" fill="#2A9D5C"/>
+        <text x="590" y="270" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">1 G3P exported</text>
+        <text x="590" y="284" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#E8F7EE">→ glucose / starch</text>
+
+        <!-- G3P note: 5 of 6 stay -->
+        <text x="490" y="310" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#888" font-style="italic">5 of 6 G3P</text>
+        <text x="490" y="322" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#888" font-style="italic">used to regenerate RuBP</text>
+
+        <!-- Stage 3: Regeneration (bottom-left) -->
+        <rect x="30" y="160" width="160" height="64" rx="8" fill="#1565C0"/>
+        <text x="110" y="183" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#fff" font-weight="700">STAGE 3</text>
+        <text x="110" y="198" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#fff">RuBP Regeneration</text>
+        <text x="110" y="213" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="rgba(255,255,255,0.85)">G3P → RuBP</text>
+
+        <!-- ATP input for Stage 3 -->
+        <line x1="30" y1="192" x2="10" y2="192" stroke="#E65100" stroke-width="1.5" marker-start="url(#inputOrange2)"/>
+        <text x="6" y="188" text-anchor="end" font-size="10" font-family="Segoe UI,Arial" fill="#E65100" font-weight="700">3 ATP</text>
+
+        <!-- Summary box -->
+        <rect x="250" y="330" width="200" height="44" rx="6" fill="#EEF1F8" stroke="#0E1C42" stroke-width="1.5"/>
+        <text x="350" y="348" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#0E1C42" font-weight="700">Per 1 G3P output:</text>
+        <text x="350" y="364" text-anchor="middle" font-size="10" font-family="Segoe UI,Arial" fill="#0E1C42">3 CO₂ · 9 ATP · 6 NADPH</text>
+
+        <defs>
+          <marker id="cycleArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+            <path d="M0,0 L8,4 L0,8 Z" fill="#55C8E8"/>
+          </marker>
+          <marker id="inputArrow" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto">
+            <path d="M6,0 L0,3 L6,6 Z" fill="#888"/>
+          </marker>
+          <marker id="inputOrange" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto">
+            <path d="M6,0 L0,3 L6,6 Z" fill="#E65100"/>
+          </marker>
+          <marker id="inputOrange2" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto">
+            <path d="M6,0 L0,3 L6,6 Z" fill="#E65100"/>
+          </marker>
+          <marker id="outputGreen" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#2A9D5C"/>
+          </marker>
+        </defs>
+
+      </svg>
+    </div>
+    <div style="font-size: 12px; color: #6B7A99; margin-top: 10px; line-height: 1.6;">
+      <strong>Reading the diagram:</strong> The cycle turns 3 times to fix 3 CO₂. Each turn produces 2 molecules of 3-PGA (Stage 1), which are reduced to G3P (Stage 2) using ATP and NADPH. Five of every six G3P molecules are used to regenerate RuBP (Stage 3), keeping the cycle running. One G3P is exported per 3 turns — two G3P combine outside the chloroplast to build one glucose molecule.
+    </div>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="reflect-card ow-reflect">
+    <div class="reflect-label">Reflect</div>
+    <div class="reflect-prompt">RuBisCO is the most abundant protein on Earth by mass, yet it is one of the slowest enzymes known — fixing only about 3 CO₂ molecules per second. From an engineering standpoint, this seems like a design flaw. What does this abundance tell you about how biology solves the problem of a slow but essential enzyme?</div>
+    <button class="opt-btn" data-idx="0">It shows that evolution is inefficient — a better-designed enzyme would be faster and wouldn't require such enormous quantities.</button>
+    <button class="opt-btn" data-idx="1">When you cannot make an enzyme faster, you can compensate by making vastly more of it — quantity substitutes for speed when the enzyme is at the rate-limiting step.</button>
+    <button class="opt-btn" data-idx="2">RuBisCO's abundance is a historical accident with no adaptive explanation; the enzyme was locked in early in evolutionary history and couldn't be improved.</button>
+
+    <div class="reflect-response" data-for="0">
+      <strong>Reconsider.</strong> RuBisCO's slowness is partly a consequence of its chemistry — the carboxylation of RuBP is a thermodynamically demanding reaction. Attempts in labs to engineer faster RuBisCO variants often produce enzymes that are less accurate (confusing O₂ for CO₂) or less stable. The "inefficiency" is real but bounded: the alternative solutions are worse. The massive abundance of RuBisCO is the biological workaround for a chemical constraint that evolution could not fully overcome.
+    </div>
+    <div class="reflect-response" data-for="1">
+      <strong>Exactly right.</strong> If an enzyme is the bottleneck in a critical pathway, one solution is to increase its copy number until the aggregate throughput is sufficient. A plant leaf may devote 50% of its total protein mass to RuBisCO. This is a general principle in biology: you can partially compensate for a slow catalyst by increasing its concentration. The energetic cost of producing that much protein is real — but the alternative (no photosynthesis) is worse. RuBisCO also has a second problem that plants solve through concentration: it can accidentally react with O₂ instead of CO₂ (photorespiration), a competing reaction that wastes energy. Some plants (C4 plants) have evolved spatial strategies to concentrate CO₂ around RuBisCO, suppressing photorespiration.
+    </div>
+    <div class="reflect-response" data-for="2">
+      <strong>Partially — but incomplete.</strong> There is some truth to evolutionary constraint (the basic RuBisCO architecture appears throughout the tree of life and is hard to replace wholesale). But calling it purely accidental misses the adaptive logic: plants that produce more RuBisCO fix more carbon and grow faster. The abundance is adaptive, not accidental. The slowness of the enzyme is a chemical reality; the abundance is the evolved response to that reality.
+    </div>
+    <button class="widget-reset" style="display:none;">Reset</button>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="check-card ow-select">
+    <div class="check-label">Check Understanding</div>
+
+    <div class="check-row">
+      <div class="check-q">1. What is the first stable organic product of carbon fixation in the Calvin cycle?</div>
+      <button class="ans-btn" data-correct="false">G3P (glyceraldehyde-3-phosphate), a three-carbon sugar directly produced when CO₂ is added to RuBP.</button>
+      <button class="ans-btn" data-correct="true">3-PGA (3-phosphoglycerate), a three-carbon compound produced when the unstable 6-carbon intermediate from CO₂ + RuBP immediately splits.</button>
+      <button class="ans-btn" data-correct="false">RuBP (ribulose-1,5-bisphosphate), which is regenerated by the cycle and counts as the first fixed carbon.</button>
+      <div class="check-feedback">Correct — when RuBisCO attaches CO₂ to RuBP, the resulting 6-carbon intermediate is so unstable it instantly splits into two molecules of 3-PGA. Calvin's key experiment confirmed this: 3-PGA was the first compound to become radioactively labeled after a 5-second exposure to ¹⁴CO₂.</div>
+      <div class="check-feedback wrong">Not quite — G3P is produced in Stage 2 (reduction), not directly from CO₂ fixation. The first stable product is 3-PGA. G3P is made by reducing 3-PGA using ATP and NADPH.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">2. Why must 5 out of every 6 G3P molecules be used to regenerate RuBP rather than exported as sugar?</div>
+      <button class="ans-btn" data-correct="true">RuBP is the CO₂ acceptor — without continuous regeneration, the cycle would run out of substrate and carbon fixation would stop.</button>
+      <button class="ans-btn" data-correct="false">G3P is toxic at high concentrations and must be converted to RuBP to prevent damage to the stroma.</button>
+      <button class="ans-btn" data-correct="false">The cell needs more RuBP than G3P to build cellulose and other structural carbohydrates.</button>
+      <div class="check-feedback">Correct — this is what makes the Calvin cycle a cycle rather than a linear pathway. RuBP must be continuously regenerated from G3P (at the cost of ATP) so that new CO₂ molecules have an acceptor molecule to attach to. If regeneration stopped, carbon fixation would halt within seconds.</div>
+      <div class="check-feedback wrong">Not quite — G3P is not toxic. The reason most G3P is used to regenerate RuBP is purely mechanistic: RuBP is the substrate that RuBisCO needs to fix CO₂. Without RuBP, there is nothing for CO₂ to bind to and the cycle stops.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">3. The light reactions are said to "power" the Calvin cycle. What two molecules produced by the light reactions are consumed by the Calvin cycle?</div>
+      <button class="ans-btn" data-correct="false">O₂ and H₂O — the light reactions produce both, and the Calvin cycle uses them to reduce CO₂.</button>
+      <button class="ans-btn" data-correct="true">ATP and NADPH — ATP provides energy for phosphorylation steps; NADPH provides high-energy electrons for the reduction of 3-PGA to G3P.</button>
+      <button class="ans-btn" data-correct="false">Glucose and RuBP — both produced by the light reactions and consumed as substrates by the Calvin cycle enzymes.</button>
+      <div class="check-feedback">Correct — ATP (energy) and NADPH (electrons/reducing power) are the two energy currencies produced by the light reactions and spent by the Calvin cycle. Stage 2 (reduction) uses 6 ATP and 6 NADPH per 3 CO₂ fixed; Stage 3 (regeneration) uses an additional 3 ATP.</div>
+      <div class="check-feedback wrong">Not quite — the light reactions produce O₂ (released as a byproduct) and generate ATP and NADPH. The Calvin cycle is powered specifically by ATP and NADPH. It does not consume O₂ or produce glucose directly (it produces G3P, which is later assembled into glucose outside the chloroplast).</div>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr">
+    <div class="callout-vr-label">VR Experience &nbsp;&middot;&nbsp; ENGAGE VR</div>
+    <div class="callout-vr-title">Follow a Carbon Atom Through the Calvin Cycle</div>
+    <div class="callout-vr-body">
+      <p style="margin-bottom:10px;">In this experience, you will observe a single CO₂ molecule being fixed by RuBisCO, follow the resulting 3-PGA through reduction to G3P, and watch as G3P molecules are rearranged to regenerate RuBP — all within the stroma of a chloroplast.</p>
+      <p style="margin-bottom:10px;"><strong>Focus questions as you explore:</strong></p>
+      <ul style="padding-left:20px; font-size:14px; line-height:1.7; color:#1A202C;">
+        <li>Find RuBisCO in the stroma. It is large and abundant — observe how many copies are visible in a small region. Why are there so many?</li>
+        <li>Watch a CO₂ molecule bind to RuBP at the RuBisCO active site. Notice the brief 6-carbon intermediate before it splits into two 3-PGA molecules. How fast does this splitting occur?</li>
+        <li>Follow a 3-PGA molecule to the reduction step. Watch an ATP and an NADPH arrive and react with it. What does 3-PGA look like before and after reduction to G3P?</li>
+        <li>Observe the regeneration of RuBP. How many G3P molecules come together to form each new RuBP? Notice the ATP cost at this step.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">Long View</div>
+    <div class="lv-title">Carbon Fixed, Energy Stored: The Chemical Record of Sunlight</div>
+    <div class="lv-body">
+      <p>Every carbon atom in your body — in your DNA, your proteins, your cell membranes — was once CO₂ in the atmosphere, fixed by RuBisCO in some plant or alga. The Calvin cycle is the reaction that brings carbon from the inorganic world into the organic world, where it can be used to build the molecular machinery of life.</p>
+      <p>The G3P produced by the Calvin cycle is the starting point for glucose, fructose, sucrose, starch, cellulose, fatty acids, and amino acids. When you eat a piece of bread, the starch you're consuming is a polymer of glucose built from G3P, built from CO₂, reduced by NADPH that came from water, using ATP that was made by the proton gradient, built by the ETC, powered by photons from the sun. Every bond in that bread is a stored record of solar energy captured by a chlorophyll molecule.</p>
+      <p>This is the connection that makes photosynthesis and cellular respiration not two separate topics but one. Photosynthesis stores energy by building organic molecules from CO₂. Cellular respiration releases that energy by breaking those molecules back down to CO₂. The carbon cycles between atmosphere, plant, consumer, and atmosphere again. The energy flows in one direction — from sun to chemistry to heat — but the carbon moves in a circle. Next week, you will follow the other half of that circle.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="site-footer">
+  <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span class="footer-teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.getAttribute('data-idx');
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = widget.querySelector('.reflect-response[data-for="' + idx + '"]');
+    if (resp) resp.classList.add('visible');
+    const reset = widget.querySelector('.widget-reset');
+    if (reset) reset.style.display = 'inline';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    e.target.style.display = 'none';
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.closest('.check-row');
+    if (row.querySelector('.ans-btn.correct') || row.querySelector('.ans-btn.incorrect')) return;
+    const isCorrect = e.target.getAttribute('data-correct') === 'true';
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const feedbacks = row.querySelectorAll('.check-feedback');
+    if (isCorrect) { feedbacks[0].classList.add('show'); }
+    else { feedbacks[1].classList.add('show'); }
+  }
+});
+</script>
+</body>
+</html>

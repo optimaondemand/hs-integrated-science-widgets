@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lesson 8: Science as a Self-Correcting System | Integrated Science</title>
+<style>
+  /* ===== RESET & BASE ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; color: #1a2340; background: #f7f8fc; line-height: 1.65; }
+
+  /* ===== LAYOUT ===== */
+  .page-shell { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 18px rgba(14,28,66,.10); }
+
+  /* ===== HEADER ===== */
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-top { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .site-header-logo { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .site-header-logo img { width: 50px; height: 40px; object-fit: contain; }
+  .site-header-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-header-tagline { font-size: 12px; color: #55c8e8; }
+  .site-header-course { font-size: 36px; color: #fff; }
+
+  /* ===== METADATA STRIP ===== */
+  .meta-strip { background: #fff; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap; }
+  .meta-cell { flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { font-size: 11px; color: #6b7a99; margin-bottom: 4px; }
+  .meta-value { font-size: 17px; color: #0e1c42; }
+  .meta-sub { font-size: 12px; color: #666; }
+
+  /* ===== BODY ===== */
+  .lesson-body { padding: 28px 34px 40px; }
+
+  /* ===== SECTION HEADING STRIP ===== */
+  .section-strip { background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 28px; }
+  .section-strip-eyebrow { font-size: 11px; color: #0e1c42; margin-bottom: 6px; }
+  .section-strip-title { font-size: 24px; color: #0e1c42; font-weight: 700; line-height: 1.25; margin-bottom: 4px; }
+  .section-strip-sub { font-size: 15px; color: #6b7a99; }
+
+  /* ===== CARDS ===== */
+  .card { background: #fff; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 22px; }
+  .card-title { font-size: 20px; font-weight: 700; color: #0e1c42; margin-bottom: 14px; border-bottom: 2px solid #EEF1F8; padding-bottom: 8px; }
+  .card p { font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 14px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  /* ===== OBJECTIVES ===== */
+  .objectives-list { list-style: none; padding: 0; }
+  .objectives-list li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid #EEF1F8; font-size: 16px; color: #1a2340; }
+  .objectives-list li:last-child { border-bottom: none; }
+  .obj-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+
+  /* ===== PART HEADERS ===== */
+  .part-header { background: #0E1C42; color: #fff; border-radius: 6px 6px 0 0; padding: 12px 20px; font-size: 15px; font-weight: 700; letter-spacing: 0.3px; margin-top: 28px; margin-bottom: 0; }
+  .part-body { border: 1px solid #D0D9E8; border-top: none; border-radius: 0 0 8px 8px; padding: 20px 24px; margin-bottom: 24px; }
+  .part-body p { font-size: 17px; color: #1a2340; line-height: 1.65; margin-bottom: 14px; }
+  .part-body p:last-child { margin-bottom: 0; }
+
+  /* ===== CALLOUTS ===== */
+  .callout-blue { background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 16px 22px; margin: 20px 0; }
+  .callout-blue-label { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; font-weight: 700; text-transform: uppercase; }
+  .callout-blue-title { font-size: 17px; font-weight: 700; color: #0e1c42; margin-bottom: 10px; }
+  .callout-blue p { font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 10px; }
+  .callout-blue p:last-child { margin-bottom: 0; }
+
+  .callout-gold { background: #FDF3E3; border-left: 5px solid #C7922C; border-top: 3px solid #C7922C; border-radius: 6px; padding: 16px 22px; margin: 20px 0; }
+  .callout-gold-label { font-size: 11px; color: #7a5c1a; letter-spacing: 0.4px; margin-bottom: 10px; font-weight: 700; text-transform: uppercase; }
+  .callout-gold-title { font-size: 17px; font-weight: 700; color: #7a3c00; margin-bottom: 10px; }
+  .callout-gold p { font-size: 16px; color: #3a2800; line-height: 1.6; margin-bottom: 10px; }
+  .callout-gold p:last-child { margin-bottom: 0; }
+
+  /* ===== CROSS-UNIT CALLOUT ===== */
+  .callout-cross { background: #EEF1F8; border-left: 5px solid #6b7a99; border-radius: 6px; padding: 14px 20px; margin: 20px 0; }
+  .callout-cross-label { font-size: 11px; color: #6b7a99; letter-spacing: 0.4px; margin-bottom: 8px; font-weight: 700; text-transform: uppercase; }
+  .callout-cross p { font-size: 16px; color: #1a2340; line-height: 1.6; margin-bottom: 0; }
+
+  /* ===== VR CALLOUT ===== */
+  .callout-vr { background: #EAFAF1; border-left: 5px solid #2A9D5C; border-top: 3px solid #2A9D5C; border-radius: 6px; padding: 16px 22px; margin: 20px 0; }
+  .callout-vr-label { font-size: 11px; color: #1a6640; letter-spacing: 0.4px; margin-bottom: 8px; font-weight: 700; text-transform: uppercase; }
+  .callout-vr-title { font-size: 17px; font-weight: 700; color: #1a3d28; margin-bottom: 10px; }
+  .callout-vr p { font-size: 16px; color: #1a3d28; line-height: 1.6; margin-bottom: 10px; }
+  .callout-vr p:last-child { margin-bottom: 0; }
+
+  /* ===== MATERIALS LIST ===== */
+  .materials-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .materials-list li { background: #EEF1F8; border-radius: 20px; padding: 6px 16px; font-size: 15px; color: #0e1c42; }
+
+  /* ===== WRAP-UP BOX ===== */
+  .wrapup { background: #0E1C42; border-radius: 8px; padding: 22px 28px; margin-top: 28px; }
+  .wrapup-label { font-size: 11px; color: #55C8E8; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px; font-weight: 700; }
+  .wrapup p { font-size: 17px; color: #fff; line-height: 1.7; margin-bottom: 10px; }
+  .wrapup p:last-child { margin-bottom: 0; }
+
+  /* ===== WHAT'S NEXT ===== */
+  .whats-next { background: #FDF3E3; border: 1px solid #C7922C; border-radius: 8px; padding: 18px 22px; margin-top: 22px; display: flex; gap: 14px; align-items: flex-start; }
+  .whats-next-icon { font-size: 28px; flex-shrink: 0; }
+  .whats-next-label { font-size: 11px; color: #7a5c1a; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 4px; }
+  .whats-next-text { font-size: 16px; color: #3a2800; line-height: 1.6; }
+
+  /* ===== FOOTER ===== */
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .site-footer-top { font-size: 18px; color: #fff; margin-bottom: 6px; }
+  .site-footer-mid { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+  .site-footer-bot { font-size: 12px; color: rgba(255,255,255,0.4); }
+
+  /* ===== PREVIEW BANNER ===== */
+  .preview-banner { background: #fffbe6; border-bottom: 2px solid #C7922C; padding: 10px 20px; font-size: 14px; color: #7a5c1a; text-align: center; }
+
+  /* ===== WIDGET STYLES ===== */
+  .optima-widget { border: 1px solid #D0D9E8; border-radius: 8px; overflow: hidden; margin: 20px 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  .ow-header { background: #0E1C42; color: #fff; padding: 12px 18px; font-size: 14px; font-weight: 700; letter-spacing: 0.3px; display: flex; justify-content: space-between; align-items: center; }
+  .ow-body { padding: 18px 20px; background: #fff; }
+  .ow-prompt { font-size: 16px; color: #1a2340; line-height: 1.55; margin-bottom: 14px; }
+  .ow-options { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .ow-options li { border: 1px solid #D0D9E8; border-radius: 6px; overflow: hidden; }
+  .ow-options label { display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; cursor: pointer; font-size: 16px; color: #1a2340; line-height: 1.5; transition: background 0.15s; }
+  .ow-options label:hover { background: #EEF1F8; }
+  .ow-options input[type="radio"] { flex-shrink: 0; margin-top: 3px; accent-color: #0E1C42; width: 16px; height: 16px; }
+  .ow-feedback { display: none; margin-top: 14px; padding: 12px 16px; border-radius: 6px; font-size: 15px; line-height: 1.55; }
+  .ow-feedback.correct { background: #EAFAF1; border-left: 4px solid #2A9D5C; color: #1a3d28; }
+  .ow-feedback.partial { background: #FDF3E3; border-left: 4px solid #C7922C; color: #3a2800; }
+  .ow-actions { margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .ow-btn { padding: 8px 18px; border-radius: 5px; border: none; font-size: 14px; font-weight: 600; cursor: pointer; transition: opacity 0.15s; }
+  .ow-btn-submit { background: #0E1C42; color: #fff; }
+  .ow-btn-reset { background: #EEF1F8; color: #0e1c42; }
+  .ow-btn:hover { opacity: 0.85; }
+
+  /* ===== SEQUENCE WIDGET ROWS ===== */
+  .ow-seq-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+  .ow-seq-table th { background: #EEF1F8; font-size: 13px; color: #6b7a99; font-weight: 700; padding: 8px 12px; text-align: left; border-bottom: 2px solid #D0D9E8; }
+  .ow-seq-table td { padding: 10px 12px; border-bottom: 1px solid #EEF1F8; font-size: 15px; color: #1a2340; vertical-align: middle; }
+  .ow-seq-table tr:last-child td { border-bottom: none; }
+  .ow-seq-table tr:nth-child(even) td { background: #F4F6FA; }
+  .ow-seq-select { padding: 5px 10px; border: 1px solid #D0D9E8; border-radius: 5px; font-size: 14px; color: #1a2340; background: #fff; cursor: pointer; }
+  .ow-seq-result { font-size: 13px; padding: 3px 8px; border-radius: 4px; display: none; font-weight: 600; }
+  .ow-seq-result.correct { background: #EAFAF1; color: #1a6640; }
+  .ow-seq-result.wrong { background: #fdecea; color: #8b1a1a; }
+</style>
+</head>
+<body>
+
+<div class="page-shell">
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="site-header-top">
+      <div class="site-header-logo">
+        <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+      </div>
+      <div>
+        <div class="site-header-name">Optima Academy Online</div>
+        <div class="site-header-tagline">An Education Experience Company</div>
+      </div>
+    </div>
+    <div class="site-header-course">INTEGRATED SCIENCE</div>
+  </header>
+
+  <!-- ===== METADATA STRIP ===== -->
+  <div class="meta-strip">
+    <div class="meta-cell">
+      <div class="meta-label">Quarter / Module</div>
+      <div class="meta-value">Q1 &middot; Module 1</div>
+      <div class="meta-sub">Nature of Science</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Lesson</div>
+      <div class="meta-value">Lesson 8</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Topic</div>
+      <div class="meta-value" style="font-style:italic;">Science as a Self-Correcting System</div>
+    </div>
+    <div class="meta-cell">
+      <div class="meta-label">Page Type</div>
+      <div class="meta-value">Lesson</div>
+    </div>
+  </div>
+
+  <!-- ===== BODY ===== -->
+  <div class="lesson-body">
+
+    <!-- Section Heading -->
+    <div class="section-strip">
+      <div class="section-strip-eyebrow">Week 2 &middot; Lesson 4 &middot; Module 1</div>
+      <div class="section-strip-title">Science as a Self-Correcting System: Peer Review, Replication, and Consensus</div>
+      <div class="section-strip-sub">Complete Reading 4 before beginning this lesson.</div>
+    </div>
+
+    <!-- Learning Objectives -->
+    <div class="card">
+      <div class="card-title">&#127919; Learning Objectives</div>
+      <ul class="objectives-list">
+        <li><span class="obj-icon">&#9989;</span> I will be able to explain the purpose and process of peer review in science.</li>
+        <li><span class="obj-icon">&#9989;</span> I will be able to describe why replication is essential to establishing scientific knowledge.</li>
+        <li><span class="obj-icon">&#9989;</span> I will be able to distinguish between scientific consensus and scientific debate about details.</li>
+        <li><span class="obj-icon">&#9989;</span> I will be able to evaluate a scientific claim by considering the weight of evidence, not just a single study.</li>
+      </ul>
+    </div>
+
+    <!-- Materials -->
+    <div class="card">
+      <div class="card-title">&#128203; Materials</div>
+      <ul class="materials-list">
+        <li>&#128214; Completed Reading 4</li>
+        <li>&#128221; Science notebook</li>
+      </ul>
+    </div>
+
+    <!-- Widget 1: Reflective check-in -->
+    <div class="optima-widget" id="widget-reflect">
+      <div class="ow-header">
+        <span>&#128161; Before You Begin: Think It Through</span>
+        <span style="font-size:12px; font-weight:400; color:#55C8E8;">No wrong answer</span>
+      </div>
+      <div class="ow-body">
+        <div class="ow-prompt">If a scientist you had never heard of published a study saying chocolate cures cancer, how would you respond?</div>
+        <ul class="ow-options" id="reflect-options">
+          <li><label><input type="radio" name="reflect" value="A" /> Exciting. I would share it immediately.</label></li>
+          <li><label><input type="radio" name="reflect" value="B" /> Skeptical. I would look for more studies first.</label></li>
+          <li><label><input type="radio" name="reflect" value="C" /> Confused. I would not know how to evaluate it.</label></li>
+          <li><label><input type="radio" name="reflect" value="D" /> Suspicious. Single studies rarely settle anything.</label></li>
+        </ul>
+        <div class="ow-actions">
+          <button class="ow-btn ow-btn-submit" onclick="submitReflect()">Submit</button>
+          <button class="ow-btn ow-btn-reset" onclick="resetReflect()">Reset</button>
+        </div>
+        <div class="ow-feedback" id="reflect-fb"></div>
+      </div>
+    </div>
+
+    <!-- PART 1 -->
+    <div class="part-header">Part 1: The Scientific Paper and Why It Matters</div>
+    <div class="part-body">
+      <p>Science is a public enterprise. That is not a slogan; it is a structural feature of the scientific enterprise that separates it from every other way of building knowledge. A finding that exists only in one researcher's notebooks, that has never been subjected to outside scrutiny, is not part of the scientific record. For a result to become science, it has to be written up and opened to review.</p>
+      <p>The peer review process works like this: a researcher completes a study and writes a manuscript describing the question, the methods, the results, and the conclusions. That manuscript is submitted to a scientific journal. The editors send it to two or more experts in the relevant field, typically without identifying the authors, to reduce bias. Those reviewers read the paper with a critical eye. They are asking: Is the methodology sound? Are the controls adequate? Do the conclusions actually follow from the data? Is there an alternative explanation the authors have not considered? Their comments go back to the author. The paper may be accepted, revised, or rejected.</p>
+      <p>This process is slow. It takes months, sometimes longer. It is imperfect. Reviewers are human beings with their own assumptions and blind spots; errors do slip through; and the system has a structural bias toward publishing results that confirm existing expectations or announce dramatic findings. Scientists are actively working to reform it. But for all its imperfections, peer review is the field's best available filter before a finding enters the permanent record. It is the difference between a claim that has been subjected to expert scrutiny and one that has not.</p>
+
+      <div class="callout-blue">
+        <div class="callout-blue-label">&#128214; History of Science</div>
+        <div class="callout-blue-title">When Science Failed and Then Fixed Itself: Cold Fusion, 1989</div>
+        <p>In March 1989, two respected electrochemists, Martin Fleischmann and Stanley Pons, held a press conference to announce something extraordinary: they claimed to have achieved nuclear fusion at room temperature. Nuclear fusion is the process that powers the sun; producing it in a tabletop experiment would have transformed the world's energy supply overnight. The announcement was international news.</p>
+        <p>The scientific community moved immediately to replicate the result. Dozens of laboratories around the world attempted to reproduce the Fleischmann-Pons experiment under careful controlled conditions. The large majority could not. Some labs reported detecting the anomalous signals Fleischmann and Pons had described, but the results were inconsistent and could not be reliably repeated. Within two years, the consensus of the physics and chemistry communities was that the original claim had not been substantiated.</p>
+        <p>This episode is sometimes cited as an example of science failing. It is more accurately understood as an example of science working. The replication requirement protected the field from accepting a result that could not be verified. The claim did not disappear because authorities decided it was inconvenient; it was discarded because independent researchers, applying the same standard to every other finding in science, could not confirm it. That is exactly what the self-correcting system is designed to do.</p>
+      </div>
+    </div>
+
+    <!-- PART 2 -->
+    <div class="part-header">Part 2: Replication: The Most Powerful Check in Science</div>
+    <div class="part-body">
+      <p>Peer review evaluates whether a study was conducted well before publication. Replication evaluates whether the result was real after publication. Both are necessary; neither alone is sufficient.</p>
+      <p>Replication means that independent researchers, working in separate laboratories with separate equipment and separate participants, conduct the same investigation and arrive at the same result. A finding that cannot be replicated is not established, regardless of how prestigious the journal that published it, how well-designed the original study appeared to be, or how confident the authors were in their conclusions.</p>
+      <p>Consider two contrasting cases. In 1989, the cold fusion announcement failed every attempted replication and was eventually withdrawn from scientific credibility. Contrast that with the relationship between smoking and lung cancer, confirmed by independent researchers across dozens of studies spanning multiple decades and dozens of countries, using different study designs, different populations, and different methods of measuring exposure. Or consider the germ theory of disease: Robert Koch's identification of specific bacteria as the causes of specific diseases was replicated by independent researchers across Europe and the United States, building a foundation of evidence so strong that it overturned the prevailing theory of disease that had dominated medicine for centuries. When independent lines of evidence converge on the same conclusion, something real has been found.</p>
+      <p>Science journalism rarely makes this distinction clearly enough. A headline about "a new study" signals the beginning of a line of evidence, not its end. The relevant question is always: has it been replicated? By whom, under what conditions, and with what result?</p>
+    </div>
+
+    <!-- PART 3 -->
+    <div class="part-header">Part 3: What Is Scientific Consensus?</div>
+    <div class="part-body">
+      <p>Scientific consensus is not what happens when scientists take a vote. It is what happens when independent lines of replicated, peer-reviewed evidence accumulate to the point where the scientific community treats a claim as established knowledge. It is the product of a process, not a declaration.</p>
+      <p>Several areas of science have reached this point. Evolution, the germ theory of disease, the age of the universe, the human causes of current climate change, the safety and efficacy of vaccines: these are not areas where the evidence is genuinely contested among researchers who work on them. They are areas where the evidence has been examined from many angles, by many independent groups, over many decades, and consistently points in the same direction.</p>
+      <p>It is essential to distinguish between two things that are frequently confused. First: scientists regularly disagree about details, mechanisms, rates, and fine points within an established area. Researchers who study evolution disagree about the relative importance of different mechanisms of speciation. Climate scientists disagree about the precise behavior of specific feedback loops. This is normal science; it is what scientists are supposed to do. It does not put the underlying consensus at risk. Second: claiming that the consensus itself is fundamentally wrong is an extraordinary claim that requires an extraordinary body of evidence. It has happened. Phlogiston theory gave way to oxygen chemistry. The theory of spontaneous generation gave way to germ theory. Continental drift overturned a century of geology. In each case, the overturning required a sustained body of replicated, peer-reviewed work pointing in a different direction, not a single contrarian publication and not a news article.</p>
+      <p>Understanding this distinction is a form of scientific literacy. It lets you recognize when a genuine debate is happening within science and when a claim is being used to misrepresent the state of the evidence.</p>
+
+      <div class="callout-gold">
+        <div class="callout-gold-label">&#128202; Contemporary Research</div>
+        <div class="callout-gold-title">Science Opening Itself Up: The Open Science Movement</div>
+        <p>One of the most interesting developments in science over the past decade is a set of reforms designed to make science more transparent and its results more reproducible. The open science movement encourages researchers to pre-register their study designs before collecting data, share their raw data publicly, and publish null results as well as positive ones. These practices address specific weaknesses in the traditional system: pre-registration makes it harder to selectively report only the results that came out well; open data allows other researchers to check the analysis; publishing null results helps correct publication bias.</p>
+        <p>These reforms are not a sign that science was broken. They are a sign that science is capable of examining and improving its own practices. The same impulse that motivates peer review and replication is now being applied to the processes of peer review and replication themselves. This is science's self-correcting mechanism turned inward.</p>
+      </div>
+    </div>
+
+    <!-- PART 4 -->
+    <div class="part-header">Part 4: Reading Science as a Non-Scientist</div>
+    <div class="part-body">
+      <p>Most people encounter science through news articles, social media posts, and friends sharing headlines, not through reading journals. That means most encounters with science claims are mediated by someone who summarized a study, often with a specific emphasis or angle in mind. Science literacy, in practical terms, is the skill of asking the right questions before deciding how much weight to give a claim.</p>
+      <p>Five questions carry most of the weight:</p>
+
+      <div style="background:#F4F6FA; border-radius:6px; padding:16px 20px; margin:14px 0;">
+        <div style="display:flex; gap:12px; align-items:flex-start; margin-bottom:12px;">
+          <div style="min-width:28px; height:28px; border-radius:50%; background:#0E1C42; color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0;">1</div>
+          <p style="font-size:16px; color:#1a2340; line-height:1.6; margin:0;"><strong>Was this a single study or a meta-analysis?</strong> A meta-analysis synthesizes many studies and is generally more reliable than any one of them.</p>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start; margin-bottom:12px;">
+          <div style="min-width:28px; height:28px; border-radius:50%; background:#0E1C42; color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0;">2</div>
+          <p style="font-size:16px; color:#1a2340; line-height:1.6; margin:0;"><strong>Was it peer-reviewed?</strong> A preprint posted online is not the same as a paper that has survived expert review.</p>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start; margin-bottom:12px;">
+          <div style="min-width:28px; height:28px; border-radius:50%; background:#0E1C42; color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0;">3</div>
+          <p style="font-size:16px; color:#1a2340; line-height:1.6; margin:0;"><strong>Has it been replicated?</strong> One positive result, even in a reputable journal, is one data point.</p>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start; margin-bottom:12px;">
+          <div style="min-width:28px; height:28px; border-radius:50%; background:#0E1C42; color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0;">4</div>
+          <p style="font-size:16px; color:#1a2340; line-height:1.6; margin:0;"><strong>Is the headline from the abstract or is it a journalist's extrapolation?</strong> News articles sometimes describe findings more dramatically than the actual study does.</p>
+        </div>
+        <div style="display:flex; gap:12px; align-items:flex-start;">
+          <div style="min-width:28px; height:28px; border-radius:50%; background:#0E1C42; color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0;">5</div>
+          <p style="font-size:16px; color:#1a2340; line-height:1.6; margin:0;"><strong>Does the source have a conflict of interest?</strong> A study funded by an industry with a financial stake in the outcome deserves additional scrutiny, even if the research itself was conducted honestly.</p>
+        </div>
+      </div>
+
+      <p>These questions do not require a science degree. They require the habit of asking them. That habit is what this module has been building from its first lesson. It is also what every scientist you will study this year was practicing: not the assumption that the exciting new claim is true, but the discipline of asking what would have to be shown before trusting it.</p>
+
+      <div class="callout-blue">
+        <div class="callout-blue-label">&#128214; Classical Exemplar</div>
+        <div class="callout-blue-title">Pasteur, Koch, and the Wonder That Refused Easy Answers</div>
+        <p>Louis Pasteur was a chemist who became fascinated by a practical puzzle: why did some batches of sugar beet ferment correctly while others went sour? The question was small and industrial. The wondering he brought to it was not. Pasteur refused to accept that fermentation was simply a chemical reaction proceeding randomly. He suspected something was living in the vats. Years of meticulous experiment convinced him he was right.</p>
+        <p>Robert Koch was a German country doctor who wondered what was killing livestock in his district. The question was local and urgent. His wondering led him to the microscope and then to a rigorous set of experimental criteria for connecting a specific microorganism to a specific disease: grow the organism in pure culture, introduce it into a healthy animal, show that it produces the disease, recover it from the animal and grow it again. Koch's criteria, known as Koch's postulates, became a cornerstone of the germ theory of disease.</p>
+        <p>Neither Pasteur nor Koch invented germ theory alone. But both exemplify the self-correcting system at its best: they began with wonder, designed experiments that could actually be wrong, and refused to accept the prevailing explanation of "spontaneous generation" when their evidence pointed elsewhere. Their work was replicated across independent laboratories in France, Germany, Britain, and the United States. It became consensus not because authorities endorsed it, but because the evidence, examined from many directions by many independent investigators, kept pointing the same way. Wonder asked the first question. Replication made sure the answer was real.</p>
+      </div>
+
+      <div class="callout-cross">
+        <div class="callout-cross-label">&#128202; Cross-Unit Connection</div>
+        <p>The process you are studying in this lesson is the same process that built the evidence for evolution (Unit 6), plate tectonics (Unit 8), and the Big Bang (Unit 10). In each case, consensus was not declared by a single scientist or a single study. It accumulated over decades from multiple independent lines of converging evidence: fossil records and molecular phylogenetics for evolution; paleomagnetism, seafloor spreading, and GPS measurement for plate tectonics; the expanding universe, cosmic microwave background radiation, and stellar nucleosynthesis for the Big Bang. When you reach those units, you will be able to trace exactly how consensus was built, piece by piece, the same way you are learning here.</p>
+      </div>
+    </div>
+
+    <!-- VR SESSION -->
+    <div class="callout-vr">
+      <div class="callout-vr-label">&#9654; VR Session</div>
+      <div class="callout-vr-title">Your VR Session This Lesson: Peer Review Simulation in ENGAGE VR</div>
+      <p>In ENGAGE VR this lesson, you will enter a virtual peer review simulation. You will be presented with a short summary of a fictional scientific study: a trial of a new agricultural fertilizer on crop yield.</p>
+      <p>Your task is to act as a peer reviewer. Read the study summary carefully, then record in your science notebook: two questions you would ask the authors before recommending the study for publication. For each question, explain why that question matters for the reliability of the result. Examples of the kind of questions reviewers ask: Was there a control group? How large was the sample? Have any other labs attempted to replicate this? Were the participants randomized or self-selected?</p>
+      <p>You are not being asked to reject the study; you are being asked to think like a reviewer. What would you need to see before trusting the conclusion?</p>
+    </div>
+
+    <!-- Widget 2: Sequence -->
+    <div class="optima-widget" id="widget-seq">
+      <div class="ow-header">
+        <span>&#128203; Sequence Check: Peer Review and Replication</span>
+        <span style="font-size:12px; font-weight:400; color:#55C8E8;">Put each step in the correct position</span>
+      </div>
+      <div class="ow-body">
+        <div class="ow-prompt">Below are four steps in the peer review and replication process. For each step, select where it falls in the sequence: 1st, 2nd, 3rd, or 4th.</div>
+        <table class="ow-seq-table">
+          <thead>
+            <tr>
+              <th style="width:60%;">Step</th>
+              <th style="width:25%;">Your Answer</th>
+              <th style="width:15%;">Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A researcher completes a study and writes a paper.</td>
+              <td>
+                <select class="ow-seq-select" id="seq-r1" data-correct="1st">
+                  <option value="">-- pick --</option>
+                  <option value="1st">1st</option>
+                  <option value="2nd">2nd</option>
+                  <option value="3rd">3rd</option>
+                  <option value="4th">4th</option>
+                </select>
+              </td>
+              <td><span class="ow-seq-result" id="seq-r1-result"></span></td>
+            </tr>
+            <tr>
+              <td>Independent experts evaluate the paper's methodology and conclusions.</td>
+              <td>
+                <select class="ow-seq-select" id="seq-r2" data-correct="2nd">
+                  <option value="">-- pick --</option>
+                  <option value="1st">1st</option>
+                  <option value="2nd">2nd</option>
+                  <option value="3rd">3rd</option>
+                  <option value="4th">4th</option>
+                </select>
+              </td>
+              <td><span class="ow-seq-result" id="seq-r2-result"></span></td>
+            </tr>
+            <tr>
+              <td>The paper is published in a scientific journal.</td>
+              <td>
+                <select class="ow-seq-select" id="seq-r3" data-correct="3rd">
+                  <option value="">-- pick --</option>
+                  <option value="1st">1st</option>
+                  <option value="2nd">2nd</option>
+                  <option value="3rd">3rd</option>
+                  <option value="4th">4th</option>
+                </select>
+              </td>
+              <td><span class="ow-seq-result" id="seq-r3-result"></span></td>
+            </tr>
+            <tr>
+              <td>Other labs attempt to replicate the findings.</td>
+              <td>
+                <select class="ow-seq-select" id="seq-r4" data-correct="4th">
+                  <option value="">-- pick --</option>
+                  <option value="1st">1st</option>
+                  <option value="2nd">2nd</option>
+                  <option value="3rd">3rd</option>
+                  <option value="4th">4th</option>
+                </select>
+              </td>
+              <td><span class="ow-seq-result" id="seq-r4-result"></span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="ow-actions" style="margin-top:16px;">
+          <button class="ow-btn ow-btn-submit" onclick="submitSeq()">Check Answers</button>
+          <button class="ow-btn ow-btn-reset" onclick="resetSeq()">Reset</button>
+        </div>
+        <div class="ow-feedback" id="seq-fb"></div>
+      </div>
+    </div>
+
+    <!-- What's Next -->
+    <div class="whats-next">
+      <div class="whats-next-icon">&#128228;</div>
+      <div>
+        <div class="whats-next-label">What You Will Do Next</div>
+        <div class="whats-next-text"><strong>Assignment 4: Peer Review in Practice.</strong> You will read a fictional study description and write a peer review response, identifying strengths and weaknesses of the methodology and making a publication recommendation. Then you will explain what a follow-up study would need to show for the finding to become part of scientific consensus.</div>
+      </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div class="wrapup">
+      <div class="wrapup-label">&#128161; Closing Thought</div>
+      <p>The history of science is a record of human beings getting things wrong and then, slowly, carefully, getting them right. That process is not a weakness. It is the source of science's unique power. Wonder asks the first question. Peer review and replication make sure the answer is real. By the end of this module, you have both tools: the curiosity to ask and the standards to evaluate. Every unit that follows depends on both.</p>
+    </div>
+
+  </div><!-- /lesson-body -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="site-footer-top"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Nature of Science</div>
+    <div class="site-footer-mid">Lesson 8 &middot; Science as a Self-Correcting System</div>
+    <div class="site-footer-bot">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+  </footer>
+
+</div><!-- /page-shell -->
+
+<script>
+  /* ===== REFLECTIVE WIDGET ===== */
+  var reflectResponses = {
+    A: { cls: 'partial', text: 'That impulse is understandable. A surprising claim deserves attention. But sharing it immediately treats one unreviewed study as established fact. Before sharing, ask: Was this peer-reviewed? Have other labs replicated it? Does it fit or contradict the broader body of evidence on cancer research? Excitement is fine. Verification first.' },
+    B: { cls: 'correct', text: 'Exactly right. One study, even a peer-reviewed one, is one data point. Before drawing conclusions, you want to know whether the finding has been replicated by independent researchers and how it fits into the larger body of evidence. Healthy skepticism is not cynicism; it is the appropriate response to a single new claim.' },
+    C: { cls: 'partial', text: 'That honesty is actually a strong starting point. Not knowing how to evaluate a claim is different from ignoring the question. This lesson gives you the tools: ask whether it was peer-reviewed, whether it has been replicated, and whether it fits or contradicts the existing body of evidence. Confusion that leads to inquiry is productive.' },
+    D: { cls: 'correct', text: 'Exactly the right instinct. Single studies, even good ones, are starting points, not conclusions. Before trusting a dramatic claim, you want to see independent replication, peer review, and alignment with the broader body of evidence. Your suspicion here is scientific reasoning in action.' }
+  };
+
+  function submitReflect() {
+    var sel = document.querySelector('input[name="reflect"]:checked');
+    if (!sel) return;
+    var r = reflectResponses[sel.value];
+    var fb = document.getElementById('reflect-fb');
+    fb.className = 'ow-feedback ' + r.cls;
+    fb.textContent = r.text;
+    fb.style.display = 'block';
+    var labels = document.querySelectorAll('#reflect-options label');
+    labels.forEach(function(l) { l.style.pointerEvents = 'none'; });
+  }
+
+  function resetReflect() {
+    document.querySelectorAll('input[name="reflect"]').forEach(function(i) { i.checked = false; });
+    var fb = document.getElementById('reflect-fb');
+    fb.style.display = 'none';
+    fb.className = 'ow-feedback';
+    document.querySelectorAll('#reflect-options label').forEach(function(l) { l.style.pointerEvents = ''; });
+  }
+
+  /* ===== SEQUENCE WIDGET ===== */
+  function submitSeq() {
+    var rows = ['seq-r1','seq-r2','seq-r3','seq-r4'];
+    var allCorrect = true;
+    rows.forEach(function(id) {
+      var sel = document.getElementById(id);
+      var result = document.getElementById(id + '-result');
+      var chosen = sel.value;
+      var correct = sel.getAttribute('data-correct');
+      if (!chosen) { result.style.display = 'none'; allCorrect = false; return; }
+      if (chosen === correct) {
+        result.textContent = 'Correct';
+        result.className = 'ow-seq-result correct';
+      } else {
+        result.textContent = 'Not quite';
+        result.className = 'ow-seq-result wrong';
+        allCorrect = false;
+      }
+      result.style.display = 'inline-block';
+    });
+    var fb = document.getElementById('seq-fb');
+    if (allCorrect) {
+      fb.className = 'ow-feedback correct';
+      fb.textContent = 'All four steps are in the correct order. A researcher writes and submits the paper; expert reviewers evaluate it; it is published; then independent labs attempt to replicate the result. Each step adds a layer of verification.';
+    } else {
+      fb.className = 'ow-feedback partial';
+      fb.textContent = 'Check the steps marked "Not quite." Remember: replication happens after publication, not before. Peer review happens before publication, after the paper is submitted.';
+    }
+    fb.style.display = 'block';
+  }
+
+  function resetSeq() {
+    ['seq-r1','seq-r2','seq-r3','seq-r4'].forEach(function(id) {
+      document.getElementById(id).value = '';
+      var r = document.getElementById(id + '-result');
+      r.style.display = 'none';
+      r.textContent = '';
+      r.className = 'ow-seq-result';
+    });
+    var fb = document.getElementById('seq-fb');
+    fb.style.display = 'none';
+    fb.className = 'ow-feedback';
+  }
+</script>
+
+</body>
+</html>

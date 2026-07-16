@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 7 Lesson 1 — Cell Theory | Integrated Science</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+        .page-wrap { max-width: 900px; margin: 0 auto; background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+
+        /* PREVIEW BANNER */
+        .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 9px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+
+        /* HEADER */
+        .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+        .site-header .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+        .site-header .logo-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .site-header .logo-circle img { width: 50px; height: 40px; object-fit: contain; }
+        .site-header .school-name { font-size: 28px; color: #fff; line-height: 1.2; }
+        .site-header .school-tag { font-size: 12px; color: #55C8E8; }
+        .site-header .course-title { font-size: 36px; color: #fff; }
+
+        /* META STRIP */
+        .meta-strip { display: flex; flex-wrap: wrap; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+        .meta-strip .cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+        .meta-strip .cell:last-child { border-right: none; }
+        .meta-strip .label { color: #6B7A99; }
+
+        /* BODY */
+        .body-wrap { padding: 28px 34px; }
+
+        /* LESSON TITLE */
+        .lesson-title-block { border-left: 5px solid #0E1C42; background: #EEF1F8; padding: 16px 22px; margin-bottom: 30px; }
+        .lesson-title-block h1 { font-size: 24px; color: #0E1C42; font-weight: 700; line-height: 1.3; }
+        .lesson-title-block .sub { font-size: 13px; color: #4A5568; margin-top: 5px; }
+
+        /* SECTION LABEL */
+        .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 14px; }
+
+        /* VISUAL CARD */
+        .visual-card { background: #0E1C42; border-radius: 10px; padding: 26px 28px; margin-bottom: 30px; color: #fff; }
+        .visual-card h2 { font-size: 16px; color: #55C8E8; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 18px; text-transform: uppercase; }
+        .vc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .vc-cell { background: rgba(255,255,255,0.07); border: 1px solid rgba(85,200,232,0.25); border-radius: 8px; padding: 16px 18px; }
+        .vc-cell .date { font-size: 11px; color: #55C8E8; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+        .vc-cell .name { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+        .vc-cell .desc { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.55; }
+
+        /* PROSE */
+        .prose { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 18px; }
+        .prose strong { color: #0E1C42; }
+        h3.section-head { font-size: 19px; color: #0E1C42; font-weight: 700; margin: 28px 0 12px 0; }
+
+        /* CALLOUTS */
+        .callout-history { background: #E8F6FB; border-left: 5px solid #2196D0; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-history .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2196D0; margin-bottom: 10px; }
+        .callout-history p { font-size: 14px; color: #1A365D; line-height: 1.7; margin-bottom: 10px; }
+        .callout-history p:last-child { margin-bottom: 0; }
+
+        .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 6px 6px 0; padding: 18px 22px; margin-bottom: 26px; }
+        .callout-vr .callout-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2A9D5C; margin-bottom: 10px; }
+        .callout-vr p { font-size: 14px; color: #1A3A28; line-height: 1.7; margin-bottom: 8px; }
+        .callout-vr p:last-child { margin-bottom: 0; }
+        .callout-vr ul { font-size: 14px; color: #1A3A28; line-height: 1.8; margin: 8px 0 0 18px; }
+
+        /* WIDGET */
+        .optima-widget { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 10px; padding: 22px 24px; margin-bottom: 30px; }
+        .optima-widget .widget-title { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 12px; }
+        .optima-widget .widget-prompt { font-size: 15px; color: #0E1C42; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
+        .ow-reflect .options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .ow-reflect .opt-btn { background: #fff; border: 2px solid #CBD5E0; border-radius: 7px; padding: 11px 16px; font-size: 14px; color: #2D3748; text-align: left; cursor: pointer; transition: border-color 0.15s, background 0.15s; line-height: 1.45; }
+        .ow-reflect .opt-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-reflect .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; color: #0E1C42; font-weight: 600; }
+        .ow-reflect .response-box { display: none; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 6px 6px 0; padding: 14px 18px; font-size: 14px; color: #1A202C; line-height: 1.65; }
+        .ow-reflect .response-box.visible { display: block; }
+        .widget-reset { background: none; border: none; color: #6B7A99; font-size: 12px; cursor: pointer; margin-top: 10px; text-decoration: underline; }
+
+        /* CHECK UNDERSTANDING */
+        .ow-select { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .ow-select th { background: #0E1C42; color: #fff; padding: 10px 14px; font-size: 12px; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+        .ow-select td { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid #E2E6EF; vertical-align: middle; }
+        .ow-select tr:last-child td { border-bottom: none; }
+        .ow-select tr:nth-child(even) td { background: #F7F9FC; }
+        .ow-select .ans-cell { display: flex; gap: 8px; flex-wrap: wrap; }
+        .ow-select .ans-btn { padding: 6px 14px; border-radius: 5px; border: 1.5px solid #CBD5E0; background: #fff; font-size: 13px; cursor: pointer; font-weight: 600; color: #2D3748; transition: background 0.12s, border-color 0.12s; }
+        .ow-select .ans-btn:hover { border-color: #55C8E8; background: #E8F6FB; }
+        .ow-select .ans-btn.correct { background: #D4EDDA; border-color: #2A9D5C; color: #155724; }
+        .ow-select .ans-btn.incorrect { background: #F8D7DA; border-color: #C0392B; color: #721C24; }
+        .ow-select .feedback { font-size: 12px; color: #555; margin-top: 5px; display: none; }
+        .ow-select .feedback.show { display: block; }
+
+        /* LONG VIEW */
+        .long-view { border-top: 4px solid #C7922C; padding: 22px 0 0 0; margin-top: 36px; }
+        .long-view .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C7922C; margin-bottom: 14px; }
+        .long-view h3 { font-size: 20px; color: #0E1C42; font-weight: 700; margin-bottom: 14px; }
+        .long-view p { font-size: 15px; color: #1A202C; line-height: 1.78; margin-bottom: 14px; }
+
+        /* FOOTER */
+        .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+        .site-footer .f1 { font-size: 18px; color: #fff; margin-bottom: 6px; }
+        .site-footer .f1 span { color: #55C8E8; }
+        .site-footer .f2 { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+        .site-footer .f3 { font-size: 12px; color: rgba(255,255,255,0.4); }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+
+    <div class="preview-banner">STUDENT PAGE — Integrated Science &nbsp;|&nbsp; Week 7, Lesson 1</div>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <div class="logo-circle">
+                <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+            </div>
+            <div>
+                <div class="school-name">Optima Academy Online</div>
+                <div class="school-tag">An Education Experience Company</div>
+            </div>
+        </div>
+        <div class="course-title">INTEGRATED SCIENCE</div>
+    </header>
+
+    <div class="meta-strip">
+        <div class="cell"><strong>Q1 · Module 4</strong> <span class="label">/ Cells</span></div>
+        <div class="cell"><strong>Week 7 · Lesson 1</strong></div>
+        <div class="cell"><span class="label">Topic:</span> <strong>Cell Theory</strong></div>
+        <div class="cell"><span class="label">Virtue:</span> <strong>Self-government</strong></div>
+    </div>
+
+    <div class="body-wrap">
+
+        <div class="lesson-title-block">
+            <h1>Cell Theory: The Invisible World and the Three Principles That Defined Life</h1>
+            <div class="sub">Module 4 &nbsp;·&nbsp; Virtue: <em>Self-government</em></div>
+        </div>
+
+        <!-- VISUAL CARD -->
+        <div class="section-label" style="color:#C7922C;">The Four Figures Behind Cell Theory</div>
+        <div class="visual-card">
+            <h2>From Lens to Law: A Century of Discovery</h2>
+            <div class="vc-grid">
+                <div class="vc-cell">
+                    <div class="date">1665</div>
+                    <div class="name">Robert Hooke</div>
+                    <div class="desc">Named "cells" from thin sections of cork. Saw empty plant cell walls under his compound microscope. Coined the term, did not yet understand it.</div>
+                </div>
+                <div class="vc-cell">
+                    <div class="date">1670s</div>
+                    <div class="name">Antonie van Leeuwenhoek</div>
+                    <div class="desc">A self-taught Dutch draper who ground lenses of extraordinary quality. First to observe living single-celled organisms — bacteria and protists — which he called "animalcules."</div>
+                </div>
+                <div class="vc-cell">
+                    <div class="date">1838–1839</div>
+                    <div class="name">Schleiden &amp; Schwann</div>
+                    <div class="desc">Matthias Schleiden (plants, 1838) and Theodor Schwann (animals, 1839): all organisms are composed of cells. Stated the first two principles of cell theory.</div>
+                </div>
+                <div class="vc-cell">
+                    <div class="date">1855</div>
+                    <div class="name">Rudolf Virchow</div>
+                    <div class="desc"><em>Omnis cellula e cellula</em> — every cell from a cell. The third principle that completed the theory and ended the idea of spontaneous generation at the cellular level.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <h3 class="section-head">Why the Cell Took a Century to Discover</h3>
+        <p class="prose">
+            The delay between Hooke's naming of the cell in 1665 and Virchow's completion of cell theory in 1855 was not due to lack of curiosity. It was due to the difficulty of the work: grinding lenses fine enough to see individual cells, preparing specimens thin enough to be transparent, and recognizing that what you were looking at was universal — not a curiosity of cork or pond water, but the fundamental unit of all life.
+        </p>
+        <p class="prose">
+            Each scientist in the sequence made a contribution the others could not. Hooke had the lens and the curiosity, but he saw dead material. Leeuwenhoek had the skill to see living cells, but he did not generalize from his observations to a theory. Schleiden and Schwann generalized — they proposed that all plants and all animals are made of cells — but they left open the question of where cells come from. Virchow answered it: cells come from other cells. Each step was necessary; none was sufficient alone. This is how scientific knowledge is actually built: not in one brilliant act, but in a cumulative conversation across time.
+        </p>
+
+        <!-- HISTORY CALLOUT -->
+        <div class="callout-history">
+            <div class="callout-label">History of Science — Robert Hooke and the Name That Outlasted Its Reason</div>
+            <p>Robert Hooke published <em>Micrographia</em> in 1665 — one of the first great science books for a general audience, and a sensation in London. Samuel Pepys called it "the most ingenious book I ever read in my life." Among Hooke's many observations was a thin slice of cork examined under a compound microscope he had improved himself. What he saw were regular, box-like compartments — empty, because cork is dead plant tissue. They reminded him of the small rooms (<em>cellula</em>) in a monastery. He called them cells.</p>
+            <p>The name was arbitrary — Hooke had no idea that these compartments were once living, or that they contained any interior structure. He thought he was describing the geometry of bark. And yet the name "cell" survived not because it was a particularly accurate description of living cells (most are not boxy at all) but because it was Hooke's, and it was there first. The history of scientific vocabulary is full of names that stuck for reasons unrelated to accuracy: <em>atom</em> (Greek for "uncuttable" — atoms are not uncuttable), <em>electron</em> (from "amber" — because amber produces static electricity). Words in science often carry the history of their first observation, not the maturity of the concept they eventually describe.</p>
+        </div>
+
+        <h3 class="section-head">The Three Principles in Detail</h3>
+        <p class="prose">
+            The three principles of cell theory are not merely definitions to memorize. Each one resolves a genuine prior question, and each one has consequences that extend far beyond cell biology.
+        </p>
+        <p class="prose">
+            <strong>Principle 1: All living organisms are composed of one or more cells.</strong> This settled the question of what distinguishes living from non-living matter at the structural level. A rock is not made of cells. A virus, as it turns out, is a borderline case that biologists still debate — it has the genetic material of life but no cells of its own. But everything universally recognized as alive — from a bacterium to a blue whale — is made of cells. The cell is the minimum unit of life.
+        </p>
+        <p class="prose">
+            <strong>Principle 2: The cell is the basic unit of structure and function.</strong> The properties of living things arise from what cells do. This principle shifts biology from describing organisms to understanding cells. Virchow applied it to medicine: disease does not arise from humors or miasmas; it arises from cells. To understand cancer, study the behavior of cancerous cells. This was transformative.
+        </p>
+        <p class="prose">
+            <strong>Principle 3: All cells arise from pre-existing cells.</strong> Virchow's <em>omnis cellula e cellula</em> was the final blow to spontaneous generation. Living cells are not assembled from non-living matter; they are produced by the division of existing cells. Every cell in your body — all ~37 trillion of them — descended from a single fertilized egg. And that egg came from your parents' cells, which came from their parents', and so on, in an unbroken line of cellular descent stretching back billions of years to the first cells on Earth.
+        </p>
+
+        <!-- REFLECT WIDGET -->
+        <div class="optima-widget">
+            <div class="widget-title">Reflect</div>
+            <div class="widget-prompt">Virchow's third principle says that all cells come from pre-existing cells. A student points out that life had to start somewhere — the very first cells could not have had parent cells. Does this mean the third principle is false, or incomplete? How would you respond?</div>
+            <div class="ow-reflect" data-widget="reflect-1">
+                <div class="options">
+                    <button class="opt-btn" data-idx="0">A. Yes, the principle is false — if the first cells had no parent cells, the principle has at least one exception, and a principle with an exception is not a universal law.</button>
+                    <button class="opt-btn" data-idx="1">B. The principle applies to all cells currently observed on Earth. The origin of life is a separate question about the beginning of the cellular lineage, not a refutation of what happens after cells exist.</button>
+                    <button class="opt-btn" data-idx="2">C. The principle is true, but incomplete — it should be combined with an origin-of-life hypothesis to give a full account.</button>
+                </div>
+                <div class="response-box" data-for="0">This view treats science too rigidly. Scientific principles and laws describe patterns observed in nature; they don't need to account for the initial conditions that set those patterns in motion. Newton's first law (objects in motion stay in motion) doesn't say anything about what first set objects moving. Virchow's principle is similar: it describes how cells reproduce, not how the first cell came to be. The two questions are distinct.</div>
+                <div class="response-box" data-for="1">This is the most defensible position. The third principle is an empirical observation about every cell observed under laboratory conditions: every cell arises from a parent cell. The origin of the first cell is a distinct question about the initial conditions of life — an active research area in chemistry and planetary science, not a biological process. The principle remains valid even if the question of life's ultimate origin is unresolved.</div>
+                <div class="response-box" data-for="2">There's something right here — biology and chemistry do need to connect at the boundary between non-life and life. But this isn't really an incompleteness in the third principle itself; it's a recognition that origin-of-life chemistry is a different field from cell biology. Virchow's principle isn't trying to answer the origin-of-life question; it's describing what happens once cells exist.</div>
+                <button class="widget-reset" data-target="reflect-1">Reset</button>
+            </div>
+        </div>
+
+        <!-- CHECK UNDERSTANDING -->
+        <div class="optima-widget">
+            <div class="widget-title">Check Understanding</div>
+            <p style="font-size:14px;color:#4A5568;margin-bottom:14px;">Select the correct answer for each row. Feedback will appear after you choose.</p>
+            <table class="ow-select" data-widget="select-1">
+                <thead>
+                    <tr>
+                        <th style="width:52%">Question</th>
+                        <th>Options</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-correct="B">
+                        <td>Leeuwenhoek's contribution to cell theory was primarily to:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Name the cell</button>
+                                <button class="ans-btn" data-val="B">Observe living single-celled organisms</button>
+                                <button class="ans-btn" data-val="C">State that all plants are made of cells</button>
+                            </div>
+                            <div class="feedback">Hooke named the cell (A). Schleiden stated that plants are made of cells (C). Leeuwenhoek was first to see living microorganisms — bacteria and protists — through his self-made lenses.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="C">
+                        <td>Which principle of cell theory is specifically credited to Virchow?</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">All organisms are made of cells</button>
+                                <button class="ans-btn" data-val="B">Cells are the basic unit of function</button>
+                                <button class="ans-btn" data-val="C">All cells arise from pre-existing cells</button>
+                            </div>
+                            <div class="feedback">Schleiden and Schwann are credited with the first two principles (A and B). Virchow added the third — <em>omnis cellula e cellula</em> — in 1855. This was the principle that completed the theory and ended the idea that cells could arise spontaneously.</div>
+                        </td>
+                    </tr>
+                    <tr data-correct="A">
+                        <td>Cell theory changed medicine most significantly by suggesting that:</td>
+                        <td>
+                            <div class="ans-cell">
+                                <button class="ans-btn" data-val="A">Disease arises in cells and must be understood at the cellular level</button>
+                                <button class="ans-btn" data-val="B">All diseases are caused by microorganisms</button>
+                                <button class="ans-btn" data-val="C">Cells spontaneously generate under diseased conditions</button>
+                            </div>
+                            <div class="feedback">Virchow applied cell theory directly to pathology: disease is fundamentally cellular, not a matter of humors or miasmas. This was the foundational shift that eventually led to modern medicine. (B is germ theory — a related but separate development.)</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- VR CALLOUT -->
+        <div class="callout-vr">
+            <div class="callout-label">VR Session — ENGAGE VR</div>
+            <p><strong>Activity: 3D Cell History Timeline</strong></p>
+            <p>In this session you will move through a three-dimensional historical timeline of cell biology, from Hooke's cork observation in 1665 to Virchow's 1855 completion of cell theory. At each station you will interact with a simulated version of the original observation or experiment.</p>
+            <ul>
+                <li>Station 1: Hooke's compound microscope — examine a slice of cork and identify the cell walls he described.</li>
+                <li>Station 2: Leeuwenhoek's lens — observe simulated "animalcules" from a drop of pond water and compare to Hooke's cork cells.</li>
+                <li>Station 3: Schleiden and Schwann — compare plant and animal tissue to identify cells in both.</li>
+                <li>Station 4: Virchow — observe a cell division event and connect it to the principle <em>omnis cellula e cellula</em>.</li>
+            </ul>
+            <p>After the session, be prepared to answer: At which station did the evidence shift from "cells exist in some things" to "all living things are made of cells"?</p>
+        </div>
+
+        <!-- LONG VIEW -->
+        <div class="long-view">
+            <div class="lv-label">The Long View</div>
+            <h3>The Name That Survived the Wrong Reason</h3>
+            <p>
+                Hooke called them cells because they looked like little rooms. He had no way to know that what he was seeing were not the cells themselves but the empty husks of cells whose contents had dried away. He named the fundamental unit of life by looking at dead material. And yet his word survived — through Leeuwenhoek's living animalcules, through Schleiden's plant tissues, through Schwann's animal fibers, through Virchow's <em>omnis cellula e cellula</em> — because it was specific enough to be useful and vague enough not to be wrong.
+            </p>
+            <p>
+                Science often works this way. A word, a concept, or a framework is coined for reasons that are later superseded, and yet it persists because it provides a stable common referent while the underlying understanding deepens. The word "atom" survives even though atoms are divisible. The word "cell" survives even though cells are not rooms. What matters is not the origin of the concept but whether it tracks something real. Hooke's compartments were real. Leeuwenhoek's animalcules were real. The cell, for all the inadequacy of its name, is as real as anything in biology.
+            </p>
+            <p>
+                The virtue of <strong>self-government</strong> connects here in an unexpected way. Virchow was not just a cell biologist; he was also a physician, a public health reformer, and a member of the German parliament. He argued, against the political currents of his time, that poor health among the working class was not a biological inevitability but the result of poor sanitation, inadequate housing, and poverty. His cell theory gave him a framework: if disease arises in cells, and cells are living in bad conditions, the way to address disease is to address the conditions of life. Self-governing communities, he believed, produce healthy cells. The analogy was not merely rhetorical — it was a political argument grounded in biological evidence.
+            </p>
+            <p>
+                As you move through Module 4, keep in mind that the cell is not merely an object of study. It is a model. The cell governs itself through membranes, enzymes, checkpoints, and signaling cascades. When that self-governance fails — as in cancer — the organism suffers. What does it mean to govern yourself well? The cell has an answer, written in chemistry.
+            </p>
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="f1"><span>Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+        <div class="f2">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+        <div class="f3">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+    </footer>
+
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+    // Reflect widget
+    if (e.target.matches('.ow-reflect .opt-btn')) {
+        const widget = e.target.closest('.ow-reflect');
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        e.target.classList.add('selected');
+        const idx = e.target.dataset.idx;
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+        const rb = widget.querySelector('.response-box[data-for="' + idx + '"]');
+        if (rb) rb.classList.add('visible');
+    }
+
+    // Select widget
+    if (e.target.matches('.ow-select .ans-btn')) {
+        const row = e.target.closest('tr');
+        if (row.dataset.answered) return;
+        row.dataset.answered = '1';
+        const correct = row.dataset.correct;
+        const chosen = e.target.dataset.val;
+        row.querySelectorAll('.ans-btn').forEach(b => {
+            if (b.dataset.val === correct) b.classList.add('correct');
+            else if (b.dataset.val === chosen && chosen !== correct) b.classList.add('incorrect');
+            b.disabled = true;
+        });
+        const fb = row.querySelector('.feedback');
+        if (fb) fb.classList.add('show');
+    }
+
+    // Reset
+    if (e.target.matches('.widget-reset')) {
+        const target = e.target.dataset.target;
+        const widget = document.querySelector('[data-widget="' + target + '"]');
+        if (!widget) return;
+        widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        widget.querySelectorAll('.response-box').forEach(rb => rb.classList.remove('visible'));
+    }
+});
+</script>
+</body>
+</html>

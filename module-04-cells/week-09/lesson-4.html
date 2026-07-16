@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Week 9 Lesson 4 — Factors Affecting Photosynthesis | Integrated Science</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F0F4F8; color: #1A202C; }
+  .preview-banner { background: #C7922C; color: #fff; text-align: center; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+  .site-header { background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px; }
+  .site-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .owl-circle { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .owl-circle img { width: 50px; height: 40px; object-fit: contain; }
+  .site-name { font-size: 28px; color: #fff; line-height: 1.2; }
+  .site-tagline { font-size: 12px; color: #55c8e8; }
+  .course-title { font-size: 36px; color: #fff; margin-bottom: 6px; }
+  .meta-bar { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 2px solid #E2E6EF; background: #F7F9FC; }
+  .meta-cell { flex: 1 1 auto; padding: 10px 18px; border-right: 1px solid #E2E6EF; font-size: 12px; color: #0E1C42; }
+  .meta-cell:last-child { border-right: none; }
+  .meta-label { color: #6B7A99; }
+  .meta-bold { font-weight: 700; }
+  .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  .lesson-hero { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; }
+  .lesson-hero-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 8px; }
+  .lesson-hero-title { font-size: 28px; font-weight: 700; color: #fff; line-height: 1.25; margin-bottom: 8px; }
+  .lesson-hero-sub { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+  .callout-contemporary { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-contemporary-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-contemporary-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-contemporary-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .callout-vr { background: #E8F7EE; border-left: 5px solid #2A9D5C; border-radius: 0 8px 8px 0; padding: 20px 24px; margin-bottom: 22px; }
+  .callout-vr-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #2A9D5C; text-transform: uppercase; margin-bottom: 10px; }
+  .callout-vr-title { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .callout-vr-body { font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .visual-card { background: #EEF1F8; border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+  .visual-card-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #0E1C42; text-transform: uppercase; margin-bottom: 16px; }
+  .reflect-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .reflect-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #C7922C; text-transform: uppercase; margin-bottom: 10px; }
+  .reflect-prompt { font-size: 16px; font-weight: 700; color: #0E1C42; margin-bottom: 18px; line-height: 1.4; }
+  .opt-btn { display: block; width: 100%; text-align: left; background: #F7F9FC; border: 2px solid #E2E6EF; border-radius: 8px; padding: 13px 16px; font-size: 14px; color: #1A202C; cursor: pointer; margin-bottom: 10px; transition: border-color 0.15s; font-family: inherit; }
+  .opt-btn:hover { border-color: #55C8E8; }
+  .opt-btn.selected { border-color: #0E1C42; background: #EEF1F8; }
+  .reflect-response { display: none; margin-top: 16px; background: #EEF1F8; border-left: 4px solid #0E1C42; border-radius: 0 8px 8px 0; padding: 16px 20px; font-size: 14px; color: #1A202C; line-height: 1.7; }
+  .reflect-response.visible { display: block; }
+  .widget-reset { margin-top: 12px; background: none; border: none; color: #6B7A99; font-size: 13px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+  .check-card { background: #fff; border-radius: 10px; padding: 26px 30px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+  .check-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #55C8E8; text-transform: uppercase; margin-bottom: 16px; }
+  .check-row { border-bottom: 1px solid #E2E6EF; padding-bottom: 14px; margin-bottom: 14px; }
+  .check-row:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+  .check-q { font-size: 14px; font-weight: 700; color: #0E1C42; margin-bottom: 8px; }
+  .ans-btn { background: #F7F9FC; border: 1px solid #E2E6EF; border-radius: 6px; padding: 7px 14px; font-size: 13px; color: #1A202C; cursor: pointer; margin-right: 8px; margin-bottom: 6px; font-family: inherit; transition: background 0.12s; }
+  .ans-btn:hover { background: #E8F6FB; }
+  .ans-btn.correct { background: #E8F7EE; border-color: #2A9D5C; color: #1A5C35; font-weight: 700; }
+  .ans-btn.incorrect { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+  .check-feedback { display: none; font-size: 13px; color: #2A9D5C; margin-top: 6px; font-weight: 600; }
+  .check-feedback.wrong { color: #DC2626; }
+  .check-feedback.show { display: block; }
+  .long-view { background: #0E1C42; border-radius: 10px; padding: 28px 32px; margin-bottom: 22px; }
+  .lv-label { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #55C8E8; text-transform: uppercase; margin-bottom: 10px; }
+  .lv-title { font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; line-height: 1.3; }
+  .lv-body { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; }
+  .lv-body p { margin-bottom: 12px; }
+  .lv-body p:last-child { margin-bottom: 0; }
+  .site-footer { background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center; }
+  .footer-teal { color: #55c8e8; }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">PREVIEW — Optima Academy Online &middot; Integrated Science &middot; Week 9 Lesson 4</div>
+
+<div class="site-header">
+  <div class="site-header-inner">
+    <div class="owl-circle">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="site-name">Optima Academy Online</div>
+      <div class="site-tagline">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="course-title">INTEGRATED SCIENCE</div>
+</div>
+
+<div class="meta-bar">
+  <div class="meta-cell"><span class="meta-bold">Q1 &middot; Module 4</span> <span class="meta-label">/ Cells</span></div>
+  <div class="meta-cell"><span class="meta-bold">Week 9 &middot; Lesson 4</span></div>
+  <div class="meta-cell"><span class="meta-label">Topic:</span> <span class="meta-bold">Factors Affecting Photosynthesis Rate; Light as Electromagnetic Radiation</span></div>
+  <div class="meta-cell"><span class="meta-label">Virtue:</span> <span class="meta-bold">Self-government</span></div>
+</div>
+
+<div class="main">
+
+  <div class="lesson-hero">
+    <div class="lesson-hero-label">Lesson 4 &nbsp;&middot;&nbsp; Week 9</div>
+    <div class="lesson-hero-title">Limiting Factors, Light's Nature, and the Future of Photosynthesis</div>
+    <div class="lesson-hero-sub">How fast a plant photosynthesizes depends on whichever input is in shortest supply — light intensity, CO₂ concentration, or temperature. Understanding those limits is practical biology: it governs agriculture, ecosystem productivity, and the global carbon cycle. This lesson also zooms out to examine light itself as electromagnetic radiation — and then zooms to the frontier, where scientists are trying to engineer artificial photosynthesis to power a civilization without burning fossil fuels.</div>
+  </div>
+
+  <!-- Contemporary callout -->
+  <div class="callout-contemporary">
+    <div class="callout-contemporary-label">Contemporary Research</div>
+    <div class="callout-contemporary-title">Artificial Photosynthesis: Engineering a Solar Fuel Machine</div>
+    <div class="callout-contemporary-body">
+      <p style="margin-bottom:10px;">Natural photosynthesis converts sunlight into chemical energy stored in glucose at an efficiency of roughly 1–2% of incident solar energy — a modest figure, but one that has sustained essentially all complex life on Earth for billions of years. Researchers in the field of <strong>artificial photosynthesis</strong> are attempting to replicate and improve on this process using synthetic materials, with the goal of producing storable fuels — hydrogen gas, methanol, or other hydrocarbons — directly from sunlight, water, and CO₂.</p>
+      <p style="margin-bottom:10px;">One approach mimics the Z-scheme: use one photocatalyst to split water (producing O₂ and protons) and a second to reduce CO₂ or protons to a fuel. Teams at MIT, Caltech, and research institutes in Europe and Asia have built "artificial leaf" devices that can split water using sunlight with efficiencies exceeding 10% — five to ten times better than a natural leaf. The products are hydrogen gas (from water splitting) and, in more sophisticated designs, carbon-based fuels.</p>
+      <p>The challenge is not thermodynamics — the reactions are well understood — but durability, cost, and scalability. Catalysts that work in the lab often corrode or become inactive within hours under real-world conditions. The materials required (platinum, ruthenium) are rare and expensive. Active research focuses on earth-abundant catalysts (iron, nickel, cobalt) and on membrane materials that can sustain thousands of hours of operation. If these challenges are solved, artificial photosynthesis could store intermittent solar energy as liquid fuel — a potentially transformative technology for the energy transition.</p>
+    </div>
+  </div>
+
+  <!-- Visual card: action spectrum + limiting factor graphs -->
+  <div class="visual-card">
+    <div class="visual-card-label">Visual — Action Spectrum and Limiting Factor Curves</div>
+    <div style="background: #fff; border-radius: 8px; padding: 16px; overflow-x: auto;">
+      <svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;display:block;margin:0 auto;">
+
+        <!-- LEFT: Action / Absorption Spectrum -->
+        <!-- Axes -->
+        <line x1="50" y1="260" x2="310" y2="260" stroke="#555" stroke-width="1.5"/>
+        <line x1="50" y1="260" x2="50" y2="50" stroke="#555" stroke-width="1.5"/>
+        <text x="180" y="278" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#333">Wavelength (nm)</text>
+        <text x="20" y="155" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#333" transform="rotate(-90,20,155)">Rate / Absorbance</text>
+        <!-- X-axis ticks -->
+        <text x="68" y="272" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#666">400</text>
+        <text x="122" y="272" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#666">500</text>
+        <text x="176" y="272" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#666">600</text>
+        <text x="230" y="272" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#666">700</text>
+        <!-- Color band -->
+        <defs>
+          <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#7B00FF" stop-opacity="0.25"/>
+            <stop offset="20%" stop-color="#0000FF" stop-opacity="0.25"/>
+            <stop offset="35%" stop-color="#00BFFF" stop-opacity="0.2"/>
+            <stop offset="50%" stop-color="#00CC00" stop-opacity="0.2"/>
+            <stop offset="68%" stop-color="#FFFF00" stop-opacity="0.2"/>
+            <stop offset="82%" stop-color="#FF8800" stop-opacity="0.2"/>
+            <stop offset="100%" stop-color="#FF0000" stop-opacity="0.25"/>
+          </linearGradient>
+        </defs>
+        <rect x="58" y="50" width="244" height="210" fill="url(#specGrad)" rx="2"/>
+        <!-- Chlorophyll absorption curve (blue-green) -->
+        <path d="M58,240 Q80,70 100,75 Q120,80 135,230 Q155,235 170,235 Q185,235 200,80 Q215,75 230,235 Q245,238 302,240" fill="none" stroke="#2196D0" stroke-width="2.5"/>
+        <!-- Action spectrum curve (red dashed) -->
+        <path d="M58,240 Q80,72 100,77 Q120,83 135,232 Q155,237 170,237 Q185,237 200,82 Q215,77 230,232 Q245,240 302,240" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="6,3"/>
+        <!-- Legend -->
+        <line x1="58" y1="38" x2="80" y2="38" stroke="#2196D0" stroke-width="2.5"/>
+        <text x="84" y="42" font-size="10" font-family="Segoe UI,Arial" fill="#2196D0">Absorption spectrum</text>
+        <line x1="58" y1="50" x2="80" y2="50" stroke="#C62828" stroke-width="2" stroke-dasharray="5,3"/>
+        <text x="84" y="54" font-size="10" font-family="Segoe UI,Arial" fill="#C62828">Action spectrum</text>
+        <!-- Green trough label -->
+        <text x="170" y="248" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#2E7D32">green reflected</text>
+        <!-- Title -->
+        <text x="180" y="295" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#0E1C42" font-weight="700">Absorption vs. Action Spectra</text>
+
+        <!-- RIGHT: Limiting factor curves (light intensity) -->
+        <line x1="390" y1="260" x2="670" y2="260" stroke="#555" stroke-width="1.5"/>
+        <line x1="390" y1="260" x2="390" y2="50" stroke="#555" stroke-width="1.5"/>
+        <text x="530" y="278" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#333">Light Intensity →</text>
+        <text x="360" y="155" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial" fill="#333" transform="rotate(-90,360,155)">Photosynthesis Rate</text>
+
+        <!-- High CO2, optimal temp curve -->
+        <path d="M390,255 Q430,200 470,130 Q510,80 560,68 Q610,65 660,64" fill="none" stroke="#2A9D5C" stroke-width="2.5"/>
+        <text x="665" y="64" font-size="9" font-family="Segoe UI,Arial" fill="#2A9D5C">High CO₂</text>
+
+        <!-- Normal CO2 curve -->
+        <path d="M390,255 Q430,210 470,160 Q510,120 550,108 Q600,104 660,104" fill="none" stroke="#0E1C42" stroke-width="2.5"/>
+        <text x="665" y="104" font-size="9" font-family="Segoe UI,Arial" fill="#0E1C42">Normal CO₂</text>
+
+        <!-- Low temp curve -->
+        <path d="M390,255 Q430,230 470,205 Q510,185 560,178 Q610,175 660,174" fill="none" stroke="#C7922C" stroke-width="2.5"/>
+        <text x="665" y="174" font-size="9" font-family="Segoe UI,Arial" fill="#C7922C">Low temp</text>
+
+        <!-- Light saturation point annotation -->
+        <line x1="548" y1="108" x2="548" y2="260" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="548" y="254" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#888">saturation</text>
+        <text x="548" y="264" text-anchor="middle" font-size="9" font-family="Segoe UI,Arial" fill="#888">point</text>
+
+        <!-- Title -->
+        <text x="530" y="295" text-anchor="middle" font-size="12" font-family="Segoe UI,Arial" fill="#0E1C42" font-weight="700">Limiting Factor Curves</text>
+
+      </svg>
+    </div>
+    <div style="font-size: 12px; color: #6B7A99; margin-top: 10px; line-height: 1.6;">
+      <strong>Left:</strong> The absorption spectrum (blue) and action spectrum (red dashed) of chlorophyll closely match — peaks in the blue-violet and red regions, trough in the green. This match is evidence that chlorophyll drives photosynthesis. <strong>Right:</strong> As light intensity increases, photosynthesis rate rises until a plateau (the light saturation point) — at which point CO₂ concentration or temperature becomes the limiting factor. Increasing CO₂ (green curve) raises the ceiling; low temperature (orange) lowers it by slowing Calvin cycle enzymes.
+    </div>
+  </div>
+
+  <!-- Reflect widget -->
+  <div class="reflect-card ow-reflect">
+    <div class="reflect-label">Reflect</div>
+    <div class="reflect-prompt">Rising atmospheric CO₂ has been shown to increase photosynthesis rates in many plants — the "CO₂ fertilization effect." Some commentators argue this means climate change will be good for plant life and agriculture. What is missing from that argument?</div>
+    <button class="opt-btn" data-idx="0">Nothing is missing — if photosynthesis increases, plants grow faster, food is more abundant, and the extra CO₂ is actually beneficial for the biosphere.</button>
+    <button class="opt-btn" data-idx="1">The argument correctly identifies one real effect but ignores the other variables in the limiting-factor model: rising temperatures accelerate photorespiration, water stress reduces photosynthesis, and ecosystem disruption may outweigh the fertilization benefit.</button>
+    <button class="opt-btn" data-idx="2">The argument is entirely wrong — CO₂ fertilization is not real and has no effect on photosynthesis rates in any plant species.</button>
+
+    <div class="reflect-response" data-for="0">
+      <strong>Too simple.</strong> CO₂ fertilization is a real effect — the reading confirms it, and experiments support it. But treating it as the whole story ignores the rest of the limiting-factor model. At higher temperatures (a consequence of rising CO₂), RuBisCO binds O₂ more readily, increasing photorespiration and reducing efficiency. Many crops also become more vulnerable to drought stress, pests, and nutrient depletion under climate change. A single factor rising while others worsen is not straightforwardly good for agricultural productivity.
+    </div>
+    <div class="reflect-response" data-for="1">
+      <strong>Well reasoned.</strong> This is exactly the kind of thinking the limiting-factor model enables. CO₂ is one of three major inputs to photosynthesis; increasing it does raise the rate — but only up to the next limiting factor. If temperature simultaneously rises past the enzyme optimum, photorespiration increases and net photosynthesis may actually fall. Field studies comparing crops under elevated CO₂ and elevated temperature together (rather than CO₂ alone) show mixed or negative results for yield in many staple crops. A single-variable argument applied to a multi-variable system will almost always be misleading.
+    </div>
+    <div class="reflect-response" data-for="2">
+      <strong>Overcorrection.</strong> CO₂ fertilization is well documented — greenhouse growers have used elevated CO₂ for decades to boost yields, and satellite data show increased green vegetation in some regions over the past 40 years. Dismissing the effect entirely is as mistaken as treating it as the whole story. The scientific task is to weigh multiple variables, not to pick a side in a debate.
+    </div>
+    <button class="widget-reset" style="display:none;">Reset</button>
+  </div>
+
+  <!-- Check understanding -->
+  <div class="check-card ow-select">
+    <div class="check-label">Check Understanding</div>
+
+    <div class="check-row">
+      <div class="check-q">1. A plant is growing at low light intensity with normal CO₂ and optimal temperature. You double the CO₂ concentration. What happens to the photosynthesis rate?</div>
+      <button class="ans-btn" data-correct="false">It doubles, because CO₂ is a substrate for RuBisCO and more substrate always means more product.</button>
+      <button class="ans-btn" data-correct="true">It does not increase significantly, because light is the limiting factor — the Calvin cycle cannot use more CO₂ faster than the light reactions supply ATP and NADPH.</button>
+      <button class="ans-btn" data-correct="false">It decreases, because excess CO₂ inhibits the light-dependent reactions.</button>
+      <div class="check-feedback">Correct — this is the limiting-factor principle in action. At low light, the light reactions are the bottleneck: they are not producing enough ATP and NADPH to run the Calvin cycle any faster. Increasing CO₂ supply does nothing to fix that bottleneck. Only increasing light intensity would increase the rate in this scenario.</div>
+      <div class="check-feedback wrong">Not quite — the limiting-factor principle says that only the factor in shortest supply controls the rate. At low light intensity, light is the bottleneck. Increasing CO₂ when light is limiting is like giving a factory more raw materials when the problem is a broken machine — it doesn't help.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">2. Chlorophyll absorbs red and blue-violet light but reflects green light. What is the evidence that chlorophyll — not some other molecule — is responsible for driving photosynthesis?</div>
+      <button class="ans-btn" data-correct="false">Chlorophyll is the most abundant pigment in leaves, so by mass it must be doing most of the work.</button>
+      <button class="ans-btn" data-correct="true">The action spectrum of photosynthesis (rate vs. wavelength) matches the absorption spectrum of chlorophyll — peaks where chlorophyll absorbs, trough where it reflects green — showing that only wavelengths absorbed by chlorophyll drive photosynthesis.</button>
+      <button class="ans-btn" data-correct="false">Carotenoids absorb green light and transfer energy to chlorophyll, so the trough in the action spectrum proves carotenoids are responsible.</button>
+      <div class="check-feedback">Correct — the match between the action spectrum and the absorption spectrum is the key evidence. Where chlorophyll absorbs strongly (red, blue-violet), photosynthesis rate is high. Where chlorophyll reflects (green), photosynthesis rate is low. If a different pigment were responsible, the action spectrum would match that pigment's absorption spectrum instead.</div>
+      <div class="check-feedback wrong">Not quite — abundance alone doesn't establish function. The evidence is the match between the action spectrum (which wavelengths actually drive photosynthesis) and the absorption spectrum of chlorophyll. That match shows that the wavelengths chlorophyll absorbs are the wavelengths that produce photosynthesis.</div>
+    </div>
+
+    <div class="check-row">
+      <div class="check-q">3. Blue photons (~450 nm) carry more energy than red photons (~680 nm). Yet both are used effectively by Photosystem II (P680) to drive electron ejection. What does this suggest about how photosystems use photon energy?</div>
+      <button class="ans-btn" data-correct="false">Blue photons are more efficient — P680 uses all of their extra energy to eject faster, more energetic electrons than those ejected by red photons.</button>
+      <button class="ans-btn" data-correct="true">Photosystems only use the specific amount of energy needed to excite an electron to the reaction center's threshold; excess energy from higher-energy (blue) photons is released as heat, making red photons more energy-efficient per electron ejected.</button>
+      <button class="ans-btn" data-correct="false">Blue photons cannot be used by P680 at all — they are passed exclusively to PSI.</button>
+      <div class="check-feedback">Correct — each reaction center has a fixed energy threshold. A blue photon has more than enough energy; the excess is lost as heat. A red photon has almost exactly the right energy, so very little is wasted. This is why red light is actually the most energetically efficient wavelength for photosynthesis, even though blue light is also effective. It also explains why plants that experience excess blue light have evolved carotenoid "sunscreens" to dissipate the extra energy safely.</div>
+      <div class="check-feedback wrong">Not quite — blue photons are absorbed and do drive electron ejection, but the excess energy above the threshold is released as heat (or fluorescence), not transferred to the electron. Red photons match the threshold more closely, making them more efficient per photon. Blue photons are absorbed by the antenna complex and their energy is funneled to the reaction center, but only the threshold amount does useful work.</div>
+    </div>
+  </div>
+
+  <!-- VR callout -->
+  <div class="callout-vr">
+    <div class="callout-vr-label">VR Experience &nbsp;&middot;&nbsp; ENGAGE VR</div>
+    <div class="callout-vr-title">Manipulate Photosynthesis Conditions and Observe Rate Changes</div>
+    <div class="callout-vr-body">
+      <p style="margin-bottom:10px;">In this interactive environment, you will control three variables — light intensity, CO₂ concentration, and temperature — and observe how changes to each affect the rate of the light reactions and the Calvin cycle in real time.</p>
+      <p style="margin-bottom:10px;"><strong>Focus questions as you explore:</strong></p>
+      <ul style="padding-left:20px; font-size:14px; line-height:1.7; color:#1A202C;">
+        <li>Start at low light, normal CO₂, and 25°C. Increase light intensity gradually. At what point does the rate stop increasing? What is happening in the stroma at that moment?</li>
+        <li>Now increase CO₂ concentration. Does the rate increase? Why or why not at this light level?</li>
+        <li>Return to normal light and CO₂. Raise the temperature to 40°C, then to 50°C. What happens to the rate? At 50°C, which process fails first — the light reactions or the Calvin cycle — and why?</li>
+        <li>Switch the light source from white light to green light only. What happens to the photosynthesis rate? Does any photosynthesis occur at all? What does this tell you about what chlorophyll does with green light?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Long view -->
+  <div class="long-view">
+    <div class="lv-label">Long View &nbsp;&middot;&nbsp; Week 9 Closing</div>
+    <div class="lv-title">From Atom to Biosphere: What Photosynthesis Connects</div>
+    <div class="lv-body">
+      <p>This week began with a chloroplast and ended at the frontier of energy research. Along the way, it connected topics that might seem unrelated: the electromagnetic spectrum (from physics), the limiting-factor model (from ecology and agriculture), the history of isotope tracing (from chemistry), and the molecular machinery of two photosystems and a carbon-fixation cycle (from biochemistry). That span is not accidental — it reflects what photosynthesis actually is: a process that sits at the intersection of physics, chemistry, biology, and Earth science simultaneously.</p>
+      <p>A photon leaves the sun. It travels 150 million kilometers. It strikes a chlorophyll molecule in a thylakoid membrane. An electron is excited. That energy cascades through the Z-scheme, builds a proton gradient, spins ATP synthase, charges NADPH. Those energy carriers power the Calvin cycle. A CO₂ molecule from the atmosphere is fixed into 3-PGA, reduced to G3P, and built into glucose. That glucose may be eaten by an insect, or a deer, or a human being. The carbon in the food you ate for breakfast was, not long ago, CO₂ in the air — and before that, carbon in a decomposing organism, released by cellular respiration. The same carbon atom has cycled through this system countless times.</p>
+      <p>Next week you will follow the other side of the cycle: cellular respiration, which releases the energy stored here. The photosynthesis–respiration pair is the engine of the carbon cycle and the foundation of all ecological energy flow. Module 4 has moved from cell membrane to organelle to energy metabolism — from the boundary of a single cell to the chemistry of the whole biosphere. That is the arc of integrated science: the same physical and chemical principles, operating at every scale.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="site-footer">
+  <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span class="footer-teal">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Page</div>
+  <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 4 &mdash; Cells: Structure, Function, and Energy</div>
+  <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+<script>
+document.addEventListener('click', function(e) {
+  if (e.target.matches('.ow-reflect .opt-btn')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    const idx = e.target.getAttribute('data-idx');
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    const resp = widget.querySelector('.reflect-response[data-for="' + idx + '"]');
+    if (resp) resp.classList.add('visible');
+    const reset = widget.querySelector('.widget-reset');
+    if (reset) reset.style.display = 'inline';
+  }
+  if (e.target.matches('.widget-reset')) {
+    const widget = e.target.closest('.ow-reflect');
+    widget.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+    widget.querySelectorAll('.reflect-response').forEach(r => r.classList.remove('visible'));
+    e.target.style.display = 'none';
+  }
+  if (e.target.matches('.ow-select .ans-btn')) {
+    const row = e.target.closest('.check-row');
+    if (row.querySelector('.ans-btn.correct') || row.querySelector('.ans-btn.incorrect')) return;
+    const isCorrect = e.target.getAttribute('data-correct') === 'true';
+    e.target.classList.add(isCorrect ? 'correct' : 'incorrect');
+    const feedbacks = row.querySelectorAll('.check-feedback');
+    if (isCorrect) { feedbacks[0].classList.add('show'); }
+    else { feedbacks[1].classList.add('show'); }
+  }
+});
+</script>
+</body>
+</html>

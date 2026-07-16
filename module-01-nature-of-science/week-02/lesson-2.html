@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integrated Science &mdash; Lesson 6</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .preview-banner { background: #fff3cd; border-bottom: 2px solid #c7922c; padding: 10px 24px; font-size: 13px; color: #6b4f1d; }
+    .preview-banner strong { color: #0e1c42; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+
+    /* ===== WIDGET CSS ===== */
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- ===== HEADER ===== -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">INTEGRATED SCIENCE</div>
+</div>
+
+<!-- ===== METADATA STRIP ===== -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 12px; color: #666;">Nature of Science</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Lesson 6</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Pseudoscience, Misinformation, and How to Evaluate Claims</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Nature of Science</div>
+    </div>
+</div>
+
+<!-- ===== BODY WRAPPER ===== -->
+<div style="padding: 24px 34px;">
+
+    <!-- Lavender title strip -->
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Lesson 6</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Pseudoscience, Misinformation, and How to Evaluate Claims</div>
+        <div style="font-size: 16px; color: #666;">Lesson</div>
+    </div>
+
+    <!-- Today's Focus -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; TODAY'S FOCUS</div>
+        <div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">How do you know whether a claim deserves your trust?</div>
+        <div style="font-size: 18px; color: #1a2340; line-height: 1.65;">The world produces an enormous volume of claims every day. Some are backed by rigorous science. Some look like science but are not. A few are deliberately misleading. In this lesson you will learn to tell the difference, not by relying on anyone else's authority, but by applying the same standards scientists use. That skill is not just for the lab. It is for your entire life as a thinking person.</div>
+    </div>
+
+    <!-- Objectives -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#127919; BY THE END OF THIS LESSON YOU WILL BE ABLE TO&hellip;</div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> identify at least three characteristics that distinguish science from pseudoscience.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> explain why falsifiability is a core requirement of a scientific claim.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> evaluate a given claim and determine whether it meets the standards of scientific reasoning.</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+            <div style="min-width: 26px; height: 26px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">4</div>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.65;"><strong>I will be able to</strong> recognize how confirmation bias can lead people to accept claims that lack strong evidence.</div>
+        </div>
+    </div>
+
+    <!-- Materials -->
+    <div style="background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; WHAT YOU NEED FOR THIS LESSON</div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Completed Reading 2 (Pseudoscience and the Marks of Reliable Knowledge)</div>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 10px; border-left: 3px solid #D0D9E8; padding-left: 14px;"><span style="color: #c7922c; font-size: 18px; flex-shrink: 0;">&#9654;</span>
+            <div style="font-size: 18px; color: #1a2340; line-height: 1.6;">Science notebook or digital document for notes</div>
+        </div>
+    </div>
+
+    <!-- ===== PART 1 ===== -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 1 &middot; WHAT MAKES SCIENCE DIFFERENT?</div>
+
+        <!-- Widget 1: Reflective check-in -->
+        <div class="optima-widget ow-reflect">
+            <div class="widget-kicker">&#128161; REFLECT BEFORE YOU READ</div>
+            <div class="widget-question">Have you ever changed your mind about something because evidence convinced you? Or have you held onto a belief even when the evidence pointed the other way? Pick the one that describes you more honestly.</div>
+            <div class="widget-options">
+                <button data-response="Good. That takes intellectual courage. Updating a belief when evidence demands it is one of the most important habits a scientific thinker can develop. Science builds entire systems around making that process reliable, because it does not come naturally to anyone.">I changed my mind when I saw strong evidence</button>
+                <button data-response="That is an honest and useful answer. Holding onto a belief in the face of counter-evidence is a normal human tendency called confirmation bias. Recognizing it in yourself is the first step toward not letting it control your thinking. This lesson is partly about why scientists build so many safeguards specifically to catch that tendency.">I held onto my belief even with evidence against it</button>
+                <button data-response="That is a perceptive distinction. People are often more open to evidence on topics they care less about personally. Scientists noticed the same thing about themselves, which is why they design studies so that the researcher's preferences cannot easily influence the result. The personal stakes in a topic are often inversely related to how open we are to being wrong about it.">It depends on the topic</button>
+                <button data-response="That kind of self-reflection is itself a scientific habit. Many people have never paused to ask themselves this question. The goal of this lesson is not to judge how well you handle evidence but to give you better tools for doing it, and to explain why science designs its methods the way it does.">I'm not sure. I'd have to think about it.</button>
+            </div>
+            <div class="widget-feedback"></div>
+            <button class="widget-reset">Reset</button>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">Science Makes Specific, Testable Claims</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">Science is distinguishable from other ways of understanding the world not by subject matter alone, but by method. A claim is scientific when it is specific enough to be tested, falsifiable enough to be proven wrong, reproducible enough to be confirmed by independent investigators, and subject to scrutiny by experts in the relevant field before it enters the scientific literature.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">Pseudoscience mimics the language of science. It uses technical-sounding vocabulary. It may cite studies or reference "research." It may wear a laboratory coat. But it avoids the actual requirements of scientific knowledge: it does not produce claims that could be tested and found false, it does not subject itself to peer review, and it does not change when evidence demands it. That last point is perhaps the most diagnostic. Science changes when the evidence changes. Pseudoscience does not.</p>
+
+        <!-- One rule to remember visual -->
+        <div style="background: #0E1C42; border-radius: 10px; padding: 24px 28px; margin: 20px 0; text-align: center;">
+            <div style="font-size: 13px; color: #55C8E8; letter-spacing: 1px; margin-bottom: 10px;">THE CORE DISTINCTION</div>
+            <div style="font-size: 22px; color: #ffffff; line-height: 1.5; margin-bottom: 10px;">Science <span style="color: #55C8E8;">changes</span> when evidence demands it.<br>Pseudoscience <span style="color: #C7922C;">resists</span> change regardless of evidence.</div>
+            <div style="font-size: 15px; color: rgba(255,255,255,0.65);">This is the single most reliable signal.</div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0;">Consider the history of spontaneous generation, which held that living organisms could arise from non-living matter. For centuries this was the accepted scientific view. When careful experiments by Francesco Redi and later Louis Pasteur produced results that contradicted it, the scientific community eventually abandoned the claim and replaced it with the modern understanding of biogenesis. That process of replacement, driven by evidence, is science working as designed. A pseudoscientific belief system does not have this mechanism. It explains away contradicting evidence rather than updating in response to it.</p>
+    </div>
+
+    <!-- ===== PART 2 ===== -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 2 &middot; THE TEST OF FALSIFIABILITY</div>
+
+        <!-- History of science callout: Popper -->
+        <div style="background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; border-radius: 6px; padding: 18px 22px; margin-bottom: 20px;">
+            <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#128214; HISTORY OF SCIENCE: THE PHILOSOPHER WHO DEFINED WHAT SCIENCE IS</div>
+            <div style="font-size: 17px; color: #0e1c42; font-weight: bold; margin-bottom: 10px;">Karl Popper and the Principle of Falsifiability</div>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0 0 12px 0;">Karl Popper (1902-1994) was an Austrian-British philosopher who asked a question that sounds simple but turns out to be one of the most important in the history of thought: what makes a claim scientific? His answer became a cornerstone of how scientists and philosophers of science think about knowledge.</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0 0 12px 0;">Popper's argument was this: a claim is scientific only if it is falsifiable, meaning it could in principle be proven wrong by some possible observation. A claim that is compatible with every conceivable observation tells us nothing about the world. It is empty. A scientific claim, by contrast, rules something out. It says: if the world is the way I claim, then you will not find this, and you will find that. If the world turns out to be different, the claim fails.</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0 0 12px 0;">His favorite example was Einstein's general theory of relativity, which predicted that light passing near a massive object like the sun would bend along a curved path. This prediction was specific and risky. If astronomers measured the apparent positions of stars near the sun during a solar eclipse and found no bending, or bending of a different amount, the theory would be in serious trouble. Observations made during the 1919 solar eclipse confirmed the predicted bending. The confirmation counted as evidence precisely because the prediction had genuinely risked being wrong.</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0;">Popper contrasted this with certain theories of his era that seemed to explain everything that happened: no matter what a person did, these theories could account for it. He argued that this was not a virtue but a defect. A theory that can explain anything has predicted nothing.</p>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 18px 0 8px 0;">How to Spot an Unfalsifiable Claim</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">The test is straightforward: ask, "What observation would prove this claim wrong?" If the proponent of the claim cannot answer, or answers by saying there is no such observation, the claim is not scientific. It may still be meaningful in other ways, but it is not making a scientific claim about the physical world.</p>
+
+        <!-- Comparison table -->
+        <div style="overflow-x: auto; margin: 18px 0;">
+            <table style="width: 100%; border-collapse: collapse; min-width: 480px;">
+                <thead>
+                    <tr style="background: #0E1C42;">
+                        <th style="padding: 10px 14px; font-size: 13px; color: #fff; text-align: left; border: 1px solid #334;">Claim</th>
+                        <th style="padding: 10px 14px; font-size: 13px; color: #fff; text-align: left; border: 1px solid #334;">Falsifiable?</th>
+                        <th style="padding: 10px 14px; font-size: 13px; color: #fff; text-align: left; border: 1px solid #334;">Why or why not?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background: #FFFFFF;">
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">"Aspirin reduces fever in adults."</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1A6B3D; font-weight: bold; border: 1px solid #D0D9E8; vertical-align: top;">Yes</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">You can measure body temperature before and after. A null result would directly contradict the claim.</td>
+                    </tr>
+                    <tr style="background: #F4F6FA;">
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">"Crystals heal illness by realigning the body's energy field."</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #8A1F16; font-weight: bold; border: 1px solid #D0D9E8; vertical-align: top;">No</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">"Energy field" is not defined in a measurable way. No test could detect what the claim is actually about.</td>
+                    </tr>
+                    <tr style="background: #FFFFFF;">
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">"Students who sleep at least 8 hours before a test score higher on average than those who sleep less than 6 hours."</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1A6B3D; font-weight: bold; border: 1px solid #D0D9E8; vertical-align: top;">Yes</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">You can collect sleep data, give tests, and compare scores. Finding no difference would contradict the claim.</td>
+                    </tr>
+                    <tr style="background: #F4F6FA;">
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">"Your destiny is shaped by forces that science cannot measure."</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #8A1F16; font-weight: bold; border: 1px solid #D0D9E8; vertical-align: top;">No</td>
+                        <td style="padding: 10px 14px; font-size: 15px; color: #1a2340; border: 1px solid #D0D9E8; vertical-align: top;">The claim explicitly removes itself from any test by defining its subject as beyond measurement.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- ===== PART 3 ===== -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 3 &middot; CONFIRMATION BIAS AND WHY IT MATTERS</div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 8px 0;">The Mind's Built-In Blind Spot</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">Confirmation bias is the tendency to search for, notice, and give more weight to evidence that confirms what we already believe, while discounting or overlooking evidence that contradicts it. It is not a failure of intelligence. It affects everyone, and it operates largely below conscious awareness.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">Here is a simple illustration. Suppose you believe that a particular study method helps you learn. You use it and do well on a test. That confirms your belief. You use it and do poorly. You attribute the poor result to being tired, or to the test being unfair. The same outcome that would have updated your belief if you were watching a stranger is explained away when you are watching yourself. Over time, you accumulate a mental file of confirmations and almost no counter-evidence, not because the method works particularly well, but because you have been filtering the evidence unconsciously.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">Science builds in structures specifically to counteract this tendency:</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 14px 0 18px 0;">
+            <div style="background: #EEF1F8; border-radius: 8px; padding: 16px 18px;">
+                <div style="font-size: 14px; color: #0e1c42; font-weight: bold; margin-bottom: 6px;">Control Groups</div>
+                <div style="font-size: 15px; color: #1a2340; line-height: 1.55;">Comparing treated and untreated groups forces the question: did anything actually change?</div>
+            </div>
+            <div style="background: #EEF1F8; border-radius: 8px; padding: 16px 18px;">
+                <div style="font-size: 14px; color: #0e1c42; font-weight: bold; margin-bottom: 6px;">Blinding</div>
+                <div style="font-size: 15px; color: #1a2340; line-height: 1.55;">When neither participants nor researchers know who received the treatment, expectations cannot shape outcomes.</div>
+            </div>
+            <div style="background: #EEF1F8; border-radius: 8px; padding: 16px 18px;">
+                <div style="font-size: 14px; color: #0e1c42; font-weight: bold; margin-bottom: 6px;">Peer Review</div>
+                <div style="font-size: 15px; color: #1a2340; line-height: 1.55;">Other experts who did not run the study examine whether the reasoning and evidence actually support the conclusion.</div>
+            </div>
+            <div style="background: #EEF1F8; border-radius: 8px; padding: 16px 18px;">
+                <div style="font-size: 14px; color: #0e1c42; font-weight: bold; margin-bottom: 6px;">Replication</div>
+                <div style="font-size: 15px; color: #1a2340; line-height: 1.55;">Independent groups repeating an experiment cannot share one team's biases. Agreement across groups is much stronger evidence than a single result.</div>
+            </div>
+        </div>
+
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0;">Students who understand confirmation bias are harder to mislead, not because they stop wanting things to be true, but because they have internalized the question a scientist always asks: what would I see if I were wrong? Wonder, real wonder, is not compatible with only looking for confirmation. A genuinely curious mind wants to know what is actually true, even when the answer is inconvenient.</p>
+    </div>
+
+    <!-- ===== PART 4 ===== -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; PART 4 &middot; A FIELD GUIDE TO PSEUDOSCIENTIFIC CLAIMS</div>
+
+        <!-- Contemporary research callout: reproducibility crisis -->
+        <div style="background: #FDF3E3; border-left: 5px solid #C7922C; border-top: 3px solid #C7922C; border-radius: 6px; padding: 18px 22px; margin-bottom: 20px;">
+            <div style="font-size: 11px; color: #c7922c; margin-bottom: 10px; letter-spacing: 0.4px;">&#128202; CONTEMPORARY RESEARCH: SCIENCE UNDER THE MICROSCOPE</div>
+            <div style="font-size: 17px; color: #0e1c42; font-weight: bold; margin-bottom: 10px;">The Reproducibility Investigation</div>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">In recent years, researchers across multiple fields have found that a significant fraction of published scientific findings fail to replicate when other labs attempt to reproduce them. This has been called a "reproducibility crisis" in science. Does this mean science cannot be trusted?</p>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0;">The answer is the opposite. The fact that scientists are publicly investigating this problem, developing new standards for data sharing, and revising publication practices is not a sign that science is broken. It is science's self-correcting mechanism in action. No pseudoscientific system has ever conducted this kind of rigorous audit of itself. Science is the only form of inquiry that systematically tries to find its own errors.</p>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 12px 0;">Warning Signs Worth Knowing</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 16px 0;">Pseudoscientific claims tend to display certain patterns. None of these alone is definitive, but the more of them a claim shows, the more carefully you should examine it.</p>
+
+        <!-- Warning signs visual -->
+        <div style="border: 2px solid #D0D9E8; border-radius: 10px; overflow: hidden; margin-bottom: 20px;">
+            <div style="background: #0E1C42; padding: 12px 18px;">
+                <div style="font-size: 13px; color: #55C8E8; letter-spacing: 0.5px;">FIELD GUIDE: PSEUDOSCIENCE WARNING SIGNS</div>
+            </div>
+            <div style="padding: 0;">
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1px solid #EEF1F8;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">Anecdote substituted for data</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">Personal stories replace controlled evidence. "It worked for me" is not a study. Individual experiences cannot tell you whether a treatment works in a population, what the effect size is, or whether something else caused the result.</div></div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1px solid #EEF1F8; background: #F4F6FA;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">No peer-reviewed support</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">The evidence for the claim appears in books, websites, or press releases rather than in peer-reviewed research journals. This does not automatically mean the claim is false, but it means it has not passed the scrutiny that scientific claims are required to face.</div></div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1px solid #EEF1F8;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">Appeals to ancient wisdom as evidence</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">The claim argues that a practice must work because it has been used for thousands of years. Age is not evidence. Many ancient practices were effective; many were harmful. The question is not how old a practice is but what the current evidence shows.</div></div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1px solid #EEF1F8; background: #F4F6FA;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">4</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">Claims that cannot be tested</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">The claim involves entities or forces explicitly defined as beyond the reach of any instrument. If no possible test could touch it, it is not making a scientific claim.</div></div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1px solid #EEF1F8;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">5</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">Hostility to testing</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">When researchers attempt to test the claim rigorously, proponents argue that the test itself is flawed, biased, or missing something that cannot be measured. Legitimate science welcomes rigorous testing. A system that finds reasons to avoid being tested is protecting itself from evidence.</div></div>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 14px; padding: 14px 18px; background: #F4F6FA;">
+                    <div style="min-width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">6</div>
+                    <div><div style="font-size: 15px; color: #0e1c42; font-weight: bold; margin-bottom: 4px;">The claim "explains everything"</div><div style="font-size: 15px; color: #1a2340; line-height: 1.55;">A claim that accounts for every possible outcome no matter what happens has made no actual prediction. It is compatible with all evidence because it is ruled out by none. Popper recognized this as the clearest sign that a system is not scientific.</div></div>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="font-size: 20px; color: #0e1c42; margin: 0 0 12px 0;">Two Examples, Side by Side</h3>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;"><strong>Example A (obvious):</strong> A supplement company claims that a pill works by "restoring your body's natural frequency balance." When asked what this means, the company's materials say the frequency cannot be measured by conventional instruments, that results vary based on the user's "receptivity," and that clinical trials would be unable to detect the effect. Every warning sign applies. The mechanism is undefined, testing is preemptively ruled out, and failure is explained in advance as a measurement problem rather than a feature of the claim.</p>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;"><strong>Example B (subtler):</strong> A news article reports that scientists found a link between eating a specific food and improved memory performance. This could be a legitimate scientific finding, but several questions matter before accepting it. Was the study peer-reviewed? How large was the sample? Was it a randomized controlled trial or an observational study (which cannot establish causation on its own)? Has it been replicated? How large was the effect? Science education trains you to ask these questions automatically. The claim may turn out to be solid, but the news headline by itself is not evidence.</p>
+
+        <!-- Cross-discipline connection -->
+        <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 16px 20px; margin-top: 18px;">
+            <div style="font-size: 11px; color: #0e1c42; letter-spacing: 0.4px; margin-bottom: 8px;">&#128202; CROSS-UNIT CONNECTION</div>
+            <p style="font-size: 16px; color: #1a2340; line-height: 1.65; margin: 0;">The evaluative standards in this lesson are the tools you will use throughout this course. In Unit 6 (Evolution and Classification), you will evaluate whether multiple independent lines of evidence support common descent. In Unit 8 (Geology), you will evaluate the evidence for plate tectonics, a hypothesis that was ridiculed for decades before the evidence became overwhelming. In both cases the question is not "does this feel right?" but "what is the quality and weight of the evidence, and does the claim meet the standards of falsifiability and replication?" The tools you are practicing here are the tools for those units.</p>
+        </div>
+
+        <!-- Widget 2: Evaluative -->
+        <div class="optima-widget ow-select" style="margin-top: 22px;">
+            <div class="widget-kicker">&#127919; CHECK YOUR THINKING</div>
+            <div class="widget-question">For each claim below, decide: Scientific (testable and falsifiable) or Not scientific.</div>
+
+            <div class="widget-row" data-correct="A">
+                <div class="widget-row-prompt">"Students who sleep at least 8 hours before a test score higher on average than students who sleep less than 6 hours."</div>
+                <div class="widget-options">
+                    <button data-choice="A" data-fb="Correct. This claim is specific, measurable, and falsifiable. You could collect sleep data and test scores, compare the groups, and find no difference, which would contradict the claim directly.">Scientific</button>
+                    <button data-choice="B" data-fb="Not quite. This claim names specific, measurable quantities: hours of sleep, test scores, groups to compare. A study finding no difference between the groups would directly contradict it. That makes it falsifiable and testable.">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="B">
+                <div class="widget-row-prompt">"Your future is written in the position of the planets at your birth."</div>
+                <div class="widget-options">
+                    <button data-choice="A" data-fb="Not quite. Think about what test you could design for this. What prediction would the claim make that, if false, would count as evidence against it? Astrological predictions are typically stated vaguely enough to fit almost any outcome, making them difficult or impossible to falsify.">Scientific</button>
+                    <button data-choice="B" data-fb="Correct. This claim is not falsifiable in any practical sense. Astrological predictions are stated vaguely enough that almost any life event can be interpreted as confirming them. Ask yourself: what specific outcome would prove this claim wrong? The answer is very difficult to give.">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="A">
+                <div class="widget-row-prompt">"Drinking more water reduces headache frequency in dehydrated adults."</div>
+                <div class="widget-options">
+                    <button data-choice="A" data-fb="Correct. This claim specifies a population (dehydrated adults), an intervention (increased water intake), and an outcome (headache frequency). Each of these is measurable, and a result showing no reduction would falsify the claim.">Scientific</button>
+                    <button data-choice="B" data-fb="Not quite. This claim is specific about who it applies to (dehydrated adults), what changes (water intake), and what should result (fewer headaches). You can measure all of these. Finding that increased water intake made no difference would directly challenge the claim.">Not scientific</button>
+                </div>
+            </div>
+
+            <div class="widget-row" data-correct="B">
+                <div class="widget-row-prompt">"Some people have an energy aura that sensitive individuals can perceive."</div>
+                <div class="widget-options">
+                    <button data-choice="A" data-fb="Not quite. Try to design a test for this claim. What would count as evidence that the aura exists? What would count as evidence that it does not? If the claim holds that only certain people can perceive it, and those people's perceptions cannot be verified, the claim has made itself untestable. That is the defining feature of an unfalsifiable claim.">Scientific</button>
+                    <button data-choice="B" data-fb="Correct. This claim is structured to be untestable. The aura is not defined in any measurable way, and the condition that only some people can perceive it means that failures of detection can always be attributed to the perceiver rather than the claim. There is no observation that would count as definitive evidence against it.">Not scientific</button>
+                </div>
+            </div>
+
+            <button class="widget-reset">Reset</button>
+        </div>
+    </div>
+
+    <!-- VR Session -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#9654; YOUR VR SESSION THIS LESSON</div>
+        <div style="font-size: 20px; color: #0e1c42; margin-bottom: 12px; font-weight: bold;">ENGAGE VR: The Claims Wall</div>
+        <p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 14px 0;">In ENGAGE VR this lesson, you will visit a virtual Claims Wall displaying six posted claims ranging from clearly scientific to clearly pseudoscientific. Your task is to use the criteria from this lesson to evaluate each one.</p>
+        <div style="background: #EEF1F8; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px;">
+            <div style="font-size: 14px; color: #0e1c42; font-weight: bold; margin-bottom: 10px;">In your science notebook, do the following:</div>
+            <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px;"><span style="color: #c7922c; font-size: 16px; flex-shrink: 0;">&#9654;</span><div style="font-size: 16px; color: #1a2340; line-height: 1.6;">Rank all six claims from most scientific to least scientific.</div></div>
+            <div style="display: flex; align-items: flex-start; gap: 10px;"><span style="color: #c7922c; font-size: 16px; flex-shrink: 0;">&#9654;</span><div style="font-size: 16px; color: #1a2340; line-height: 1.6;">Write one sentence per claim explaining your ranking. Your sentence must name at least one of the four scientific standards (testability, falsifiability, peer review, replication) and state specifically whether the claim meets or fails it.</div></div>
+        </div>
+        <p style="font-size: 16px; color: #6b7a99; line-height: 1.65; margin: 0;">Your VR notes will support your work on Assignment 2.</p>
+    </div>
+
+    <!-- What You'll Do Next -->
+    <div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 16px;">&#10145;&#65039; WHAT YOU'LL DO NEXT</div>
+        <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px;">
+            <div style="min-width: 34px; height: 34px; border-radius: 50%; background: #0E1C42; color: #fff; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</div>
+            <div>
+                <div style="font-size: 18px; color: #0e1c42; margin-bottom: 4px;"><strong>Assignment 2: Claim Evaluation Lab</strong></div>
+                <div style="font-size: 16px; color: #1a2340; line-height: 1.55;">You will evaluate five real-world claims using the scientific reasoning criteria from this lesson, writing a one-paragraph analysis for each, and identifying which claim you found hardest to evaluate and why.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wrap-up -->
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; LESSON CLOSE</div>
+        <p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">Wonder is not gullibility. True scientific curiosity demands that we ask hard questions, including hard questions about claims that sound exciting or feel comforting. The willingness to ask "How would we know if this is wrong?" is what separates a scientific mind from one that has stopped wondering. Popper understood that the deepest form of intellectual courage is not the willingness to believe more; it is the willingness to be wrong. That kind of wonder, honest and demanding, is what this course is building in you.</p>
+    </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; INTEGRATED SCIENCE &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Lesson 6 &middot; Pseudoscience, Misinformation, and How to Evaluate Claims</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+
+<!-- ===== WIDGET RUNTIME ===== -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
+
+</body>
+</html>
